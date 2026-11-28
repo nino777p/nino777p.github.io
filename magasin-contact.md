@@ -53,7 +53,7 @@ Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’acc
 
 ### Sur place
 
-Essayez nos salons, fauteuils relax et couchages, comparez les matières et manipulez les tables à rallonge exposées. Notre équipe vous présente aussi les collections disponibles sur commande.
+Essayez nos salons, fauteuils relax et couchages, comparez les matières et manipulez les tables à rallonge exposées. Notre équipe vous présente aussi les collections disponibles sur commande. Une partie vient de nos [fabricants italiens](https://fony.be/meubles-italiens).
 
 [Ouvrir dans Google Maps](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 

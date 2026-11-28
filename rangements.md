@@ -108,7 +108,7 @@ La forme du mur, la profondeur disponible et ce que vous voulez ranger orientent
 
 - ### Un mur à composer
 
-  Les systèmes modulables [Tomasella](https://fony.be/tomasella), fabriqués en Italie, se combinent pour s’ajuster à votre mur : armoires, dressings, compositions de séjour. Portes battantes ou coulissantes, dressing ouvert, compartiments : vous choisissez la façade et l’organisation intérieure selon ce que vous souhaitez ranger.
+  Les systèmes modulables [Tomasella](https://fony.be/tomasella), fabriqués en Italie, se combinent pour s’ajuster à votre mur : armoires, dressings, compositions de séjour. Découvrez aussi nos autres [marques italiennes](https://fony.be/meubles-italiens). Portes battantes ou coulissantes, dressing ouvert, compartiments : vous choisissez la façade et l’organisation intérieure selon ce que vous souhaitez ranger.
 - ### Une pente, un recoin
 
   Quand les modules ne couvrent pas une pente ou un recoin, notre atelier partenaire en Belgique fabrique la pièce unique : formes atypiques, matériaux choisis avec vous. Notre page [Sur mesure](https://fony.be/sur-mesure) montre ce que nous réalisons : sous-pente, entrée et hall, dessous d’escalier.

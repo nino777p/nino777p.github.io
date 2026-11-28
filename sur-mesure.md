@@ -1,4 +1,4 @@
-# Meubles et dressing sur mesure à Binche — Fony Meubles
+# Dressing sur mesure près de Binche et La Louvière — Fony Meubles
 
 > Placard sous pente, dressing ou bibliothèque d’angle sur mesure : entre Binche et La Louvière, FONY étudie votre pièce, prépare le plan et organise la pose.
 
@@ -9,7 +9,7 @@ Adresse de la page : https://fony.be/sur-mesure
 1. [Accueil](https://fony.be/)
 2. Sur mesure
 
-De la conception à la pose
+Dressing, placard, bibliothèque
 
 # Aménagement sur mesure.
 
@@ -172,6 +172,14 @@ Vos questions
 
 ## Avant de commencer.
 
+### Réalisez-vous des dressings sur mesure ?
+
+Oui. Quand le mur s’y prête, nous composons le dressing avec les modules [Tomasella](https://fony.be/tomasella), fabriqués en Italie. Quand les modules ne conviennent pas, pour une pente ou un décrochement par exemple, nous le dessinons avec vous et confions sa fabrication à notre atelier partenaire en Belgique. Dans les deux cas, notre équipe livre et installe.
+
+### Où se trouve le magasin, et où livrez-vous ?
+
+Le magasin est à Leval-Trahegnies, entre Binche et La Louvière, dans la région du Centre. Nous livrons et installons nous-mêmes dans le Hainaut et la province de Namur.
+
 ### Que faut-il apporter au magasin ?
 
 Les cotes du mur — largeur, hauteur, profondeur — une photo, et une idée de ce que vous voulez ranger. Sans mesures, nous pouvons venir les relever si vous le souhaitez.
@@ -222,9 +230,9 @@ Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décr
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Meubles%20et%20dressing%20sur%20mesure%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/sur-mesure)
+- [WhatsApp](https://wa.me/?text=Dressing%20sur%20mesure%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/sur-mesure)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/sur-mesure)
-- [E-mail](mailto:?subject=Meubles%20et%20dressing%20sur%20mesure%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/sur-mesure)
+- [E-mail](mailto:?subject=Dressing%20sur%20mesure%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/sur-mesure)
 
 Adresse
 :   [Route de Charleroi 160/1
