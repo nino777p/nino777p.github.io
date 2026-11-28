@@ -1,6 +1,6 @@
-# Dressings et placards à Binche — Fony Meubles
+# Placards d’entrée et rangements sous escalier — Fony Meubles
 
-> Un dressing dans la chambre, un placard dans l’entrée ou sous l’escalier. Découvrez des idées pour votre pièce et préparez votre projet à Binche.
+> Un placard dans l’entrée ou sous l’escalier, un dressing dans la chambre. Découvrez des idées pour votre pièce et préparez votre projet à Binche.
 
 Adresse de la page : https://fony.be/rangements
 
@@ -166,9 +166,9 @@ Une photo prise depuis la porte aide à voir le mur et le passage. Apportez-la a
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Dressings%20et%20placards%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/rangements)
+- [WhatsApp](https://wa.me/?text=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/rangements)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/rangements)
-- [E-mail](mailto:?subject=Dressings%20et%20placards%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/rangements)
+- [E-mail](mailto:?subject=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/rangements)
 
 Adresse
 :   [Route de Charleroi 160/1

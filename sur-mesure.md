@@ -1,6 +1,6 @@
 # Dressing sur mesure près de Binche et La Louvière — Fony Meubles
 
-> Placard sous pente, dressing ou bibliothèque d’angle sur mesure : entre Binche et La Louvière, FONY étudie votre pièce, prépare le plan et organise la pose.
+> Dressing, placard sous pente ou bibliothèque sur mesure, entre Binche et La Louvière : FONY prend les mesures chez vous, prépare le plan 3D et assure la pose.
 
 Adresse de la page : https://fony.be/sur-mesure
 
@@ -13,7 +13,7 @@ Dressing, placard, bibliothèque
 
 # Aménagement sur mesure.
 
-Le plafond descend, le mur tourne ou le lit doit rester à sa place. Montrez-nous cette contrainte. Nous dessinons le meuble autour d’elle.
+Un dressing, un placard ou une bibliothèque : le plafond descend, le mur tourne ou le lit doit rester à sa place. Montrez-nous cette contrainte. Nous dessinons le meuble autour d’elle, à Leval-Trahegnies, entre Binche et La Louvière.
 
 [Parler de mon aménagement](https://fony.be/magasin-contact?projet=sur-mesure#visite) [Explorer les aménagements](https://fony.be/sur-mesure#realisations)
 
@@ -46,6 +46,19 @@ Dans la chambre
 [Découvrir le système Logica Plus+](https://fony.be/tomasella#logica-plus)
 
 Le bureau s’intègre au mur de rangements de la chambre. Photo Tomasella, Logica Plus+ 09.A.
+
+Deux savoir-faire
+
+## Un seul interlocuteur.
+
+- ### Quand il faut suivre la pièce
+
+  Une pente ou un décrochement peut demander une pièce aux dimensions particulières. Nous dessinons sa forme avec vous et en confions la fabrication à notre atelier partenaire en Belgique.
+- ### Quand les modules s’accordent au mur
+
+  Avec [Tomasella](https://fony.be/tomasella), nous combinons armoires, penderies et niches dans les dimensions de la collection. On peut ainsi prolonger un rangement jusque dans le séjour ou la chambre. Découvrez aussi nos [meubles italiens pour les autres pièces](https://fony.be/meubles-italiens).
+
+Modules ou sur mesure ? La page [Rangements et aménagement](https://fony.be/rangements) aide à choisir.
 
 De près
 
@@ -121,19 +134,6 @@ Gardez à portée de main ce que vous utilisez pour sortir. Une porte d’entré
 - (Photo : Détail de finition Tomasella : façade laquée et poignée intégrée)
 
   Façade laquée, poignée intégrée
-
-Deux savoir-faire
-
-## Un seul interlocuteur.
-
-- ### Quand il faut suivre la pièce
-
-  Une pente ou un décrochement peut demander une pièce aux dimensions particulières. Nous dessinons sa forme avec vous et en confions la fabrication à notre atelier partenaire en Belgique.
-- ### Quand les modules s’accordent au mur
-
-  Avec [Tomasella](https://fony.be/tomasella), nous combinons armoires, penderies et niches dans les dimensions de la collection. On peut ainsi prolonger un rangement jusque dans le séjour ou la chambre.
-
-Modules ou sur mesure ? La page [Rangements et aménagement](https://fony.be/rangements) aide à choisir.
 
 ## De la visite à la pose.
 

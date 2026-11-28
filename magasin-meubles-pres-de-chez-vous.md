@@ -88,7 +88,7 @@ Chez vous
   [Nous écrire](https://fony.be/magasin-contact#visite)
 - ### Visite à domicile
 
-  Pour un projet sur mesure ou une pièce difficile à meubler, nous venons prendre les mesures chez vous. Demandez-le avec le formulaire.
+  Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou une pièce difficile à meubler, nous venons prendre les mesures chez vous. Demandez-le avec le formulaire.
 
   [Demander une visite](https://fony.be/magasin-contact#visite)
 

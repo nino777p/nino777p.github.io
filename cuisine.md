@@ -292,7 +292,7 @@ Conseils
 
 ## Parlons de votre cuisine.
 
-Au magasin, vous trouverez les échantillons de façades et de plans de travail. Si vous avez une photo ou un plan de la pièce, apportez-le. Nous pouvons aussi convenir d’une visite pour prendre les mesures chez vous. Le magasin est à Leval-Trahegnies, entre Binche et La Louvière, à environ 22 min de Charleroi : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Au magasin, vous trouverez les échantillons de façades et de plans de travail. Si vous avez une photo ou un plan de la pièce, apportez-le. Nous pouvons aussi convenir d’une visite pour prendre les mesures chez vous. Le magasin est à Leval-Trahegnies, entre Binche et La Louvière, à environ 22 min de Charleroi : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous). Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
 
 [Mon projet](https://fony.be/magasin-contact?projet=cuisine#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

@@ -87,7 +87,7 @@ Nous parcourons le catalogue avec vous et commandons la pièce choisie. Nous liv
 
 ## Venez voir Capodarte au magasin.
 
-Une partie de la collection est exposée ; pour le reste, nous parcourons le catalogue avec vous et commandons la pièce choisie.
+Une partie de la collection est exposée ; pour le reste, nous parcourons le catalogue avec vous et commandons la pièce choisie. Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
 
 [Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

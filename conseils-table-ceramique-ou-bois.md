@@ -64,7 +64,7 @@ Comparer
 
   Un plateau en céramique sur un piètement en bois, ou l’inverse : beaucoup de tables mêlent les matières. Regardez aussi le pied, on le voit autant que le plateau.
 
-Pour une table à rallonge, demandez dans quelle matière est la rallonge et où elle se range.
+Pour une table à rallonge, demandez dans quelle matière est la rallonge et où elle se range. Retrouvez Cattelan Italia et Sedit parmi nos [marques italiennes de salle à manger](https://fony.be/meubles-italiens#salle-a-manger).
 
 Vos questions
 

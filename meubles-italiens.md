@@ -14,7 +14,7 @@ Adresse de la page : https://fony.be/meubles-italiens
 
 Nos fabricants italiens
 
-# Meubles italiens dans le Hainaut.
+# Magasin de meubles italiens dans le Hainaut.
 
 Canapés, tables, cuisines, dressings et chambres : plusieurs de nos fabricants sont italiens. Découvrez nos collections, pièce par pièce, avec notre équipe à Leval-Trahegnies, entre Binche et La Louvière.
 
@@ -52,7 +52,7 @@ Le salon
 
 La salle à manger
 
-## Tables et chaises italiennes.
+## Tables et chaises de marques italiennes.
 
 - (Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
 
@@ -80,6 +80,8 @@ La cuisine, le dressing, la chambre
 
 ## Cuisines et rangements italiens.
 
+Vous préparez un dressing ? Découvrez [comment nous prenons les mesures et préparons la pose](https://fony.be/sur-mesure#projet).
+
 - (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
 
   ### [Stosa](https://fony.be/cuisine)
@@ -95,6 +97,17 @@ La cuisine, le dressing, la chambre
 
   Voir Tomasella
 
+Chez nos clients
+
+## Deux réalisations en vidéo.
+
+- ### Une table Cattelan Italia
+
+  Voyez la [table Tyron de Cattelan Italia](https://fony.be/realisation-table-cattelan-italia) et son plateau en céramique, dans la salle à manger qui l’accueille.
+- ### Une cuisine Stosa
+
+  Découvrez la [première cuisine Stosa que nous avons livrée](https://fony.be/realisation-premiere-cuisine-stosa) : un modèle Kaya, avec un plan de travail en compact.
+
 Vos questions
 
 ## Avant de venir.
@@ -103,9 +116,13 @@ Vos questions
 
 Chez Fony Meubles, Route de Charleroi 160/1 à Leval-Trahegnies, dans l’entité de Binche. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages.
 
-### Quels fabricants italiens proposez-vous ?
+### Quelles marques italiennes proposez-vous ?
 
 Max Divani et Nicoletti pour les salons, Cattelan Italia, Sedit et Capodarte pour la salle à manger, Stosa pour les cuisines, Tomasella pour le séjour, le dressing et la chambre.
+
+### Que peut-on choisir au magasin avant de commander ?
+
+Pour un canapé Max Divani, nous choisissons avec vous la composition et le revêtement, catalogue en main. Pour une table Sedit, les dimensions, le plateau et la couleur du pied. Pour une cuisine Stosa, vous comparez les échantillons de façades et de plans de travail.
 
 ### Tous vos meubles sont-ils italiens ?
 

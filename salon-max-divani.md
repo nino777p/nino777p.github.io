@@ -179,7 +179,7 @@ Oui : en angle, en trois ou deux places, en cuir, en microfibre ou en tissu. Le
 
 ## Venez essayer les salons Max Divani.
 
-Une partie est exposée, le reste sur catalogue. De nombreuses configurations en angle, en trois ou deux places, et dans un large choix de tissus et de cuirs.
+Une partie est exposée, le reste sur catalogue. De nombreuses configurations en angle, en trois ou deux places, et dans un large choix de tissus et de cuirs. Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
 
 [Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

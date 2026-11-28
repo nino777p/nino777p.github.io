@@ -44,7 +44,7 @@ Pour venir
   Nous livrons et installons nous-mêmes à La Louvière et dans les communes voisines : Manage, Morlanwelz, Chapelle-lez-Herlaimont, Seneffe, Soignies.
 - ### Chez vous
 
-  Pour un projet sur mesure ou une pièce difficile à meubler, nous venons prendre les mesures chez vous. Demandez-le avec le formulaire.
+  Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou une pièce difficile à meubler, nous venons prendre les mesures chez vous. Demandez-le avec le formulaire.
 
   [Demander une visite](https://fony.be/magasin-contact#visite)
 

@@ -42,6 +42,8 @@ Alignez deux paires de chaussures l’une derrière l’autre. Devez-vous sortir
 
 Prenez la longueur disponible au sol et la hauteur aux deux extrémités. Relevez aussi la hauteur à l’endroit où vous imaginez la penderie. Une photo de profil avec la première et la dernière marche aidera à retrouver ces points sur le dessin.
 
+Si la pente demande une pièce particulière, voyez [comment nous préparons votre aménagement sur mesure](https://fony.be/sur-mesure#projet).
+
 ## Comment lire les dimensions de l’exemple ?
 
 La [composition sous escalier Logica Plus+ 06.A de Tomasella](https://fony.be/rangements#escalier) mesure 422 cm de large et 62 cm de profondeur. Sa hauteur passe de 270 à 48 cm. Regardez les deux niches, l’une ouverte, l’autre équipée de tiroirs. Ces cotes décrivent le modèle photographié. Pour votre escalier, nous partons de vos mesures.
