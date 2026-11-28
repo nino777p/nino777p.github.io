@@ -1,6 +1,6 @@
-# Literie en Hainaut : boxsprings et matelas belges — Fony Meubles
+# Magasin de literie près de Binche et La Louvière — Fony Meubles
 
-> Literie en Hainaut : boxsprings fixes ou électriques, matelas et sommiers belges Velda, Axelsson et Polypreen, à essayer allongé chez Fony Meubles, à Binche.
+> Magasin de literie en Hainaut, entre Binche et La Louvière : boxsprings fixes ou électriques, matelas et sommiers Velda, Axelsson, Polypreen, à essayer allongé.
 
 Adresse de la page : https://fony.be/literie
 
@@ -236,9 +236,9 @@ Allongez-vous dans votre position habituelle : c’est le test le plus fiable. 
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Literie%20en%20Hainaut%20%3A%20boxsprings%20et%20matelas%20belges%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie)
+- [WhatsApp](https://wa.me/?text=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie)
-- [E-mail](mailto:?subject=Literie%20en%20Hainaut%20%3A%20boxsprings%20et%20matelas%20belges%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie)
+- [E-mail](mailto:?subject=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie)
 
 Adresse
 :   [Route de Charleroi 160/1

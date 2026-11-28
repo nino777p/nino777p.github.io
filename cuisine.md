@@ -1,6 +1,6 @@
-# Cuisine équipée italienne Stosa à Binche — Fony Meubles
+# Cuisines équipées italiennes Stosa à Binche — Fony Meubles
 
-> Découvrez une cuisine Kaya livrée par Fony Meubles. À Leval-Trahegnies, comparez les échantillons Stosa et dessinez votre cuisine sur mesure avec nous.
+> Cuisines italiennes Stosa sur mesure à Leval-Trahegnies, entre Binche et La Louvière, à environ 22 min de Charleroi : comparez les échantillons en magasin.
 
 Adresse de la page : https://fony.be/cuisine
 
@@ -292,16 +292,16 @@ Conseils
 
 ## Parlons de votre cuisine.
 
-Au magasin, vous trouverez les échantillons de façades et de plans de travail. Si vous avez une photo ou un plan de la pièce, apportez-le. Nous pouvons aussi convenir d’une visite pour prendre les mesures chez vous.
+Au magasin, vous trouverez les échantillons de façades et de plans de travail. Si vous avez une photo ou un plan de la pièce, apportez-le. Nous pouvons aussi convenir d’une visite pour prendre les mesures chez vous. Le magasin est à Leval-Trahegnies, entre Binche et La Louvière, à environ 22 min de Charleroi : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 [Mon projet](https://fony.be/magasin-contact?projet=cuisine#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Cuisine%20%C3%A9quip%C3%A9e%20italienne%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/cuisine)
+- [WhatsApp](https://wa.me/?text=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/cuisine)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/cuisine)
-- [E-mail](mailto:?subject=Cuisine%20%C3%A9quip%C3%A9e%20italienne%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/cuisine)
+- [E-mail](mailto:?subject=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/cuisine)
 
 Adresse
 :   [Route de Charleroi 160/1

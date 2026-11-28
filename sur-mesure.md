@@ -1,6 +1,6 @@
 # Meubles et dressing sur mesure à Binche — Fony Meubles
 
-> Un placard sous pente, un dressing ou une bibliothèque d’angle. À Binche, FONY étudie votre pièce, prépare le plan et organise la pose avec vous.
+> Placard sous pente, dressing ou bibliothèque d’angle sur mesure : entre Binche et La Louvière, FONY étudie votre pièce, prépare le plan et organise la pose.
 
 Adresse de la page : https://fony.be/sur-mesure
 
@@ -215,7 +215,7 @@ Conseils
 
 ## Parlons de votre projet sur mesure.
 
-Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décrivez-nous la pièce. Nous conviendrons ensemble de la prochaine étape.
+Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décrivez-nous la pièce. Nous conviendrons ensemble de la prochaine étape. Le magasin est à Leval-Trahegnies, entre Binche et La Louvière, dans la région du Centre : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 [Mon projet](https://fony.be/magasin-contact?projet=sur-mesure#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

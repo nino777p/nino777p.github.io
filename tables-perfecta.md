@@ -1,6 +1,6 @@
 # Tables et chaises Perfecta, revendeur à Binche — Fony Meubles
 
-> Tables Perfecta Canvas, Onyx et Vienna : forme, dimensions, plateau et pied au choix. Prix sur demande chez Fony Meubles, revendeur près de Binche.
+> Tables Perfecta Canvas, Onyx et Vienna : forme, plateau et pied au choix. Prix sur demande chez Fony Meubles, revendeur Perfecta en Belgique, près de Binche.
 
 Adresse de la page : https://fony.be/tables-perfecta
 

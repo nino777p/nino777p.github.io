@@ -49,7 +49,7 @@ Notre équipe vous renseigne au magasin sur les modalités de paiement.
 
 ### Pour venir
 
-Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous), ou directement depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), [Mons](https://fony.be/magasin-meubles-mons), [Thuin et Beaumont](https://fony.be/magasin-meubles-thuin-beaumont).
 
 ### Sur place
 
