@@ -39,7 +39,7 @@ Le magasin est sur la N90, entre Binche et Anderlues, à deux kilomètres de la 
 
   La N90 passe devant le magasin. Comptez environ 6 min depuis Anderlues, 12 min depuis Fontaine-l’Évêque, 17 min depuis Montigny-le-Tilleul, 21 min depuis Courcelles et 22 min depuis Charleroi.
 
-  [La route depuis Charleroi](https://fony.be/magasin-meubles-pres-de-chez-vous#plus-loin)
+  [La page pour venir de Charleroi](https://fony.be/magasin-meubles-charleroi)
 - ### Depuis Binche et Mons
 
   Comptez environ 4 min depuis le centre de Binche, 7 min depuis Péronnes-lez-Binche, 10 min depuis Bray et 11 min depuis Estinnes. Depuis Mons, comptez environ 24 min par l’E19 puis la N55.
