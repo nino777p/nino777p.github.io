@@ -17,11 +17,11 @@ Charleroi et sa région
 
 # Votre magasin de meubles près de Charleroi.
 
-Depuis Charleroi, la route est presque droite : la N90, qui s’appelle ici la route de Charleroi, passe devant le magasin. Fony Meubles n’a qu’un magasin, à Leval-Trahegnies, dans l’entité de Binche.
+Fony Meubles est à 20 km du centre de Charleroi, environ 22 minutes par la N90, qui passe devant le magasin sous le nom de route de Charleroi. C’est notre seul magasin, à Leval-Trahegnies, dans l’entité de Binche.
 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
 
-- À 20 km du centre de Charleroi
+- Lundi 13h30–18h30, mardi au samedi 10h30–18h30
 - Parking facile d’accès
 - Livraison et installation par nos soins à Charleroi
 

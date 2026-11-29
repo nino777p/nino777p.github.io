@@ -143,7 +143,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Oui, dans toutes les localités citées sur cette page, par nos soins.
+Oui : nous livrons nous-mêmes dans toutes les localités citées sur cette page. La livraison est comprise dans nos prix ; le montage est proposé en option.
 
 ### Combien de temps faut-il pour venir au magasin ?
 
