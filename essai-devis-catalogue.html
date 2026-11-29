@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Essai de réception du devis Osaka · FONY</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f6f4ef; color: #242523; font: 1rem/1.5 system-ui, sans-serif }
+    main { width: min(100% - 2rem, 46rem); margin: 2rem auto 4rem }
+    header img { width: 7rem; height: auto }
+    h1 { font: 500 clamp(2rem, 6vw, 3.4rem)/1.08 Georgia, serif; margin: 2rem 0 .75rem }
+    .piece { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; border-block: 1px solid #c9c7c1; margin: 1.5rem 0; padding-block: 1.25rem }
+    .piece img { width: min(100%, 13rem); height: auto; border-radius: .25rem }
+    .piece p { margin: .2rem 0 }
+    label, input, button { display: block }
+    label { font-weight: 650 }
+    input, button { font: inherit; padding: .7rem .85rem; border-radius: .3rem }
+    input { width: min(100%, 24rem); margin: .5rem 0 1rem; border: 1px solid #787a73; background: white }
+    button { min-height: 44px; color: white; background: #27372f; border: 0; cursor: pointer }
+    button:disabled { opacity: .65 }
+    :focus-visible { outline: 3px solid #186987; outline-offset: 3px }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="/assets/logo-fony.webp" alt="FONY Meubles" width="365" height="120"></header>
+    <h1>Essai de réception du devis Osaka</h1>
+    <p>Cet essai interne envoie une sélection de démonstration à la boîte devis du magasin. Le message portera le repère <strong>OSAKA-WEB-2911</strong>.</p>
+    <div class="piece">
+      <img src="/assets/img/md-osaka-salon-600.webp" alt="Canapés Osaka en cuir brun." width="600" height="365">
+      <div><strong>Max Divani · Osaka</strong><p>Chaise longue, accoudoir à gauche sur le plan</p>
+      <p>Module 244 · L 102 × P 159 cm · 1 pièce</p></div>
+    </div>
+    <form method="post" id="essai">
+      <input type="hidden" name="_subject" value="TEST FONY OSAKA-WEB-2911 — devis depuis fony.be">
+      <input type="hidden" name="_url" value="https://fony.be/essai-devis-catalogue">
+      <input type="hidden" name="_next" value="https://fony.be/merci-devis">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" value="">
+      <input type="hidden" name="source" value="Catalogue de meubles">
+      <input type="hidden" name="prenom" value="TEST FONY OSAKA-WEB-2911 — essai interne, sans rappel">
+      <input type="hidden" name="tel" value="064 46 07 72">
+      <input type="hidden" name="selection">
+      <input type="hidden" name="selection_json">
+      <label for="boite">Adresse de la boîte devis FONY</label>
+      <input id="boite" type="email" required autocomplete="off" autocapitalize="none" spellcheck="false">
+      <button type="submit" disabled>Envoyer le devis d’essai</button>
+      <noscript>Activez JavaScript pour effectuer l’essai.</noscript>
+      <p id="etat" role="status"></p>
+    </form>
+  </main>
+  <script>
+    const formulaire = document.getElementById("essai");
+    const boite = document.getElementById("boite");
+    const bouton = formulaire.querySelector("button");
+    const etat = document.getElementById("etat");
+    const destinataireAttendu = "f1b7d532432cf51381a57c2659af3351aad306e2d50944aa721b6cff96e3d3ae";
+    bouton.disabled = false;
+    boite.addEventListener("input", () => boite.setCustomValidity(""));
+    window.addEventListener("pageshow", () => { bouton.disabled = false; etat.textContent = ""; });
+    formulaire.addEventListener("submit", async event => {
+      event.preventDefault();
+      if (bouton.disabled) return;
+      bouton.disabled = true;
+      try {
+        const adresse = boite.value.trim().toLowerCase();
+        const octets = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(adresse));
+        const empreinte = Array.from(new Uint8Array(octets), v => v.toString(16).padStart(2, "0")).join("");
+        if (empreinte !== destinataireAttendu) {
+          boite.setCustomValidity("Saisissez l’adresse dédiée aux devis FONY.");
+          boite.reportValidity();
+          bouton.disabled = false;
+          return;
+        }
+        const creeLe = new Date().toISOString();
+        const ligne = {
+          produit: "osaka", marque: "Max Divani", modele: "Osaka",
+          variante: "chaise longue accoudoir a gauche sur le plan", reference: "",
+          codeVersion: "osaka-102-159-244", configuration: "Chaise longue, accoudoir à gauche sur le plan",
+          dimensions: "L 102 × P 159 cm", modules: "Modules du plan 244", quantite: 1,
+          prixUnitaire: null, montantLigne: null, devise: "EUR"
+        };
+        formulaire.elements.selection.value = "Sélection du " + creeLe + "\n" +
+          [ligne.marque, ligne.modele, ligne.configuration, ligne.modules, "Code FONY " + ligne.codeVersion,
+           "Quantité 1", ligne.dimensions, "Sur devis"].join(" · ");
+        formulaire.elements.selection_json.value = JSON.stringify({
+          version: 1, catalogue: "essai-osaka-web-2911", creeLe,
+          bilan: { montant: null, complet: false, aChiffrer: 1 }, lignes: [ligne]
+        });
+        formulaire.action = "https://formsubmit.co/" + adresse;
+        etat.textContent = "Transmission du devis d’essai…";
+        formulaire.submit();
+      } catch {
+        bouton.disabled = false;
+        etat.textContent = "Impossible de préparer le devis. Ouvrez cette page sur fony.be pour effectuer l’essai.";
+      }
+    });
+  </script>
+</body>
+</html>
