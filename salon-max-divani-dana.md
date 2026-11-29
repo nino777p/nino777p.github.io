@@ -75,7 +75,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Fauteuil fixe · L 104 × P 93 × H 74 cm](https://fony.be/assets/salons-composition/plans/dana-104-93-fixe.svg)
 
 ### Revêtements possibles
 
@@ -97,7 +96,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=dana)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -126,3 +125,10 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Fauteuil fixe · revêtement à choisir · L 104 × P 93 × H 74 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=dana&variante=fauteuil+fixe+revetement+a+choisir) · [Dessin coté](https://fony.be/assets/plans-salons/dana-104-93-fixe.png)
+- Fauteuil pivotant à 360° · revêtement à choisir · L 104 × P 93 × H 74 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=dana&variante=fauteuil+pivotant+a+360+revetement+a+choisir) · [Dessin coté](https://fony.be/assets/plans-salons/dana-104-93-pivotant.png)
+- Pouf · L 90 × P 70 × H 40 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=dana&variante=pouf) · [Dessin coté](https://fony.be/assets/plans-salons/dana-90-70.png)
+- Petit pouf · L 90 × P 58 × H 40 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=dana&variante=petit+pouf) · [Dessin coté](https://fony.be/assets/plans-salons/dana-90-58.png)

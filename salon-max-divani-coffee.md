@@ -77,7 +77,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Trois places · L 236 × P 112 cm](https://fony.be/assets/salons-composition/plans/coffee-236-112.svg)
 
 ### Revêtements possibles
 
@@ -108,7 +107,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=coffee)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -137,3 +136,12 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Trois places · L 236 × P 112 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=trois+places) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-236-112.png)
+- Deux places · L 216 × P 112 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=deux+places) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-216-112.png)
+- Trois places avec chaise longue · L 322 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=trois+places+avec+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-322.png)
+- Angle · L 316 × P 316 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-316-316.png)
+- Pouf carré · L 112 × P 112 × H 44 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=pouf+carre) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-112-112.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=coffee&variante=composition-magasin)

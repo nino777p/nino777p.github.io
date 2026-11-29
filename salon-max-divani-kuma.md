@@ -81,7 +81,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Deux places avec deux relax · L 206 cm](https://fony.be/assets/salons-composition/plans/kuma-206.svg)
 
 ### Revêtements possibles
 
@@ -110,7 +109,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=kuma)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -139,3 +138,12 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Deux places avec deux relax · L 206 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=kuma&variante=deux+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-206.png)
+- Trois places avec deux relax · L 231 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=kuma&variante=trois+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-231.png)
+- Deux places et chaise longue · L 227 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=kuma&variante=deux+places+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-227.png)
+- Trois places avec relax et chaise longue · L 277 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=kuma&variante=trois+places+avec+relax+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-277.png)
+- Angle avec deux relax · L 362 × P 289 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=kuma&variante=angle+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-362-289.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=kuma&variante=composition-magasin)

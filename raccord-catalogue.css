@@ -1,0 +1,5 @@
+.raccord-configurations .table-scroll { overflow-x: auto; margin-block: 1rem; }
+.raccord-configurations table { border-collapse: collapse; width: 100%; }
+.raccord-configurations th, .raccord-configurations td { padding: .8rem; border-bottom: 1px solid currentColor; text-align: start; vertical-align: top; }
+.raccord-configurations td:first-child { min-width: 12rem; }
+.raccord-configurations a { text-decoration: underline; text-underline-offset: .15rem; }

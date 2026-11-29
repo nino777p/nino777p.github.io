@@ -1,15 +1,15 @@
-<!DOCTYPE html>
-<html lang="fr" data-page="catalogue">
+<!doctype html>
+<html lang="fr-BE">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Catalogue : salons, tables, literie et chambre — Fony Meubles</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Catalogue : salons, tables, literie et chambre — Fony Meubles</title>
 <meta name="description" content="Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.">
 <link rel="canonical" href="https://fony.be/catalogue">
 <link rel="alternate" type="text/markdown" href="catalogue.md" title="Version texte pour les assistants">
 <meta name="theme-color" content="#F3F1EC">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
@@ -24,363 +24,132 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.51a3c67e2a.css"><noscript><style>@media (max-width:1119px){.entete{position:relative}.entete-ligne{flex-wrap:wrap}.menu-bouton{display:none!important}.navigation{position:static;order:3;flex-basis:100%;opacity:1;visibility:visible;transform:none;overflow:visible;padding:0 0 20px}.navigation-pieces{display:flex;flex-wrap:wrap;gap:0 20px;border-top:0}.navigation-pieces a{font-size:17px;padding:10px 0;border-bottom:0}.navigation-plus{display:flex;flex-wrap:wrap;gap:0 20px;margin:0}.navigation-infos,.navigation-plus>p{display:none}.navigation-fort,.navigation-secondaire{display:flex;flex-wrap:wrap;gap:0 20px}.navigation-fort a{border:0;padding:0;min-height:44px}}.differee{display:none}</style></noscript>
-<script src="assets/site.08a04fcf37.js" defer></script>
 <script data-goatcounter="https://fony.goatcounter.com/count" async src="assets/goatcounter.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://fony.be/catalogue#page", "url": "https://fony.be/catalogue", "name": "Catalogue : salons, tables, literie et chambre — Fony Meubles", "description": "Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.", "inLanguage": "fr-BE", "isPartOf": {"@id": "https://fony.be/#site"}, "about": {"@id": "https://fony.be/#magasin"}, "breadcrumb": {"@id": "https://fony.be/catalogue#ariane"}}, {"@type": "BreadcrumbList", "@id": "https://fony.be/catalogue#ariane", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://fony.be/"}, {"@type": "ListItem", "position": 2, "name": "Catalogue", "item": "https://fony.be/catalogue"}]}]}</script>
+  <link rel="stylesheet" href="boutique.css">
+  <script src="catalogue-donnees.js" defer></script>
+  <script src="boutique.js" defer></script>
 </head>
-<body>
-<a class="evitement" href="#contenu">Aller au contenu</a>
-<div class="promo" id="promo" role="region" aria-label="Opération en cours" hidden>
-  <div class="conteneur"><span class="long"></span><span class="court"></span><a href="magasin-contact">Voir l’offre</a></div>
-</div><header class="entete">
-  <div class="entete-infos">
-    <div class="conteneur entete-infos-ligne">
-      <p>Lundi 13h30–18h30 · Mardi au samedi 10h30–18h30 · <a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/catalogue" href="tel:+3264460772">064 46 07 72</a></p>
-      <ul><li class="fort"><a href="realisations">Réalisations</a></li><li class="fort"><a href="conseils">Conseils</a></li><li><a href="offres">Offres</a></li><li><a href="espace-pro">Espace pro</a></li><li><a href="magasin-contact">Le magasin</a></li></ul>
+<body data-stockage-devis="fony.catalogue.devis.v1">
+  <a class="skip" href="#collection">Aller aux meubles</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/" aria-label="Accueil FONY Meubles"><img src="assets/logo-fony.webp" width="365" height="120" alt="FONY Meubles"></a>
+      <a class="home" href="/">Accueil FONY</a>
+      <label class="search"><span class="loupe" aria-hidden="true"></span><span class="sr">Rechercher dans le catalogue</span>
+        <input id="recherche" type="search" placeholder="Rechercher un meuble, une marque…" autocomplete="off">
+      </label>
+      <button class="devis-btn" data-devis type="button"><i class="sac" aria-hidden="true"></i> Mon devis <span id="compteur-devis">0</span></button>
     </div>
-  </div>
-  <div class="entete-barre">
-    <div class="conteneur entete-ligne">
-      <a class="logo" href="./"><picture><source type="image/webp" srcset="assets/logo-fony.webp"><img src="assets/logo-fony.png" alt="Fony Meubles – accueil" width="365" height="120"></picture><span class="logo-signature" aria-hidden="true">Italian Living</span></a>
-      <nav class="navigation" id="navigation" aria-label="Menu principal"><ul class="navigation-fort"><li><a href="realisations">Réalisations</a></li><li><a href="conseils">Conseils</a></li></ul>
-        <ul class="navigation-pieces">
-<li><a href="salon">Salon</a></li>
-<li><a href="tables-chaises">Salle à manger</a></li>
-<li><a href="living">Séjour</a></li>
-<li><a href="literie">Literie</a></li>
-<li><a href="chambre">Chambre</a></li>
-<li><a href="cuisine">Cuisine</a></li>
-<li><a href="sur-mesure">Sur mesure</a></li>
-        </ul>
-        <div class="navigation-plus">
-          <ul class="navigation-secondaire"><li><a href="offres">Offres</a></li><li><a href="espace-pro">Espace pro</a></li><li><a href="magasin-contact">Le magasin</a></li></ul>
-          <p class="navigation-infos">Lundi 13h30–18h30<br>Mardi au samedi 10h30–18h30<br><a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/catalogue" href="tel:+3264460772">064 46 07 72</a></p>
-          <p><a class="bouton bouton--plein" data-goatcounter-click="mon-projet" data-goatcounter-title="Mon projet" data-goatcounter-referrer="/catalogue" href="magasin-contact#visite">Mon projet</a></p>
-        </div>
-      </nav>
-      <div class="entete-actions"><a class="entete-catalogue" href="catalogue" aria-current="page"><span class="entete-catalogue-icone" aria-hidden="true"></span>Catalogue</a>
-        <a class="entete-magasin" href="magasin-contact">Le magasin</a>
-        <a class="bouton bouton--plein" data-goatcounter-click="mon-projet" data-goatcounter-title="Mon projet" data-goatcounter-referrer="/catalogue" href="magasin-contact#visite">Mon projet</a>
-        <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation"><span class="menu-bouton-traits" aria-hidden="true"></span><span class="menu-bouton-texte">Menu</span></button>
+    <nav class="shop-nav" aria-label="Catalogue et sélections">
+      <div id="navigation-commerciale" class="wrap">
+        <button type="button" data-vue="catalogue" aria-pressed="true">Catalogue</button>
+        <button type="button" data-vue="destockage" aria-pressed="false">Déstockage</button>
+        <button type="button" data-vue="evenement" aria-pressed="false" hidden><span class="percent-mark" aria-hidden="true">%</span> <span data-titre-evenement>Événement</span></button>
       </div>
-    </div>
-  </div>
-</header><main id="contenu">
-<div class="teinte" data-teinte="ivoire" data-encre="foncee" style="--teinte-section:#F5F0E8"><section class="tete-page">
-  <div class="conteneur">
-<nav class="ariane ariane--clair" aria-label="Fil d’Ariane"><ol><li><a href="./">Accueil</a></li><li aria-current="page">Catalogue</li></ol></nav>    <p class="surtitre">Catalogue</p>
-    <h1 class="titre-affiche">Tous nos meubles, pièce par pièce.</h1>
-<p class="chapo">Plusieurs photos mènent à leur modèle : touchez-les pour le découvrir. Certains meubles sont exposés au magasin, d’autres se composent sur commande.</p>      </div>
-</section></div><div class="teinte" data-teinte="ivoire" data-encre="foncee" style="--teinte-section:#F5F0E8"><section class="section catalogue-section" id="pieces">
-  <div class="conteneur"><div class="tete-section"><p class="surtitre">Par pièce</p><h2 class="titre-section">Salon, salle à manger, séjour, literie, chambre.</h2></div></div>
-  <div class="catalogue-rangee" data-catalogue>
-    <div class="conteneur catalogue-tete">
-      <div class="catalogue-titres">
-        <h3 class="catalogue-nom" id="pieces-1-titre">Salon</h3>
-<p class="catalogue-ligne">Retrouvez les dimensions et les revêtements de nos canapés et fauteuils. <a href="salon">Découvrir l’espace Salon</a>.</p><p class="catalogue-lien"><a class="lien-fleche " href="catalogue-salons-a-composer">Composer mon salon Max Divani</a></p>      </div>
-      <div class="catalogue-commandes" data-commandes hidden>
-        <span class="catalogue-compte"><span class="visuellement-cache">Photo </span><span data-rang>1</span> / 13</span>
-        <button type="button" class="catalogue-fleche" data-sens="-1" aria-controls="pieces-1-liste" aria-label="Salon : photo précédente"><span aria-hidden="true">←</span></button>
-        <button type="button" class="catalogue-fleche" data-sens="1" aria-controls="pieces-1-liste" aria-label="Salon : photo suivante"><span aria-hidden="true">→</span></button>
-      </div>
-    </div>
-    <ul class="catalogue-liste" id="pieces-1-liste" role="list" tabindex="0" aria-label="Salon, 13 photos : faire glisser ou utiliser les flèches du clavier">
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-zebra-angle-600.avif 600w, assets/img/md-zebra-angle-900.avif 900w, assets/img/md-zebra-angle-1400.avif 1400w, assets/img/md-zebra-angle-2000.avif 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px"><img style="object-position:50% 50%" src="assets/img/md-zebra-angle-1400.webp" srcset="assets/img/md-zebra-angle-600.webp 600w, assets/img/md-zebra-angle-900.webp 900w, assets/img/md-zebra-angle-1400.webp 1400w, assets/img/md-zebra-angle-2000.webp 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px" alt="Canapé d’angle en tissu gris, têtières réglables, piètement métal noir" width="3200" height="2133" loading="eager" decoding="async" data-credit="Max Divani Zebra"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-zebra">Zebra</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-gala-chaise-longue-600.avif 600w, assets/img/md-gala-chaise-longue-900.avif 900w, assets/img/md-gala-chaise-longue-1400.avif 1400w, assets/img/md-gala-chaise-longue-2000.avif 2000w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/md-gala-chaise-longue-1400.webp" srcset="assets/img/md-gala-chaise-longue-600.webp 600w, assets/img/md-gala-chaise-longue-900.webp 900w, assets/img/md-gala-chaise-longue-1400.webp 1400w, assets/img/md-gala-chaise-longue-2000.webp 2000w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Canapé en tissu écru aux formes souples, avec chaise longue, vu de face" width="4800" height="3200" loading="eager" decoding="async" data-credit="Max Divani Gala"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-gala">Gala</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-coffee-angle-600.avif 600w, assets/img/md-coffee-angle-900.avif 900w, assets/img/md-coffee-angle-1400.avif 1400w, assets/img/md-coffee-angle-2000.avif 2000w" sizes="(max-width:525px) 129vw, (max-width:560px) 676px, (max-width:1052px) 644px, (max-width:1578px) 62vw, 966px"><img style="object-position:50% 55%" src="assets/img/md-coffee-angle-1400.webp" srcset="assets/img/md-coffee-angle-600.webp 600w, assets/img/md-coffee-angle-900.webp 900w, assets/img/md-coffee-angle-1400.webp 1400w, assets/img/md-coffee-angle-2000.webp 2000w" sizes="(max-width:525px) 129vw, (max-width:560px) 676px, (max-width:1052px) 644px, (max-width:1578px) 62vw, 966px" alt="Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf" width="4800" height="2983" loading="eager" decoding="async" data-credit="Max Divani Coffee"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-coffee">Coffee</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-curry-relax-600.avif 600w, assets/img/md-curry-relax-900.avif 900w, assets/img/md-curry-relax-1400.avif 1400w, assets/img/md-curry-relax-2000.avif 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px"><img style="object-position:50% 50%" src="assets/img/md-curry-relax-1400.webp" srcset="assets/img/md-curry-relax-600.webp 600w, assets/img/md-curry-relax-900.webp 900w, assets/img/md-curry-relax-1400.webp 1400w, assets/img/md-curry-relax-2000.webp 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px" alt="Canapés trois places et deux places en tissu gris clair, une place relax ouverte" width="3200" height="2133" loading="eager" decoding="async" data-credit="Max Divani Curry"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-curry">Curry</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-osaka-duo-600.avif 600w, assets/img/md-osaka-duo-900.avif 900w, assets/img/md-osaka-duo-1400.avif 1400w, assets/img/md-osaka-duo-2000.avif 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px"><img src="assets/img/md-osaka-duo-1400.webp" srcset="assets/img/md-osaka-duo-600.webp 600w, assets/img/md-osaka-duo-900.webp 900w, assets/img/md-osaka-duo-1400.webp 1400w, assets/img/md-osaka-duo-2000.webp 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px" alt="Canapés deux places et trois places en cuir gris anthracite, sur fond blanc" width="3200" height="2133" loading="lazy" decoding="async" data-credit="Max Divani Osaka"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-osaka">Osaka</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-tata-angle-600.avif 600w, assets/img/md-tata-angle-900.avif 900w, assets/img/md-tata-angle-1400.avif 1400w, assets/img/md-tata-angle-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/md-tata-angle-1400.webp" srcset="assets/img/md-tata-angle-600.webp 600w, assets/img/md-tata-angle-900.webp 900w, assets/img/md-tata-angle-1400.webp 1400w, assets/img/md-tata-angle-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Grand canapé d’angle arrondi en tissu camel, appuie-têtes relevés, filet doré sur l’accoudoir" width="3200" height="2400" loading="lazy" decoding="async" data-credit="Max Divani Tata"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-tata">Tata</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-emu-angle-600.avif 600w, assets/img/md-emu-angle-900.avif 900w, assets/img/md-emu-angle-1127.avif 1127w" sizes="(max-width:525px) 158vw, (max-width:560px) 827px, (max-width:1052px) 787px, (max-width:1578px) 75vw, 1181px"><img src="assets/img/md-emu-angle-900.webp" srcset="assets/img/md-emu-angle-600.webp 600w, assets/img/md-emu-angle-900.webp 900w, assets/img/md-emu-angle-1127.webp 1127w" sizes="(max-width:525px) 158vw, (max-width:560px) 827px, (max-width:1052px) 787px, (max-width:1578px) 75vw, 1181px" alt="Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour" width="1127" height="573" loading="lazy" decoding="async" data-credit="Max Divani Emu"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-emu">Emu</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-dana-cuir-600.avif 600w, assets/img/md-dana-cuir-900.avif 900w, assets/img/md-dana-cuir-1200.avif 1200w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/md-dana-cuir-900.webp" srcset="assets/img/md-dana-cuir-600.webp 600w, assets/img/md-dana-cuir-900.webp 900w, assets/img/md-dana-cuir-1200.webp 1200w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Deux fauteuils ronds en cuir orange à bande claire, devant une baie vitrée" width="1200" height="800" loading="lazy" decoding="async" data-credit="Max Divani Dana"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-dana">Dana</a><span class="catalogue-legende">Max Divani</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-kuma-600.avif 600w, assets/img/md-kuma-900.avif 900w, assets/img/md-kuma-1400.avif 1400w, assets/img/md-kuma-1897.avif 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px"><img src="assets/img/md-kuma-1400.webp" srcset="assets/img/md-kuma-600.webp 600w, assets/img/md-kuma-900.webp 900w, assets/img/md-kuma-1400.webp 1400w, assets/img/md-kuma-1897.webp 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px" alt="Canapé relax deux places en cuir gris-bleu à passepoil clair, une place relax ouverte" width="1897" height="1000" loading="lazy" decoding="async" data-credit="Max Divani Kuma"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-kuma">Kuma</a><span class="catalogue-legende">Max Divani · À venir au magasin</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-nest-600.avif 600w, assets/img/md-nest-900.avif 900w, assets/img/md-nest-1400.avif 1400w, assets/img/md-nest-1897.avif 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px"><img src="assets/img/md-nest-1400.webp" srcset="assets/img/md-nest-600.webp 600w, assets/img/md-nest-900.webp 900w, assets/img/md-nest-1400.webp 1400w, assets/img/md-nest-1897.webp 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px" alt="Canapé relax en tissu ocre sur pieds métal, deux places ouvertes, à côté d’un deux places assorti" width="1897" height="1000" loading="lazy" decoding="async" data-credit="Max Divani Nest"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-nest">Nest</a><span class="catalogue-legende">Max Divani · À venir au magasin</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-willy-600.avif 600w, assets/img/md-willy-900.avif 900w, assets/img/md-willy-1400.avif 1400w, assets/img/md-willy-1897.avif 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px"><img src="assets/img/md-willy-1400.webp" srcset="assets/img/md-willy-600.webp 600w, assets/img/md-willy-900.webp 900w, assets/img/md-willy-1400.webp 1400w, assets/img/md-willy-1897.webp 1897w" sizes="(max-width:525px) 152vw, (max-width:560px) 797px, (max-width:1052px) 759px, (max-width:1578px) 73vw, 1139px" alt="Canapé relax en cuir gris à accoudoirs soulignés de noir, une place ouverte, à côté d’un deux places assorti" width="1897" height="1000" loading="lazy" decoding="async" data-credit="Max Divani Willy"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-max-divani-willy">Willy</a><span class="catalogue-legende">Max Divani · À venir au magasin</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ni-oakland-ouvert-600.avif 600w, assets/img/ni-oakland-ouvert-900.avif 900w, assets/img/ni-oakland-ouvert-1400.avif 1400w, assets/img/ni-oakland-ouvert-2000.avif 2000w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ni-oakland-ouvert-1400.webp" srcset="assets/img/ni-oakland-ouvert-600.webp 600w, assets/img/ni-oakland-ouvert-900.webp 900w, assets/img/ni-oakland-ouvert-1400.webp 1400w, assets/img/ni-oakland-ouvert-2000.webp 2000w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Canapé relax blanc, une place ouverte, à côté d’un canapé deux places en tissu gris" width="2400" height="1600" loading="lazy" decoding="async" data-credit="Nicoletti"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-nicoletti-oakland">Oakland</a><span class="catalogue-legende">Nicoletti</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ni-relax-ouvert-600.avif 600w, assets/img/ni-relax-ouvert-900.avif 900w, assets/img/ni-relax-ouvert-1400.avif 1400w, assets/img/ni-relax-ouvert-2000.avif 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px"><img src="assets/img/ni-relax-ouvert-1400.webp" srcset="assets/img/ni-relax-ouvert-600.webp 600w, assets/img/ni-relax-ouvert-900.webp 900w, assets/img/ni-relax-ouvert-1400.webp 1400w, assets/img/ni-relax-ouvert-2000.webp 2000w" sizes="(max-width:525px) 121vw, (max-width:560px) 631px, (max-width:1052px) 601px, (max-width:1578px) 58vw, 901px" alt="Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise" width="2400" height="1599" loading="lazy" decoding="async" data-credit="Nicoletti"></picture></div>
-          <figcaption><a class="catalogue-modele" href="salon-nicoletti-memphis">Memphis</a><span class="catalogue-legende">Nicoletti</span></figcaption>
-        </figure>
-      </li>
-    </ul>
-    <div class="conteneur"><div class="catalogue-progres" data-progres hidden><span></span></div></div>
-  </div>
-  <div class="catalogue-rangee" data-catalogue>
-    <div class="conteneur catalogue-tete">
-      <div class="catalogue-titres">
-        <h3 class="catalogue-nom" id="pieces-2-titre">Salle à manger</h3>
-<p class="catalogue-ligne">Les fiches techniques de nos tables : dimensions, plateaux et finitions.</p><p class="catalogue-lien"><a class="lien-fleche " href="tables-chaises">Toutes les tables</a></p>      </div>
-      <div class="catalogue-commandes" data-commandes hidden>
-        <span class="catalogue-compte"><span class="visuellement-cache">Photo </span><span data-rang>1</span> / 8</span>
-        <button type="button" class="catalogue-fleche" data-sens="-1" aria-controls="pieces-2-liste" aria-label="Salle à manger : photo précédente"><span aria-hidden="true">←</span></button>
-        <button type="button" class="catalogue-fleche" data-sens="1" aria-controls="pieces-2-liste" aria-label="Salle à manger : photo suivante"><span aria-hidden="true">→</span></button>
-      </div>
-    </div>
-    <ul class="catalogue-liste" id="pieces-2-liste" role="list" tabindex="0" aria-label="Salle à manger, 8 photos : faire glisser ou utiliser les flèches du clavier">
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-austin-fermee-600.avif 600w, assets/img/ak-austin-fermee-900.avif 900w, assets/img/ak-austin-fermee-1400.avif 1400w, assets/img/ak-austin-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-austin-fermee-1400.webp" srcset="assets/img/ak-austin-fermee-600.webp 600w, assets/img/ak-austin-fermee-900.webp 900w, assets/img/ak-austin-fermee-1400.webp 1400w, assets/img/ak-austin-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante New Austin fermée sur fond blanc : plateau oblong en céramique marbrée, quatre pieds inclinés en acier noir" width="4000" height="3000" loading="lazy" decoding="async" data-credit="Akante New Austin"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-austin">Austin</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-influence-fermee-600.avif 600w, assets/img/ak-influence-fermee-900.avif 900w, assets/img/ak-influence-fermee-1400.avif 1400w, assets/img/ak-influence-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-influence-fermee-1400.webp" srcset="assets/img/ak-influence-fermee-600.webp 600w, assets/img/ak-influence-fermee-900.webp 900w, assets/img/ak-influence-fermee-1400.webp 1400w, assets/img/ak-influence-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Influence fermée sur fond blanc : plateau rectangulaire en céramique marbrée, pied central à branches en acier noir" width="4000" height="3000" loading="lazy" decoding="async" data-credit="Akante Influence"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-influence">Influence</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-kheops-fermee-600.avif 600w, assets/img/ak-kheops-fermee-900.avif 900w, assets/img/ak-kheops-fermee-1400.avif 1400w, assets/img/ak-kheops-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-kheops-fermee-1400.webp" srcset="assets/img/ak-kheops-fermee-600.webp 600w, assets/img/ak-kheops-fermee-900.webp 900w, assets/img/ak-kheops-fermee-1400.webp 1400w, assets/img/ak-kheops-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Kheops fermée sur fond blanc : plateau en céramique travertin, piétement croisé en acier noir" width="4000" height="3000" loading="lazy" decoding="async" data-credit="Akante Kheops"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-kheops">Kheops</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-milazzo-fermee-600.avif 600w, assets/img/ak-milazzo-fermee-900.avif 900w, assets/img/ak-milazzo-fermee-1400.avif 1400w, assets/img/ak-milazzo-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-milazzo-fermee-1400.webp" srcset="assets/img/ak-milazzo-fermee-600.webp 600w, assets/img/ak-milazzo-fermee-900.webp 900w, assets/img/ak-milazzo-fermee-1400.webp 1400w, assets/img/ak-milazzo-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Milazzo fermée sur fond blanc : plateau en céramique chêne clair, piétement en acier noir" width="3200" height="2400" loading="lazy" decoding="async" data-credit="Akante Milazzo"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-milazzo">Milazzo</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-missouri-face-600.avif 600w, assets/img/ak-missouri-face-900.avif 900w, assets/img/ak-missouri-face-1400.avif 1400w, assets/img/ak-missouri-face-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-missouri-face-1400.webp" srcset="assets/img/ak-missouri-face-600.webp 600w, assets/img/ak-missouri-face-900.webp 900w, assets/img/ak-missouri-face-1400.webp 1400w, assets/img/ak-missouri-face-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Missouri sur fond blanc : grand plateau en céramique marbrée blanche, quatre pieds inclinés noirs" width="3200" height="2400" loading="lazy" decoding="async" data-credit="Akante Missouri"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-missouri">Missouri</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-ontario-fermee-600.avif 600w, assets/img/ak-ontario-fermee-900.avif 900w, assets/img/ak-ontario-fermee-1400.avif 1400w, assets/img/ak-ontario-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-ontario-fermee-1400.webp" srcset="assets/img/ak-ontario-fermee-600.webp 600w, assets/img/ak-ontario-fermee-900.webp 900w, assets/img/ak-ontario-fermee-1400.webp 1400w, assets/img/ak-ontario-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Grande Ontario fermée sur fond blanc : plateau en céramique marbrée, quatre pieds inclinés en acier noir" width="4000" height="3000" loading="lazy" decoding="async" data-credit="Akante Grande Ontario"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-ontario">Ontario</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-phoenix-face-600.avif 600w, assets/img/ak-phoenix-face-900.avif 900w, assets/img/ak-phoenix-face-1400.avif 1400w, assets/img/ak-phoenix-face-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-phoenix-face-1400.webp" srcset="assets/img/ak-phoenix-face-600.webp 600w, assets/img/ak-phoenix-face-900.webp 900w, assets/img/ak-phoenix-face-1400.webp 1400w, assets/img/ak-phoenix-face-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Phoenix sur fond blanc : plateau en céramique claire aux bords arrondis, pied central en étoile noir" width="3200" height="2400" loading="lazy" decoding="async" data-credit="Akante Phoenix"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-phoenix">Phoenix</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ak-vancouver-fermee-600.avif 600w, assets/img/ak-vancouver-fermee-900.avif 900w, assets/img/ak-vancouver-fermee-1400.avif 1400w, assets/img/ak-vancouver-fermee-2000.avif 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ak-vancouver-fermee-1400.webp" srcset="assets/img/ak-vancouver-fermee-600.webp 600w, assets/img/ak-vancouver-fermee-900.webp 900w, assets/img/ak-vancouver-fermee-1400.webp 1400w, assets/img/ak-vancouver-fermee-2000.webp 2000w" sizes="(max-width:525px) 107vw, (max-width:560px) 560px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Table Akante Vancouver fermée sur fond blanc : plateau en céramique marbrée blanche, pied central à branches en acier noir" width="4000" height="3000" loading="lazy" decoding="async" data-credit="Akante Vancouver"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tables-akante-vancouver">Vancouver</a><span class="catalogue-legende">Akante</span></figcaption>
-        </figure>
-      </li>
-    </ul>
-    <div class="conteneur"><div class="catalogue-progres" data-progres hidden><span></span></div></div>
-  </div>
-  <div class="catalogue-rangee" data-catalogue>
-    <div class="conteneur catalogue-tete">
-      <div class="catalogue-titres">
-        <h3 class="catalogue-nom" id="pieces-3-titre">Séjour</h3>
-<p class="catalogue-ligne">Meubles TV, buffets et bibliothèques composés selon votre espace.</p><p class="catalogue-lien"><a class="lien-fleche " href="living">Le séjour</a></p>      </div>
-      <div class="catalogue-commandes" data-commandes hidden>
-        <span class="catalogue-compte"><span class="visuellement-cache">Photo </span><span data-rang>1</span> / 3</span>
-        <button type="button" class="catalogue-fleche" data-sens="-1" aria-controls="pieces-3-liste" aria-label="Séjour : photo précédente"><span aria-hidden="true">←</span></button>
-        <button type="button" class="catalogue-fleche" data-sens="1" aria-controls="pieces-3-liste" aria-label="Séjour : photo suivante"><span aria-hidden="true">→</span></button>
-      </div>
-    </div>
-    <ul class="catalogue-liste" id="pieces-3-liste" role="list" tabindex="0" aria-label="Séjour, 3 photos : faire glisser ou utiliser les flèches du clavier">
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-time-600.avif 600w, assets/img/tom-time-900.avif 900w, assets/img/tom-time-1400.avif 1400w, assets/img/tom-time-1900.avif 1900w" sizes="(max-width:525px) 171vw, (max-width:560px) 896px, (max-width:1052px) 853px, (max-width:1578px) 82vw, 1280px"><img style="object-position:8% 58%" src="assets/img/tom-time-1400.webp" srcset="assets/img/tom-time-600.webp 600w, assets/img/tom-time-900.webp 900w, assets/img/tom-time-1400.webp 1400w, assets/img/tom-time-1900.webp 1900w" sizes="(max-width:525px) 171vw, (max-width:560px) 896px, (max-width:1052px) 853px, (max-width:1578px) 82vw, 1280px" alt="Séjour Tomasella Time : composition murale en laque et bois" width="1900" height="891" loading="lazy" decoding="async" data-credit="Tomasella Time"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tomasella#time">Séjour Time</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-andromeda-bibliotheque-600.avif 600w, assets/img/tom-andromeda-bibliotheque-900.avif 900w, assets/img/tom-andromeda-bibliotheque-1400.avif 1400w, assets/img/tom-andromeda-bibliotheque-1920.avif 1920w" sizes="(max-width:525px) 132vw, (max-width:560px) 693px, (max-width:1052px) 660px, (max-width:1578px) 63vw, 989px"><img src="assets/img/tom-andromeda-bibliotheque-1400.webp" srcset="assets/img/tom-andromeda-bibliotheque-600.webp 600w, assets/img/tom-andromeda-bibliotheque-900.webp 900w, assets/img/tom-andromeda-bibliotheque-1400.webp 1400w, assets/img/tom-andromeda-bibliotheque-1920.webp 1920w" sizes="(max-width:525px) 132vw, (max-width:560px) 693px, (max-width:1052px) 660px, (max-width:1578px) 63vw, 989px" alt="Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé" width="1920" height="1165" loading="lazy" decoding="async" data-credit="Tomasella Bibliothèque Andromeda"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tomasella#andromeda">Bibliothèque Andromeda</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-at150-sejour-600.avif 600w, assets/img/tom-at150-sejour-900.avif 900w, assets/img/tom-at150-sejour-1400.avif 1400w, assets/img/tom-at150-sejour-1920.avif 1920w" sizes="(max-width:525px) 118vw, (max-width:560px) 618px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/tom-at150-sejour-1400.webp" srcset="assets/img/tom-at150-sejour-600.webp 600w, assets/img/tom-at150-sejour-900.webp 900w, assets/img/tom-at150-sejour-1400.webp 1400w, assets/img/tom-at150-sejour-1920.webp 1920w" sizes="(max-width:525px) 118vw, (max-width:560px) 618px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Séjour Tomasella : écran posé sur une boiserie sombre, étagères éclairées" width="1920" height="1306" loading="lazy" decoding="async" data-credit="Tomasella Composition Atlante"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tomasella#atlante">Meuble TV Atlante AT150</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-    </ul>
-    <div class="conteneur"><div class="catalogue-progres" data-progres hidden><span></span></div></div>
-  </div>
-  <div class="catalogue-rangee" data-catalogue>
-    <div class="conteneur catalogue-tete">
-      <div class="catalogue-titres">
-        <h3 class="catalogue-nom" id="pieces-4-titre">Literie</h3>
-<p class="catalogue-ligne">Boxsprings, matelas et sommiers belges, à essayer allongé.</p><p class="catalogue-lien"><a class="lien-fleche " href="literie">La literie</a></p>      </div>
-      <div class="catalogue-commandes" data-commandes hidden>
-        <span class="catalogue-compte"><span class="visuellement-cache">Photo </span><span data-rang>1</span> / 3</span>
-        <button type="button" class="catalogue-fleche" data-sens="-1" aria-controls="pieces-4-liste" aria-label="Literie : photo précédente"><span aria-hidden="true">←</span></button>
-        <button type="button" class="catalogue-fleche" data-sens="1" aria-controls="pieces-4-liste" aria-label="Literie : photo suivante"><span aria-hidden="true">→</span></button>
-      </div>
-    </div>
-    <ul class="catalogue-liste" id="pieces-4-liste" role="list" tabindex="0" aria-label="Literie, 3 photos : faire glisser ou utiliser les flèches du clavier">
-      <li class="catalogue-vue catalogue-vue--large">        <figure><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ve-chambre-claire-600.avif 600w, assets/img/ve-chambre-claire-900.avif 900w, assets/img/ve-chambre-claire-1400.avif 1400w, assets/img/ve-chambre-claire-1600.avif 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ve-chambre-claire-1400.webp" srcset="assets/img/ve-chambre-claire-600.webp 600w, assets/img/ve-chambre-claire-900.webp 900w, assets/img/ve-chambre-claire-1400.webp 1400w, assets/img/ve-chambre-claire-1600.webp 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois" width="1600" height="1067" loading="lazy" decoding="async" data-credit="Velda"></picture></div>
-          <figcaption><span class="catalogue-modele">Boxspring</span><span class="catalogue-legende">Velda</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--proche">        <figure><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ve-fly-poche-600.avif 600w, assets/img/ve-fly-poche-900.avif 900w, assets/img/ve-fly-poche-1400.avif 1400w, assets/img/ve-fly-poche-1600.avif 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ve-fly-poche-1400.webp" srcset="assets/img/ve-fly-poche-600.webp 600w, assets/img/ve-fly-poche-900.webp 900w, assets/img/ve-fly-poche-1400.webp 1400w, assets/img/ve-fly-poche-1600.webp 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Tête de lit Fly en tissu, avec sa poche latérale où glisser un magazine" width="1600" height="1067" loading="lazy" decoding="async" data-credit="Velda"></picture></div>
-          <figcaption><span class="catalogue-modele">Fly</span><span class="catalogue-legende">Velda</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure><div class="cadre"><picture><source type="image/avif" srcset="assets/img/ve-chambre-rose-600.avif 600w, assets/img/ve-chambre-rose-900.avif 900w, assets/img/ve-chambre-rose-1400.avif 1400w, assets/img/ve-chambre-rose-1600.avif 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px"><img src="assets/img/ve-chambre-rose-1400.webp" srcset="assets/img/ve-chambre-rose-600.webp 600w, assets/img/ve-chambre-rose-900.webp 900w, assets/img/ve-chambre-rose-1400.webp 1400w, assets/img/ve-chambre-rose-1600.webp 1600w" sizes="(max-width:525px) 120vw, (max-width:560px) 630px, (max-width:1052px) 600px, (max-width:1578px) 57vw, 900px" alt="Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair" width="1600" height="1067" loading="lazy" decoding="async" data-credit="Velda"></picture></div>
-          <figcaption><span class="catalogue-modele">Boxspring</span><span class="catalogue-legende">Velda</span></figcaption>
-        </figure>
-      </li>
-    </ul>
-    <div class="conteneur"><div class="catalogue-progres" data-progres hidden><span></span></div></div>
-  </div>
-  <div class="catalogue-rangee" data-catalogue>
-    <div class="conteneur catalogue-tete">
-      <div class="catalogue-titres">
-        <h3 class="catalogue-nom" id="pieces-5-titre">Chambre</h3>
-<p class="catalogue-ligne">Lits, chevets, armoires et dressings aux finitions assorties.</p><p class="catalogue-lien"><a class="lien-fleche " href="chambre">La chambre</a></p>      </div>
-      <div class="catalogue-commandes" data-commandes hidden>
-        <span class="catalogue-compte"><span class="visuellement-cache">Photo </span><span data-rang>1</span> / 3</span>
-        <button type="button" class="catalogue-fleche" data-sens="-1" aria-controls="pieces-5-liste" aria-label="Chambre : photo précédente"><span aria-hidden="true">←</span></button>
-        <button type="button" class="catalogue-fleche" data-sens="1" aria-controls="pieces-5-liste" aria-label="Chambre : photo suivante"><span aria-hidden="true">→</span></button>
-      </div>
-    </div>
-    <ul class="catalogue-liste" id="pieces-5-liste" role="list" tabindex="0" aria-label="Chambre, 3 photos : faire glisser ou utiliser les flèches du clavier">
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-chambre-600.avif 600w, assets/img/tom-chambre-900.avif 900w, assets/img/tom-chambre-1400.avif 1400w, assets/img/tom-chambre-1900.avif 1900w" sizes="(max-width:525px) 132vw, (max-width:560px) 693px, (max-width:1052px) 660px, (max-width:1578px) 63vw, 989px"><img style="object-position:66% 54%" src="assets/img/tom-chambre-1400.webp" srcset="assets/img/tom-chambre-600.webp 600w, assets/img/tom-chambre-900.webp 900w, assets/img/tom-chambre-1400.webp 1400w, assets/img/tom-chambre-1900.webp 1900w" sizes="(max-width:525px) 132vw, (max-width:560px) 693px, (max-width:1052px) 660px, (max-width:1578px) 63vw, 989px" alt="Chambre Tomasella Corinto : lit tapissé et chevets assortis" width="1900" height="1153" loading="lazy" decoding="async" data-credit="Tomasella Corinto"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tomasella#corinto">Lit Corinto</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-denver-armoire-600.avif 600w, assets/img/tom-denver-armoire-900.avif 900w, assets/img/tom-denver-armoire-1400.avif 1400w, assets/img/tom-denver-armoire-2000.avif 2000w" sizes="(max-width:525px) 194vw, (max-width:560px) 1015px, (max-width:1052px) 967px, (max-width:1578px) 92vw, 1450px"><img src="assets/img/tom-denver-armoire-1400.webp" srcset="assets/img/tom-denver-armoire-600.webp 600w, assets/img/tom-denver-armoire-900.webp 900w, assets/img/tom-denver-armoire-1400.webp 1400w, assets/img/tom-denver-armoire-2000.webp 2000w" sizes="(max-width:525px) 194vw, (max-width:560px) 1015px, (max-width:1052px) 967px, (max-width:1578px) 92vw, 1450px" alt="Armoire Tomasella Denver à portes battantes dans une chambre aux murs verts" width="3840" height="1590" loading="lazy" decoding="async" data-credit="Tomasella Armoire Denver"></picture></div>
-          <figcaption><a class="catalogue-modele" href="chambre#matin">Armoire Denver</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-      <li class="catalogue-vue catalogue-vue--large">        <figure class="catalogue-lie"><div class="cadre"><picture><source type="image/avif" srcset="assets/img/tom-dressing-600.avif 600w, assets/img/tom-dressing-900.avif 900w, assets/img/tom-dressing-1400.avif 1400w, assets/img/tom-dressing-1900.avif 1900w" sizes="(max-width:525px) 153vw, (max-width:560px) 799px, (max-width:1052px) 761px, (max-width:1578px) 73vw, 1142px"><img style="object-position:76% 50%" src="assets/img/tom-dressing-1400.webp" srcset="assets/img/tom-dressing-600.webp 600w, assets/img/tom-dressing-900.webp 900w, assets/img/tom-dressing-1400.webp 1400w, assets/img/tom-dressing-1900.webp 1900w" sizes="(max-width:525px) 153vw, (max-width:560px) 799px, (max-width:1052px) 761px, (max-width:1578px) 73vw, 1142px" alt="Armoire-dressing Tomasella Doxa à portes coulissantes" width="1900" height="999" loading="lazy" decoding="async" data-credit="Tomasella Doxa"></picture></div>
-          <figcaption><a class="catalogue-modele" href="tomasella#doxa">Dressing Doxa DO210</a><span class="catalogue-legende">Tomasella</span></figcaption>
-        </figure>
-      </li>
-    </ul>
-    <div class="conteneur"><div class="catalogue-progres" data-progres hidden><span></span></div></div>
-  </div>
-</section></div><div class="teinte" data-teinte="travertin" data-encre="foncee" style="--teinte-section:#EDE5D7"><section class="section" id="besoins">
-  <div class="conteneur">
-    <div class="tete-section"><p class="surtitre">Par besoin</p><h2 class="titre-section">Ce que l’on nous demande le plus.</h2></div>
-    <ul class="affiches affiches--4" role="list">
-      <li class="affiche">
-        <div class="cadre"><picture><source type="image/avif" srcset="assets/img/ni-oakland-relax-600.avif 600w, assets/img/ni-oakland-relax-900.avif 900w, assets/img/ni-oakland-relax-1400.avif 1400w, assets/img/ni-oakland-relax-2000.avif 2000w" sizes="(max-width:960px) 100vw, 33vw"><img src="assets/img/ni-oakland-relax-1400.webp" srcset="assets/img/ni-oakland-relax-600.webp 600w, assets/img/ni-oakland-relax-900.webp 900w, assets/img/ni-oakland-relax-1400.webp 1400w, assets/img/ni-oakland-relax-2000.webp 2000w" sizes="(max-width:960px) 100vw, 33vw" alt="Canapé relax blanc, une place en position relax, à côté d’un canapé deux places en tissu gris" width="2560" height="1707" loading="lazy" decoding="async" data-credit="Nicoletti Oakland"></picture></div>
-        <div class="affiche-texte">
-          <h3 class="nom"><a href="salon-canapes-relax-electriques">Canapés relax électriques<span class="visuellement-cache"> – Voir</span></a></h3>
-<span class="affiche-fleche" aria-hidden="true">Voir →</span>        </div>
-      </li>
-      <li class="affiche">
-        <div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-coffee-angle-600.avif 600w, assets/img/md-coffee-angle-900.avif 900w, assets/img/md-coffee-angle-1400.avif 1400w, assets/img/md-coffee-angle-2000.avif 2000w" sizes="(max-width:960px) 100vw, 33vw"><img style="object-position:50% 55%" src="assets/img/md-coffee-angle-1400.webp" srcset="assets/img/md-coffee-angle-600.webp 600w, assets/img/md-coffee-angle-900.webp 900w, assets/img/md-coffee-angle-1400.webp 1400w, assets/img/md-coffee-angle-2000.webp 2000w" sizes="(max-width:960px) 100vw, 33vw" alt="Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf" width="4800" height="2983" loading="lazy" decoding="async" data-credit="Max Divani Coffee"></picture></div>
-        <div class="affiche-texte">
-          <h3 class="nom"><a href="salon-canapes-angle">Canapés d’angle<span class="visuellement-cache"> – Voir</span></a></h3>
-<span class="affiche-fleche" aria-hidden="true">Voir →</span>        </div>
-      </li>
-      <li class="affiche">
-        <div class="cadre"><picture><source type="image/avif" srcset="assets/img/md-curry-cuir-600.avif 600w, assets/img/md-curry-cuir-900.avif 900w, assets/img/md-curry-cuir-1400.avif 1400w, assets/img/md-curry-cuir-2000.avif 2000w" sizes="(max-width:960px) 100vw, 33vw"><img src="assets/img/md-curry-cuir-1400.webp" srcset="assets/img/md-curry-cuir-600.webp 600w, assets/img/md-curry-cuir-900.webp 900w, assets/img/md-curry-cuir-1400.webp 1400w, assets/img/md-curry-cuir-2000.webp 2000w" sizes="(max-width:960px) 100vw, 33vw" alt="Canapé Curry en cuir blanc vu de face, un appui-tête relevé" width="3200" height="2133" loading="lazy" decoding="async" data-credit="Max Divani Curry"></picture></div>
-        <div class="affiche-texte">
-          <h3 class="nom"><a href="salon-canapes-cuir-italiens">Canapés en cuir italiens<span class="visuellement-cache"> – Voir</span></a></h3>
-<span class="affiche-fleche" aria-hidden="true">Voir →</span>        </div>
-      </li>
-      <li class="affiche">
-        <div class="cadre"><picture><source type="image/avif" srcset="assets/img/ct-napoleon-salle-600.avif 600w, assets/img/ct-napoleon-salle-900.avif 900w, assets/img/ct-napoleon-salle-1400.avif 1400w, assets/img/ct-napoleon-salle-2000.avif 2000w" sizes="(max-width:960px) 100vw, 33vw"><img src="assets/img/ct-napoleon-salle-1400.webp" srcset="assets/img/ct-napoleon-salle-600.webp 600w, assets/img/ct-napoleon-salle-900.webp 900w, assets/img/ct-napoleon-salle-1400.webp 1400w, assets/img/ct-napoleon-salle-2000.webp 2000w" sizes="(max-width:960px) 100vw, 33vw" alt="Table ovale en céramique claire sur pied central, fauteuils écrus, devant de grandes fenêtres" width="3543" height="2362" loading="lazy" decoding="async" data-credit="Cattelan Italia Napoleon Keramik"></picture></div>
-        <div class="affiche-texte">
-          <h3 class="nom"><a href="tables-extensibles-ceramique">Tables extensibles en céramique<span class="visuellement-cache"> – Voir</span></a></h3>
-<span class="affiche-fleche" aria-hidden="true">Voir →</span>        </div>
-      </li>
-    </ul>
-  </div>
-</section></div><div class="teinte" data-teinte="lin" data-encre="foncee" style="--teinte-section:#F1EBE2"><section class="section" id="visite">
-  <div class="conteneur visite">
-    <div class="visite-texte">
-      <h2 class="titre-section">Venez les voir au magasin.</h2>
-      <p class="chapo">Retrouvez-nous à Leval-Trahegnies, entre Binche et La Louvière, du lundi au samedi. Venez librement, ou prenez rendez-vous pour préparer votre projet. Parking facile d’accès.</p>
-      <div class="actions">
-        <a class="bouton bouton--plein" data-goatcounter-click="mon-projet" data-goatcounter-title="Mon projet" data-goatcounter-referrer="/catalogue" href="magasin-contact#visite">Mon projet</a>
-        <a class="bouton bouton--trait" data-goatcounter-click="itineraire" data-goatcounter-title="Itinéraire" data-goatcounter-referrer="/catalogue" href="https://www.google.com/maps/search/?api=1&amp;query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&amp;query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY" target="_blank" rel="noopener">Itinéraire<span class="visuellement-cache"> (nouvel onglet)</span></a>
-      </div>
-      <details class="partage" data-partage data-url="https://fony.be/catalogue" data-titre="Catalogue : salons, tables, literie et chambre — Fony Meubles">
-  <summary data-goatcounter-click="partage" data-goatcounter-title="Partager" data-goatcounter-referrer="/catalogue">Partager cette page</summary>
-  <ul>
-    <li><a href="https://wa.me/?text=Catalogue%20%3A%20salons%2C%20tables%2C%20literie%20et%20chambre%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/catalogue" target="_blank" rel="noopener">WhatsApp<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
-    <li><a data-goatcounter-click="facebook" data-goatcounter-title="Facebook" data-goatcounter-referrer="/catalogue" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/catalogue" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
-    <li><a data-goatcounter-click="email" data-goatcounter-title="E-mail" data-goatcounter-referrer="/catalogue" href="mailto:?subject=Catalogue%20%3A%20salons%2C%20tables%2C%20literie%20et%20chambre%20%E2%80%94%20Fony%20Meubles&amp;body=https%3A//fony.be/catalogue">E-mail</a></li>
-    <li><button type="button" data-partage-copier hidden>Copier le lien</button></li>
-  </ul>
-</details>
-    </div>
-    <div class="visite-carte">
-      <dl class="faits">
-        <div><dt>Adresse</dt><dd><a data-goatcounter-click="itineraire" data-goatcounter-title="Itinéraire" data-goatcounter-referrer="/catalogue" href="https://www.google.com/maps/search/?api=1&amp;query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&amp;query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY" target="_blank" rel="noopener">Route de Charleroi 160/1<br>7134 Leval-Trahegnies<span class="visuellement-cache"> (nouvel onglet)</span></a></dd></div>
-<div><dt>Lundi</dt><dd>13h30 – 18h30</dd></div>
-<div><dt>Mardi au samedi</dt><dd>10h30 – 18h30</dd></div>
-<div><dt>Dimanche</dt><dd>Fermé</dd></div>
-        <div><dt>Téléphone</dt><dd><a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/catalogue" href="tel:+3264460772">064 46 07 72</a></dd></div>
-        <div><dt>Livraison</dt><dd>Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur</dd></div>
-      </dl>
-      <p class="visite-note">Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.</p>
-    </div>
-  </div>
-</section></div></main>
-<footer class="pied">
-  <div class="conteneur">
-    <div class="pied-grille">
-      <div class="pied-marque">
-        <a class="pied-logo" href="./"><picture><source type="image/webp" srcset="assets/logo-fony.webp"><img src="assets/logo-fony.png" alt="Fony Meubles" width="365" height="120" loading="lazy"></picture></a>
-        <p>Mobilier et aménagement intérieur à Leval-Trahegnies (Binche), Hainaut, depuis 1991.</p>
-      </div>
-      <div>
-        <p class="pied-titre">Les pièces</p>
-        <ul class="pied-liste"><li><a href="salon">Salon</a></li><li><a href="tables-chaises">Salle à manger</a></li><li><a href="living">Séjour</a></li><li><a href="literie">Literie</a></li><li><a href="chambre">Chambre</a></li><li><a href="cuisine">Cuisine</a></li><li><a href="sur-mesure">Sur mesure</a></li></ul>
-      </div>
-      <div>
-        <p class="pied-titre">Le magasin</p>
-        <p>Route de Charleroi 160/1<br>7134 Leval-Trahegnies</p>
-        <div class="pied-horaires"><div><span>Lundi</span><span>13h30–18h30</span></div><div><span>Mardi au samedi</span><span>10h30–18h30</span></div><div><span>Dimanche</span><span>Fermé</span></div></div>
-        <p class="pied-contact"><a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/catalogue" href="tel:+3264460772">064 46 07 72</a><br><a data-goatcounter-click="email" data-goatcounter-title="E-mail" data-goatcounter-referrer="/catalogue" href="mailto:fonymeubles@hotmail.com">fonymeubles@hotmail.com</a><br><a data-goatcounter-click="itineraire" data-goatcounter-title="Itinéraire" data-goatcounter-referrer="/catalogue" href="https://www.google.com/maps/search/?api=1&amp;query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&amp;query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY" target="_blank" rel="noopener">Itinéraire<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
-      </div>
-      <div>
-        <p class="pied-titre">À découvrir</p>
-        <ul class="pied-liste">
-<li><a href="realisations">Réalisations</a></li><li><a href="conseils">Conseils</a></li><li><a href="espace-pro">Espace pro</a></li><li><a href="magasin-contact">Le magasin</a></li>        </ul>
-      </div>
-    </div>    <nav class="pied-villes" aria-label="Vous venez de…">
-      <p class="pied-titre">Vous venez de…</p>
-      <ul><li><a href="magasin-meubles-pres-de-chez-vous">Tous les trajets</a></li><li><a href="magasin-meubles-la-louviere">La Louvière</a></li><li><a href="magasin-meubles-mons">Mons</a></li><li><a href="magasin-meubles-thuin-beaumont">Thuin et Beaumont</a></li></ul>
     </nav>
-    <div class="pied-suivre">
-      <p class="pied-titre">Suivre le magasin</p>
-      <p class="pied-pseudo">@fonymeubles</p>
-      <ul class="pied-reseaux">
-        <li><a data-goatcounter-click="instagram" data-goatcounter-title="Instagram" data-goatcounter-referrer="/catalogue" href="https://www.instagram.com/fonymeubles/" target="_blank" rel="noopener">Instagram<span class="lecteur"> (nouvel onglet)</span><span class="pied-fleche" aria-hidden="true">↗</span></a></li>
-        <li><a data-goatcounter-click="facebook" data-goatcounter-title="Facebook" data-goatcounter-referrer="/catalogue" href="https://www.facebook.com/fonymeubles/" target="_blank" rel="noopener">Facebook<span class="pied-compte"> · 9 300 abonnés</span><span class="lecteur"> (nouvel onglet)</span><span class="pied-fleche" aria-hidden="true">↗</span></a></li>
-      </ul>
-    </div>
-    <div class="pied-bas">
-      <p>FONY — MEUBLES SRL · TVA BE 0449.562.534</p>
-      <ul><li><a href="mentions-legales">Mentions légales</a></li><li><a href="confidentialite">Politique de confidentialité</a></li><li><a href="confidentialite#cookies">Cookies</a></li></ul>
-    </div>
-  </div>
-</footer><nav class="barre-mobile" aria-label="Actions rapides">
-  <a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/catalogue" href="tel:+3264460772"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Appeler</a>
-  <a data-goatcounter-click="itineraire" data-goatcounter-title="Itinéraire" data-goatcounter-referrer="/catalogue" href="https://www.google.com/maps/search/?api=1&amp;query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&amp;query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire<span class="visuellement-cache"> (nouvel onglet)</span></a>
-  <a data-goatcounter-click="mon-projet" data-goatcounter-title="Mon projet" data-goatcounter-referrer="/catalogue" href="magasin-contact#visite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg>Mon projet</a>
-</nav><div class="fenetre" id="fenetre" role="dialog" aria-modal="true" aria-labelledby="fenetre-titre" data-delai="25" data-repos="7" hidden>
-  <div class="fenetre-fond" data-fermer></div>
-  <div class="fenetre-boite">
-    <button class="fenetre-fermer" type="button" data-fermer aria-label="Fermer">×</button>
-    <h2 class="titre-carte" id="fenetre-titre">Fony Meubles</h2>
-    <p class="texte"></p>
-    <a class="bouton bouton--plein" href="magasin-contact">En savoir plus</a>
-  </div>
-</div></body>
+  </header>
+  <main id="contenu" class="wrap">
+    <section class="vitrine-catalogue" aria-label="Meubles à découvrir">
+      <a id="dario-vedette" class="vitrine-produit" href="#produit=dario" hidden>
+        <div class="vitrine-texte">
+          <p class="vitrine-marque">Maxfurn</p>
+          <p class="vitrine-nom" id="nom-dario">Dario</p>
+          <p class="vitrine-detail">Chaise à accoudoirs <span id="finition-dario"></span></p>
+          <p class="vitrine-tarif"><strong id="prix-dario"></strong><span id="unite-dario"></span></p>
+          <span class="vitrine-action">Voir la chaise</span>
+        </div>
+        <div class="vitrine-photo"><img src="assets/img/maxfurn-dario-venga-wood-108-434400003-600.webp" width="600" height="750" alt="Chaise Dario en tissu brun vue de trois quarts." fetchpriority="high"></div>
+      </a>
+      <div class="vitrine-choix">
+        <a class="vitrine-vignette" href="#produit=osaka">
+          <img src="assets/img/md-osaka-salon-600.webp" alt="" width="600" height="365">
+          <div><span>Canapé relax</span><strong>Osaka</strong></div>
+        </a>
+        <a class="vitrine-vignette" href="#produit=tyron">
+          <img src="assets/img/ct-tyron-ambiance-600.webp" alt="" width="600" height="450">
+          <div><span>Table de repas</span><strong>Tyron Keramik</strong></div>
+        </a>
+      </div>
+    </section>
+    <section id="collection" aria-labelledby="titre-rayon">
+      <div class="listing-head"><div>
+        <p class="crumb">Catalogue <span id="rayon-courant"></span></p>
+        <h1 id="titre-rayon">Tous les meubles</h1>
+      </div>
+      <p id="compte" role="status" aria-live="polite"></p></div>
+      <nav id="pieces" class="departments" aria-label="Rayons du catalogue"><div id="rayons">
+      <button type="button" data-rayon="" aria-pressed="true">Tous les meubles</button>
+      <button type="button" data-rayon="Salon" aria-pressed="false">Salon</button>
+      <button type="button" data-rayon="Salle à manger" aria-pressed="false">Salle à manger</button>
+      <button type="button" data-rayon="Séjour" aria-pressed="false">Séjour</button>
+      <button type="button" data-rayon="Chambre" aria-pressed="false">Chambre</button>
+      <button type="button" data-rayon="Literie" aria-pressed="false">Literie</button>
+      <button type="button" data-rayon="Sur mesure" aria-pressed="false">Sur mesure</button>
+    </div></nav>
+      <div class="toolbar">
+        <button id="filtre-mobile" class="filter-btn" type="button" aria-expanded="false" aria-controls="panneau-filtres">Filtres</button>
+        <div class="order"><label for="tri">Trier par</label>
+          <select id="tri"><option value="selection">Sélection FONY</option><option value="nom">Nom de A à Z</option></select>
+        </div>
+      </div>
+      <div class="workspace">
+        <aside id="panneau-filtres" aria-label="Filtres du catalogue">
+          <h2>Affiner la sélection</h2>
+          <div id="filtre-destockage" hidden>
+            <label for="motif-destockage">Type de déstockage</label>
+            <select id="motif-destockage"><option value="">Tous les déstockages</option><option value="fin-de-serie">Fins de série</option><option value="dernieres-pieces">Dernières pièces</option></select>
+          </div>
+          <label for="famille">Type de meuble</label>
+          <select id="famille"><option value="">Tous les types</option></select>
+          <label for="marque">Marque</label>
+          <select id="marque"><option value="">Toutes les marques</option></select>
+          <div data-facette hidden><label for="couleur">Couleur ou teinte</label><select id="couleur"><option value="">Toutes les teintes</option></select></div>
+          <div data-facette hidden><label for="matiere">Matière</label><select id="matiere"><option value="">Toutes les matières</option></select></div>
+          <div data-facette hidden><label for="style">Style</label><select id="style"><option value="">Tous les styles</option></select></div>
+          <label for="budget" hidden>Budget</label><select id="budget" hidden><option value="">Tous</option></select>
+          <div id="bloc-selection" hidden><label for="selection-commerciale">Sélection FONY</label><select id="selection-commerciale"><option value="">Toutes les sélections</option></select></div>
+          <button id="reinitialiser" type="button" class="effacer">Effacer les filtres</button>
+        </aside>
+        <div class="results">
+          <div id="grille" class="grid"></div>
+          <div id="vide" hidden><h2>Aucun meuble trouvé</h2><p>Essayez un autre mot ou élargissez les filtres.</p><button type="button" class="action-secondaire" data-effacer-filtres>Afficher tous les meubles</button></div>
+          <noscript><p>Activez JavaScript pour filtrer les meubles et composer votre devis. Retrouvez aussi les rayons sur <a href="/catalogue">le catalogue FONY</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+  <details class="index-fiches"><summary>Fiches techniques par modèle</summary><ul><li><a href="catalogue-modele-dario.html">Maxfurn Dario</a></li><li><a href="salon-max-divani-coffee.html">Max Divani Coffee</a></li><li><a href="salon-max-divani-curry.html">Max Divani Curry</a></li><li><a href="salon-max-divani-dana.html">Max Divani Dana</a></li><li><a href="salon-max-divani-emu.html">Max Divani Emu</a></li><li><a href="salon-max-divani-gala.html">Max Divani Gala</a></li><li><a href="salon-max-divani-osaka.html">Max Divani Osaka</a></li><li><a href="salon-max-divani-tata.html">Max Divani Tata</a></li><li><a href="salon-max-divani-zebra.html">Max Divani Zebra</a></li><li><a href="salon-nicoletti-memphis.html">Nicoletti Memphis</a></li><li><a href="salon-nicoletti-oakland.html">Nicoletti Oakland</a></li><li><a href="salon-max-divani-kuma.html">Max Divani Kuma</a></li><li><a href="salon-max-divani-nest.html">Max Divani Nest</a></li><li><a href="salon-max-divani-willy.html">Max Divani Willy</a></li><li><a href="tables-akante-kheops.html">Akante Kheops</a></li><li><a href="tables-akante-phoenix.html">Akante Phoenix</a></li><li><a href="tables-akante-missouri.html">Akante Missouri</a></li><li><a href="tables-akante-milazzo.html">Akante Milazzo</a></li><li><a href="tables-akante-austin.html">Akante Austin</a></li><li><a href="tables-akante-ontario.html">Akante Ontario</a></li><li><a href="tables-akante-influence.html">Akante Influence</a></li><li><a href="tables-akante-vancouver.html">Akante Vancouver</a></li><li><a href="catalogue-modele-galet.html">Akante Galet</a></li><li><a href="catalogue-modele-venezia.html">Akante Venezia</a></li><li><a href="catalogue-modele-tamara.html">Akante Tamara</a></li><li><a href="catalogue-modele-goliath.html">Akante Goliath</a></li><li><a href="catalogue-modele-canvas.html">Perfecta Canvas</a></li><li><a href="catalogue-modele-tyron.html">Cattelan Italia Tyron Keramik</a></li><li><a href="catalogue-modele-perfecta-onyx.html">Perfecta Onyx</a></li><li><a href="catalogue-modele-perfecta-claudio.html">Perfecta Claudio</a></li><li><a href="catalogue-modele-perfecta-bar-elite.html">Perfecta Elite</a></li><li><a href="catalogue-modele-perfecta-bar-girona.html">Perfecta Girona</a></li><li><a href="catalogue-modele-modulax-bari.html">Modulax Bari</a></li><li><a href="catalogue-modele-modulax-flavia.html">Modulax Flavia</a></li><li><a href="catalogue-modele-modulax-lecce.html">Modulax Lecce</a></li><li><a href="catalogue-modele-modulax-harmony.html">Modulax Harmony</a></li><li><a href="catalogue-modele-modulax-gabrielle.html">Modulax Gabrielle</a></li><li><a href="catalogue-modele-modulax-julien.html">Modulax Julien</a></li><li><a href="catalogue-modele-modulax-pavia.html">Modulax Pavia</a></li><li><a href="catalogue-modele-modulax-bar-bari.html">Modulax Bari</a></li><li><a href="catalogue-modele-modulax-bar-lazio.html">Modulax Lazio</a></li><li><a href="catalogue-modele-modulax-bar-messina.html">Modulax Messina</a></li><li><a href="catalogue-modele-movis-egg.html">Movis Egg</a></li><li><a href="catalogue-modele-movis-cahors.html">Movis Cahors</a></li><li><a href="catalogue-modele-movis-walk.html">Movis Walk</a></li><li><a href="catalogue-modele-sedit-gold.html">Sedit Gold</a></li><li><a href="catalogue-modele-sedit-arcus.html">Sedit Arcus</a></li><li><a href="catalogue-modele-cattelan-napoleon.html">Cattelan Italia Napoleon Keramik</a></li><li><a href="catalogue-modele-cattelan-botero.html">Cattelan Italia Botero Keramik</a></li><li><a href="catalogue-modele-radius.html">Movis Radius</a></li><li><a href="catalogue-modele-movis-riga-buffet.html">Movis Riga · buffet</a></li><li><a href="catalogue-modele-movis-riga-vaisselier.html">Movis Riga · vaisselier</a></li><li><a href="catalogue-modele-cattelan-kayak.html">Cattelan Italia Kayak</a></li><li><a href="catalogue-modele-tomasella-atlante.html">Tomasella Atlante</a></li><li><a href="catalogue-modele-van-landschoot-superqueen.html">Van Landschoot Superqueen</a></li><li><a href="catalogue-modele-time.html">Tomasella Time</a></li><li><a href="catalogue-modele-corinto.html">Tomasella Corinto</a></li><li><a href="catalogue-modele-doxa.html">Tomasella Doxa</a></li><li><a href="catalogue-modele-fly.html">Velda Fly</a></li><li><a href="catalogue-modele-imagine.html">Velda Imagine</a></li><li><a href="catalogue-modele-maxfurn-chaise-argentina.html">Maxfurn Argentina</a></li><li><a href="catalogue-modele-maxfurn-chaise-jane.html">Maxfurn Jane</a></li><li><a href="catalogue-modele-maxfurn-chaise-mace.html">Maxfurn Mace</a></li><li><a href="catalogue-modele-maxfurn-chaise-miracle.html">Maxfurn Miracle</a></li><li><a href="catalogue-modele-maxfurn-chaise-niels.html">Maxfurn Niels</a></li><li><a href="catalogue-modele-maxfurn-chaise-palmas.html">Maxfurn Palmas</a></li><li><a href="catalogue-modele-maxfurn-chaise-peak.html">Maxfurn Peak</a></li><li><a href="catalogue-modele-maxfurn-chaise-puck.html">Maxfurn Puck</a></li><li><a href="catalogue-modele-maxfurn-chaise-puebla.html">Maxfurn Puebla</a></li><li><a href="catalogue-modele-maxfurn-chaise-raf.html">Maxfurn Raf</a></li><li><a href="catalogue-modele-maxfurn-chaise-reverse.html">Maxfurn Reverse</a></li><li><a href="catalogue-modele-maxfurn-chaise-rikki.html">Maxfurn Rikki</a></li><li><a href="catalogue-modele-maxfurn-chaise-scala.html">Maxfurn Scala</a></li><li><a href="catalogue-modele-maxfurn-chaise-splash.html">Maxfurn Splash</a></li><li><a href="catalogue-modele-maxfurn-chaise-tesla.html">Maxfurn Tesla</a></li><li><a href="catalogue-modele-maxfurn-chaise-torro.html">Maxfurn Torro</a></li><li><a href="catalogue-modele-maxfurn-chaise-trafford.html">Maxfurn Trafford</a></li><li><a href="catalogue-modele-maxfurn-bar-argentina.html">Maxfurn Argentina</a></li><li><a href="catalogue-modele-maxfurn-bar-bologna.html">Maxfurn Bologna</a></li><li><a href="catalogue-modele-maxfurn-bar-dex.html">Maxfurn Dex</a></li><li><a href="catalogue-modele-maxfurn-bar-jamaica.html">Maxfurn Jamaica</a></li></ul></details></main>
+  <footer class="footer"><div class="wrap"><span>FONY Meubles · Leval-Trahegnies</span><a href="/magasin-contact">Horaires et accès</a><span>Catalogue FONY</span></div></footer>
+
+  <dialog id="fiche" aria-label="Fiche du meuble"><button data-fermer class="close" type="button" aria-label="Fermer la fiche">×</button><div id="corps-fiche"></div></dialog>
+  <dialog id="devis" aria-labelledby="titre-devis">
+    <button data-fermer class="close" type="button" aria-label="Fermer le devis">×</button>
+    <h2 id="titre-devis" tabindex="-1">Mon devis</h2>
+    <div id="lignes-devis"></div>
+    <p id="etat-devis" aria-live="polite"></p>
+    <section id="section-contact" hidden>
+      <h3>Préparer ma visite</h3>
+      <p id="devis-local" hidden>Dans cette copie sur le Mac, vous pouvez revoir votre sélection. Pour préparer une visite, <a href="/magasin-contact#visite">contacter le magasin</a>.</p>
+      <form id="formulaire-devis" method="post" action="https://formsubmit.co/fonydevis@gmail.com" hidden>
+        <p>Envoyez votre sélection à notre équipe pour en discuter au magasin.</p>
+        <p>Vous pouvez aussi demander votre devis par téléphone au <a href="tel:+3264460772">064 46 07 72</a> en indiquant le modèle et la configuration.</p>
+        <input type="hidden" name="_subject" value="Demande de devis Catalogue — visite en magasin">
+        <input type="hidden" name="_url" value="https://fony.be/catalogue">
+        <input type="hidden" name="_next" value="https://fony.be/merci-devis">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="source" value="Catalogue de meubles">
+        <input type="hidden" name="selection">
+        <label hidden>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off"></label>
+        <label>Prénom (obligatoire)<input name="prenom" autocomplete="given-name" required></label>
+        <fieldset><legend>Votre e-mail ou votre téléphone</legend>
+          <label>E-mail<input type="email" name="email" autocomplete="email"></label>
+          <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
+        </fieldset>
+        <label class="accord"><input type="checkbox" name="consentement" value="oui" required><span>J’accepte que FONY utilise ces informations pour me recontacter au sujet de ma demande.</span></label>
+        <a href="/confidentialite" target="_blank" rel="noopener">Politique de confidentialité (nouvel onglet)</a>
+        <button class="action-principale" type="submit">Envoyer ma demande au magasin</button>
+      </form>
+    </section>
+  </dialog>
+</body>
 </html>

@@ -35,8 +35,8 @@ Un canapé relax aux lignes droites, avec têtières réglables et commande int�
 
 La composition exposée change au fil des arrivages : les moteurs s’essaient toujours. Cuir et tissu à voir au magasin.
 
-[Venir l’essayer](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Memphis&demande=essai#visite)
-[Demander un devis](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Memphis&demande=devis#visite)
+[Venir l’essayer](https://fony.be/catalogue#produit=memphis)
+[Demander un devis](https://fony.be/catalogue#produit=memphis)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
 
@@ -134,7 +134,7 @@ Toutes les compositions se découvrent au magasin.
 
 Le modèle n’étant pas déhoussable, le tissu est d’une seule couleur.
 
-[Demander un devis pour ma composition](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Memphis&demande=devis#visite)
+[Demander un devis pour ma composition](https://fony.be/catalogue#produit=memphis)
 
 Vos questions
 
@@ -166,7 +166,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=memphis)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -195,3 +195,11 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Canapé deux places fixe · L 174 × P 107 × H 79 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=memphis&variante=canape+deux+places+fixe)
+- Fauteuil fixe · L 110 × P 107 × H 79 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=memphis&variante=fauteuil+fixe)
+- Fauteuil relax électrique · L 111 × P 107 × H 79 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=memphis&variante=fauteuil+relax+electrique)
+- Fauteuil relax électrique Comfort · L 111 × P 107 × H 79 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=memphis&variante=fauteuil+relax+electrique+comfort)
+- Élément d’angle carré à têtière relevable · L 113 × P 113 × H 79 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=memphis&variante=element+d+angle+carre+a+tetiere+relevable)

@@ -35,7 +35,7 @@ Un salon à appuie-têtes réglables, en trois places, deux places et fauteuil. 
 
 La composition exposée change au fil des arrivages. Cuir et tissu à voir au magasin.
 
-[Venir l’essayer](https://fony.be/magasin-contact?projet=salon&modele=Max%20Divani%20Curry&demande=essai#visite)
+[Venir l’essayer](https://fony.be/catalogue#produit=curry)
 [Choisir ma version pour un devis](https://fony.be/catalogue-salons-a-composer#curry)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
@@ -110,7 +110,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Trois places, deux grandes assises · L 202 × P 98 × H 92 cm](https://fony.be/assets/salons-composition/plans/curry-202-98.svg)
 
 ### Revêtements possibles
 
@@ -141,7 +140,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=curry)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -170,3 +169,9 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Trois places, deux grandes assises · relax en option · L 202 × P 98 × H 92 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=curry&variante=trois+places+deux+grandes+assises+relax+en+option)
+- Deux places · L 172 × P 98 × H 92 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=curry&variante=deux+places)
+- Fauteuil · L 109 × P 98 × H 92 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=curry&variante=fauteuil)

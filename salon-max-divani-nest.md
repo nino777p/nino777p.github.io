@@ -78,7 +78,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Trois places avec un relax · L 242 cm](https://fony.be/assets/salons-composition/plans/nest-242.svg)
 
 ### Revêtements possibles
 
@@ -111,7 +110,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=nest)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -140,3 +139,10 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Trois places avec un relax · L 242 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=nest&variante=trois+places+avec+un+relax) · [Dessin coté](https://fony.be/assets/plans-salons/nest-242.png)
+- Trois places avec relax et chaise longue · L 287 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=nest&variante=trois+places+avec+relax+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/nest-287.png)
+- Angle avec un relax · L 297 × P 249 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=nest&variante=angle+avec+un+relax) · [Dessin coté](https://fony.be/assets/plans-salons/nest-297-249.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=nest&variante=composition-magasin)

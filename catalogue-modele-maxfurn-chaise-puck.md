@@ -1,0 +1,7 @@
+# Maxfurn Puck
+
+Chaise de salle à manger en tissu. Pieds noirs.
+
+## Configurations et dimensions
+
+- Zorro Anthracite · H 90 × L 57 × P 62 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-puck&variante=381900001)

@@ -38,7 +38,7 @@ Un canapé à appuie-têtes réglables, sur pieds en métal, en deux ou trois pl
 
 La composition exposée change au fil des arrivages. Cuir et tissu à voir au magasin.
 
-[Venir l’essayer](https://fony.be/magasin-contact?projet=salon&modele=Max%20Divani%20Emu&demande=essai#visite)
+[Venir l’essayer](https://fony.be/catalogue#produit=emu)
 [Choisir ma version pour un devis](https://fony.be/catalogue-salons-a-composer#emu)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
@@ -83,7 +83,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Trois places · L 216 × P 109 cm](https://fony.be/assets/salons-composition/plans/emu-216-109.svg)
 
 ### Revêtements possibles
 
@@ -106,7 +105,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=emu)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -135,3 +134,15 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Trois places · L 216 × P 109 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=trois+places) · [Dessin coté](https://fony.be/assets/plans-salons/emu-216-109.png)
+- Deux places · L 196 × P 109 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=deux+places) · [Dessin coté](https://fony.be/assets/plans-salons/emu-196-109.png)
+- Deux places avec deux relax · L 204 × P 109 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=deux+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-204-109.png)
+- Trois places avec deux relax · L 234 × P 109 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=trois+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-234-109.png)
+- Trois places avec chaise longue · L 291 × P 171 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=trois+places+avec+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/emu-291-171.png)
+- Angle · L 285 × P 238 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/emu-285-238.png)
+- Angle avec un relax · L 295 × P 238 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=angle+avec+un+relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-295-238.png)
+- Pouf carré · L 80 × P 80 × H 47 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=emu&variante=pouf+carre) · [Dessin coté](https://fony.be/assets/plans-salons/emu-80-80.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=emu&variante=composition-magasin)

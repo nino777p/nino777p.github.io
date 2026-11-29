@@ -30,7 +30,7 @@ Une grande table à deux rallonges latérales indépendantes, pour dix à douze 
 
 - Dimensions, plateau et finitions au choix
 
-[Demander un devis](https://fony.be/magasin-contact?projet=salle-a-manger&modele=Akante%20Missouri&demande=devis#visite)
+[Demander un devis](https://fony.be/catalogue#produit=missouri)
 [Venir au magasin](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
@@ -104,7 +104,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir les dimensions, le plateau et les finitions qui conviennent à votre pièce. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+[Mon projet](https://fony.be/catalogue#produit=missouri)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -133,3 +133,9 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Marbre Calcatta · 150 à 230 × 110 cm · 150 à 230 × 110 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=missouri&variante=DT025MC)
+- Marbre Doro · 150 à 230 × 110 cm · 150 à 230 × 110 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=missouri&variante=DT025MD)
+- Marbre Doro · 190 à 270 × 120 cm · 190 à 270 × 120 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=missouri&variante=DT024MD)

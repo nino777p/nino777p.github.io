@@ -35,8 +35,8 @@ Un canapé relax en fauteuil, deux ou trois places, ou composé d’éléments. 
 
 La composition exposée change au fil des arrivages : les moteurs s’essaient toujours. Cuir et tissu à voir au magasin.
 
-[Venir l’essayer](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Oakland&demande=essai#visite)
-[Demander un devis](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Oakland&demande=devis#visite)
+[Venir l’essayer](https://fony.be/catalogue#produit=oakland)
+[Demander un devis](https://fony.be/catalogue#produit=oakland)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
 
@@ -122,7 +122,7 @@ Toutes les compositions se découvrent au magasin.
 
 Le modèle n’étant pas déhoussable, le tissu est d’une seule couleur.
 
-[Demander un devis pour ma composition](https://fony.be/magasin-contact?projet=salon&modele=Nicoletti%20Oakland&demande=devis#visite)
+[Demander un devis pour ma composition](https://fony.be/catalogue#produit=oakland)
 
 Vos questions
 
@@ -154,7 +154,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=oakland)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -183,3 +183,10 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Deux places · version du relax à préciser · L 156 × P 100 × H 101 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=oakland&variante=deux+places+version+du+relax+a+preciser)
+- Fauteuil fixe · L 98 × P 100 × H 101 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=oakland&variante=fauteuil+fixe)
+- Fauteuil relax électrique · L 98 × P 100 × H 101 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=oakland&variante=fauteuil+relax+electrique)
+- Trois places · version du relax à préciser · L 198 × P 100 × H 101 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=oakland&variante=trois+places+version+du+relax+a+preciser)

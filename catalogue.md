@@ -1,212 +1,83 @@
-# Catalogue : salons, tables, literie et chambre — Fony Meubles
-
-> Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.
-
-Adresse de la page : https://fony.be/catalogue
-
-1. [Accueil](https://fony.be/)
-2. Catalogue
-
-Catalogue
-
-# Tous nos meubles, pièce par pièce.
-
-Plusieurs photos mènent à leur modèle : touchez-les pour le découvrir. Certains meubles sont exposés au magasin, d’autres se composent sur commande.
-
-Par pièce
-
-## Salon, salle à manger, séjour, literie, chambre.
-
-### Salon
-
-Retrouvez les dimensions et les revêtements de nos canapés et fauteuils. [Découvrir l’espace Salon](https://fony.be/salon).
-
-[Composer mon salon Max Divani](https://fony.be/catalogue-salons-a-composer)
-
-Photo  1 / 13
-
-- (Photo : Canapé d’angle en tissu gris, têtières réglables, piètement métal noir)
-
-  [Zebra](https://fony.be/salon-max-divani-zebra) Max Divani
-- (Photo : Canapé en tissu écru aux formes souples, avec chaise longue, vu de face)
-
-  [Gala](https://fony.be/salon-max-divani-gala) Max Divani
-- (Photo : Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf)
-
-  [Coffee](https://fony.be/salon-max-divani-coffee) Max Divani
-- (Photo : Canapés trois places et deux places en tissu gris clair, une place relax ouverte)
-
-  [Curry](https://fony.be/salon-max-divani-curry) Max Divani
-- (Photo : Canapés deux places et trois places en cuir gris anthracite, sur fond blanc)
-
-  [Osaka](https://fony.be/salon-max-divani-osaka) Max Divani
-- (Photo : Grand canapé d’angle arrondi en tissu camel, appuie-têtes relevés, filet doré sur l’accoudoir)
-
-  [Tata](https://fony.be/salon-max-divani-tata) Max Divani
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
-
-  [Emu](https://fony.be/salon-max-divani-emu) Max Divani
-- (Photo : Deux fauteuils ronds en cuir orange à bande claire, devant une baie vitrée)
-
-  [Dana](https://fony.be/salon-max-divani-dana) Max Divani
-- (Photo : Canapé relax deux places en cuir gris-bleu à passepoil clair, une place relax ouverte)
-
-  [Kuma](https://fony.be/salon-max-divani-kuma) Max Divani · À venir au magasin
-- (Photo : Canapé relax en tissu ocre sur pieds métal, deux places ouvertes, à côté d’un deux places assorti)
-
-  [Nest](https://fony.be/salon-max-divani-nest) Max Divani · À venir au magasin
-- (Photo : Canapé relax en cuir gris à accoudoirs soulignés de noir, une place ouverte, à côté d’un deux places assorti)
-
-  [Willy](https://fony.be/salon-max-divani-willy) Max Divani · À venir au magasin
-- (Photo : Canapé relax blanc, une place ouverte, à côté d’un canapé deux places en tissu gris)
-
-  [Oakland](https://fony.be/salon-nicoletti-oakland) Nicoletti
-- (Photo : Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise)
-
-  [Memphis](https://fony.be/salon-nicoletti-memphis) Nicoletti
-
-### Salle à manger
-
-Les fiches techniques de nos tables : dimensions, plateaux et finitions.
-
-[Toutes les tables](https://fony.be/tables-chaises)
-
-Photo  1 / 8
-
-- (Photo : Table Akante New Austin fermée sur fond blanc : plateau oblong en céramique marbrée, quatre pieds inclinés en acier noir)
-
-  [Austin](https://fony.be/tables-akante-austin) Akante
-- (Photo : Table Akante Influence fermée sur fond blanc : plateau rectangulaire en céramique marbrée, pied central à branches en acier noir)
-
-  [Influence](https://fony.be/tables-akante-influence) Akante
-- (Photo : Table Akante Kheops fermée sur fond blanc : plateau en céramique travertin, piétement croisé en acier noir)
-
-  [Kheops](https://fony.be/tables-akante-kheops) Akante
-- (Photo : Table Akante Milazzo fermée sur fond blanc : plateau en céramique chêne clair, piétement en acier noir)
-
-  [Milazzo](https://fony.be/tables-akante-milazzo) Akante
-- (Photo : Table Akante Missouri sur fond blanc : grand plateau en céramique marbrée blanche, quatre pieds inclinés noirs)
-
-  [Missouri](https://fony.be/tables-akante-missouri) Akante
-- (Photo : Table Akante Grande Ontario fermée sur fond blanc : plateau en céramique marbrée, quatre pieds inclinés en acier noir)
-
-  [Ontario](https://fony.be/tables-akante-ontario) Akante
-- (Photo : Table Akante Phoenix sur fond blanc : plateau en céramique claire aux bords arrondis, pied central en étoile noir)
-
-  [Phoenix](https://fony.be/tables-akante-phoenix) Akante
-- (Photo : Table Akante Vancouver fermée sur fond blanc : plateau en céramique marbrée blanche, pied central à branches en acier noir)
-
-  [Vancouver](https://fony.be/tables-akante-vancouver) Akante
-
-### Séjour
-
-Meubles TV, buffets et bibliothèques composés selon votre espace.
-
-[Le séjour](https://fony.be/living)
-
-Photo  1 / 3
-
-- (Photo : Séjour Tomasella Time : composition murale en laque et bois)
-
-  [Séjour Time](https://fony.be/tomasella#time) Tomasella
-- (Photo : Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé)
-
-  [Bibliothèque Andromeda](https://fony.be/tomasella#andromeda) Tomasella
-- (Photo : Séjour Tomasella : écran posé sur une boiserie sombre, étagères éclairées)
-
-  [Meuble TV Atlante AT150](https://fony.be/tomasella#atlante) Tomasella
-
-### Literie
-
-Boxsprings, matelas et sommiers belges, à essayer allongé.
-
-[La literie](https://fony.be/literie)
-
-Photo  1 / 3
-
-- (Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
-
-  Boxspring Velda
-- (Photo : Tête de lit Fly en tissu, avec sa poche latérale où glisser un magazine)
-
-  Fly Velda
-- (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
-
-  Boxspring Velda
-
-### Chambre
-
-Lits, chevets, armoires et dressings aux finitions assorties.
-
-[La chambre](https://fony.be/chambre)
-
-Photo  1 / 3
-
-- (Photo : Chambre Tomasella Corinto : lit tapissé et chevets assortis)
-
-  [Lit Corinto](https://fony.be/tomasella#corinto) Tomasella
-- (Photo : Armoire Tomasella Denver à portes battantes dans une chambre aux murs verts)
-
-  [Armoire Denver](https://fony.be/chambre#matin) Tomasella
-- (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
-
-  [Dressing Doxa DO210](https://fony.be/tomasella#doxa) Tomasella
-
-Par besoin
-
-## Ce que l’on nous demande le plus.
-
-- (Photo : Canapé relax blanc, une place en position relax, à côté d’un canapé deux places en tissu gris)
-
-  ### [Canapés relax électriques](https://fony.be/salon-canapes-relax-electriques)
-
-  Voir →
-- (Photo : Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf)
-
-  ### [Canapés d’angle](https://fony.be/salon-canapes-angle)
-
-  Voir →
-- (Photo : Canapé Curry en cuir blanc vu de face, un appui-tête relevé)
-
-  ### [Canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens)
-
-  Voir →
-- (Photo : Table ovale en céramique claire sur pied central, fauteuils écrus, devant de grandes fenêtres)
-
-  ### [Tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique)
-
-  Voir →
-
-## Venez les voir au magasin.
-
-Retrouvez-nous à Leval-Trahegnies, entre Binche et La Louvière, du lundi au samedi. Venez librement, ou prenez rendez-vous pour préparer votre projet. Parking facile d’accès.
-
-[Mon projet](https://fony.be/magasin-contact#visite)
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Partager cette page
-
-- [WhatsApp](https://wa.me/?text=Catalogue%20%3A%20salons%2C%20tables%2C%20literie%20et%20chambre%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/catalogue)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/catalogue)
-- [E-mail](mailto:?subject=Catalogue%20%3A%20salons%2C%20tables%2C%20literie%20et%20chambre%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/catalogue)
-
-Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Lundi
-:   13h30 – 18h30
-
-Mardi au samedi
-:   10h30 – 18h30
-
-Dimanche
-:   Fermé
-
-Téléphone
-:   [064 46 07 72](tel:+3264460772)
-
-Livraison
-:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
-
-Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+# Catalogue de meubles FONY
+
+- [Maxfurn Dario](https://fony.be/catalogue-modele-dario)
+- [Max Divani Coffee](https://fony.be/salon-max-divani-coffee)
+- [Max Divani Curry](https://fony.be/salon-max-divani-curry)
+- [Max Divani Dana](https://fony.be/salon-max-divani-dana)
+- [Max Divani Emu](https://fony.be/salon-max-divani-emu)
+- [Max Divani Gala](https://fony.be/salon-max-divani-gala)
+- [Max Divani Osaka](https://fony.be/salon-max-divani-osaka)
+- [Max Divani Tata](https://fony.be/salon-max-divani-tata)
+- [Max Divani Zebra](https://fony.be/salon-max-divani-zebra)
+- [Nicoletti Memphis](https://fony.be/salon-nicoletti-memphis)
+- [Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
+- [Max Divani Kuma](https://fony.be/salon-max-divani-kuma)
+- [Max Divani Nest](https://fony.be/salon-max-divani-nest)
+- [Max Divani Willy](https://fony.be/salon-max-divani-willy)
+- [Akante Kheops](https://fony.be/tables-akante-kheops)
+- [Akante Phoenix](https://fony.be/tables-akante-phoenix)
+- [Akante Missouri](https://fony.be/tables-akante-missouri)
+- [Akante Milazzo](https://fony.be/tables-akante-milazzo)
+- [Akante Austin](https://fony.be/tables-akante-austin)
+- [Akante Ontario](https://fony.be/tables-akante-ontario)
+- [Akante Influence](https://fony.be/tables-akante-influence)
+- [Akante Vancouver](https://fony.be/tables-akante-vancouver)
+- [Akante Galet](https://fony.be/catalogue-modele-galet)
+- [Akante Venezia](https://fony.be/catalogue-modele-venezia)
+- [Akante Tamara](https://fony.be/catalogue-modele-tamara)
+- [Akante Goliath](https://fony.be/catalogue-modele-goliath)
+- [Perfecta Canvas](https://fony.be/catalogue-modele-canvas)
+- [Cattelan Italia Tyron Keramik](https://fony.be/catalogue-modele-tyron)
+- [Perfecta Onyx](https://fony.be/catalogue-modele-perfecta-onyx)
+- [Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio)
+- [Perfecta Elite](https://fony.be/catalogue-modele-perfecta-bar-elite)
+- [Perfecta Girona](https://fony.be/catalogue-modele-perfecta-bar-girona)
+- [Modulax Bari](https://fony.be/catalogue-modele-modulax-bari)
+- [Modulax Flavia](https://fony.be/catalogue-modele-modulax-flavia)
+- [Modulax Lecce](https://fony.be/catalogue-modele-modulax-lecce)
+- [Modulax Harmony](https://fony.be/catalogue-modele-modulax-harmony)
+- [Modulax Gabrielle](https://fony.be/catalogue-modele-modulax-gabrielle)
+- [Modulax Julien](https://fony.be/catalogue-modele-modulax-julien)
+- [Modulax Pavia](https://fony.be/catalogue-modele-modulax-pavia)
+- [Modulax Bari](https://fony.be/catalogue-modele-modulax-bar-bari)
+- [Modulax Lazio](https://fony.be/catalogue-modele-modulax-bar-lazio)
+- [Modulax Messina](https://fony.be/catalogue-modele-modulax-bar-messina)
+- [Movis Egg](https://fony.be/catalogue-modele-movis-egg)
+- [Movis Cahors](https://fony.be/catalogue-modele-movis-cahors)
+- [Movis Walk](https://fony.be/catalogue-modele-movis-walk)
+- [Sedit Gold](https://fony.be/catalogue-modele-sedit-gold)
+- [Sedit Arcus](https://fony.be/catalogue-modele-sedit-arcus)
+- [Cattelan Italia Napoleon Keramik](https://fony.be/catalogue-modele-cattelan-napoleon)
+- [Cattelan Italia Botero Keramik](https://fony.be/catalogue-modele-cattelan-botero)
+- [Movis Radius](https://fony.be/catalogue-modele-radius)
+- [Movis Riga · buffet](https://fony.be/catalogue-modele-movis-riga-buffet)
+- [Movis Riga · vaisselier](https://fony.be/catalogue-modele-movis-riga-vaisselier)
+- [Cattelan Italia Kayak](https://fony.be/catalogue-modele-cattelan-kayak)
+- [Tomasella Atlante](https://fony.be/catalogue-modele-tomasella-atlante)
+- [Van Landschoot Superqueen](https://fony.be/catalogue-modele-van-landschoot-superqueen)
+- [Tomasella Time](https://fony.be/catalogue-modele-time)
+- [Tomasella Corinto](https://fony.be/catalogue-modele-corinto)
+- [Tomasella Doxa](https://fony.be/catalogue-modele-doxa)
+- [Velda Fly](https://fony.be/catalogue-modele-fly)
+- [Velda Imagine](https://fony.be/catalogue-modele-imagine)
+- [Maxfurn Argentina](https://fony.be/catalogue-modele-maxfurn-chaise-argentina)
+- [Maxfurn Jane](https://fony.be/catalogue-modele-maxfurn-chaise-jane)
+- [Maxfurn Mace](https://fony.be/catalogue-modele-maxfurn-chaise-mace)
+- [Maxfurn Miracle](https://fony.be/catalogue-modele-maxfurn-chaise-miracle)
+- [Maxfurn Niels](https://fony.be/catalogue-modele-maxfurn-chaise-niels)
+- [Maxfurn Palmas](https://fony.be/catalogue-modele-maxfurn-chaise-palmas)
+- [Maxfurn Peak](https://fony.be/catalogue-modele-maxfurn-chaise-peak)
+- [Maxfurn Puck](https://fony.be/catalogue-modele-maxfurn-chaise-puck)
+- [Maxfurn Puebla](https://fony.be/catalogue-modele-maxfurn-chaise-puebla)
+- [Maxfurn Raf](https://fony.be/catalogue-modele-maxfurn-chaise-raf)
+- [Maxfurn Reverse](https://fony.be/catalogue-modele-maxfurn-chaise-reverse)
+- [Maxfurn Rikki](https://fony.be/catalogue-modele-maxfurn-chaise-rikki)
+- [Maxfurn Scala](https://fony.be/catalogue-modele-maxfurn-chaise-scala)
+- [Maxfurn Splash](https://fony.be/catalogue-modele-maxfurn-chaise-splash)
+- [Maxfurn Tesla](https://fony.be/catalogue-modele-maxfurn-chaise-tesla)
+- [Maxfurn Torro](https://fony.be/catalogue-modele-maxfurn-chaise-torro)
+- [Maxfurn Trafford](https://fony.be/catalogue-modele-maxfurn-chaise-trafford)
+- [Maxfurn Argentina](https://fony.be/catalogue-modele-maxfurn-bar-argentina)
+- [Maxfurn Bologna](https://fony.be/catalogue-modele-maxfurn-bar-bologna)
+- [Maxfurn Dex](https://fony.be/catalogue-modele-maxfurn-bar-dex)
+- [Maxfurn Jamaica](https://fony.be/catalogue-modele-maxfurn-bar-jamaica)

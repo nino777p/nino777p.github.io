@@ -80,7 +80,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Deux places · L 172 cm](https://fony.be/assets/salons-composition/plans/willy-172.svg)
 
 ### Revêtements possibles
 
@@ -109,7 +108,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=willy)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -138,3 +137,12 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Deux places · L 172 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=willy&variante=deux+places) · [Dessin coté](https://fony.be/assets/plans-salons/willy-172.png)
+- Deux places avec deux relax · L 196 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=willy&variante=deux+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/willy-196.png)
+- Trois places avec deux relax · L 232 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=willy&variante=trois+places+avec+deux+relax) · [Dessin coté](https://fony.be/assets/plans-salons/willy-232.png)
+- Trois places avec relax et chaise longue · L 268 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=willy&variante=trois+places+avec+relax+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/willy-268.png)
+- Angle avec relax · L 358 × P 286 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=willy&variante=angle+avec+relax) · [Dessin coté](https://fony.be/assets/plans-salons/willy-358-286.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=willy&variante=composition-magasin)

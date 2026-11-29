@@ -1,6 +1,6 @@
 # Max Divani Gala, canapé modulable — Fony Meubles
 
-> Canapé Max Divani Gala : formes souples, mousse et plumes, assise profonde, en droit, chaise longue ou angle, cuir ou tissu. À voir près de Binche.
+> Canapé Max Divani Gala : formes souples, mousse et plumes, assise profonde, en droit, chaise longue ou angle. À voir près de Binche.
 
 Adresse de la page : https://fony.be/salon-max-divani-gala
 
@@ -20,7 +20,7 @@ Max Divani · Canapé modulable
 
 Photos : Max Divani. Visuels du fabricant, coloris non contractuels.
 
-Un canapé aux formes souples, garni de mousse et de plumes, à composer en canapé droit, avec chaise longue ou en angle. En cuir ou en tissu, avec un détail en cuir sur l’accoudoir.
+Un canapé aux formes souples, garni de mousse et de plumes, à composer en canapé droit, avec chaise longue ou en angle. Un détail en cuir souligne l’accoudoir.
 
 - Assise, dossier et accoudoirs garnis de mousse et de plumes
 - Assise profonde : 66 cm
@@ -29,12 +29,12 @@ Un canapé aux formes souples, garni de mousse et de plumes, à composer en cana
 - Fabriqué en Italie
 
 - Exposé au magasin de Leval-Trahegnies
-- Sur commande : composition et revêtement au choix
+- Sur commande : composition à préciser
 - Garantie du fabricant Max Divani, conditions détaillées au magasin.
 
-La composition exposée change au fil des arrivages. Cuir et tissu à voir au magasin.
+Gala est exposé en tissu au magasin. Pour une nouvelle commande, nous confirmons avec vous le revêtement disponible.
 
-[Venir l’essayer](https://fony.be/magasin-contact?projet=salon&modele=Max%20Divani%20Gala&demande=essai#visite)
+[Venir l’essayer](https://fony.be/catalogue#produit=gala)
 [Choisir ma version pour un devis](https://fony.be/catalogue-salons-a-composer#gala)
 
 Ou appelez le magasin : [064 46 07 72](tel:+3264460772)
@@ -94,14 +94,8 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Canapé avec chaise longue · L 292 × P 160 cm](https://fony.be/assets/salons-composition/plans/gala-292-160.svg)
 
-### Revêtements possibles
-
-- Cuir
-- Tissu
-
-Au magasin, Gala est exposé en tissu.
+Gala est exposé en tissu au magasin. Pour une nouvelle commande, nous confirmons avec vous le revêtement disponible.
 
 [Voir les 7 versions cotées](https://fony.be/catalogue-salons-a-composer#gala)
 
@@ -126,7 +120,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=gala)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -155,3 +149,14 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Canapé avec chaise longue · L 292 × P 160 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=canape+avec+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/gala-292-160.png)
+- Fauteuil · L 125 × P 105 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/gala-125-105.png)
+- Canapé deux places · L 252 × P 105 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=canape+deux+places) · [Dessin coté](https://fony.be/assets/plans-salons/gala-252-105.png)
+- Trois places avec chaise longue · L 299 × P 160 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=trois+places+avec+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/gala-299-160.png)
+- Angle · L 378 × P 277 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/gala-378-277.png)
+- Grand angle · L 418 × P 291 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=grand+angle) · [Dessin coté](https://fony.be/assets/plans-salons/gala-418-291.png)
+- Pouf carré · L 100 × P 100 × H 42 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=gala&variante=pouf+carre) · [Dessin coté](https://fony.be/assets/plans-salons/gala-100-100.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=gala&variante=composition-magasin)

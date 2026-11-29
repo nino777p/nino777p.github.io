@@ -99,7 +99,6 @@ Composition et revêtements
 
 Comparez les plans cotés et choisissez la version à joindre à votre demande de devis.
 
-[Schéma de principe FONY · Angle arrondi avec relax · L 370 × P 230 cm](https://fony.be/assets/salons-composition/plans/tata-370-230.svg)
 
 ### Revêtements possibles
 
@@ -130,7 +129,7 @@ Voir aussi
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/catalogue#produit=tata)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
@@ -159,3 +158,11 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+## Configurations et dimensions
+
+- Angle arrondi avec relax · L 370 × P 230 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=angle+arrondi+avec+relax) · [Dessin coté](https://fony.be/assets/plans-salons/tata-370-230.png)
+- Trois places avec relax et chaise longue · L 305 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=trois+places+avec+relax+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/tata-305.png)
+- Angle avec relax et pouf · L 370 × P 260 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=angle+avec+relax+et+pouf) · [Dessin coté](https://fony.be/assets/plans-salons/tata-370-260.png)
+- Grand angle ouvert · L 439 × P 224 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=grand+angle+ouvert) · [Dessin coté](https://fony.be/assets/plans-salons/tata-439-224.png)
+- [Demander une autre composition en magasin](https://fony.be/catalogue.html#produit=tata&variante=composition-magasin)
