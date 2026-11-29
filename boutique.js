@@ -137,10 +137,10 @@ window.bilanDevis = function bilanDevis(lignes) {
 
   function image(p, classe, petite, variante) {
     const cadre = element("span", classe);
-    const vueModele = p.vueModele && variante && !variante.image;
+    const vueModele = variante?.vueModele || (p.vueModele && variante && !variante.image);
     const autreFinition = !petite && variante && !variante.image && !vueModele && p.marque === "Maxfurn" && estChaise(p)
       ? p.variantes.find(v => v.image && v.finition) : null;
-    const source = autreFinition || (variante && Object.hasOwn(variante, "image") && !vueModele ? variante : p);
+    const source = autreFinition || (variante && Object.hasOwn(variante, "image") && (!vueModele || variante.image) ? variante : p);
     if (source.image) {
       const url = new URL(source.image, document.baseURI);
       if (url.protocol === "data:" || (url.protocol === location.protocol && url.host === location.host)) {
@@ -153,7 +153,7 @@ window.bilanDevis = function bilanDevis(lignes) {
         cadre.append(img);
         if (!petite && (source.credit || vueModele || autreFinition)) {
           const credit = [autreFinition && "Modèle présenté en " + autreFinition.finition + ".",
-            source.credit, autreFinition ? "Finition choisie non illustrée." : vueModele && "La finition choisie figure dans votre demande."].filter(Boolean).join(" ");
+            source.credit, autreFinition ? "Finition choisie non illustrée." : vueModele && "Visuel du modèle : la finition illustrée peut différer de votre choix."].filter(Boolean).join(" ");
           cadre.append(element("small", "fiche-credit", credit));
         }
       }
@@ -581,6 +581,18 @@ window.bilanDevis = function bilanDevis(lignes) {
     for (const v of variantes) select.add(new Option(v.libelleChoix, v.cle));
     select.value = choix.cle; label.append(select);
     const prix = element("p", "fiche-prix"), ref = element("p", "fiche-reference");
+    const renseignements = element("div", "fiche-contact");
+    const contact = element("a", "action-secondaire", "Demander plus d’informations");
+    contact.href = window.contactFony?.url || "https://fony.be/magasin-contact#visite";
+    renseignements.append(contact);
+    const telephone = window.contactFony?.telephone;
+    const telExistant = document.querySelector('a[href^="tel:"]');
+    if (telephone || telExistant) {
+      const appel = element("a", "", telephone?.affiche || telExistant.textContent);
+      appel.href = telephone ? "tel:" + telephone.international : telExistant.href;
+      const ligne = element("p", "", "Par téléphone : ");
+      ligne.append(appel); renseignements.append(ligne);
+    }
     const statut = element("p", "carte-statut");
     const dimensions = element("p", "fiche-dimensions"), details = element("p", "fiche-details");
     const plan = element("section", "fiche-plan");
@@ -588,9 +600,13 @@ window.bilanDevis = function bilanDevis(lignes) {
     q.id = "quantite-fiche"; qLabel.append(q);
     const retour = element("p", "feedback"); retour.setAttribute("role", "status");
     const actions = element("div", "fiche-actions");
+    function actualiserPrix() {
+      prix.hidden = prixDuJour(choixOuvert) == null;
+      prix.textContent = prix.hidden ? "" : tarif(p, choixOuvert);
+    }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
-      prix.textContent = prixDuJour(choixOuvert) == null ? "Sur devis · le magasin vous précisera le prix." : tarif(p, choixOuvert);
+      actualiserPrix();
       statut.hidden = !choixOuvert.destockage;
       statut.textContent = choixOuvert.destockage;
       contenu.firstElementChild.replaceWith(image(p, "fiche-visuel", false, choixOuvert));
@@ -613,7 +629,7 @@ window.bilanDevis = function bilanDevis(lignes) {
       panier.set(cle, { p, v: choixOuvert, q: total }); garder();
       retour.textContent = p.modele + " ajouté au devis · " + total + " au total pour ce choix.";
     }), bouton("action-secondaire", "Voir mon devis", e => ouvrirDevis(e.currentTarget)));
-    corps.append(label, plan, ref, dimensions, details, statut, prix, qLabel, actions, retour);
+    corps.append(label, plan, ref, dimensions, details, statut, prix, renseignements, qLabel, actions, retour);
     if (p.pageCatalogue || p.lien) {
       const lien = element("a", "fiche-lien", p.pageCatalogue ? "Toutes les informations techniques" : "Découvrir " + p.modele + " sur fony.be");
       lien.href = p.pageCatalogue || p.lien; corps.append(lien);
@@ -648,7 +664,7 @@ window.bilanDevis = function bilanDevis(lignes) {
       contenu.append(window.cartesAutresCollections(p.collectionsAssociees));
     }
     parId("corps-fiche").replaceChildren(contenu);
-    rafraichirFiche = () => { prix.textContent = tarif(p, choixOuvert); };
+    rafraichirFiche = actualiserPrix;
     actualiser();
     if (nouvelle) fiche.showModal();
     if (nouvelle || changementModele) { fiche.scrollTop = 0; titre.focus({ preventScroll: true }); }

@@ -1,4 +1,12 @@
-window.versionCatalogue = "c92230bf1c6beb43";
+window.contactFony = {
+  "url": "https://fony.be/magasin-contact#visite",
+  "telephone": {
+    "affiche": "064 46 07 72",
+    "international": "+3264460772",
+    "international_affiche": "+32 64 46 07 72"
+  }
+};
+window.versionCatalogue = "6dfdc9af8b1c2745";
 window.produitsFony = [
   {
     "id": "dario",
@@ -28,6 +36,16 @@ window.produitsFony = [
         "image": "assets/img/maxfurn-dario-venga-wood-108-434400003-dos-900.webp",
         "alt": "Vue de dos, en Venga Wood 108.",
         "credit": "Maxfurn · Vue de dos, en Venga Wood 108."
+      },
+      {
+        "image": "assets/photos-maxfurn/dario-img-0422.webp",
+        "alt": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "credit": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru"
+      },
+      {
+        "image": "assets/photos-maxfurn/dario-img-1068.webp",
+        "alt": "Maxfurn · Dario · Venga Wood / Anodic Brown",
+        "credit": "Maxfurn · Dario · Venga Wood / Anodic Brown"
       }
     ],
     "caracteristiques": [],
@@ -53,7 +71,10 @@ window.produitsFony = [
         "dimensions": "H 83 × L 56 × P 62 cm",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/dario-img-0422.webp",
+        "alt": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "credit": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -64,7 +85,10 @@ window.produitsFony = [
         "dimensions": "H 83 × L 56 × P 62 cm",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/dario-img-0422.webp",
+        "alt": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "credit": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -75,7 +99,10 @@ window.produitsFony = [
         "dimensions": "H 83 × L 56 × P 62 cm",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/dario-img-0422.webp",
+        "alt": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "credit": "Maxfurn · Dario · Venga Wood, Army, Liver, Ecru",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4356,33 +4383,6 @@ window.produitsFony = [
     "pageCatalogue": "catalogue-modele-doxa.html"
   },
   {
-    "id": "fly",
-    "rayon": "Literie",
-    "famille": "Boxsprings",
-    "marque": "Velda",
-    "modele": "Fly",
-    "resume": "Une poche intégrée à la tête de lit accueille un livre ou un magazine. La base existe en version fixe ou électrique.",
-    "image": "assets/img/ve-fly-poche-900.webp",
-    "alt": "Détail de la tête de lit Fly en tissu et de sa poche latérale.",
-    "credit": "Velda · Détail de la tête de lit.",
-    "lien": "https://fony.be/literie#velda",
-    "variantes": [
-      {
-        "reference": "",
-        "finition": "Base fixe · couchage à préciser",
-        "pas": 1,
-        "prix": null
-      },
-      {
-        "reference": "",
-        "finition": "Base électrique · couchage à préciser",
-        "pas": 1,
-        "prix": null
-      }
-    ],
-    "pageCatalogue": "catalogue-modele-fly.html"
-  },
-  {
     "id": "imagine",
     "rayon": "Literie",
     "famille": "Boxsprings",
@@ -4417,8 +4417,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Argentina",
     "resume": "Chaise de salle à manger en tissu. Piètement pivotant noir.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-argentina-img-1099.webp",
+    "alt": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs.",
+    "credit": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs.",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-argentina-img-1099.webp",
+        "alt": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs.",
+        "credit": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs."
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-argentina-img-1098.webp",
+        "alt": "Maxfurn · Argentina · Sneak Sky, Natural, Liver · Avec accoudoirs.",
+        "credit": "Maxfurn · Argentina · Sneak Sky, Natural, Liver · Avec accoudoirs."
+      }
+    ],
     "variantes": [
       {
         "reference": "418600001",
@@ -4428,7 +4442,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-argentina-img-1099.webp",
+        "alt": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs.",
+        "credit": "Maxfurn · Argentina · Sneak Sky, Liver, Natural · Sans accoudoirs.",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -4439,7 +4456,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-argentina-img-1098.webp",
+        "alt": "Maxfurn · Argentina · Sneak Sky, Natural, Liver · Avec accoudoirs.",
+        "credit": "Maxfurn · Argentina · Sneak Sky, Natural, Liver · Avec accoudoirs.",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4453,8 +4473,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Jane",
     "resume": "Chaise de salle à manger en tissu. Piètement pivotant noir.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-jane-img-1073.webp",
+    "alt": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel",
+    "credit": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-jane-img-1073.webp",
+        "alt": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel",
+        "credit": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-jane-img-1074.webp",
+        "alt": "Maxfurn · Jane · Movie Taupe",
+        "credit": "Maxfurn · Jane · Movie Taupe"
+      }
+    ],
     "variantes": [
       {
         "reference": "411400001",
@@ -4464,7 +4498,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-jane-img-1073.webp",
+        "alt": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel",
+        "credit": "Maxfurn · Jane · Movie Anthracite, Taupe, Curry, Naturel",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4478,8 +4515,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Mace",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-mace-img-1053.webp",
+    "alt": "Maxfurn · Mace · Zorro Cognac",
+    "credit": "Maxfurn · Mace · Zorro Cognac",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-mace-img-1053.webp",
+        "alt": "Maxfurn · Mace · Zorro Cognac",
+        "credit": "Maxfurn · Mace · Zorro Cognac"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-mace-img-1054.webp",
+        "alt": "Maxfurn · Mace · Zorro Sand",
+        "credit": "Maxfurn · Mace · Zorro Sand"
+      }
+    ],
     "variantes": [
       {
         "reference": "380900001",
@@ -4503,8 +4554,27 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Miracle",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-miracle-img-1070.webp",
+    "alt": "Maxfurn · Miracle · Softyl Cognac",
+    "credit": "Maxfurn · Miracle · Softyl Cognac",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-miracle-img-1070.webp",
+        "alt": "Maxfurn · Miracle · Softyl Cognac",
+        "credit": "Maxfurn · Miracle · Softyl Cognac"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-miracle-img-1071.webp",
+        "alt": "Maxfurn · Miracle · Softyl Olive",
+        "credit": "Maxfurn · Miracle · Softyl Olive"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-miracle-img-1072.webp",
+        "alt": "Maxfurn · Miracle · Softyl Sand",
+        "credit": "Maxfurn · Miracle · Softyl Sand"
+      }
+    ],
     "variantes": [
       {
         "reference": "352100003",
@@ -4528,8 +4598,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Niels",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-niels-img-1057.webp",
+    "alt": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee",
+    "credit": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-niels-img-1057.webp",
+        "alt": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee",
+        "credit": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-niels-img-1058.webp",
+        "alt": "Maxfurn · Niels · Chicago Toffee",
+        "credit": "Maxfurn · Niels · Chicago Toffee"
+      }
+    ],
     "variantes": [
       {
         "reference": "391800001",
@@ -4539,7 +4623,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-niels-img-1057.webp",
+        "alt": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee",
+        "credit": "Maxfurn · Niels · Chicago Anthracite, Truffle, Grey, Toffee",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4553,8 +4640,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Palmas",
     "resume": "Chaise de salle à manger en tissu. Piètement pivotant noir.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-palmas-img-1077.webp",
+    "alt": "Maxfurn · Palmas · Miami Toffee, Ash, Black",
+    "credit": "Maxfurn · Palmas · Miami Toffee, Ash, Black",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-palmas-img-1077.webp",
+        "alt": "Maxfurn · Palmas · Miami Toffee, Ash, Black",
+        "credit": "Maxfurn · Palmas · Miami Toffee, Ash, Black"
+      }
+    ],
     "variantes": [
       {
         "reference": "390900001",
@@ -4564,7 +4660,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-palmas-img-1077.webp",
+        "alt": "Maxfurn · Palmas · Miami Toffee, Ash, Black",
+        "credit": "Maxfurn · Palmas · Miami Toffee, Ash, Black",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4578,8 +4677,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Peak",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-peak-img-1065.webp",
+    "alt": "Maxfurn · Peak · Softyl Cognac, Olive, Sand",
+    "credit": "Maxfurn · Peak · Softyl Cognac, Olive, Sand",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-peak-img-1065.webp",
+        "alt": "Maxfurn · Peak · Softyl Cognac, Olive, Sand",
+        "credit": "Maxfurn · Peak · Softyl Cognac, Olive, Sand"
+      }
+    ],
     "variantes": [
       {
         "reference": "326100003",
@@ -4603,8 +4711,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Puck",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-puck-img-1059.webp",
+    "alt": "Maxfurn · Puck · Zorro Sand",
+    "credit": "Maxfurn · Puck · Zorro Sand",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-puck-img-1059.webp",
+        "alt": "Maxfurn · Puck · Zorro Sand",
+        "credit": "Maxfurn · Puck · Zorro Sand"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-puck-img-1060.webp",
+        "alt": "Maxfurn · Puck · Zorro Cognac",
+        "credit": "Maxfurn · Puck · Zorro Cognac"
+      }
+    ],
     "variantes": [
       {
         "reference": "381900001",
@@ -4628,8 +4750,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Puebla",
     "resume": "Chaise de salle à manger en tissu. Piètement pivotant noir.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-puebla-img-1084.webp",
+    "alt": "Maxfurn · Puebla · Miami Toffee, Ash, Black",
+    "credit": "Maxfurn · Puebla · Miami Toffee, Ash, Black",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-puebla-img-1084.webp",
+        "alt": "Maxfurn · Puebla · Miami Toffee, Ash, Black",
+        "credit": "Maxfurn · Puebla · Miami Toffee, Ash, Black"
+      }
+    ],
     "variantes": [
       {
         "reference": "391000001",
@@ -4639,7 +4770,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-puebla-img-1084.webp",
+        "alt": "Maxfurn · Puebla · Miami Toffee, Ash, Black",
+        "credit": "Maxfurn · Puebla · Miami Toffee, Ash, Black",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4653,8 +4787,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Raf",
     "resume": "Chaise de salle à manger en tissu. Roulettes pour parquet W9.",
-    "image": "",
-    "vueModele": false,
+    "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-1075.webp",
+    "alt": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+    "credit": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+    "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-1075.webp",
+        "alt": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+        "credit": "Maxfurn · Raf · Rhythm Liver, Wood, Brown"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-6273.webp",
+        "alt": "Maxfurn · Raf · Rhythm Liver",
+        "credit": "Maxfurn · Raf · Rhythm Liver"
+      }
+    ],
     "variantes": [
       {
         "reference": "429600001",
@@ -4664,7 +4812,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-6273.webp",
+        "alt": "Maxfurn · Raf · Rhythm Liver",
+        "credit": "Maxfurn · Raf · Rhythm Liver",
+        "vueModele": false,
         "prix": null
       },
       {
@@ -4675,7 +4826,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-1075.webp",
+        "alt": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+        "credit": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -4686,7 +4840,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-raf-img-1075.webp",
+        "alt": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+        "credit": "Maxfurn · Raf · Rhythm Liver, Wood, Brown",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -4733,8 +4890,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Reverse",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
-    "vueModele": false,
+    "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1066.webp",
+    "alt": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+    "credit": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+    "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1066.webp",
+        "alt": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+        "credit": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1067.webp",
+        "alt": "Maxfurn · Reverse · Art Beige",
+        "credit": "Maxfurn · Reverse · Art Beige"
+      }
+    ],
     "variantes": [
       {
         "reference": "419300001",
@@ -4744,7 +4915,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1066.webp",
+        "alt": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+        "credit": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -4755,7 +4929,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1067.webp",
+        "alt": "Maxfurn · Reverse · Art Beige",
+        "credit": "Maxfurn · Reverse · Art Beige",
+        "vueModele": false,
         "prix": null
       },
       {
@@ -4766,7 +4943,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-reverse-img-1066.webp",
+        "alt": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+        "credit": "Maxfurn · Reverse · Art Beige, Dolphin, Anthracite",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4780,8 +4960,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Rikki",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-rikki-img-1078.webp",
+    "alt": "Maxfurn · Rikki · Zorro Sand",
+    "credit": "Maxfurn · Rikki · Zorro Sand",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-rikki-img-1078.webp",
+        "alt": "Maxfurn · Rikki · Zorro Sand",
+        "credit": "Maxfurn · Rikki · Zorro Sand"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-rikki-img-1079.webp",
+        "alt": "Maxfurn · Rikki · Zorro Sand, Taupe, Anthracite",
+        "credit": "Maxfurn · Rikki · Zorro Sand, Taupe, Anthracite"
+      }
+    ],
     "variantes": [
       {
         "reference": "387900001",
@@ -4791,7 +4985,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-rikki-img-1079.webp",
+        "alt": "Maxfurn · Rikki · Zorro Sand, Taupe, Anthracite",
+        "credit": "Maxfurn · Rikki · Zorro Sand, Taupe, Anthracite",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4805,8 +5002,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Scala",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-scala-img-1044.webp",
+    "alt": "Maxfurn · Scala · Vue du modèle, finition non identifiée.",
+    "credit": "Maxfurn · Scala · Vue du modèle, finition non identifiée.",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-scala-img-1044.webp",
+        "alt": "Maxfurn · Scala · Vue du modèle, finition non identifiée.",
+        "credit": "Maxfurn · Scala · Vue du modèle, finition non identifiée."
+      }
+    ],
     "variantes": [
       {
         "reference": "367600005",
@@ -4830,8 +5036,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Splash",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-splash-img-1038.webp",
+    "alt": "Maxfurn · Splash · Luxor Anthracite",
+    "credit": "Maxfurn · Splash · Luxor Anthracite",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-splash-img-1038.webp",
+        "alt": "Maxfurn · Splash · Luxor Anthracite",
+        "credit": "Maxfurn · Splash · Luxor Anthracite"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-splash-img-1039.webp",
+        "alt": "Maxfurn · Splash · Vue du modèle, finition non identifiée.",
+        "credit": "Maxfurn · Splash · Vue du modèle, finition non identifiée."
+      }
+    ],
     "variantes": [
       {
         "reference": "348400001",
@@ -4855,8 +5075,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Tesla",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-tesla-img-1045.webp",
+    "alt": "Maxfurn · Tesla · Vue du modèle, finition non identifiée.",
+    "credit": "Maxfurn · Tesla · Vue du modèle, finition non identifiée.",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-tesla-img-1045.webp",
+        "alt": "Maxfurn · Tesla · Vue du modèle, finition non identifiée.",
+        "credit": "Maxfurn · Tesla · Vue du modèle, finition non identifiée."
+      }
+    ],
     "variantes": [
       {
         "reference": "354000001",
@@ -4880,8 +5109,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Torro",
     "resume": "Chaise de salle à manger en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-chaise-torro-img-1049.webp",
+    "alt": "Maxfurn · Torro · Luxor Cognac",
+    "credit": "Maxfurn · Torro · Luxor Cognac",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-torro-img-1049.webp",
+        "alt": "Maxfurn · Torro · Luxor Cognac",
+        "credit": "Maxfurn · Torro · Luxor Cognac"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-torro-img-1050.webp",
+        "alt": "Maxfurn · Torro · Luxor Moss, Cognac, Anthracite",
+        "credit": "Maxfurn · Torro · Luxor Moss, Cognac, Anthracite"
+      }
+    ],
     "variantes": [
       {
         "reference": "366600004",
@@ -4891,7 +5134,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-torro-img-1050.webp",
+        "alt": "Maxfurn · Torro · Luxor Moss, Cognac, Anthracite",
+        "credit": "Maxfurn · Torro · Luxor Moss, Cognac, Anthracite",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4905,8 +5151,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Trafford",
     "resume": "Chaise de salle à manger en tissu. Piètement pivotant noir.",
-    "image": "",
-    "vueModele": false,
+    "image": "assets/photos-maxfurn/maxfurn-chaise-trafford-img-1051.webp",
+    "alt": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite",
+    "credit": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite",
+    "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-trafford-img-1051.webp",
+        "alt": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite",
+        "credit": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-chaise-trafford-img-1052.webp",
+        "alt": "Maxfurn · Trafford · Chicago Toffee / Art Beige",
+        "credit": "Maxfurn · Trafford · Chicago Toffee / Art Beige"
+      }
+    ],
     "variantes": [
       {
         "reference": "421300001",
@@ -4916,7 +5176,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-chaise-trafford-img-1051.webp",
+        "alt": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite",
+        "credit": "Maxfurn · Trafford · Chicago Anthracite / Art Anthracite",
+        "vueModele": false,
         "prix": null
       }
     ],
@@ -4930,8 +5193,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Argentina",
     "resume": "Chaise de bar en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-bar-argentina-img-1097.webp",
+    "alt": "Maxfurn · Argentina · Sneak Natural, Liver, Sky",
+    "credit": "Maxfurn · Argentina · Sneak Natural, Liver, Sky",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-argentina-img-1097.webp",
+        "alt": "Maxfurn · Argentina · Sneak Natural, Liver, Sky",
+        "credit": "Maxfurn · Argentina · Sneak Natural, Liver, Sky"
+      }
+    ],
     "variantes": [
       {
         "reference": "418800001",
@@ -4941,7 +5213,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-argentina-img-1097.webp",
+        "alt": "Maxfurn · Argentina · Sneak Natural, Liver, Sky",
+        "credit": "Maxfurn · Argentina · Sneak Natural, Liver, Sky",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4955,8 +5230,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Bologna",
     "resume": "Chaise de bar en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-bar-bologna-img-1055.webp",
+    "alt": "Maxfurn · Bologna · Miami Black, Ash, Toffee",
+    "credit": "Maxfurn · Bologna · Miami Black, Ash, Toffee",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-bologna-img-1055.webp",
+        "alt": "Maxfurn · Bologna · Miami Black, Ash, Toffee",
+        "credit": "Maxfurn · Bologna · Miami Black, Ash, Toffee"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-bologna-img-1056.webp",
+        "alt": "Maxfurn · Bologna · Miami Toffee",
+        "credit": "Maxfurn · Bologna · Miami Toffee"
+      }
+    ],
     "variantes": [
       {
         "reference": "394200001",
@@ -4966,7 +5255,10 @@ window.produitsFony = [
         "details": "Avec accoudoirs",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-bologna-img-1055.webp",
+        "alt": "Maxfurn · Bologna · Miami Black, Ash, Toffee",
+        "credit": "Maxfurn · Bologna · Miami Black, Ash, Toffee",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -4980,8 +5272,22 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Dex",
     "resume": "Chaise de bar en tissu. Pieds noirs.",
-    "image": "",
-    "vueModele": false,
+    "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1061.webp",
+    "alt": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+    "credit": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+    "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1061.webp",
+        "alt": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+        "credit": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac"
+      },
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1062.webp",
+        "alt": "Maxfurn · Dex · Zorro Anthracite",
+        "credit": "Maxfurn · Dex · Zorro Anthracite"
+      }
+    ],
     "variantes": [
       {
         "reference": "376200001",
@@ -4991,7 +5297,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1062.webp",
+        "alt": "Maxfurn · Dex · Zorro Anthracite",
+        "credit": "Maxfurn · Dex · Zorro Anthracite",
+        "vueModele": false,
         "prix": null
       },
       {
@@ -5002,7 +5311,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1061.webp",
+        "alt": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+        "credit": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -5013,7 +5325,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-dex-img-1061.webp",
+        "alt": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+        "credit": "Maxfurn · Dex · Zorro Anthracite, Moss, Cognac",
+        "vueModele": true,
         "prix": null
       }
     ],
@@ -5027,8 +5342,17 @@ window.produitsFony = [
     "marque": "Maxfurn",
     "modele": "Jamaica",
     "resume": "Chaise de bar en tissu. Pieds noirs.",
-    "image": "",
+    "image": "assets/photos-maxfurn/maxfurn-bar-jamaica-img-1094.webp",
+    "alt": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+    "credit": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
     "vueModele": true,
+    "galerie": [
+      {
+        "image": "assets/photos-maxfurn/maxfurn-bar-jamaica-img-1094.webp",
+        "alt": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "credit": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite"
+      }
+    ],
     "variantes": [
       {
         "reference": "418200001",
@@ -5038,7 +5362,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-jamaica-img-1094.webp",
+        "alt": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "credit": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -5049,7 +5376,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-jamaica-img-1094.webp",
+        "alt": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "credit": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "vueModele": true,
         "prix": null
       },
       {
@@ -5060,7 +5390,10 @@ window.produitsFony = [
         "details": "1 place",
         "minimum": 2,
         "pas": 2,
-        "image": "",
+        "image": "assets/photos-maxfurn/maxfurn-bar-jamaica-img-1094.webp",
+        "alt": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "credit": "Maxfurn · Jamaica · Zorro Sand, Clay, Antracite",
+        "vueModele": true,
         "prix": null
       }
     ],

@@ -58,7 +58,6 @@
 - [Tomasella Time](https://fony.be/catalogue-modele-time)
 - [Tomasella Corinto](https://fony.be/catalogue-modele-corinto)
 - [Tomasella Doxa](https://fony.be/catalogue-modele-doxa)
-- [Velda Fly](https://fony.be/catalogue-modele-fly)
 - [Velda Imagine](https://fony.be/catalogue-modele-imagine)
 - [Maxfurn Argentina](https://fony.be/catalogue-modele-maxfurn-chaise-argentina)
 - [Maxfurn Jane](https://fony.be/catalogue-modele-maxfurn-chaise-jane)

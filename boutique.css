@@ -160,6 +160,9 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .plan-zoom, .plan-document { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; font-weight: 680; }
 .plan-cadre:focus-visible { outline: 3px solid #207598; outline-offset: 2px; }
 .fiche-prix { font-size: 1.3rem; font-weight: 760; margin-block: .7rem; }
+.fiche-contact { margin-block: 1rem; }
+.fiche-contact > a { display: inline-flex; align-items: center; text-decoration: none; }
+.fiche-contact p { margin-block: .6rem; }
 .fiche-actions, .ligne-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-block: .8rem; }
 .action-principale, .action-secondaire { border: 1px solid var(--ink); border-radius: .35rem; padding: .65rem 1rem; min-height: 44px; font-weight: 700; font-size: .98rem; }
 .action-principale { background: var(--ink); color: white; }
