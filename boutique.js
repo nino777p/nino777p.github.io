@@ -179,6 +179,10 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const estChaise = p => /^Chaises?(?: |$)/i.test(p.famille);
   const unite = p => estChaise(p) ? "TVAC par chaise" : "TVAC par pièce";
   const prixUnitaire = (p, montant) => montant == null ? "Sur devis" : euro.format(montant) + " " + unite(p);
+  function explicationDevis(p) {
+    const debut = p.rayon === "Salon" ? "Le prix dépend de la composition et du revêtement." : "Le prix dépend des dimensions et de la finition.";
+    return debut + " Choisissez votre version et demandez un devis gratuit, livraison comprise.";
+  }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
   function dateISO(texte) {
     if (typeof texte !== "string" || !/^\d{4}-\d\d-\d\d$/.test(texte)) return false;
@@ -385,6 +389,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     const plusieursPrix = prixGrille(choix) != null && variantes.some(v => prixGrille(v) !== prixGrille(choix));
     corps.append(element("span", "carte-marque", p.marque), element("strong", "carte-nom", p.modele),
       element("span", "carte-famille", p.famille), element("span", "carte-prix", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, prixGrille(choix))));
+    if (prixGrille(choix) == null) corps.append(element("span", "carte-explication", explicationDevis(p)));
     if (vue === "catalogue" && choix.offre) corps.append(element("span", "carte-prix-habituel", tarif(p, choix)));
     if (vue === "destockage") corps.append(element("span", "carte-statut", choix.destockage));
     corps.append(element("span", "carte-action", "Voir la fiche"));
@@ -523,6 +528,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     vide.hidden = visibles.length > 0;
     const sansSelection = !dansSection.length && vue !== "catalogue";
     document.body.classList.toggle("selection-vide", sansSelection);
+    parId("lien-canapes-angle").hidden = vue !== "catalogue" || rayon !== "Salon";
     if (!visibles.length) {
       const titreVide = { offres: "Aucune offre en cours", destockage: "Aucun article en déstockage" };
       vide.querySelector("h2").textContent = sansSelection ? titreVide[vue] || "Aucun article pour le moment" : "Aucun meuble trouvé";
@@ -530,7 +536,11 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
         offres: "Retrouvez les meubles et leurs prix habituels dans le catalogue.",
         destockage: "Les fins de série et les dernières pièces disponibles apparaîtront ici."
       };
-      vide.querySelector("p").textContent = sansSelection ? aidesVides[vue] : "Essayez un autre mot ou élargissez les filtres.";
+      const canapeLit = vue === "catalogue" && /^canapes? lits?$/.test(mots.join(" "));
+      parId("lien-canapes-lits").hidden = !canapeLit;
+      const aide = vide.querySelector("p");
+      aide.hidden = canapeLit;
+      aide.textContent = sansSelection ? aidesVides[vue] : "Essayez un autre mot ou élargissez les filtres.";
       const retour = vide.querySelector("[data-effacer-filtres]");
       retour.textContent = sansSelection ? "Voir le catalogue" : "Effacer les filtres";
       retour.dataset.retourCatalogue = String(sansSelection);
@@ -783,6 +793,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       const texte = element("span", "suggestion-texte");
       texte.append(element("strong", "", p.modele),
         element("span", "", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, choix.prix)));
+      if (choix.prix == null) texte.append(element("span", "carte-explication", explicationDevis(p)));
       lien.append(texte);
       const item = element("li");
       item.append(lien); liste.append(item);
@@ -801,6 +812,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     titre.id = "titre-fiche"; titre.tabIndex = -1; fiche.setAttribute("aria-labelledby", titre.id);
     corps.append(element("p", "fiche-marque", [p.marque, p.famille].filter(Boolean).join(" · ")), titre);
     if (p.resume) corps.append(element("p", "fiche-resume", p.resume));
+    if (p.ficheSalon?.mentionArrivee) corps.append(element("p", "", p.ficheSalon.mentionArrivee));
     if (p.ficheSalon?.aVenir) corps.append(element("p", "", "Prochainement dans notre collection."));
     if (p.ficheSalon?.conseilComposition) corps.append(element("p", "fiche-resume", p.ficheSalon.conseilComposition));
     if (p.ficheSalon?.noteRevetement) corps.append(element("p", "fiche-matieres", p.ficheSalon.noteRevetement));
@@ -811,6 +823,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     for (const v of variantes) select.add(new Option(v.libelleChoix, v.cle));
     select.value = choix.cle; label.append(select);
     const prix = element("p", "fiche-prix"), ref = element("p", "fiche-reference");
+    const explication = element("p", "fiche-details", explicationDevis(p));
     const renseignements = element("div", "fiche-contact");
     const contact = element("a", "action-secondaire", "Demander plus d’informations");
     contact.href = window.contactFony?.url || "https://fony.be/magasin-contact#visite";
@@ -831,8 +844,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     const retour = element("p", "feedback"); retour.setAttribute("role", "status");
     const actions = element("div", "fiche-actions");
     function actualiserPrix() {
-      prix.hidden = prixDuJour(choixOuvert) == null;
-      prix.textContent = prix.hidden ? "" : tarif(p, choixOuvert);
+      prix.textContent = tarif(p, choixOuvert);
+      explication.hidden = prixDuJour(choixOuvert) != null;
     }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
@@ -860,7 +873,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       panier.set(cle, { p, v: choixOuvert, q: total }); garder();
       retour.textContent = p.modele + " ajouté au devis · " + total + " au total pour ce choix.";
     }), bouton("action-secondaire", "Voir mon devis", e => ouvrirDevis(e.currentTarget)));
-    corps.append(label, plan, ref, dimensions, details, statut, prix, renseignements, qLabel, actions, retour);
+    corps.append(label, plan, ref, dimensions, details, statut, prix, explication, renseignements, qLabel, actions, retour);
     if (p.pageCatalogue || p.lien) {
       const lien = element("a", "fiche-lien", p.pageCatalogue ? "Toutes les informations techniques" : "Découvrir " + p.modele + " sur fony.be");
       lien.href = p.pageCatalogue || p.lien; corps.append(lien);

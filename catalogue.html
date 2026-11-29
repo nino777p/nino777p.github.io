@@ -35,7 +35,7 @@
   <header class="mast">
     <div class="wrap mast-inner">
       <a class="brand" href="/" aria-label="Accueil FONY Meubles"><img src="assets/logo-fony.webp" width="365" height="120" alt="FONY Meubles"></a>
-      <a class="home" href="/">Accueil FONY</a>
+      <a class="home" href="/">Retour à l'accueil FONY</a>
       <label class="search"><span class="loupe" aria-hidden="true"></span><span class="sr">Rechercher dans le catalogue</span>
         <input id="recherche" type="search" placeholder="Rechercher un meuble, une marque…" autocomplete="off">
       </label>
@@ -72,7 +72,7 @@
         </div>
       </div>
       <div class="workspace">
-        <aside id="panneau-filtres" aria-label="Filtres du catalogue">
+        <div id="panneau-filtres" role="region" aria-label="Filtres du catalogue">
           <h2>Affiner la sélection</h2>
           <div id="filtre-destockage" hidden>
             <label for="motif-destockage">Type de déstockage</label>
@@ -88,8 +88,9 @@
           <label for="budget" hidden>Budget</label><select id="budget" hidden><option value="">Tous</option></select>
           <div id="bloc-selection" hidden><label for="selection-commerciale">Sélection FONY</label><select id="selection-commerciale"><option value="">Toutes les sélections</option></select></div>
           <button id="reinitialiser" type="button" class="effacer">Effacer les filtres</button>
-        </aside>
+        </div>
         <div class="results">
+          <a id="lien-canapes-angle" href="/salon-canapes-angle" hidden>Voir les canapés d’angle</a>
           <p id="etat-chargement" role="status" hidden></p>
           <button id="reessayer-chargement" type="button" class="action-secondaire" hidden>Réessayer</button>
           <div id="grille" class="grid"></div>
@@ -98,7 +99,12 @@
             <p id="etat-pagination" role="status"></p>
             <button id="page-suivante" class="action-secondaire" type="button">Page suivante</button>
           </nav>
-          <div id="vide" hidden><h2>Aucun meuble trouvé</h2><p>Essayez un autre mot ou élargissez les filtres.</p><button type="button" class="action-secondaire" data-effacer-filtres>Afficher tous les meubles</button></div>
+          <div id="vide" hidden>
+            <h2>Aucun meuble trouvé</h2>
+            <p>Essayez un autre mot ou élargissez les filtres.</p>
+            <a id="lien-canapes-lits" href="/canapes-lits" hidden>Découvrir les canapés-lits</a>
+            <button type="button" class="action-secondaire" data-effacer-filtres>Afficher tous les meubles</button>
+          </div>
           <noscript><p>Activez JavaScript pour filtrer les meubles et composer votre devis. Retrouvez aussi les rayons sur <a href="/catalogue">le catalogue FONY</a>.</p></noscript>
         </div>
       </div>

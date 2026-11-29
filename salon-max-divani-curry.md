@@ -116,7 +116,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 - Cuir
 - Tissu microfibre
 
-[Voir les 3 versions cotées](https://fony.be/catalogue-salons-a-composer#curry)
+[Voir les 3 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#curry)
 
 Vos questions
 

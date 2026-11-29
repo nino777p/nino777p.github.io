@@ -97,7 +97,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 
 Gala est exposé en tissu au magasin. Pour une nouvelle commande, nous confirmons avec vous le revêtement disponible.
 
-[Voir les 7 versions cotées](https://fony.be/catalogue-salons-a-composer#gala)
+[Voir les 7 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#gala)
 
 Vos questions
 

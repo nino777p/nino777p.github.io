@@ -31,7 +31,7 @@ Un canapé avance-recule sur piètement en métal : le dossier se recule pour a
 - Pouf assorti
 - Fabriqué en Italie
 
-- Prochainement dans notre collection
+- Arrivé au magasin. Appelez-nous avant de venir l'essayer.
 - Sur commande : composition et revêtement au choix
 - Garantie du fabricant Max Divani, conditions détaillées au magasin.
 
@@ -84,7 +84,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 - Tissu
 - Microfibre
 
-[Voir les 5 versions cotées](https://fony.be/catalogue-salons-a-composer#coffee)
+[Voir les 5 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#coffee)
 
 Vos questions
 

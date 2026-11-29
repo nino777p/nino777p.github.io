@@ -4,6 +4,8 @@
 
 ## Coffee
 
+Arrivé au magasin. Appelez-nous avant de venir l'essayer.
+
 - Trois places · L 236 × P 112 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=trois+places) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-236-112.png)
 - Deux places · L 216 × P 112 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=deux+places) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-216-112.png)
 - Trois places avec chaise longue · L 322 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=coffee&variante=trois+places+avec+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-322.png)

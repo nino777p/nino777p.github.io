@@ -84,7 +84,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 - Cuir
 - Tissu
 
-[Voir les 3 versions cotées](https://fony.be/catalogue-salons-a-composer#nest)
+[Voir les 3 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#nest)
 
 Vos questions
 

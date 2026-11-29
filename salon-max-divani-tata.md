@@ -105,7 +105,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 - Cuir
 - Tissu
 
-[Voir les 4 versions cotées](https://fony.be/catalogue-salons-a-composer#tata)
+[Voir les 4 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#tata)
 
 Vos questions
 

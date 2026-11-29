@@ -122,7 +122,7 @@ Comparez les plans cotés et choisissez la version à joindre à votre demande d
 - Tissu
 - Cuir
 
-[Voir les 6 versions cotées](https://fony.be/catalogue-salons-a-composer#zebra)
+[Voir les 6 versions et leurs dimensions](https://fony.be/catalogue-salons-a-composer#zebra)
 
 Vos questions
 
