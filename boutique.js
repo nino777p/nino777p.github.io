@@ -16,6 +16,139 @@ window.bilanDevis = function bilanDevis(lignes) {
 };
 "use strict";
 
+// Fonctions communes au navigateur et aux simulations locales du Catalogue.
+globalThis.moteurCatalogue = (() => {
+  function normaliser(texte) {
+    return String(texte ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function indexerRecherche(produits, attributs, index = new WeakMap()) {
+    for (const p of produits) {
+      const commun = [p.rayon, p.famille, p.marque, p.modele, p.resume].join(" ");
+      for (const v of p.variantes) index.set(v, normaliser([commun, v.finition, v.pietement, v.reference,
+        ...["couleur", "matiere", "style"].flatMap(f => attributs(p, v, f))].join(" ")));
+    }
+    return index;
+  }
+  function paginer(entrees, page, taille = 24) {
+    const pages = Math.max(1, Math.ceil(entrees.length / taille));
+    const courante = Math.min(pages, Math.max(1, Number.isSafeInteger(page) ? page : 1));
+    const debut = (courante - 1) * taille;
+    return {page:courante, pages, debut, fin:Math.min(debut + taille, entrees.length),
+      entrees:entrees.slice(debut, debut + taille)};
+  }
+  function panacher(entrees, prixGrille, attributs, comparer) {
+    const groupes = new Map();
+    const tries = [...entrees].sort((a, b) => (prixGrille(a.choix) ?? Infinity) -
+      (prixGrille(b.choix) ?? Infinity) || comparer(a.p.modele, b.p.modele));
+    for (const entree of tries) {
+      const montant = prixGrille(entree.choix);
+      const tranche = montant == null ? "" : montant < 150 ? "1" : montant < 500 ? "2" : montant < 1000 ? "3" : "4";
+      const cle = JSON.stringify([entree.p.famille, tranche,
+        ...["couleur", "matiere", "style"].map(f => attributs(entree.p, entree.choix, f))]);
+      if (!groupes.has(cle)) groupes.set(cle, {entrees:[], index:0});
+      groupes.get(cle).entrees.push(entree);
+    }
+    const resultat = [];
+    let actifs = [...groupes.values()];
+    // Chaque passage consomme une entrée ; les groupes épuisés sont retirés.
+    while (actifs.length) {
+      const suivants = [];
+      for (const groupe of actifs) {
+        resultat.push(groupe.entrees[groupe.index++]);
+        if (groupe.index < groupe.entrees.length) suivants.push(groupe);
+      }
+      actifs = suivants;
+    }
+    return resultat;
+  }
+  function adapterImage(img, source, petite, images) {
+    const meta = images?.[source.image];
+    if (!meta) { img.src = source.image; return; }
+    const [id, largeur, hauteur] = meta;
+    const chemin = taille => "assets/catalogue-vignettes/" + id + "-" + taille + ".webp";
+    const sources = new Map([480, 720, 1400].map(taille =>
+      [Math.max(1, Math.round(largeur * Math.min(1, taille / Math.max(largeur, hauteur)))), chemin(taille)]));
+    img.width = largeur; img.height = hauteur;
+    img.sizes = petite ? "(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 340px" : "(max-width: 760px) 90vw, 700px";
+    img.srcset = [...sources].map(([largeur, chemin]) => chemin + " " + largeur + "w").join(", ");
+    img.src = chemin(petite ? 480 : 1400);
+  }
+  return {normaliser, indexerRecherche, paginer, panacher, adapterImage};
+})();
+
+"use strict";
+
+globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...args) => fetch(...args)) => {
+  const enCours = new Map(), partiesChargees = new Set(), details = new Map();
+  function compartiment(id) {
+    let h = 0;
+    for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) & 255;
+    return h.toString(16).padStart(2, "0");
+  }
+  async function documentJSON(entree) {
+    if (!entree || !/^assets\/catalogue-(?:index|fiches|routes)\/[a-z0-9-]+\.json$/.test(entree.url))
+      throw new Error("Fiche indisponible");
+    if (!enCours.has(entree.url)) {
+      const demande = (async () => {
+        const controle = new AbortController(), delai = setTimeout(()=>controle.abort(),15000);
+        try {
+          const reponse = await fetcher(entree.url,{signal:controle.signal});
+          if (!reponse.ok) throw new Error("Téléchargement interrompu");
+          const donnees = await reponse.json();
+          if (donnees.revision !== entree.revision) throw new Error("Version du catalogue différente");
+          return donnees;
+        } finally { clearTimeout(delai); }
+      })();
+      enCours.set(entree.url, demande);
+      demande.finally(() => enCours.delete(entree.url)).catch(() => {});
+    }
+    return enCours.get(entree.url);
+  }
+  async function chargerIndex(rayon = "") {
+    const attendues = manifest.parties.filter(p => !rayon || p.rayon === rayon);
+    let position = 0;
+    async function travail() {
+      while (position < attendues.length) {
+        const partie = attendues[position++];
+        if (partiesChargees.has(partie.url)) continue;
+        const d = await documentJSON(partie);
+        if (!Array.isArray(d.produits) || d.produits.some(p => p.rayon !== partie.rayon)) throw new Error("Index invalide");
+        recevoirIndex(d.produits, d.images || {});
+        partiesChargees.add(partie.url);
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(4, attendues.length)}, travail));
+  }
+  function indexCharge(rayon = "") {
+    return manifest.parties.filter(p => !rayon || p.rayon === rayon).every(p => partiesChargees.has(p.url));
+  }
+  async function chargerDetail(p) {
+    const entree = p.detailCatalogue;
+    if (details.has(entree.url)) {
+      const d = details.get(entree.url); details.delete(entree.url); details.set(entree.url, d); return d;
+    }
+    const d = await documentJSON(entree);
+    if (d.produit?.id !== p.id || !Array.isArray(d.produit.variantes)) throw new Error("Identité de fiche différente");
+    details.set(entree.url, d);
+    while (details.size > 32) details.delete(details.keys().next().value);
+    return d;
+  }
+  async function chargerParId(id) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error("Modèle introuvable");
+    const absent = () => Object.assign(new Error("Modèle retiré du catalogue"),{code:"MODELE_RETIRE"});
+    if (!manifest.routes[compartiment(id)]) throw absent();
+    const annuaire = await documentJSON(manifest.routes[compartiment(id)]);
+    const entree = annuaire.routes?.[id];
+    if (!entree) throw absent();
+    const d = await chargerDetail({id,detailCatalogue:entree});
+    return {...d, produit:{...d.produit,detailCatalogue:entree,rangCatalogue:entree.rangCatalogue}};
+  }
+  return {chargerIndex,indexCharge,chargerDetail,chargerParId};
+};
+
+"use strict";
+
 (() => {
   const parId = id => document.getElementById(id);
   const recherche = parId("recherche"), famille = parId("famille"), marque = parId("marque");
@@ -29,6 +162,7 @@ window.bilanDevis = function bilanDevis(lignes) {
   const boutonsRayons = [...parId("rayons").querySelectorAll("[data-rayon]")];
   const boutonsVues = [...document.querySelectorAll("#navigation-commerciale [data-vue]")];
   const commerce = window.commerceFony || {};
+  const catalogueProgressif = window.catalogueBibliotheque;
   const campagne = commerce.evenement;
   const titresVues = { offres: "Offres", destockage: "Déstockage", evenement: campagne?.titre };
   const motifs = { "fin-de-serie": "Fin de série", "dernieres-pieces": "Dernières pièces" };
@@ -39,8 +173,7 @@ window.bilanDevis = function bilanDevis(lignes) {
   const heberge = !document.body.hasAttribute("data-devis-local") && ["https:", "http:"].includes(location.protocol);
   const euro = new Intl.NumberFormat("fr-BE", { style: "currency", currency: "EUR" });
   const ordre = new Intl.Collator("fr-BE", { sensitivity: "base", numeric: true });
-  const normaliser = texte => String(texte ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const {normaliser, indexerRecherche, paginer, adapterImage} = globalThis.moteurCatalogue;
   const jourBelge = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels", year: "numeric", month: "2-digit", day: "2-digit" });
   const prixDuJour = v => v.offre?.prix ?? v.prix;
   const estChaise = p => /^Chaises?(?: |$)/i.test(p.famille);
@@ -75,7 +208,11 @@ window.bilanDevis = function bilanDevis(lignes) {
       pas: entierPositif(v.pas, 1), minimum: entierPositif(v.minimum, entierPositif(v.pas, 1))
     };
   }
-  const produits = (window.produitsFony || []).map(p => {
+  function preparerModele(p) {
+    if (catalogueProgressif) {
+      p = {...p}; delete p.galerie; delete p.caracteristiques; delete p.planTechnique;
+      p.variantes = p.variantes.map(v => {const copie = {...v}; delete copie.planTechnique; return copie;});
+    }
     const options = p.variantes?.length ? p.variantes : [{ finition: "À préciser en magasin", prix: null }];
     const variantes = options.map(v => donneesVariante(p, v));
     if (p.ficheSalon?.conseilComposition) {
@@ -84,13 +221,53 @@ window.bilanDevis = function bilanDevis(lignes) {
       }));
     }
     return { ...p, variantes };
-  });
+  }
+  const produits = (window.produitsFony || []).map(preparerModele);
   const modeles = new Map(produits.map(p => [p.id, p]));
+  const textesRecherche = indexerRecherche(produits, attributs);
   const panier = new Map();
   let rayon = "", produitOuvert, choixOuvert, optionsFiche = [];
   let retourFiche, retourDevis, rafraichirFiche, jour = "";
   let vue = "catalogue", evenementVisible = false;
+  let pageCourante = 1, resultatsCourants = [], rechercheEnAttente;
+  let revisionAffichage = 0, revisionFiche = 0, restauration = Promise.resolve();
+  const bibliotheque = catalogueProgressif ? globalThis.creerBibliothequeCatalogue(catalogueProgressif, (nouveaux, images) => {
+    const ajoutes = nouveaux.filter(p => !modeles.has(p.id)).map(preparerModele);
+    for (const p of ajoutes) { produits.push(p); modeles.set(p.id, p); }
+    produits.sort((a,b) => a.rangCatalogue - b.rangCatalogue);
+    indexerRecherche(ajoutes, attributs, textesRecherche);
+    Object.assign(window.imagesCatalogue, images);
+  }) : null;
   const prixGrille = v => vue === "catalogue" ? v.prix : prixDuJour(v);
+
+  function messageChargement(texte, erreur = false) {
+    parId("etat-chargement").textContent = texte;
+    parId("etat-chargement").hidden = !texte;
+    parId("reessayer-chargement").hidden = !erreur;
+  }
+  async function trouverModele(id) {
+    if (modeles.has(id)) return modeles.get(id);
+    if (!bibliotheque) return null;
+    const d = await bibliotheque.chargerParId(id);
+    const p = preparerModele(d.produit);
+    modeles.set(id, p); produits.push(p); produits.sort((a,b)=>a.rangCatalogue-b.rangCatalogue);
+    indexerRecherche([p], attributs, textesRecherche); Object.assign(window.imagesCatalogue, d.images);
+    jour = ""; offresDuJour();
+    return p;
+  }
+  async function modeleComplet(p) {
+    if (!bibliotheque) return p;
+    const d = await bibliotheque.chargerDetail(p);
+    Object.assign(window.imagesCatalogue, d.images);
+    // Les prix et offres restent ceux de l’index courant ; les plans ne sont
+    // téléchargés qu’avec la fiche. Le gros document n’est pas gardé dans l’index.
+    const variantes = d.produit.variantes.map(v=>donneesVariante(d.produit,v));
+    return {...p,...d.produit,variantes:p.variantes.map(v => {
+      const vue = {...v,planTechnique:variantes.find(f=>f.cle===v.cle)?.planTechnique};
+      Object.defineProperties(vue, {prix:{enumerable:true,get:()=>v.prix},offre:{enumerable:true,get:()=>v.offre}});
+      return vue;
+    })};
+  }
 
   function offresDuJour() {
     const maintenant = jourBelge.format(new Date());
@@ -148,7 +325,7 @@ window.bilanDevis = function bilanDevis(lignes) {
         img.alt = source.alt || [p.modele, variante?.image && variante.finition].filter(Boolean).join(" · ");
         if (petite) img.loading = "lazy";
         img.decoding = "async";
-        img.src = url.href;
+        adapterImage(img, source, petite, window.imagesCatalogue);
         if (source.credit) img.title = source.credit;
         cadre.append(img);
         if (!petite && (source.credit || vueModele || autreFinition)) {
@@ -194,7 +371,7 @@ window.bilanDevis = function bilanDevis(lignes) {
     return variantes.reduce((choix, v) => obtenirPrix(v) != null && (obtenirPrix(choix) == null || obtenirPrix(v) < obtenirPrix(choix)) ? v : choix);
   }
 
-  function carte({ p, variantes, choix }) {
+  function carte({ p, variantes, choix }, position) {
     const n = p.pageCatalogue ? element("a", "carte-produit") : element("button", "carte-produit");
     if (p.pageCatalogue) n.href = p.pageCatalogue;
     else n.type = "button";
@@ -212,36 +389,54 @@ window.bilanDevis = function bilanDevis(lignes) {
     if (vue === "destockage") corps.append(element("span", "carte-statut", choix.destockage));
     corps.append(element("span", "carte-action", "Voir la fiche"));
     const finitionCiblee = variantes.length < p.variantes.length || p.variantes.length === 1;
-    n.append(image(p, "carte-visuel", true, finitionCiblee || choix.image ? choix : undefined), corps);
+    const visuel = image(p, "carte-visuel", true, finitionCiblee || choix.image ? choix : undefined);
+    const photo = visuel.querySelector("img");
+    if (photo && position < 2) { photo.loading = "eager"; if (position === 0) photo.fetchPriority = "high"; }
+    n.append(visuel, corps);
     return n;
   }
 
-  // Commencer au prix le plus accessible, puis alterner familles, budgets et finitions.
+  // Alterner les groupes de familles, budgets et finitions en un seul passage.
   function panacher(modeles) {
-    const restants = modeles.map(entree => {
-      const montant = prixGrille(entree.choix);
-      const tranche = montant == null ? "" : montant < 150 ? "1" : montant < 500 ? "2" : montant < 1000 ? "3" : "4";
-      const descripteurs = [entree.p.famille, tranche, ...["couleur", "matiere", "style"].map(f =>
-        attributs(entree.p, entree.choix, f).join(" · "))];
-      return { entree, montant, descripteurs };
-    }).sort((a, b) => (a.montant ?? Infinity) - (b.montant ?? Infinity) || ordre.compare(a.entree.p.modele, b.entree.p.modele));
-    const suite = [];
-    const poids = [7, 5, 2, 2, 1];
-    while (restants.length) {
-      const precedents = suite.slice(-3).reverse();
-      let meilleur = 0, scoreMinimal = Infinity;
-      for (const [i, choix] of restants.entries()) {
-        const score = precedents.reduce((somme, autre, distance) => somme + (3 - distance)
-          * choix.descripteurs.reduce((total, valeur, j) =>
-            total + (valeur && valeur === autre.descripteurs[j] ? poids[j] : 0), 0), 0);
-        if (score < scoreMinimal) { scoreMinimal = score; meilleur = i; }
-      }
-      suite.push(restants.splice(meilleur, 1)[0]);
-    }
-    return suite.map(item => item.entree);
+    return globalThis.moteurCatalogue.panacher(modeles, prixGrille, attributs, ordre.compare);
   }
 
-  function afficherGrille() {
+  function afficherPage(deplacement = false) {
+    const page = paginer(resultatsCourants, pageCourante);
+    const totalInitial = bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value &&
+      !famille.value && !marque.value && !budget.value && vue === "catalogue" && tri.value === "selection";
+    const total = totalInitial ? catalogueProgressif.total : resultatsCourants.length;
+    const pages = Math.max(1, Math.ceil(total / 24));
+    pageCourante = page.page;
+    grille.replaceChildren(...page.entrees.map(carte));
+    parId("pagination").hidden = pages <= 1;
+    parId("page-precedente").disabled = page.page === 1;
+    parId("page-suivante").disabled = page.page === pages;
+    parId("etat-pagination").textContent = resultatsCourants.length
+      ? (page.debut + 1) + "–" + page.fin + " sur " + total + " modèles · Page " + page.page + " / " + pages : "";
+    if (deplacement) {
+      const titre = parId("titre-rayon"); titre.tabIndex = -1;
+      titre.focus({preventScroll:true}); titre.scrollIntoView({block:"start"});
+    }
+  }
+
+  async function afficherGrille() {
+    const demande = ++revisionAffichage;
+    try {
+      if (bibliotheque && !bibliotheque.indexCharge(rayon)) {
+        messageChargement("Recherche dans le catalogue…");
+        await bibliotheque.chargerIndex(rayon);
+        jour = ""; offresDuJour();
+      }
+      if (demande !== revisionAffichage) return false;
+      messageChargement(""); rendreGrille(); return true;
+    } catch {
+      if (demande === revisionAffichage) messageChargement("Le catalogue n’a pas pu être chargé. Réessayez ou contactez le magasin.", true);
+      return false;
+    }
+  }
+  function rendreGrille() {
+    clearTimeout(rechercheEnAttente);
     if (grille.closest("[hidden]")) return;
     const mots = normaliser(recherche.value).split(" ").filter(Boolean);
     const dansSection = produits.map(p => ({ p, variantes: p.variantes.filter(dansVue) })).filter(item => item.variantes.length);
@@ -264,9 +459,8 @@ window.bilanDevis = function bilanDevis(lignes) {
     }
     const candidats = [];
     for (const { p, variantes: offertes } of duRayon) {
-      const commun = [p.rayon, p.famille, p.marque, p.modele, p.resume].join(" ");
       const variantes = offertes.filter(v => {
-        const texte = normaliser([commun, v.finition, v.pietement, v.reference, ...facettes.flatMap(f => attributs(p, v, f.id))].join(" "));
+        const texte = textesRecherche.get(v);
         return mots.every(m => texte.includes(m));
       });
       if (variantes.length) candidats.push({ p, variantes });
@@ -323,7 +517,8 @@ window.bilanDevis = function bilanDevis(lignes) {
         return (x == null) - (y == null) || sens * (x - y) || ordre.compare(a.p.modele, b.p.modele);
       });
     }
-    grille.replaceChildren(...visibles.map(carte));
+    resultatsCourants = visibles; pageCourante = 1;
+    afficherPage();
     const vide = parId("vide");
     vide.hidden = visibles.length > 0;
     const sansSelection = !dansSection.length && vue !== "catalogue";
@@ -340,7 +535,9 @@ window.bilanDevis = function bilanDevis(lignes) {
       retour.textContent = sansSelection ? "Voir le catalogue" : "Effacer les filtres";
       retour.dataset.retourCatalogue = String(sansSelection);
     }
-    parId("compte").textContent = visibles.length + (visibles.length > 1 ? " modèles" : " modèle");
+    const total = bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value && vue === "catalogue"
+      ? catalogueProgressif.total : visibles.length;
+    parId("compte").textContent = total + (total > 1 ? " modèles" : " modèle");
     parId("titre-rayon").textContent = vue === "catalogue" ? rayon || titreInitial : titresVues[vue];
     parId("rayon-courant").textContent = [titresVues[vue], rayon].filter(Boolean).join(" / ") || rayonInitial;
     document.body.dataset.vue = vue;
@@ -364,6 +561,16 @@ window.bilanDevis = function bilanDevis(lignes) {
         parId("prix-dario").textContent = euro.format(variante.prix);
         if (parId("unite-dario")) parId("unite-dario").textContent = unite(dario);
         if (parId("finition-dario")) parId("finition-dario").textContent = variante.finition;
+      }
+    }
+    if (bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value && vue === "catalogue") {
+      const filtres = catalogueProgressif.filtres;
+      if (filtres) {
+        assortirOptions(famille, filtres.familles); assortirOptions(marque, filtres.marques);
+        for (const f of facettes) {
+          const valeurs = filtres.facettes[f.id] || [];
+          f.closest("[data-facette]").hidden = !valeurs.length; assortirOptions(f,valeurs);
+        }
       }
     }
   }
@@ -411,7 +618,20 @@ window.bilanDevis = function bilanDevis(lignes) {
     if (!possibles.some(p => p.marque === marque.value && (!famille.value || p.famille === famille.value))) marque.value = "";
     afficherGrille();
   });
-  recherche.addEventListener("input", afficherGrille);
+  recherche.addEventListener("input", () => {
+    clearTimeout(rechercheEnAttente);
+    rechercheEnAttente = setTimeout(afficherGrille, 120);
+  });
+  for (const [id, sens] of [["page-precedente", -1], ["page-suivante", 1]]) {
+    parId(id).addEventListener("click", async () => {
+      const cible = pageCourante + sens;
+      if (!await afficherGrille()) return;
+      pageCourante = cible; afficherPage(true);
+    });
+  }
+  parId("reessayer-chargement").addEventListener("click", () => {
+    if (location.hash) lireAncre(); else afficherGrille();
+  });
   for (const n of [famille, marque, budget, tri, commercial, motifDestockage, ...facettes].filter(Boolean)) n.addEventListener("change", afficherGrille);
   for (const n of document.querySelectorAll("#reinitialiser,[data-effacer-filtres]")) n.addEventListener("click", () => {
     if (n.dataset.retourCatalogue === "true") {
@@ -456,15 +676,25 @@ window.bilanDevis = function bilanDevis(lignes) {
     try { localStorage.setItem(stockage, JSON.stringify([...panier.values()].map(({ p, v, q }) => [p.id, v.cle, q]))); }
     catch { /* Le panier reste utilisable pendant la visite. */ }
   }
-  try {
-    const garde = JSON.parse(localStorage.getItem(stockage) || "[]");
+  async function restaurerPanier() {
+    let garde, retires = 0;
+    try { garde = JSON.parse(localStorage.getItem(stockage) || "[]"); } catch { return; }
+    try {
     if (Array.isArray(garde)) for (const entree of garde) {
       if (!Array.isArray(entree)) continue;
-      const [id, cle, q] = entree, p = modeles.get(id), v = p?.variantes.find(v => v.cle === cle);
+      const [id, cle, q] = entree;
+      if (typeof id !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) continue;
+      let p;
+      try { p = await trouverModele(id); }
+      catch (erreur) { if (erreur.code === "MODELE_RETIRE") { retires++; continue; } throw erreur; }
+      const v = p?.variantes.find(v => v.cle === cle);
       if (v && compteValide(q, v)) panier.set(cleLigne(p, v), { p, v, q: Number(q) });
+      else retires++;
     }
-  } catch { /* Stockage absent ou ancien. */ }
+  } catch { messageChargement("Votre sélection n’a pas pu être restaurée. Rechargez cette page avant de la modifier.", true); throw new Error("Sélection en attente"); }
   parId("compteur-devis").textContent = String(panier.size);
+  if (retires) messageChargement("Certains choix enregistrés ne figurent plus au catalogue. Contactez le magasin pour les retrouver.");
+  }
 
   function ancre(p, v) {
     const params = new URLSearchParams({ produit: p.id });
@@ -622,7 +852,8 @@ window.bilanDevis = function bilanDevis(lignes) {
       retour.textContent = "";
     }
     select.addEventListener("change", () => { actualiser(); naviguer(ancre(p, choixOuvert), true); });
-    actions.append(bouton("action-principale", "Ajouter au devis", () => {
+    actions.append(bouton("action-principale", "Ajouter au devis", async () => {
+      try { await restauration; } catch { retour.textContent = "Rechargez la page pour retrouver votre sélection."; return; }
       if (!verifierQuantite(q, choixOuvert)) return;
       const cle = cleLigne(p, choixOuvert), total = (panier.get(cle)?.q || 0) + Number(q.value);
       if (!compteValide(total, choixOuvert)) { retour.textContent = "Vérifiez la quantité totale demandée."; return; }
@@ -648,7 +879,8 @@ window.bilanDevis = function bilanDevis(lignes) {
       for (const media of p.galerie) {
         const lien = element("a");
         lien.href = media.image; lien.target = "_blank"; lien.rel = "noopener";
-        const photo = element("img"); photo.src = media.image; photo.alt = media.alt || p.modele; photo.loading = "lazy";
+        const photo = element("img"); adapterImage(photo, media, true, window.imagesCatalogue);
+        photo.sizes = "144px"; photo.alt = media.alt || p.modele; photo.loading = "lazy"; photo.decoding = "async";
         lien.append(photo); galerie.append(lien);
       }
       corps.append(galerie);
@@ -669,8 +901,22 @@ window.bilanDevis = function bilanDevis(lignes) {
     if (nouvelle) fiche.showModal();
     if (nouvelle || changementModele) { fiche.scrollTop = 0; titre.focus({ preventScroll: true }); }
   }
+  async function chargerEtAfficher(p, variantes, choix, origine) {
+    const demande = ++revisionFiche, adresse = location.hash;
+    try {
+      if (bibliotheque) messageChargement("Ouverture de la fiche…");
+      const complet = await modeleComplet(p);
+      if (demande !== revisionFiche || location.hash !== adresse) return;
+      messageChargement("");
+      const cles = new Set(variantes.map(v=>v.cle));
+      const options = complet.variantes.filter(v=>cles.has(v.cle));
+      afficherFiche(complet, options, options.find(v=>v.cle===choix.cle) || options[0], origine);
+    } catch {
+      if (demande === revisionFiche && location.hash === adresse) messageChargement("Cette fiche n’a pas pu être chargée. Réessayez ou contactez le magasin.", true);
+    }
+  }
   function ouvrirFiche(p, variantes, choix, origine) {
-    naviguer(ancre(p, choix)); afficherFiche(p, variantes, choix, origine);
+    naviguer(ancre(p, choix)); chargerEtAfficher(p, variantes, choix, origine);
   }
 
   document.addEventListener("click", e => {
@@ -773,7 +1019,8 @@ window.bilanDevis = function bilanDevis(lignes) {
     }
   }
 
-  function montrerDevis(origine) {
+  async function montrerDevis(origine) {
+    try { await restauration; } catch { messageChargement("Rechargez la page pour retrouver votre sélection.", true); return; }
     if (devis.open) return;
     retourDevis = origine; afficherPanier(); devis.showModal(); devis.scrollTop = 0;
     const titre = devis.querySelector("h2") || devis.querySelector("[data-fermer]");
@@ -789,18 +1036,22 @@ window.bilanDevis = function bilanDevis(lignes) {
       : document.querySelector("[data-devis]");
     (cible?.isConnected && cible !== document.body ? cible : secours)?.focus({ preventScroll: true });
   }
-  function lireAncre() {
+  async function lireAncre() {
     lireVue();
     if (location.hash === "#devis") { montrerDevis(document.activeElement); return; }
     fermer(devis);
-    const params = new URLSearchParams(location.hash.slice(1)), p = modeles.get(params.get("produit"));
+    const adresse = location.hash, params = new URLSearchParams(adresse.slice(1));
+    let p;
+    try { p = params.get("produit") ? await trouverModele(params.get("produit")) : null; }
+    catch { messageChargement("Ce modèle n’a pas pu être chargé. Réessayez ou contactez le magasin.", true); return; }
+    if (location.hash !== adresse) return;
     if (!p) { fermer(fiche); return; }
     const section = p.variantes.filter(dansVue);
     const cible = params.get("variante");
-    const depuisGrille = fiche.open && produitOuvert === p && optionsFiche.some(v => v.cle === cible);
+    const depuisGrille = fiche.open && produitOuvert?.id === p.id && optionsFiche.some(v => v.cle === cible);
     const options = depuisGrille ? optionsFiche : section.length && (!cible || section.some(v => v.cle === cible)) ? section : p.variantes;
     const choix = options.find(v => v.cle === params.get("variante")) || premierPrix(options);
-    if (!fiche.open || p !== produitOuvert || choix !== choixOuvert) afficherFiche(p, options, choix, document.activeElement);
+    if (!fiche.open || p.id !== produitOuvert?.id || choix.cle !== choixOuvert?.cle) chargerEtAfficher(p, options, choix, document.activeElement);
   }
   function demanderFermeture(d) {
     if (history.state?.boutique === session) { history.back(); return; }
@@ -865,11 +1116,13 @@ window.bilanDevis = function bilanDevis(lignes) {
     return true;
   }
   offresDuJour();
-  if (produits.some(p => p.variantes.some(v => v.offres.length))) {
+  if (bibliotheque || produits.some(p => p.variantes.some(v => v.offres.length))) {
     window.addEventListener("focus", verifierJour);
     document.addEventListener("visibilitychange", () => { if (!document.hidden) verifierJour(); });
     window.setInterval(verifierJour, 60000);
   }
-  afficherGrille();
+  rendreGrille();
+  restauration = restaurerPanier();
+  restauration.catch(() => {});
   lireAncre();
 })();

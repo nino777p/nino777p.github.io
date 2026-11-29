@@ -25,7 +25,7 @@ button { background: none; border: 0; }
 a { color: inherit; text-underline-offset: .23em; }
 :where(a,button,input,select,summary):focus-visible { outline: 3px solid #207598; outline-offset: 3px; }
 [hidden] { display: none !important; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 .wrap { width: min(100%, 90rem); padding-inline: var(--edge); margin-inline: auto; }
 .skip, .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .skip:focus { width: auto; height: auto; clip-path: none; z-index: 10; background: white; padding: 1rem; }
@@ -163,6 +163,9 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .fiche-contact { margin-block: 1rem; }
 .fiche-contact > a { display: inline-flex; align-items: center; text-decoration: none; }
 .fiche-contact p { margin-block: .6rem; }
+.pagination-catalogue { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .8rem 1.2rem; margin-block: 2rem; }
+.pagination-catalogue p { font-size: .92rem; }
+.pagination-catalogue button:disabled { opacity: .45; cursor: default; }
 .fiche-actions, .ligne-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-block: .8rem; }
 .action-principale, .action-secondaire { border: 1px solid var(--ink); border-radius: .35rem; padding: .65rem 1rem; min-height: 44px; font-weight: 700; font-size: .98rem; }
 .action-principale { background: var(--ink); color: white; }
