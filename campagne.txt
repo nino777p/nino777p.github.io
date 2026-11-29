@@ -37,7 +37,7 @@ fin : 2026-11-29
 #     C'est l'outil le plus sûr : à privilégier avant le pop-up.
 # ---------------------------------------------------------------------
 
-bandeau actif : oui
+bandeau actif : non
 
 # Le texte affiché sur ordinateur (une phrase, sans point final obligatoire)
 bandeau texte : Black Friday tout le week-end : un fauteuil club offert à l'achat d'une pièce d'exposition de notre liste. Ouvert ce dimanche de 10 h 30 à 18 h 30.
@@ -59,7 +59,7 @@ bandeau libellé : Voir l'offre
 #     À réserver à un vrai événement daté.
 # ---------------------------------------------------------------------
 
-popup actif : oui
+popup actif : non
 
 popup titre : Black Friday, tout le week-end
 popup texte : Nous sortons les pièces d'exposition. Pour l'achat d'une pièce de notre liste (salle à manger, salon ou boxspring), nous vous offrons un fauteuil club, en nombre limité. Le magasin est ouvert exceptionnellement ce dimanche 29 novembre, de 10 h 30 à 18 h 30.
