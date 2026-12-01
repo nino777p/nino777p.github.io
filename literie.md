@@ -215,7 +215,7 @@ Oui. Plusieurs couchages sont installés au magasin : allongez-vous, sans rende
 
 ### Livrez-vous et installez-vous la literie ?
 
-Oui, la livraison et l’installation sont assurées par nos soins.
+Oui, la livraison et l’installation sont assurées par nos soins, à Binche, à [La Louvière](https://fony.be/magasin-meubles-la-louviere) et dans [les localités voisines](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 Conseils
 

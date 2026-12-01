@@ -161,7 +161,7 @@ Réalisations
 
 ## La première cuisine Stosa livrée par FONY
 
-Pour cette cuisine, le choix s’est porté sur le modèle Kaya et un plan de travail en compact. La vidéo vous emmène dans la pièce après la livraison.
+Pour cette cuisine, livrée à La Louvière, le choix s’est porté sur le modèle Kaya et un plan de travail en compact. La vidéo vous emmène dans la pièce après la livraison.
 
 [Voir la cuisine Kaya et son plan de travail en compact](https://fony.be/realisation-premiere-cuisine-stosa)
 

@@ -12,7 +12,7 @@ Réalisations
 
 # Stosa · La première cuisine
 
-C’est la première cuisine Stosa que nous avons livrée. Un modèle Kaya, avec un plan de travail en compact.
+C’est la première cuisine Stosa que nous avons livrée, à La Louvière. Un modèle Kaya, avec un plan de travail en compact.
 
 Partager cet article
 
