@@ -210,7 +210,7 @@ Conseils
 
 ## Venez essayer nos salons.
 
-Venez essayer nos salons à Leval-Trahegnies, à quelques minutes de Morlanwelz et d’Anderlues, à un quart d’heure de [La Louvière](https://fony.be/magasin-meubles-la-louviere). Notre équipe vous aide à choisir la configuration, les revêtements et les fonctions qui vous conviennent. Parking facile d’accès.
+Venez essayer nos salons à Leval-Trahegnies, à quelques minutes de [Morlanwelz](https://fony.be/magasin-meubles-morlanwelz) et d’[Anderlues](https://fony.be/magasin-meubles-anderlues), à un quart d’heure de [La Louvière](https://fony.be/magasin-meubles-la-louviere). Notre équipe vous aide à choisir la configuration, les revêtements et les fonctions qui vous conviennent. Parking facile d’accès.
 
 [Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

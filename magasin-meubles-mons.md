@@ -1,6 +1,6 @@
 # Magasin de meubles près de Mons — Fony Meubles
 
-> Fony Meubles, à Leval-Trahegnies près de Binche, à 25 minutes de Mons par l’E19 : salons, tables, literie. Livraison et installation par nos soins à Mons.
+> Fony Meubles, à Leval-Trahegnies près de Binche, à 24 minutes de Mons par l’E19 : salons, tables, literie. Livraison et installation par nos soins à Mons.
 
 Adresse de la page : https://fony.be/magasin-meubles-mons
 
@@ -17,7 +17,7 @@ Mons et sa région
 
 # Votre magasin de meubles près de Mons.
 
-Depuis Mons, vingt-cinq minutes pour essayer votre salon. Fony Meubles n’a qu’un magasin, à Leval-Trahegnies, dans l’entité de Binche. Depuis Mons, le trajet se fait presque entièrement par l’autoroute, puis par la N55.
+Depuis Mons, moins de vingt-cinq minutes pour essayer votre salon. Fony Meubles n’a qu’un magasin, à Leval-Trahegnies, dans l’entité de Binche. Depuis Mons, le trajet se fait presque entièrement par l’autoroute, puis par la N55.
 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
 
@@ -31,7 +31,7 @@ Pour venir
 
 - ### Par l’autoroute
 
-  Comptez environ 31 km et 25 minutes depuis le centre de Mons, selon la circulation : l’E19 en direction de Charleroi, puis la N55 vers Binche. Le magasin est sur la N90, la route de Charleroi.
+  Comptez environ 31 km et 24 minutes depuis le centre de Mons, selon la circulation : l’E19 en direction de Charleroi, puis la N55 vers Binche. Le magasin est sur la N90, la route de Charleroi.
 
   [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 - ### Sans autoroute
@@ -96,17 +96,43 @@ Avant la visite
 
   [Découvrir les canapés relax électriques](https://fony.be/salon-canapes-relax-electriques)
 
+Vos projets à Mons
+
+## Literie, cuisine, dressing.
+
+- ### La literie
+
+  Matelas, sommiers et boxsprings s’essaient au magasin, allongé, dans votre position habituelle. Avant de prendre la route, lisez notre guide pour [choisir un matelas](https://fony.be/literie-choisir-matelas).
+
+  [Voir la literie](https://fony.be/literie)
+- ### Votre cuisine
+
+  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à Mons. Les échantillons de façades et de plans de travail se comparent au magasin.
+- ### Le sur-mesure et la chambre
+
+  Un [dressing sur mesure](https://fony.be/sur-mesure) se dessine autour de votre pièce, avec un plan en 3D. Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties.
+
+  [Décrire mon projet](https://fony.be/magasin-contact#visite)
+
 Vos questions
 
 ## Avant de prendre la route.
 
 ### Fony Meubles a-t-il un magasin à Mons ?
 
-Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ 25 minutes du centre de Mons.
+Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ 24 minutes du centre de Mons.
 
 ### Livrez-vous à Mons ?
 
 Oui. Nous livrons et installons nous-mêmes à Mons, comme dans le reste du Hainaut et la province de Namur.
+
+### Où essayer un canapé relax près de Mons ?
+
+Au magasin, à environ 24 minutes du centre de Mons : les [salons et les relax](https://fony.be/salon) s’essaient sur place, et vous comparez les assises et les revêtements avant de choisir.
+
+### Proposez-vous des canapés-lits ?
+
+Oui. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier. Nous les livrons et les installons à Mons.
 
 ## Venez nous voir à Leval-Trahegnies.
 

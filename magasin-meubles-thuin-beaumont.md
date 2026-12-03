@@ -79,6 +79,22 @@ Avant la visite
 
   [Lire le guide pour choisir un matelas](https://fony.be/literie-choisir-matelas)
 
+Vos projets
+
+## Relax, table, cuisine.
+
+- ### Un fauteuil relax ou un releveur
+
+  Repérez ce qui compte pour vous : la hauteur de l’assise, le réglage du dossier ou l’aide pour vous relever. Notre page compare les [fauteuils relax et les releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
+- ### La salle à manger
+
+  Pour une [table extensible](https://fony.be/tables-extensibles-ceramique), comparez ses dimensions, fermée puis ouverte. Apportez les dimensions de votre pièce et, si vous le pouvez, quelques photos.
+- ### La cuisine, le dressing, la chambre
+
+  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine) et des [dressings sur mesure](https://fony.be/sur-mesure), livrés et installés par nos soins. Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre).
+
+  [Décrire mon projet](https://fony.be/magasin-contact#visite)
+
 Vos questions
 
 ## Avant de prendre la route.
@@ -90,6 +106,14 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Thuin et à Beaumont ?
 
 Oui. Nous livrons et installons nous-mêmes à Thuin, Lobbes, Erquelinnes et Beaumont, comme dans le reste du Hainaut et la province de Namur.
+
+### Y a-t-il un magasin de literie près de Thuin ?
+
+Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, à environ 19 minutes de Thuin et 15 minutes de Lobbes.
+
+### Proposez-vous des canapés-lits ?
+
+Oui. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier.
 
 ### Livrez-vous en France, à Jeumont ou à Marpent ?
 

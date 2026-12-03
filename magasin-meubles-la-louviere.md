@@ -133,6 +133,14 @@ Oui. Les matelas, les sommiers et les boxsprings de notre [rayon literie](https:
 
 Oui. Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à La Louvière et dans les communes voisines. Notre première cuisine Stosa y a été livrée : [voyez-la en vidéo](https://fony.be/realisation-premiere-cuisine-stosa). Les échantillons se voient au magasin.
 
+### Faites-vous des dressings sur mesure pour La Louvière ?
+
+Oui. Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou un placard sous pente, nous pouvons venir prendre les mesures chez vous, à La Louvière. Nous préparons le plan en 3D et nous assurons la pose.
+
+### Proposez-vous des chambres et des canapés-lits ?
+
+Oui. Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier.
+
 ## Venez nous voir à Leval-Trahegnies.
 
 Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.

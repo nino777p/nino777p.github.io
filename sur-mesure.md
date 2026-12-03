@@ -223,7 +223,7 @@ Conseils
 
 ## Parlons de votre projet sur mesure.
 
-Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décrivez-nous la pièce. Nous conviendrons ensemble de la prochaine étape. Le magasin est à Leval-Trahegnies, entre Binche et [La Louvière](https://fony.be/magasin-meubles-la-louviere), dans la région du Centre : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décrivez-nous la pièce. Nous conviendrons ensemble de la prochaine étape. Le magasin est à Leval-Trahegnies, entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), dans la région du Centre : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 [Mon projet](https://fony.be/magasin-contact?projet=sur-mesure#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

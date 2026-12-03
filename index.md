@@ -25,7 +25,7 @@ Une cuisine ouverte, un placard dans l’entrée ou simplement une nouvelle tabl
 [Aménager ma pièce](https://fony.be/#pieces) [Voir le catalogue de meubles](https://fony.be/catalogue)
 
 - Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Route de Charleroi 160/1, Leval-Trahegnies · [Y aller](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+- Route de Charleroi 160/1, Leval-Trahegnies (Binche) · [Y aller](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 - Salons, relax et literie à essayer
 - Première visite et conseil offerts, livraison comprise
 

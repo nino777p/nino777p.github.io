@@ -93,6 +93,22 @@ Avant la visite
 
   [Découvrir les tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique)
 
+Vos projets à Charleroi
+
+## Cuisine, relax, chambre.
+
+- ### Votre cuisine
+
+  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à Charleroi. Apportez une photo ou un plan de la pièce : les échantillons de façades et de plans de travail se comparent au magasin.
+
+  [Décrire mon projet](https://fony.be/magasin-contact#visite)
+- ### Un fauteuil relax ou un releveur
+
+  Repérez ce qui compte pour vous : la hauteur de l’assise, le réglage du dossier ou l’aide pour vous relever. Notre page compare les [fauteuils relax et les releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
+- ### La chambre et le dressing
+
+  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Un [dressing sur mesure](https://fony.be/sur-mesure) se dessine autour de votre pièce, avec un plan en 3D.
+
 Vos questions
 
 ## Avant de prendre la route.
@@ -104,6 +120,14 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Charleroi ?
 
 Oui. Nous livrons et installons nous-mêmes à Charleroi, comme dans le reste du Hainaut et la province de Namur.
+
+### Y a-t-il un magasin de literie près de Charleroi ?
+
+Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, à environ 22 minutes du centre de Charleroi par la N90.
+
+### Proposez-vous des canapés-lits ?
+
+Oui. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier. Nous les livrons et les installons à Charleroi.
 
 ## Venez nous voir à Leval-Trahegnies.
 

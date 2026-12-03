@@ -32,17 +32,17 @@ Le magasin est sur la N90, entre Binche et Anderlues, à deux kilomètres de la 
 
 - ### Depuis La Louvière et le Centre
 
-  Par la N55, en direction de Binche. Comptez environ 8 min depuis Saint-Vaast, 11 min depuis Strépy-Bracquegnies, 12 min depuis Morlanwelz, 16 min depuis La Louvière ou Manage et 17 min depuis Chapelle-lez-Herlaimont.
+  Par la N55, en direction de Binche. Comptez environ 8 min depuis Saint-Vaast, 11 min depuis Strépy-Bracquegnies, 12 min depuis [Morlanwelz](https://fony.be/magasin-meubles-morlanwelz), 16 min depuis La Louvière ou Manage et 17 min depuis Chapelle-lez-Herlaimont, par la N59.
 
   [Venir depuis La Louvière](https://fony.be/magasin-meubles-la-louviere)
 - ### Depuis Charleroi
 
-  La N90 passe devant le magasin. Comptez environ 6 min depuis Anderlues, 12 min depuis Fontaine-l’Évêque, 17 min depuis Montigny-le-Tilleul, 21 min depuis Courcelles et 22 min depuis Charleroi.
+  La N90 passe devant le magasin. Comptez environ 6 min depuis [Anderlues](https://fony.be/magasin-meubles-anderlues), 12 min depuis Fontaine-l’Évêque, 17 min depuis Montigny-le-Tilleul, 21 min depuis Courcelles et 22 min depuis Charleroi.
 
   [La page pour venir de Charleroi](https://fony.be/magasin-meubles-charleroi)
 - ### Depuis Binche et Mons
 
-  Comptez environ 4 min depuis le centre de Binche, 7 min depuis Péronnes-lez-Binche, 10 min depuis Bray et 11 min depuis Estinnes. Depuis Mons, comptez environ 24 min par l’E19 puis la N55.
+  Comptez environ 4 min depuis [le centre de Binche](https://fony.be/magasin-meubles-binche), 7 min depuis Péronnes-lez-Binche, 10 min depuis Bray et 11 min depuis Estinnes. Depuis Mons, comptez environ 24 min par l’E19 puis la N55.
 
   [La page pour venir de Mons](https://fony.be/magasin-meubles-mons)
 - ### Depuis la Thudinie et la frontière
@@ -67,7 +67,9 @@ Notre seul magasin est à Leval-Trahegnies : depuis Charleroi, Mons ou Nivelles
   Comptez environ 31 km depuis le centre de Mons, presque entièrement par l’autoroute : l’E19 en direction de Charleroi, puis la N55 vers Binche. Depuis Havré, prévoyez environ 18 min ; depuis Cuesmes, environ 27 min ; depuis Frameries, environ 28 min.
 - ### La route depuis Nivelles
 
-  Comptez environ 32 km et 27 min depuis le centre de Nivelles : l’E19 en direction de Mons, puis la N55 vers Binche. Depuis Seneffe, comptez environ 20 min par la N27 ; depuis Pont-à-Celles, un peu moins d’une demi-heure.
+  Comptez environ 32 km et 27 min depuis le centre de Nivelles : l’E19 en direction de Mons, puis la N55 vers Binche. Depuis Seneffe, comptez environ 20 min par la N27 ; depuis Feluy, environ 20 min.
+
+  [La page pour venir de Nivelles](https://fony.be/magasin-meubles-nivelles)
 - ### Préparer votre visite
 
   Un [canapé relax](https://fony.be/salon-canapes-relax-electriques) ne se choisit pas sur photo : il faut s’asseoir, ouvrir le repose-jambes, régler l’appui-tête. Pour une [table extensible](https://fony.be/tables-extensibles-ceramique), comparez ses dimensions, fermée puis ouverte. Apportez les dimensions de votre pièce et, si vous le pouvez, quelques photos. Vous pouvez aussi nous décrire votre projet à l’avance : nous préparons votre venue.
