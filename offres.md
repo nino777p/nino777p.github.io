@@ -41,6 +41,10 @@ Non. Sauf mention « en stock », chaque pièce d’exposition proposée ici e
 
 Au magasin, sur chaque pièce, et dans nos publications [Facebook](https://www.facebook.com/fonymeubles/) et [Instagram](https://www.instagram.com/fonymeubles/).
 
+### Et les soldes ?
+
+Les dates et le fonctionnement des soldes sont sur [la page des soldes](https://fony.be/soldes-meubles). Le déstockage de l’exposition, lui, a lieu en ce moment.
+
 ### Une question sur une pièce précise ?
 
 Appelez le magasin au [064 46 07 72](tel:+3264460772) ou écrivez-nous en message sur Facebook ou Instagram.
