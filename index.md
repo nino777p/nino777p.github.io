@@ -31,6 +31,8 @@ Une cuisine ouverte, un placard dans l’entrée ou simplement une nouvelle tabl
 
 ## Quelle pièce aimeriez-vous aménager ?
 
+À Leval-Trahegnies, entre Binche et La Louvière : cuisines et rangements à concevoir avec vous, salons, tables et literie à voir et à essayer.
+
 - (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
 
   ### [La cuisine](https://fony.be/cuisine)

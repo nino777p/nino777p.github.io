@@ -249,10 +249,18 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     parId("etat-chargement").hidden = !texte;
     parId("reessayer-chargement").hidden = !erreur;
   }
-  async function trouverModele(id) {
-    if (modeles.has(id)) return modeles.get(id);
-    if (!bibliotheque) return null;
+  // Deux demandes du même modèle au chargement (sélection enregistrée et lien de la fiche) partagent un seul
+  // téléchargement : sans cela, le modèle entrait deux fois dans la grille.
+  const modelesEnCours = new Map();
+  function trouverModele(id) {
+    if (modeles.has(id)) return Promise.resolve(modeles.get(id));
+    if (!bibliotheque) return Promise.resolve(null);
+    if (!modelesEnCours.has(id)) modelesEnCours.set(id, chargerModele(id).finally(() => modelesEnCours.delete(id)));
+    return modelesEnCours.get(id);
+  }
+  async function chargerModele(id) {
     const d = await bibliotheque.chargerParId(id);
+    if (modeles.has(id)) return modeles.get(id);
     const p = preparerModele(d.produit);
     modeles.set(id, p); produits.push(p); produits.sort((a,b)=>a.rangCatalogue-b.rangCatalogue);
     indexerRecherche([p], attributs, textesRecherche); Object.assign(window.imagesCatalogue, d.images);
@@ -681,9 +689,14 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   }
 
   const cleLigne = (p, v) => JSON.stringify([p.id, v.cle]);
+  const instantanePanier = () => JSON.stringify([...panier.values()].map(({ p, v, q }) => [p.id, v.cle, q]));
+  // Posé au moment de l'envoi : /merci-devis n'efface la sélection enregistrée que si elle est encore celle de cet envoi
+  // (design/scripts/65-devis-envoye.js). Une ancienne page de confirmation rechargée n'efface donc rien.
+  const marqueEnvoi = stockage + ".envoi";
+  let envoiEnCours = false;
   function garder() {
     parId("compteur-devis").textContent = String(panier.size);
-    try { localStorage.setItem(stockage, JSON.stringify([...panier.values()].map(({ p, v, q }) => [p.id, v.cle, q]))); }
+    try { localStorage.setItem(stockage, instantanePanier()); }
     catch { /* Le panier reste utilisable pendant la visite. */ }
   }
   async function restaurerPanier() {
@@ -919,13 +932,16 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     try {
       if (bibliotheque) messageChargement("Ouverture de la fiche…");
       const complet = await modeleComplet(p);
-      if (demande !== revisionFiche || location.hash !== adresse) return;
+      // Ouverture abandonnée (retour arrière pendant le chargement) : le message ne reste pas affiché.
+      if (demande !== revisionFiche || location.hash !== adresse) { if (demande === revisionFiche) messageChargement(""); return; }
       messageChargement("");
       const cles = new Set(variantes.map(v=>v.cle));
       const options = complet.variantes.filter(v=>cles.has(v.cle));
       afficherFiche(complet, options, options.find(v=>v.cle===choix.cle) || options[0], origine);
     } catch {
-      if (demande === revisionFiche && location.hash === adresse) messageChargement("Cette fiche n’a pas pu être chargée. Réessayez ou contactez le magasin.", true);
+      if (demande !== revisionFiche) return;
+      if (location.hash === adresse) messageChargement("Cette fiche n’a pas pu être chargée. Réessayez ou contactez le magasin.", true);
+      else messageChargement("");
     }
   }
   function ouvrirFiche(p, variantes, choix, origine) {
@@ -1115,6 +1131,16 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
         montantLigne: prixDuJour(v) == null ? null : Math.round(prixDuJour(v) * 100) * q / 100, devise: "EUR"
       }))
     });
+    // Chaque envoi porte un numéro tiré au hasard, écrit dans la marque et dans l'adresse de retour (_next). /merci-devis
+    // n'efface la sélection que si son adresse porte ce numéro : une ancienne confirmation, ou un envoi qui a échoué,
+    // n'effacent rien. Si le numéro se perd en route, la sélection reste simplement enregistrée.
+    const numero = Array.from(crypto.getRandomValues(new Uint8Array(12)), o => o.toString(16).padStart(2, "0")).join("");
+    const retour = formulaire.elements._next;
+    try {
+      localStorage.setItem(marqueEnvoi, JSON.stringify({ le: Date.now(), numero, selection: instantanePanier() }));
+      if (retour) retour.value = retour.value.split("?")[0] + "?envoi=" + numero;
+      envoiEnCours = true;
+    } catch { envoiEnCours = false; /* Sans marque, la sélection reste enregistrée après l'envoi. */ }
   });
 
   function verifierJour() {
@@ -1134,6 +1160,14 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     document.addEventListener("visibilitychange", () => { if (!document.hidden) verifierJour(); });
     window.setInterval(verifierJour, 60000);
   }
+  // Retour par « page précédente » après un envoi accepté : /merci-devis a effacé la sélection enregistrée et la marque
+  // de cet envoi ; la page gardée en mémoire par le navigateur vide alors la sienne. Sans envoi lancé d'ici, rien ne bouge.
+  window.addEventListener("pageshow", e => {
+    if (!e.persisted || !envoiEnCours) return;
+    envoiEnCours = false;
+    try { if (localStorage.getItem(stockage) !== null || localStorage.getItem(marqueEnvoi) !== null) return; } catch { return; }
+    panier.clear(); garder(); afficherPanier();
+  });
   rendreGrille();
   restauration = restaurerPanier();
   restauration.catch(() => {});

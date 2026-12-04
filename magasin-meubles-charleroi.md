@@ -21,7 +21,7 @@ Fony Meubles est à 20 km du centre de Charleroi, environ 22 minutes par la N90
 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
 
-- Lundi 13h30–18h30, mardi au samedi 10h30–18h30
+- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
 - Parking facile d’accès
 - Livraison et installation par nos soins à Charleroi
 
