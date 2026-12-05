@@ -1,0 +1,75 @@
+# Conseils literie : matelas et boxsprings — Fony Meubles
+
+> Choisir son matelas, ou comparer boxspring fixe et boxspring électrique : nos guides pour préparer votre essai chez Fony Meubles, près de Binche.
+
+Adresse de la page : https://fony.be/literie-conseils
+
+1. [Accueil](https://fony.be/)
+2. [Literie](https://fony.be/literie)
+3. Conseils
+
+Espace literie
+
+# Que voulez-vous changer dans votre lit ?
+
+Vous gardez le cadre, vous manquez de place à deux ou vous aimeriez lire le dossier relevé ? Commencez par le choix qui vous concerne.
+
+Nos guides
+
+## Par où commencer ?
+
+- (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+
+  Le matelas
+
+  ### [Bien choisir son matelas](https://fony.be/literie-choisir-matelas)
+
+  Lire le conseil →
+- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+
+  Le boxspring
+
+  ### [Fixe ou électrique ?](https://fony.be/literie-boxspring-fixe-electrique)
+
+  Lire le conseil →
+- (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
+
+  La largeur
+
+  ### [Quelle place pour un lit plus large ?](https://fony.be/conseils-taille-lit-chambre#tailles)
+
+  Lire le conseil →
+
+## Venez essayer nos matelas et boxsprings.
+
+Allongez-vous dans votre position habituelle : c’est le test le plus fiable. Notre magasin vous accueille avec ou sans rendez-vous, à Leval-Trahegnies (Binche). Parking facile d’accès.
+
+[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cette page
+
+- [WhatsApp](https://wa.me/?text=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-conseils)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-conseils)
+- [E-mail](mailto:?subject=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-conseils)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.

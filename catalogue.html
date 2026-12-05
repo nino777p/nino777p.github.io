@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Catalogue : salons, tables, literie et chambre — Fony Meubles</title>
+<meta name="description" content="Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.">
+<link rel="canonical" href="https://fony.be/catalogue">
+<link rel="alternate" type="text/markdown" href="catalogue.md" title="Version texte pour les assistants">
+<meta name="theme-color" content="#F3F1EC">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fony Meubles">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Catalogue : salons, tables, literie et chambre — Fony Meubles">
+<meta property="og:description" content="Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.">
+<meta property="og:url" content="https://fony.be/catalogue">
+<meta property="og:image" content="https://fony.be/assets/img/md-gala-ambiance-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script data-goatcounter="https://fony.goatcounter.com/count" async src="assets/goatcounter.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://fony.be/catalogue#page", "url": "https://fony.be/catalogue", "name": "Catalogue : salons, tables, literie et chambre — Fony Meubles", "description": "Le catalogue de Fony Meubles par pièce : salons et relax, tables, séjour, literie et chambre, à voir au magasin près de Binche.", "inLanguage": "fr-BE", "isPartOf": {"@id": "https://fony.be/#site"}, "about": {"@id": "https://fony.be/#magasin"}, "breadcrumb": {"@id": "https://fony.be/catalogue#ariane"}}, {"@type": "BreadcrumbList", "@id": "https://fony.be/catalogue#ariane", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://fony.be/"}, {"@type": "ListItem", "position": 2, "name": "Catalogue", "item": "https://fony.be/catalogue"}]}]}</script>
+  <link rel="stylesheet" href="boutique.css">
+  <script src="catalogue-donnees.js" defer></script>
+  <script src="boutique.js" defer></script>
+</head>
+<body data-stockage-devis="fony.catalogue.devis.v1">
+  <a class="skip" href="#collection">Aller aux meubles</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/" aria-label="Accueil FONY Meubles"><img src="assets/logo-fony.webp" width="365" height="120" alt="FONY Meubles"></a>
+      <a class="home" href="/">Retour à l'accueil FONY</a>
+      <label class="search"><span class="loupe" aria-hidden="true"></span><span class="sr">Rechercher dans le catalogue</span>
+        <input id="recherche" type="search" placeholder="Rechercher un meuble, une marque…" autocomplete="off">
+      </label>
+      <button class="devis-btn" data-devis type="button"><i class="sac" aria-hidden="true"></i> Mon devis <span id="compteur-devis">0</span></button>
+    </div>
+    <nav class="shop-nav" aria-label="Catalogue et sélections">
+      <div id="navigation-commerciale" class="wrap">
+        <button type="button" data-vue="catalogue" aria-pressed="true">Catalogue</button>
+        <button type="button" data-vue="destockage" aria-pressed="false">Déstockage</button>
+        <button type="button" data-vue="evenement" aria-pressed="false" hidden><span class="percent-mark" aria-hidden="true">%</span> <span data-titre-evenement>Événement</span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="contenu" class="wrap">
+    <section id="collection" aria-labelledby="titre-rayon">
+      <div class="listing-head"><div>
+        <p class="crumb">Catalogue <span id="rayon-courant"></span></p>
+        <h1 id="titre-rayon">Tous les meubles</h1>
+      </div>
+      <p id="compte" role="status" aria-live="polite"></p></div>
+      <nav id="pieces" class="departments" aria-label="Rayons du catalogue"><div id="rayons">
+      <button type="button" data-rayon="" aria-pressed="true">Tous les meubles</button>
+      <button type="button" data-rayon="Salon" aria-pressed="false">Salon</button>
+      <button type="button" data-rayon="Salle à manger" aria-pressed="false">Salle à manger</button>
+      <button type="button" data-rayon="Séjour" aria-pressed="false">Séjour</button>
+      <button type="button" data-rayon="Chambre" aria-pressed="false">Chambre</button>
+      <button type="button" data-rayon="Literie" aria-pressed="false">Literie</button>
+      <button type="button" data-rayon="Sur mesure" aria-pressed="false">Sur mesure</button>
+    </div></nav>
+      <div class="toolbar">
+        <button id="filtre-mobile" class="filter-btn" type="button" aria-expanded="false" aria-controls="panneau-filtres">Filtres</button>
+        <div class="order"><label for="tri">Trier par</label>
+          <select id="tri"><option value="selection">Sélection FONY</option><option value="nom">Nom de A à Z</option></select>
+        </div>
+      </div>
+      <div class="workspace">
+        <div id="panneau-filtres" role="region" aria-label="Filtres du catalogue">
+          <h2>Affiner la sélection</h2>
+          <div id="filtre-destockage" hidden>
+            <label for="motif-destockage">Type de déstockage</label>
+            <select id="motif-destockage"><option value="">Tous les déstockages</option><option value="fin-de-serie">Fins de série</option><option value="dernieres-pieces">Dernières pièces</option></select>
+          </div>
+          <label for="famille">Type de meuble</label>
+          <select id="famille"><option value="">Tous les types</option></select>
+          <label for="marque">Marque</label>
+          <select id="marque"><option value="">Toutes les marques</option></select>
+          <div data-facette hidden><label for="couleur">Couleur ou teinte</label><select id="couleur"><option value="">Toutes les teintes</option></select></div>
+          <div data-facette hidden><label for="matiere">Matière</label><select id="matiere"><option value="">Toutes les matières</option></select></div>
+          <div data-facette hidden><label for="style">Style</label><select id="style"><option value="">Tous les styles</option></select></div>
+          <label for="budget" hidden>Budget</label><select id="budget" hidden><option value="">Tous</option></select>
+          <div id="bloc-selection" hidden><label for="selection-commerciale">Sélection FONY</label><select id="selection-commerciale"><option value="">Toutes les sélections</option></select></div>
+          <button id="reinitialiser" type="button" class="effacer">Effacer les filtres</button>
+        </div>
+        <div class="results">
+          <a id="lien-canapes-angle" href="/salon-canapes-angle" hidden>Voir les canapés d’angle</a>
+          <p id="etat-chargement" role="status" hidden></p>
+          <button id="reessayer-chargement" type="button" class="action-secondaire" hidden>Réessayer</button>
+          <div id="grille" class="grid"></div>
+          <nav id="pagination" class="pagination-catalogue" aria-label="Pages du catalogue" hidden>
+            <button id="page-precedente" class="action-secondaire" type="button">Page précédente</button>
+            <p id="etat-pagination" role="status"></p>
+            <button id="page-suivante" class="action-secondaire" type="button">Page suivante</button>
+          </nav>
+          <div id="vide" hidden>
+            <h2>Aucun meuble trouvé</h2>
+            <p>Essayez un autre mot ou élargissez les filtres.</p>
+            <a id="lien-canapes-lits" href="/canapes-lits" hidden>Découvrir les canapés-lits</a>
+            <button type="button" class="action-secondaire" data-effacer-filtres>Afficher tous les meubles</button>
+          </div>
+          <noscript><p>Activez JavaScript pour filtrer les meubles et composer votre devis. Retrouvez aussi les rayons sur <a href="/catalogue">le catalogue FONY</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+  <noscript><details class="index-fiches"><summary>Fiches techniques par modèle</summary><ul><li><a href="catalogue-modele-dario.html">Maxfurn Dario</a></li><li><a href="salon-max-divani-coffee.html">Max Divani Coffee</a></li><li><a href="salon-max-divani-curry.html">Max Divani Curry</a></li><li><a href="salon-max-divani-dana.html">Max Divani Dana</a></li><li><a href="salon-max-divani-emu.html">Max Divani Emu</a></li><li><a href="salon-max-divani-gala.html">Max Divani Gala</a></li><li><a href="salon-max-divani-osaka.html">Max Divani Osaka</a></li><li><a href="salon-max-divani-tata.html">Max Divani Tata</a></li><li><a href="salon-max-divani-zebra.html">Max Divani Zebra</a></li><li><a href="salon-nicoletti-memphis.html">Nicoletti Memphis</a></li><li><a href="salon-nicoletti-oakland.html">Nicoletti Oakland</a></li><li><a href="salon-max-divani-kuma.html">Max Divani Kuma</a></li><li><a href="salon-max-divani-nest.html">Max Divani Nest</a></li><li><a href="salon-max-divani-willy.html">Max Divani Willy</a></li><li><a href="tables-akante-kheops.html">Akante Kheops</a></li><li><a href="tables-akante-phoenix.html">Akante Phoenix</a></li><li><a href="tables-akante-missouri.html">Akante Missouri</a></li><li><a href="tables-akante-milazzo.html">Akante Milazzo</a></li><li><a href="tables-akante-austin.html">Akante Austin</a></li><li><a href="tables-akante-ontario.html">Akante Ontario</a></li><li><a href="tables-akante-influence.html">Akante Influence</a></li><li><a href="tables-akante-vancouver.html">Akante Vancouver</a></li><li><a href="catalogue-modele-galet.html">Akante Galet</a></li><li><a href="catalogue-modele-venezia.html">Akante Venezia</a></li><li><a href="catalogue-modele-tamara.html">Akante Tamara</a></li><li><a href="catalogue-modele-goliath.html">Akante Goliath</a></li><li><a href="catalogue-modele-canvas.html">Perfecta Canvas</a></li><li><a href="catalogue-modele-tyron.html">Cattelan Italia Tyron Keramik</a></li><li><a href="catalogue-modele-perfecta-onyx.html">Perfecta Onyx</a></li><li><a href="catalogue-modele-perfecta-claudio.html">Perfecta Claudio</a></li><li><a href="catalogue-modele-perfecta-bar-elite.html">Perfecta Elite</a></li><li><a href="catalogue-modele-perfecta-bar-girona.html">Perfecta Girona</a></li><li><a href="catalogue-modele-modulax-bari.html">Modulax Bari</a></li><li><a href="catalogue-modele-modulax-flavia.html">Modulax Flavia</a></li><li><a href="catalogue-modele-modulax-lecce.html">Modulax Lecce</a></li><li><a href="catalogue-modele-modulax-harmony.html">Modulax Harmony</a></li><li><a href="catalogue-modele-modulax-gabrielle.html">Modulax Gabrielle</a></li><li><a href="catalogue-modele-modulax-julien.html">Modulax Julien</a></li><li><a href="catalogue-modele-modulax-pavia.html">Modulax Pavia</a></li><li><a href="catalogue-modele-modulax-bar-bari.html">Modulax Bari</a></li><li><a href="catalogue-modele-modulax-bar-lazio.html">Modulax Lazio</a></li><li><a href="catalogue-modele-modulax-bar-messina.html">Modulax Messina</a></li><li><a href="catalogue-modele-movis-egg.html">Movis Egg</a></li><li><a href="catalogue-modele-movis-cahors.html">Movis Cahors</a></li><li><a href="catalogue-modele-movis-walk.html">Movis Walk</a></li><li><a href="catalogue-modele-sedit-gold.html">Sedit Gold</a></li><li><a href="catalogue-modele-sedit-arcus.html">Sedit Arcus</a></li><li><a href="catalogue-modele-cattelan-napoleon.html">Cattelan Italia Napoleon Keramik</a></li><li><a href="catalogue-modele-cattelan-botero.html">Cattelan Italia Botero Keramik</a></li><li><a href="catalogue-modele-radius.html">Movis Radius</a></li><li><a href="catalogue-modele-movis-riga-buffet.html">Movis Riga · buffet</a></li><li><a href="catalogue-modele-movis-riga-vaisselier.html">Movis Riga · vaisselier</a></li><li><a href="catalogue-modele-cattelan-kayak.html">Cattelan Italia Kayak</a></li><li><a href="catalogue-modele-tomasella-atlante.html">Tomasella Atlante</a></li><li><a href="catalogue-modele-van-landschoot-superqueen.html">Van Landschoot Superqueen</a></li><li><a href="catalogue-modele-time.html">Tomasella Time</a></li><li><a href="catalogue-modele-corinto.html">Tomasella Corinto</a></li><li><a href="catalogue-modele-doxa.html">Tomasella Doxa</a></li><li><a href="catalogue-modele-imagine.html">Velda Imagine</a></li><li><a href="catalogue-modele-maxfurn-chaise-argentina.html">Maxfurn Argentina</a></li><li><a href="catalogue-modele-maxfurn-chaise-jane.html">Maxfurn Jane</a></li><li><a href="catalogue-modele-maxfurn-chaise-mace.html">Maxfurn Mace</a></li><li><a href="catalogue-modele-maxfurn-chaise-miracle.html">Maxfurn Miracle</a></li><li><a href="catalogue-modele-maxfurn-chaise-niels.html">Maxfurn Niels</a></li><li><a href="catalogue-modele-maxfurn-chaise-palmas.html">Maxfurn Palmas</a></li><li><a href="catalogue-modele-maxfurn-chaise-peak.html">Maxfurn Peak</a></li><li><a href="catalogue-modele-maxfurn-chaise-puck.html">Maxfurn Puck</a></li><li><a href="catalogue-modele-maxfurn-chaise-puebla.html">Maxfurn Puebla</a></li><li><a href="catalogue-modele-maxfurn-chaise-raf.html">Maxfurn Raf</a></li><li><a href="catalogue-modele-maxfurn-chaise-reverse.html">Maxfurn Reverse</a></li><li><a href="catalogue-modele-maxfurn-chaise-rikki.html">Maxfurn Rikki</a></li><li><a href="catalogue-modele-maxfurn-chaise-scala.html">Maxfurn Scala</a></li><li><a href="catalogue-modele-maxfurn-chaise-splash.html">Maxfurn Splash</a></li><li><a href="catalogue-modele-maxfurn-chaise-tesla.html">Maxfurn Tesla</a></li><li><a href="catalogue-modele-maxfurn-chaise-torro.html">Maxfurn Torro</a></li><li><a href="catalogue-modele-maxfurn-chaise-trafford.html">Maxfurn Trafford</a></li><li><a href="catalogue-modele-maxfurn-bar-argentina.html">Maxfurn Argentina</a></li><li><a href="catalogue-modele-maxfurn-bar-bologna.html">Maxfurn Bologna</a></li><li><a href="catalogue-modele-maxfurn-bar-dex.html">Maxfurn Dex</a></li><li><a href="catalogue-modele-maxfurn-bar-jamaica.html">Maxfurn Jamaica</a></li></ul></details></noscript></main>
+  <footer class="footer"><div class="wrap"><span>FONY Meubles · Leval-Trahegnies</span><a href="/magasin-contact">Horaires et accès</a><span>Catalogue FONY</span></div></footer>
+
+  <dialog id="fiche" aria-label="Fiche du meuble"><button data-fermer class="close" type="button" aria-label="Fermer la fiche">×</button><div id="corps-fiche"></div></dialog>
+  <dialog id="devis" aria-labelledby="titre-devis">
+    <button data-fermer class="close" type="button" aria-label="Fermer le devis">×</button>
+    <h2 id="titre-devis" tabindex="-1">Mon devis</h2>
+    <div id="lignes-devis"></div>
+    <p id="etat-devis" aria-live="polite"></p>
+    <section id="section-contact" hidden>
+      <h3>Préparer ma visite</h3>
+      <p id="devis-local" hidden>Dans cette copie sur le Mac, vous pouvez revoir votre sélection. Pour préparer une visite, <a href="/magasin-contact#visite">contacter le magasin</a>.</p>
+      <form id="formulaire-devis" method="post" action="https://formsubmit.co/fonydevis@gmail.com" hidden>
+        <p>Envoyez votre sélection à notre équipe pour en discuter au magasin.</p>
+        <p>Vous pouvez aussi demander votre devis par téléphone au <a href="tel:+3264460772">064 46 07 72</a> en indiquant le modèle et la configuration.</p>
+        <input type="hidden" name="_subject" value="Demande de devis Catalogue — visite en magasin">
+        <input type="hidden" name="_url" value="https://fony.be/catalogue">
+        <input type="hidden" name="_next" value="https://fony.be/merci-devis">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_blacklist" value="backlinks, guest post, link building, seo services, buy followers, viagra">
+        <input type="hidden" name="source" value="Catalogue de meubles">
+        <input type="hidden" name="selection">
+        <label hidden>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off"></label>
+        <label>Prénom (obligatoire)<input name="prenom" autocomplete="given-name" required></label>
+        <fieldset><legend>Votre e-mail ou votre téléphone</legend>
+          <label>E-mail<input type="email" name="email" autocomplete="email"></label>
+          <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
+        </fieldset>
+        <label class="accord"><input type="checkbox" name="consentement" value="oui" required><span>J’accepte que FONY utilise ces informations pour me recontacter au sujet de ma demande.</span></label>
+        <a href="/confidentialite" target="_blank" rel="noopener">Politique de confidentialité (nouvel onglet)</a>
+        <button class="action-principale" type="submit">Envoyer ma demande au magasin</button>
+      </form>
+    </section>
+  </dialog>
+</body>
+</html>

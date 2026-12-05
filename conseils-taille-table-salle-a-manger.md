@@ -1,0 +1,156 @@
+# Quelle taille de table pour 4, 6 ou 8 ? — Fony Meubles
+
+> Table ronde ou rectangulaire pour 4, 6 ou 8 : les dimensions, la place à garder autour et le rôle de la rallonge, avant de venir comparer près de Binche.
+
+Adresse de la page : https://fony.be/conseils-taille-table-salle-a-manger
+
+1. [Accueil](https://fony.be/)
+2. [Conseils](https://fony.be/conseils)
+3. Taille de la table
+
+Conseils · Salle à manger
+
+# Quelle taille de table pour 4, 6 ou 8 personnes ?
+
+Comptez la place de chacun, puis la place autour de la table. Le reste se choisit ensuite.
+
+[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cet article
+
+- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [E-mail](mailto:?subject=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+
+(Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+
+## Une table ronde n’a pas de bout de table.
+
+Photo Sedit.
+
+Les repères
+
+## Trois mesures à prendre chez vous.
+
+Ce sont des repères courants d’aménagement. Vérifiez-les dans votre pièce, mètre en main.
+
+- 01
+
+  ### La place de chacun
+
+  Comptez environ 60 cm de largeur par personne. En dessous, les coudes se touchent ; au-dessus, on gagne en confort.
+- 02
+
+  ### La place autour
+
+  Laissez environ 60 cm de bord de table par personne comme point de départ. Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
+- 03
+
+  ### Le contour au sol
+
+  Marquez le contour de la table avec du ruban adhésif, fermée puis ouverte. Tirez une chaise : vous voyez tout de suite si le passage reste libre.
+
+Ronde ou rectangulaire
+
+## Les dimensions pour 4, 6 ou 8 personnes.
+
+- ### Table ronde
+
+  Tracez un cercle de 100 à 110 cm de diamètre pour essayer quatre places, de 120 à 130 cm pour six, de 140 à 160 cm pour huit. Posez vos propres chaises autour. Des accoudoirs larges ou un pied déporté peuvent changer le nombre de places utilisables.
+- ### Table rectangulaire
+
+  Pour quatre, à partir de 120 cm de long : deux personnes par côté, 60 cm chacune. Pour six, de 160 à 180 cm de long. Pour huit, de 200 à 220 cm. La largeur tourne autour de 90 à 100 cm, pour laisser la place des plats au milieu.
+- ### Avec une rallonge
+
+  On choisit la table pour tous les jours, et la rallonge pour les jours où l’on reçoit. Un exemple : la table Akante [New Austin 135](https://fony.be/tables-akante-austin) mesure 135 × 95 cm fermée ; ouverte, elle devient ronde, 135 cm de diamètre, jusqu’à six places.
+
+Le pied compte aussi : un pied central libère les genoux, quatre pieds en angle fixent le nombre de places.
+
+L’essai à la maison
+
+## Peut-on encore passer derrière ma chaise ?
+
+- ### Faites asseoir quelqu’un
+
+  Installez une personne à table, puis reculez sa chaise comme à la fin du repas. Essayez de passer derrière, vers la cuisine.
+- ### Refaites-le table ouverte
+
+  Dessinez au sol le contour de la table fermée, puis ouverte. Le passage qui reste, rallonge sortie, est celui des jours où l’on reçoit.
+
+Vos questions
+
+## Avant de choisir.
+
+### Quelle taille de table ronde pour 6 personnes ?
+
+Un exemple : la [New Austin 135](https://fony.be/tables-akante-austin) ouverte mesure 135 cm de diamètre et accueille jusqu’à six personnes. Testez le passage avec vos chaises : leur largeur et la position du pied décident du nombre réel de places.
+
+### Quelle place faut-il autour d’une table ?
+
+Laissez environ 60 cm de bord de table par personne comme point de départ. Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
+
+### Table ronde ou rectangulaire dans une petite pièce ?
+
+Une table ronde se contourne plus facilement et convient bien à une pièce carrée. Une table rectangulaire se place mieux le long d’un mur ou dans une pièce en longueur.
+
+### Faut-il prendre une table à rallonge ?
+
+Oui si vous recevez de temps en temps sans vouloir une grande table toute l’année. Regardez où se range la rallonge et si elle s’ouvre seul ou à deux.
+
+### Céramique ou bois pour le plateau ?
+
+La céramique est appréciée pour sa facilité d’entretien ; le bois offre des nuances et un toucher naturels. Les deux se comparent au magasin, échantillons en main.
+
+Voir aussi
+
+## Continuer votre choix.
+
+- ### Tables à rallonge
+
+  Comment la table s’ouvre, modèle par modèle.
+
+  [Voir les tables à rallonge](https://fony.be/tables-extensibles-ceramique)
+- ### Tables Akante
+
+  Des rallonges qui s’ouvrent en un geste.
+
+  [Voir les tables Akante](https://fony.be/tables-akante)
+- ### Toute la salle à manger
+
+  Tables, chaises et buffets.
+
+  [Voir la salle à manger](https://fony.be/tables-chaises)
+
+## Venez avec les mesures de votre pièce.
+
+Longueur, largeur, emplacement des portes et des fenêtres : avec ces mesures, nous comparons les tailles avec vous. Avec ou sans rendez-vous.
+
+[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cet article
+
+- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [E-mail](mailto:?subject=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.

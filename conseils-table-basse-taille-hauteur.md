@@ -1,0 +1,81 @@
+# Table basse : quelle taille, quelle hauteur ? — Fony Meubles
+
+> Hauteur, longueur et forme d’une table basse devant le canapé : les essais à faire chez soi pour choisir la bonne, avant de venir comparer près de Binche.
+
+Adresse de la page : https://fony.be/conseils-table-basse-taille-hauteur
+
+1. [Accueil](https://fony.be/)
+2. [Conseils](https://fony.be/conseils)
+3. Table basse
+
+Conseils · Salon
+
+# Quelle taille de table basse devant mon canapé ?
+
+Pour poser une tasse, vous tendez la main. Pour jouer aux cartes, vous vous penchez vers le milieu. Lequel de ces gestes revient le plus souvent chez vous ?
+
+[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cet article
+
+- [WhatsApp](https://wa.me/?text=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [E-mail](mailto:?subject=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+
+(Photo : Table basse carrée Mobliberica au plateau clair, posée sur un tapis devant un canapé)
+
+## Assis, la main tendue vers la tasse.
+
+Photo Mobliberica.
+
+Pour choisir entre deux tables basses, prenez le livre que vous lisez en ce moment. Installez-vous à votre place habituelle. À quel endroit aimeriez-vous pouvoir le poser quand le téléphone sonne ? Si vous aimez rester dans l’angle du canapé, la réponse peut être « juste à ma gauche », alors que le milieu du tapis se trouve à plus d’une longueur de bras.
+
+## La bonne hauteur se mesure depuis votre place
+
+Asseyez-vous et demandez à quelqu’un de mesurer la hauteur du coussin près de votre cuisse. Un plateau à peu près à ce niveau, ou un peu plus bas, est un bon point de départ. Un canapé très moelleux peut descendre de plusieurs centimètres quand on s’y installe. Pour départager deux hauteurs, posez votre livre sur un support stable à chacune d’elles. Vous sentirez vite à laquelle vous devez quitter le dossier pour le reprendre.
+
+## Quelle longueur devant un canapé droit ?
+
+Pour un canapé de **225 cm**, un premier tracé de **150 cm** donne une idée du plateau devant soi. Cela correspond au repère des deux tiers. Pour placer un carton aux dimensions de la table, partez du bord avant du canapé et avancez de **40 à 45 cm**. C’est là que commence le plateau. Asseyez-vous, puis levez-vous pendant que quelqu’un reste à côté de vous. Si vous devez tous les deux rentrer les genoux, éloignez un peu la table. Si c’est en bout de table que vous restez coincé, essayez un plateau plus court. Cette distance sert à essayer la table à portée de main. Le chemin qui traverse le séjour se mesure à part.
+
+## Une grande table, ou deux petites ?
+
+Si la table sert aux jeux de société, sortez votre jeu préféré et dépliez le plateau sur le tracé. Reste-t-il une place pour les cartes de chacun ? Si elle sert surtout à poser un verre depuis le canapé et un autre depuis le fauteuil, deux petites tables qu’on rapproche au besoin peuvent mieux convenir. Devant une méridienne, un plateau ovale mérite aussi un essai si c’est toujours le même coin de table que vous devez contourner.
+
+Un dernier détail pour un canapé relax. Relevez le repose-pieds jusqu’à votre position de lecture et regardez où pourrait rester la table. Si vous deviez la pousser chaque soir, essayez une petite table en bout de canapé, du côté de l’accoudoir. Votre livre reste à portée de main, même quand vous allongez les jambes.
+
+[Voir les salons](https://fony.be/salon)
+
+## Venez avec une photo de votre salon.
+
+Avec la photo et la hauteur d’assise de votre canapé, nous comparons les tables avec vous. Avec ou sans rendez-vous.
+
+[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cet article
+
+- [WhatsApp](https://wa.me/?text=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [E-mail](mailto:?subject=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
