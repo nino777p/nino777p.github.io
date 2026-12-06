@@ -34,7 +34,7 @@ Téléphone
 :   [064 46 07 72](tel:+3264460772)
 
 E-mail
-:   [fonymeubles@hotmail.com](mailto:fonymeubles@hotmail.com)
+:   [info@fony.be](mailto:info@fony.be)
 
 Réseaux
 :   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/)
@@ -93,5 +93,7 @@ Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous
 
 - Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
 - Une photo de la pièce, si vous l’avez.
+
+Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be).
 
 (Formulaire de contact sur cette page.)

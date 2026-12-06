@@ -11,19 +11,19 @@ Informations
 
 # Politique de confidentialité
 
-Dernière mise à jour : octobre 2026
+Dernière mise à jour : décembre 2026
 
 ## Qui traite vos données
 
-FONY — MEUBLES SRL, Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche), Belgique. Numéro d’entreprise et TVA : BE 0449.562.534. Contact : [fonymeubles@hotmail.com](mailto:fonymeubles@hotmail.com) — [+32 64 46 07 72](tel:+3264460772).
+FONY — MEUBLES SRL, Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche), Belgique. Numéro d’entreprise et TVA : BE 0449.562.534. Contact : [info@fony.be](mailto:info@fony.be) — [+32 64 46 07 72](tel:+3264460772).
 
 ## Qui d’autre intervient
 
-L’hébergement du site est assuré par GitHub, Inc. (États-Unis). Quand vous envoyez un formulaire, son contenu est acheminé par le service FormSubmit ([formsubmit.co](https://formsubmit.co), prestataire établi hors de l’Union européenne) vers notre boîte e-mail Hotmail, hébergée par Microsoft (Microsoft Corporation, États-Unis, qui participe au cadre de protection des données UE–États-Unis). Ces deux prestataires n’interviennent que pour transporter et stocker votre message ; nous ne leur confions aucune autre donnée. En dehors des fournisseurs et poseurs concernés par votre commande (voir plus bas), aucune autre société n’a accès à ce que vous nous envoyez : ni régie publicitaire, ni réseau social.
+L’hébergement du site est assuré par GitHub, Inc. (États-Unis). Quand vous envoyez un formulaire (demande de rendez-vous, demande professionnelle ou devis du Catalogue), son contenu est acheminé par le service FormSubmit ([formsubmit.co](https://formsubmit.co)) vers notre adresse info@fony.be. FormSubmit ne précise pas dans quel pays il traite les messages : ce traitement peut avoir lieu hors de l’Espace économique européen, sans que nous puissions vous indiquer de garantie particulière pour ce transfert. FormSubmit indique conserver les demandes pendant 30 jours, hors pièces jointes. Si vous préférez éviter ce prestataire, écrivez-nous directement à [info@fony.be](mailto:info@fony.be) ou appelez le magasin : votre message ne passe alors pas par lui. Cette boîte e-mail, qui reçoit aussi les messages que vous nous écrivez directement, est hébergée par Google (service Google Workspace ; Google LLC, États-Unis, participe au cadre de protection des données UE–États-Unis). Ces prestataires n’interviennent que pour transporter et stocker votre message ; nous ne leur confions aucune autre donnée. En dehors des fournisseurs et poseurs concernés par votre commande (voir plus bas), aucune autre société n’a accès à ce que vous nous envoyez : ni régie publicitaire, ni réseau social.
 
 ## Quelles données nous collectons, et pourquoi
 
-Nous collectons uniquement les informations que vous nous transmettez volontairement via les formulaires du site : votre nom, votre adresse e-mail, votre numéro de téléphone si vous le communiquez, les éléments de votre projet d’aménagement et, si vous en joignez une, la photo ou le plan de votre pièce. Pour une demande professionnelle, nous collectons également, si vous l’indiquez, le nom de votre société, le type d’espace et la localisation du projet.
+Nous collectons uniquement les informations que vous nous transmettez volontairement, via les formulaires du site ou par e-mail : votre nom, votre adresse e-mail, votre numéro de téléphone si vous le communiquez, les éléments de votre projet d’aménagement et, si vous en joignez une, la photo ou le plan de votre pièce. Pour une demande professionnelle, nous collectons également, si vous l’indiquez, le nom de votre société, le type d’espace et la localisation du projet.
 
 Ces informations servent exclusivement à vous répondre, à préparer votre visite en magasin et à établir votre projet ou votre devis. Elles ne servent à rien d’autre.
 
@@ -35,7 +35,7 @@ Nous ne vendons pas vos données. Nous ne les louons pas. Nous ne les transmetto
 
 ## Qui peut y accéder
 
-Vos informations sont accessibles aux seules personnes de FONY — MEUBLES qui traitent votre demande. Le site est hébergé par GitHub, Inc., qui agit comme sous-traitant technique ; les envois de formulaire transitent par FormSubmit et arrivent dans notre boîte Hotmail (voir ci-dessus). Lorsque votre projet le nécessite — la fabrication d’un meuble sur mesure, une livraison, une pose — les seules informations strictement utiles sont transmises au fournisseur ou au poseur concerné.
+Vos informations sont accessibles aux seules personnes de FONY — MEUBLES qui traitent votre demande. Le site est hébergé par GitHub, Inc., qui agit comme sous-traitant technique ; les envois de formulaire transitent par FormSubmit et arrivent dans notre boîte e-mail info@fony.be, hébergée par Google (voir ci-dessus). Lorsque votre projet le nécessite — la fabrication d’un meuble sur mesure, une livraison, une pose — les seules informations strictement utiles sont transmises au fournisseur ou au poseur concerné.
 
 ## Combien de temps nous les conservons
 
@@ -55,6 +55,6 @@ Deux mécanismes techniques travaillent dans votre navigateur, sans nous transme
 
 ## Vos droits
 
-Vous pouvez à tout moment demander à consulter les informations que nous détenons sur vous, les faire corriger, les faire supprimer, en limiter l’usage, ou vous opposer à leur traitement. Une demande par e-mail à [fonymeubles@hotmail.com](mailto:fonymeubles@hotmail.com) suffit, et nous y répondons dans un délai d’un mois.
+Vous pouvez à tout moment demander à consulter les informations que nous détenons sur vous, les faire corriger, les faire supprimer, en limiter l’usage, ou vous opposer à leur traitement. Une demande par e-mail à [info@fony.be](mailto:info@fony.be) suffit, et nous y répondons dans un délai d’un mois.
 
 Si notre réponse ne vous satisfait pas, vous pouvez introduire une réclamation auprès de l’Autorité de protection des données, Rue de la Presse 35, 1000 Bruxelles — [www.autoriteprotectiondonnees.be](https://www.autoriteprotectiondonnees.be).

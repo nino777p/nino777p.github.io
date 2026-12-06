@@ -28,7 +28,7 @@
   <main>
     <header><img src="/assets/logo-fony.webp" alt="FONY Meubles" width="365" height="120"></header>
     <h1>Essai de réception du devis Osaka</h1>
-    <p>Cet essai interne envoie une sélection de démonstration à la boîte devis du magasin. Le message portera le repère <strong>OSAKA-WEB-2911</strong>.</p>
+    <p>Cet essai interne envoie une sélection de démonstration à l’adresse de contact du magasin. Le message portera le repère <strong>OSAKA-WEB-2911</strong>.</p>
     <div class="piece">
       <img src="/assets/img/md-osaka-salon-600.webp" alt="Canapés Osaka en cuir brun." width="600" height="365">
       <div><strong>Max Divani · Osaka</strong><p>Chaise longue, accoudoir à gauche sur le plan</p>
@@ -45,7 +45,7 @@
       <input type="hidden" name="tel" value="064 46 07 72">
       <input type="hidden" name="selection">
       <input type="hidden" name="selection_json">
-      <label for="boite">Adresse de la boîte devis FONY</label>
+      <label for="boite">Adresse de contact du magasin FONY</label>
       <input id="boite" type="email" required autocomplete="off" autocapitalize="none" spellcheck="false">
       <button type="submit" disabled>Envoyer le devis d’essai</button>
       <noscript>Activez JavaScript pour effectuer l’essai.</noscript>
@@ -57,7 +57,7 @@
     const boite = document.getElementById("boite");
     const bouton = formulaire.querySelector("button");
     const etat = document.getElementById("etat");
-    const destinataireAttendu = "f1b7d532432cf51381a57c2659af3351aad306e2d50944aa721b6cff96e3d3ae";
+    const destinataireAttendu = "209149cdeca2f754fe4d59dba56483feec04bc8ae5a89f78b62f1a785ba9de1f";
     bouton.disabled = false;
     boite.addEventListener("input", () => boite.setCustomValidity(""));
     window.addEventListener("pageshow", () => { bouton.disabled = false; etat.textContent = ""; });
@@ -70,7 +70,7 @@
         const octets = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(adresse));
         const empreinte = Array.from(new Uint8Array(octets), v => v.toString(16).padStart(2, "0")).join("");
         if (empreinte !== destinataireAttendu) {
-          boite.setCustomValidity("Saisissez l’adresse dédiée aux devis FONY.");
+          boite.setCustomValidity("Saisissez l’adresse de contact du magasin FONY.");
           boite.reportValidity();
           bouton.disabled = false;
           return;
