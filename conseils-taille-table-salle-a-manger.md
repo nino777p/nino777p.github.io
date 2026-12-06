@@ -1,6 +1,6 @@
-# Quelle taille de table pour 4, 6 ou 8 ? — Fony Meubles
+# Table à manger : dimensions pour 4, 6 ou 8 personnes | FONY
 
-> Table ronde ou rectangulaire pour 4, 6 ou 8 : les dimensions, la place à garder autour et le rôle de la rallonge, avant de venir comparer près de Binche.
+> Quelle taille de table à manger choisir ? Comparez les dimensions rondes et rectangulaires pour 4, 6 ou 8 personnes et l’espace à prévoir autour.
 
 Adresse de la page : https://fony.be/conseils-taille-table-salle-a-manger
 
@@ -10,17 +10,31 @@ Adresse de la page : https://fony.be/conseils-taille-table-salle-a-manger
 
 Conseils · Salle à manger
 
-# Quelle taille de table pour 4, 6 ou 8 personnes ?
+# Quelles dimensions pour une table à manger de 4, 6 ou 8 personnes ?
 
-Comptez la place de chacun, puis la place autour de la table. Le reste se choisit ensuite.
+La bonne taille dépend du nombre de personnes à table, mais aussi de l’espace pour reculer les chaises et circuler.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+## Tableau des dimensions selon le nombre de personnes
+
+Dimensions indicatives d’une table ronde ou rectangulaire
+
+| Convives | Table ronde (diamètre) | Table rectangulaire (longueur) |
+| --- | --- | --- |
+| 4 personnes | 100 à 110 cm | à partir de 120 cm |
+| 6 personnes | 120 à 130 cm | 160 à 180 cm |
+| 8 personnes | 140 à 160 cm | 200 à 220 cm |
+
+Pour vous donner un premier repère, comptez environ 60 cm par convive et 90 à 100 cm entre le bord du plateau et le mur ou un meuble. Essayez les dimensions du tableau chez vous, selon la forme du plateau.
+
+Ces mesures sont des repères indicatifs. Pour une table rectangulaire, comptez souvent 90 à 100 cm de largeur. La borne basse de la fourchette peut demander des sièges moins larges ou de placer quelqu’un en bout ; les accoudoirs et le piètement peuvent réduire le nombre de places.
+
+Une table de 180 × 90 cm, avec 90 cm de dégagement de chaque côté, demande une zone dégagée d’environ 360 × 270 cm. Si le passage derrière les chaises occupées mène à la cuisine ou à une porte, essayez 120 à 140 cm du côté concerné. Mesurez aussi la longueur de la table ouverte.
 
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [E-mail](mailto:?subject=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
 
 (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
 
@@ -43,7 +57,7 @@ Ce sont des repères courants d’aménagement. Vérifiez-les dans votre pièce,
 
   ### La place autour
 
-  Laissez environ 60 cm de bord de table par personne comme point de départ. Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
+  Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
 - 03
 
   ### Le contour au sol
@@ -83,11 +97,11 @@ Vos questions
 
 ### Quelle taille de table ronde pour 6 personnes ?
 
-Un exemple : la [New Austin 135](https://fony.be/tables-akante-austin) ouverte mesure 135 cm de diamètre et accueille jusqu’à six personnes. Testez le passage avec vos chaises : leur largeur et la position du pied décident du nombre réel de places.
+Comme point de départ, essayez un diamètre de 120 à 130 cm pour six personnes. Le nombre de places réellement utilisables dépend de la largeur des chaises et du piètement. Un modèle à diamètre de 135 cm, comme la [New Austin 135](https://fony.be/tables-akante-austin) ouverte, est un exemple à comparer.
 
 ### Quelle place faut-il autour d’une table ?
 
-Laissez environ 60 cm de bord de table par personne comme point de départ. Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
+Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
 
 ### Table ronde ou rectangulaire dans une petite pièce ?
 
@@ -130,9 +144,9 @@ Longueur, largeur, emplacement des portes et des fenêtres : avec ces mesures, 
 
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20table%20pour%204%2C%206%20ou%208%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [E-mail](mailto:?subject=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
 
 Adresse
 :   [Route de Charleroi 160/1
