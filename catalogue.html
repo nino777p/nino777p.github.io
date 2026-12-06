@@ -120,16 +120,17 @@
     <p id="etat-devis" aria-live="polite"></p>
     <section id="section-contact" hidden>
       <h3>Demander mon devis</h3>
-      <div id="contact-whatsapp">
-        <p>Votre sélection s’ouvre dans WhatsApp. Vous pouvez relire le message avant de l’envoyer au magasin.</p>
-        <p id="devis-tronque" role="status" hidden></p>
-        <div id="suite-devis" hidden>
-          <label for="texte-suite-devis">Articles à copier dans un deuxième message</label>
-          <textarea id="texte-suite-devis" rows="4" readonly></textarea>
-        </div>
-        <a id="envoyer-whatsapp" data-whatsapp="https://wa.me/3264460772" class="action-principale" aria-describedby="devis-tronque">Ouvrir mon devis dans WhatsApp</a>
+      <p>Votre sélection s’ouvre dans votre application. Vous pouvez relire le message avant de l’envoyer au magasin.</p>
+      <p id="devis-tronque" role="status" hidden></p>
+      <div id="suite-devis" hidden>
+        <label for="texte-suite-devis">Articles à copier dans un deuxième message</label>
+        <textarea id="texte-suite-devis" rows="4" readonly></textarea>
       </div>
-      <p>Vous pouvez aussi appeler le <a data-telephone href="tel:+3264460772">064 46 07 72</a> ou écrire à <a data-email href="mailto:info@fony.be">info@fony.be</a>.</p>
+      <div class="envois-devis">
+        <a id="envoyer-whatsapp" data-whatsapp="https://wa.me/3264460772" class="action-principale" aria-describedby="devis-tronque">Ouvrir mon devis dans WhatsApp</a>
+        <a id="envoyer-email" data-email="info@fony.be" class="action-secondaire" aria-describedby="devis-tronque">Envoyer par e-mail</a>
+      </div>
+      <p>Vous pouvez aussi appeler le <a data-telephone href="tel:+3264460772">064 46 07 72</a>.</p>
       <a href="/confidentialite">Politique de confidentialité</a>
     </section>
   </dialog>
