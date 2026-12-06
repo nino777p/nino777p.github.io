@@ -104,9 +104,13 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 
 Oui. Nous livrons et installons nous-mêmes à Anderlues et à Fontaine-l’Évêque, comme dans le reste du Hainaut et la province de Namur.
 
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près d’Anderlues ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
+
 ### Où essayer un fauteuil relax près d’Anderlues ?
 
-Au magasin, à 6 min d’Anderlues. Repérez ce qui compte pour vous : la hauteur de l’assise, le réglage du dossier ou l’aide pour vous relever. Notre page compare les [fauteuils relax et les releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
+Au magasin, à 6 min d’Anderlues. Vous hésitez entre fauteuil relax et releveur ? Essayez la hauteur d’assise et vérifiez que les pieds reposent au sol ; un modèle releveur aide au passage vers la position debout. Notre [comparatif relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs) vous aide à préparer l’essai.
 
 ### Y a-t-il un magasin de literie près d’Anderlues ?
 

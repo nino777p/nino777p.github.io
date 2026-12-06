@@ -130,7 +130,7 @@ Nos fabricants
 
 ## Un séjour autour de la table que vous gardez.
 
-Votre table reste. Autour d’elle, vous cherchez où ranger la vaisselle, poser l’écran ou laisser des livres à portée de main. Regardez [les compositions de séjour Tomasella](https://fony.be/tomasella#atlante). Pour une table à choisir à la pièce, retrouvez [les meubles du catalogue](https://fony.be/catalogue). Pour les chaises, voyez [notre sélection](https://fony.be/tables-chaises#chaises).
+Votre table reste. Autour d’elle, vous cherchez où ranger la vaisselle, poser l’écran ou laisser des livres à portée de main. Regardez [les compositions de séjour Tomasella](https://fony.be/tomasella#atlante). Pour une table à choisir à la pièce, retrouvez [les meubles du catalogue](https://fony.be/catalogue). Pour les chaises, voyez [notre sélection](https://fony.be/tables-chaises#chaises). Voyez aussi [nos fabricants de meubles italiens](https://fony.be/meubles-italiens).
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 

@@ -114,7 +114,7 @@ Vos questions
 
 ### Où voir des meubles italiens dans le Hainaut ?
 
-Chez Fony Meubles, Route de Charleroi 160/1 à Leval-Trahegnies, dans l’entité de Binche. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages.
+Chez Fony Meubles, Route de Charleroi 160/1 à Leval-Trahegnies, dans l’entité de Binche. Comptez environ 16 min depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), 22 min depuis [Charleroi](https://fony.be/magasin-meubles-charleroi) et 24 min depuis [Mons](https://fony.be/magasin-meubles-mons), hors embouteillages.
 
 ### Quelles marques italiennes proposez-vous ?
 

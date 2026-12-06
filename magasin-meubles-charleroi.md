@@ -87,24 +87,24 @@ Avant la visite
 
 ## Préparer le choix d’une table.
 
-- ### Les mesures à prendre chez vous
+- ### Céramique ou bois
 
-  Avant de venir, mesurez la pièce et notez la place qu’il faut garder pour circuler autour de la table, fermée puis ouverte. Apportez ces dimensions et, si vous le pouvez, quelques photos.
+  Si vous hésitez entre un plateau en bois et un plateau en céramique, comparez le rendu, le toucher et les précautions d’entretien avant de commander. Lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois), puis examinez les échantillons au magasin.
 
   [Découvrir les tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique)
 
 Vos projets à Charleroi
 
-## Cuisine, relax, chambre.
+## Cuisine, séjour, chambre.
 
 - ### Votre cuisine
 
   Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à Charleroi. Apportez une photo ou un plan de la pièce : les échantillons de façades et de plans de travail se comparent au magasin.
 
   [Décrire mon projet](https://fony.be/magasin-contact#visite)
-- ### Un fauteuil relax ou un releveur
+- ### Un intérieur cohérent
 
-  Repérez ce qui compte pour vous : la hauteur de l’assise, le réglage du dossier ou l’aide pour vous relever. Notre page compare les [fauteuils relax et les releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
+  Pour un intérieur cohérent, vous pouvez partir d’une cuisine, d’un salon ou d’un meuble TV conçu pour votre mur. Retrouvez nos [fabricants de meubles italiens](https://fony.be/meubles-italiens) et découvrez comment [Tomasella](https://fony.be/tomasella) permet de composer le séjour ou les rangements.
 - ### La chambre et le dressing
 
   Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Un [dressing sur mesure](https://fony.be/sur-mesure) se dessine autour de votre pièce, avec un plan en 3D.
@@ -120,6 +120,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Charleroi ?
 
 Oui. Nous livrons et installons nous-mêmes à Charleroi, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Charleroi ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Y a-t-il un magasin de literie près de Charleroi ?
 

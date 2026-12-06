@@ -77,7 +77,7 @@ Votre projet
 
 ## Préparez votre salle à manger.
 
-Apportez les dimensions de votre pièce : nous vous aidons à choisir la forme de la table, les finitions et les chaises qui s’accordent.
+Mesurez la table fermée et déployée en laissant assez de place pour tirer les chaises et circuler. Le [guide des dimensions de table](https://fony.be/conseils-taille-table-salle-a-manger) vous aide à préparer ces mesures ; découvrez ensuite nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique).
 
 [Voir les tables et chaises](https://fony.be/tables-chaises)
 
@@ -110,6 +110,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Nivelles ?
 
 Oui. Nous livrons et installons nous-mêmes à Nivelles, ainsi que dans le Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Nivelles ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Pourquoi venir de Nivelles pour un canapé ?
 

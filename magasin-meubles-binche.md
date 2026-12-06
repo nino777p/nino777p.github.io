@@ -39,9 +39,9 @@ Pour venir
   Comptez environ 5 min depuis Épinois ou Ressaix, 7 min depuis Péronnes-lez-Binche, 8 min depuis Waudrez, 10 min depuis Bray et 13 min depuis Buvrinnes. Depuis Estinnes, comptez environ 11 min. Ces temps s’entendent hors embouteillages.
 
   [Tous les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous)
-- ### Sur place
+- ### Préparer votre visite
 
-  Le parking est facile d’accès. Vous venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous. La plupart de nos clients habitent à moins de quinze kilomètres : on vient s’asseoir, comparer, et l’on revient quand on a réfléchi.
+  Deux façons de préparer votre visite : repérez les références dans notre [catalogue](https://fony.be/catalogue) si vous cherchez un meuble, ou apportez les dimensions et quelques photos de votre pièce pour un [projet d’aménagement](https://fony.be/sur-mesure). Vous comparez ensuite les choix au magasin.
 
   [Horaires et contact](https://fony.be/magasin-contact)
 - ### La livraison
@@ -103,6 +103,10 @@ Route de Charleroi 160/1, à Leval-Trahegnies, une des localités de Binche, à 
 ### Livrez-vous à Binche ?
 
 Oui. Nous livrons et installons nous-mêmes à Binche et dans ses localités, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Binche ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Où essayer un canapé ou un fauteuil relax à Binche ?
 

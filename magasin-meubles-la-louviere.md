@@ -41,7 +41,7 @@ Pour venir
   [Tous les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous)
 - ### Sur place
 
-  Le parking est facile d’accès. Vous venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous. La plupart de nos clients habitent à moins de quinze kilomètres : on vient s’asseoir, comparer, et l’on revient quand on a réfléchi.
+  Le parking est facile d’accès. Vous venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous.
 
   [Horaires et contact](https://fony.be/magasin-contact)
 - ### La livraison
@@ -120,6 +120,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à La Louvière ?
 
 Oui. Nous livrons et installons nous-mêmes à La Louvière et dans les communes voisines, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de La Louvière ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Où essayer un canapé ou un fauteuil relax près de La Louvière ?
 

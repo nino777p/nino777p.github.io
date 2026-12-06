@@ -64,13 +64,13 @@ Canvas et Onyx en photos. Nous proposons aussi Vienna, dans les petits formats 
 
    ### Onyx
 
-   Un pied central croisé. Ronde de 100 à 140 cm, ovale de 150 à 220 cm, rectangulaire de 180 ou 200 cm, en hauteur de table ou en table haute.
+   Un pied central croisé. Ronde de 100 à 140 cm, ovale de 150 à 220 cm, rectangulaire de 180 ou 200 cm, en hauteur de table ou en table haute. Voir la fiche de la [table Perfecta Onyx](https://fony.be/catalogue-modele-perfecta-onyx).
 
 Autour de la table
 
 ## Chaises et tabourets Perfecta.
 
-Le pied et le revêtement se choisissent pour s’accorder à la table. Nous proposons aussi la chaise Sunny.
+Le pied et le revêtement se choisissent pour s’accorder à la table. Nous proposons aussi la chaise Sunny. Voir la fiche de la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
 
 - (Photo : Chaises Perfecta Claudio à coque, en rouge et en vert anis, autour de deux tables rondes)
 

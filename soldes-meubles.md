@@ -39,7 +39,7 @@ Comment ça se passe
   [Horaires et contact](https://fony.be/magasin-contact)
 - ### La livraison
 
-  Nous livrons et installons nous-mêmes, à Binche, à La Louvière et dans les localités voisines. La livraison est comprise dans nos prix ; le montage est proposé en option.
+  Nous livrons et installons nous-mêmes, à Binche, à La Louvière et dans les localités voisines. La livraison est comprise dans nos prix.
 
   [Les trajets et la livraison](https://fony.be/magasin-meubles-pres-de-chez-vous)
 
@@ -89,7 +89,7 @@ Cela dépend de la saison : la sélection se découvre au magasin dès le premi
 
 ### Les meubles soldés sont-ils livrés ?
 
-Oui. Nous livrons et installons nous-mêmes. La livraison est comprise dans nos prix ; le montage est proposé en option.
+Oui. Nous livrons et installons nous-mêmes. La livraison est comprise dans nos prix.
 
 ### Une pièce soldée existe-t-elle en plusieurs exemplaires ?
 

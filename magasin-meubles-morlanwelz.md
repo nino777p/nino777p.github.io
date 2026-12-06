@@ -15,7 +15,7 @@ Adresse de la page : https://fony.be/magasin-meubles-morlanwelz
 
 Morlanwelz, Manage, Chapelle-lez-Herlaimont
 
-# Votre magasin de meubles près de Morlanwelz.
+# Votre magasin de meubles près de Morlanwelz et Manage.
 
 Morlanwelz est à douze minutes, Manage et Chapelle-lez-Herlaimont à un bon quart d’heure. Fony Meubles n’a qu’un magasin, à Leval-Trahegnies, dans l’entité de Binche, sur la route de Charleroi.
 
@@ -81,19 +81,19 @@ Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre
 
 Vos projets
 
-## Dressing, cuisine, chambre.
+## Dressing et cuisine.
 
 - ### Un dressing sur mesure
 
   Le plafond descend, le mur tourne ou le lit doit rester à sa place : montrez-nous la contrainte. Pour un [dressing sur mesure](https://fony.be/sur-mesure), nous pouvons venir prendre les mesures chez vous, puis nous préparons le plan en 3D et nous assurons la pose.
 
   [Demander une visite](https://fony.be/magasin-contact#visite)
+- ### Les mesures à noter
+
+  Pour comparer un dressing, notez la largeur et la hauteur du mur, la profondeur disponible et les obstacles (plinthes, prises, pente). Découvrez notre [guide de profondeur de dressing](https://fony.be/conseils-profondeur-dressing) et nos [solutions sous escalier](https://fony.be/conseils-placard-sous-escalier).
 - ### Votre cuisine
 
   Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), livrées et installées par nos soins. Apportez une photo ou un plan de la pièce : les échantillons de façades et de plans de travail se comparent au magasin.
-- ### La chambre et le canapé-lit
-
-  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Pour recevoir, voyez nos [canapés-lits](https://fony.be/canapes-lits) de fabrication italienne, pensés pour un usage régulier.
 
 Vos questions
 
@@ -106,6 +106,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Morlanwelz, à Manage et à Chapelle-lez-Herlaimont ?
 
 Oui. Nous livrons et installons nous-mêmes dans ces trois communes, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Morlanwelz et de Manage ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Où essayer un canapé près de Morlanwelz ?
 

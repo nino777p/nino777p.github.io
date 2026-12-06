@@ -92,7 +92,7 @@ Avant la visite
 
 - ### Les mesures à prendre chez vous
 
-  Avant de choisir une composition, mesurez le mur disponible et vérifiez le passage par lequel le canapé devra entrer. Gardez les références qui vous intéressent pour préparer votre essai.
+  Mesurez non seulement le mur disponible mais aussi le passage de livraison (portes, escalier, virage). Puis comparez l’assise, la profondeur et le recul nécessaire au relax. Utilisez notre [guide de taille du canapé](https://fony.be/conseils-taille-canape-salon) avant de repérer des modèles dans le [catalogue](https://fony.be/catalogue).
 
   [Découvrir les canapés relax électriques](https://fony.be/salon-canapes-relax-electriques)
 
@@ -125,6 +125,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Mons ?
 
 Oui. Nous livrons et installons nous-mêmes à Mons, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Mons ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Où essayer un canapé relax près de Mons ?
 

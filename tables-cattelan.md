@@ -50,7 +50,7 @@ Notre sélection
 
    ### Napoleon Keramik
 
-   Plateau en céramique effet travertin clair ou effet marbre sombre, et pied central assorti.
+   Plateau en céramique effet travertin clair ou effet marbre sombre, et pied central assorti. Voir la fiche de la [table Napoleon Keramik de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-napoleon).
 2. (Photo : Table ovale sur pied central arrondi, chaises écrues, sous des suspensions en verre)
 
    (Photo : Table ronde sur pied central galbé, posée sur un tapis rond)
@@ -86,7 +86,7 @@ Buffets et dressoirs
 
    ### Kayak
 
-   Dessiné par Andrea Lucatello, avec des façades à facettes. En deux portes (147 cm) ou trois portes (220 cm), profondeur 53 cm, hauteur 73 ou 83 cm. Finition titane, bronze brossé ou gris brossé. Sur commande.
+   Dessiné par Andrea Lucatello, avec des façades à facettes. En deux portes (147 cm) ou trois portes (220 cm), profondeur 53 cm, hauteur 73 ou 83 cm. Finition titane, bronze brossé ou gris brossé. Sur commande. Dimensions et configurations sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak).
 
 Voir aussi
 

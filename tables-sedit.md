@@ -144,7 +144,7 @@ Au magasin et sur catalogue
 
    01
 
-   Plateau en céramique marbrée, piètement croisé doré.
+   Plateau en céramique marbrée, piètement croisé doré. Voir la fiche de la [table Sedit Gold](https://fony.be/catalogue-modele-sedit-gold).
 2. (Photo : Table au plateau céramique noir marbré sur pied en arc, chaises cognac, devant un jardin)
 
    (Photo : Table au plateau en bois foncé sur pied en arc, dans une pièce en béton clair)

@@ -75,9 +75,7 @@ Avant la visite
 
 - ### Ce qu’il faut noter
 
-  Avant de prendre la route, notez la taille de votre couchage et ce que vous souhaitez changer : le soutien, la sensation d’accueil ou le type de sommier.
-
-  [Lire le guide pour choisir un matelas](https://fony.be/literie-choisir-matelas)
+  Avant de venir, notez votre position habituelle de sommeil et les dimensions de votre couchage. Comparez au magasin plusieurs conforts en vous allongeant, plutôt qu’en pressant le matelas à la main. Notre [guide pour choisir un matelas](https://fony.be/literie-choisir-matelas) aide à préparer l’essai.
 
 Vos projets
 
@@ -106,6 +104,10 @@ Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à 
 ### Livrez-vous à Thuin et à Beaumont ?
 
 Oui. Nous livrons et installons nous-mêmes à Thuin, Lobbes, Erquelinnes et Beaumont, comme dans le reste du Hainaut et la province de Namur.
+
+### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Thuin et de Beaumont ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
 ### Y a-t-il un magasin de literie près de Thuin ?
 

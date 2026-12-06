@@ -277,6 +277,8 @@ Buffets et dressoirs
 
 ## Le rangement qui accompagne la table.
 
+Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak).
+
 - (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
 
   ### [Movis](https://fony.be/tables-chaises#movis)
@@ -310,7 +312,7 @@ Modulax
 
 ## Des chaises à essayer.
 
-Assise enveloppante, dossier haut, piètement pivotant ou tabouret de bar : chaque modèle répond à un usage différent.
+Assise enveloppante, dossier haut, piètement pivotant ou tabouret de bar : chaque modèle répond à un usage différent. Voir la fiche de la [chaise Modulax Bari](https://fony.be/catalogue-modele-modulax-bari).
 
 - (Photo : Chaise en tissu chiné gris vert, accoudoir enveloppant, vue de près)
 
@@ -372,7 +374,7 @@ Demandez-nous les modèles : pour les nouvelles collections, nous vous préveno
 
 - ### Maxfurn
 
-  Des tables et des chaises de salle à manger, à commander au magasin.
+  Des tables et des chaises de salle à manger, à commander au magasin. Un exemple : la [chaise Maxfurn Jane](https://fony.be/catalogue-modele-maxfurn-chaise-jane).
 
   [Demandez-nous les modèles](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 - ### Cerata

@@ -1,6 +1,6 @@
-# Venir chez Fony : trajets depuis Binche, La Louvière, Charleroi
+# Magasin de meubles dans le Hainaut : venir chez FONY
 
-> Depuis Binche, La Louvière, Thuin ou Charleroi, préparez votre visite chez Fony Meubles à Leval-Trahegnies : trajets, parking et livraison.
+> Près de Binche, La Louvière, Charleroi ou Mons, préparez votre visite chez Fony Meubles : itinéraires, parking, mobilier et aménagement intérieur.
 
 Adresse de la page : https://fony.be/magasin-meubles-pres-de-chez-vous
 
@@ -14,9 +14,9 @@ Adresse de la page : https://fony.be/magasin-meubles-pres-de-chez-vous
 
 Binche, La Louvière, le Centre et la Thudinie
 
-# Votre magasin de meubles, à un quart d’heure de chez vous.
+# Votre magasin de meubles dans le Hainaut, à Leval-Trahegnies.
 
-Fony Meubles se trouve à Leval-Trahegnies, sur la route de Charleroi. La plupart de nos clients habitent à moins de quinze kilomètres : ils viennent s’asseoir, comparer, et reviennent.
+Notre magasin de meubles se trouve à Leval-Trahegnies, dans l’entité de Binche. Que vous veniez de La Louvière, de Charleroi, de Mons ou de la Thudinie, repérez votre trajet puis préparez votre choix au magasin : comparez les assises, les matériaux et les finitions, ou parlez-nous de votre projet d’aménagement.
 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
 
@@ -111,7 +111,7 @@ Au magasin
 
 ## Ce que vous venez voir.
 
-Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite.
+Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite. Vous cherchez des fabricants italiens ? Découvrez nos [collections de salons, tables, cuisines et rangements italiens](https://fony.be/meubles-italiens).
 
 - (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
 
@@ -145,7 +145,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Oui : nous livrons nous-mêmes dans toutes les localités citées sur cette page. La livraison est comprise dans nos prix ; le montage est proposé en option.
+Oui : nous livrons nous-mêmes dans toutes les localités citées sur cette page. La livraison est comprise dans nos prix.
 
 ### Combien de temps faut-il pour venir au magasin ?
 
@@ -164,9 +164,9 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Venir%20chez%20Fony%20%3A%20trajets%20depuis%20Binche%2C%20La%20Louvi%C3%A8re%2C%20Charleroi%20https%3A//fony.be/magasin-meubles-pres-de-chez-vous)
+- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20dans%20le%20Hainaut%20%3A%20venir%20chez%20FONY%20https%3A//fony.be/magasin-meubles-pres-de-chez-vous)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-pres-de-chez-vous)
-- [E-mail](mailto:?subject=Venir%20chez%20Fony%20%3A%20trajets%20depuis%20Binche%2C%20La%20Louvi%C3%A8re%2C%20Charleroi&body=https%3A//fony.be/magasin-meubles-pres-de-chez-vous)
+- [E-mail](mailto:?subject=Magasin%20de%20meubles%20dans%20le%20Hainaut%20%3A%20venir%20chez%20FONY&body=https%3A//fony.be/magasin-meubles-pres-de-chez-vous)
 
 Adresse
 :   [Route de Charleroi 160/1
