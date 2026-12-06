@@ -36,6 +36,9 @@ Téléphone
 E-mail
 :   [info@fony.be](mailto:info@fony.be)
 
+WhatsApp
+:   [Écrire au magasin sur WhatsApp (nouvel onglet)](https://wa.me/3264460772)
+
 Réseaux
 :   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/)
 
@@ -94,6 +97,6 @@ Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous
 - Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
 - Une photo de la pièce, si vous l’avez.
 
-Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be).
+Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be) ou sur [WhatsApp](https://wa.me/3264460772).
 
 (Formulaire de contact sur cette page.)
