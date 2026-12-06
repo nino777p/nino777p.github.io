@@ -115,6 +115,10 @@ Oui. Nous livrons et installons nous-mêmes à Nivelles, ainsi que dans le Haina
 
 Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
+### Où voir une table en céramique ou une table extensible près de Nivelles ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
+
 ### Pourquoi venir de Nivelles pour un canapé ?
 
 Un [canapé relax](https://fony.be/salon-canapes-relax-electriques) ne se choisit pas sur photo : il faut s’asseoir, ouvrir le repose-jambes, régler l’appui-tête. Au magasin, vous comparez plusieurs assises et plusieurs revêtements dans la même visite.

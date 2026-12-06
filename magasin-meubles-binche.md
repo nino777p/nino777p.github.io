@@ -108,6 +108,10 @@ Oui. Nous livrons et installons nous-mêmes à Binche et dans ses localités, co
 
 Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
+### Où voir une table en céramique ou une table extensible près de Binche ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
+
 ### Où essayer un canapé ou un fauteuil relax à Binche ?
 
 Au magasin, sur la route de Charleroi : les [salons et les relax](https://fony.be/salon) s’essaient sur place, et vous comparez les assises et les revêtements avant de choisir.

@@ -1,4 +1,4 @@
-# Canapés en cuir italiens près de Binche — Fony Meubles
+# Salon en cuir près de Binche | Canapés italiens | FONY
 
 > Canapés en cuir fabriqués en Italie par Max Divani et Nicoletti : modèles, dimensions et versions, cuir et tissu à voir au magasin de Leval-Trahegnies.
 
@@ -12,7 +12,7 @@ Salon
 
 # Canapés en cuir, fabriqués en Italie.
 
-Découvrez notre sélection de canapés fabriqués en Italie, proposés en cuir selon les modèles. Au magasin, comparez les revêtements et leurs nuances avec votre projet.
+Pour composer votre salon en cuir, partez de la façon dont vous vous asseyez. Préférez-vous deux canapés qui se font face, un angle pour vous allonger ou une place relax ? Retrouvez les versions en cuir et les dimensions sur les fiches Max Divani et Nicoletti.
 
 [Mon projet salon](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
@@ -99,9 +99,9 @@ Notre équipe vous aide à choisir la composition, le revêtement et la version 
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Canap%C3%A9s%20en%20cuir%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/salon-canapes-cuir-italiens)
+- [WhatsApp](https://wa.me/?text=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY%20https%3A//fony.be/salon-canapes-cuir-italiens)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-canapes-cuir-italiens)
-- [E-mail](mailto:?subject=Canap%C3%A9s%20en%20cuir%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/salon-canapes-cuir-italiens)
+- [E-mail](mailto:?subject=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY&body=https%3A//fony.be/salon-canapes-cuir-italiens)
 
 Adresse
 :   [Route de Charleroi 160/1

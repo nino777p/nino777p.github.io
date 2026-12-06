@@ -27,7 +27,7 @@ Max Divani
 
 ## Deux façons de régler son confort.
 
-Appuie-têtes réglables sur Zebra, dossier coulissant sur Coffee. Au magasin : une sélection de salons, du 3-2 classique au grand angle.
+Appuie-têtes réglables sur Zebra, dossier coulissant sur Coffee. Au magasin : une sélection de salons, du 3-2 classique au grand angle. Que cherchez-vous pour votre salon ? [Un salon en cuir](https://fony.be/salon-canapes-cuir-italiens) · [Un canapé d’angle](https://fony.be/salon-canapes-angle) · [Un canapé relax électrique](https://fony.be/salon-canapes-relax-electriques).
 
 [Découvrir Max Divani](https://fony.be/salon-max-divani)
 
@@ -79,7 +79,7 @@ Ambiances Max Divani
 
   [Voir les idées de composition](https://fony.be/salon-max-divani-gala#composition)
 
-Le revêtement se choisit modèle par modèle, échantillons en main, avec une photo de votre pièce. À côté du canapé, le fauteuil [Dana](https://fony.be/salon-max-divani-dana) se choisit lui aussi en cuir ou en tissu.
+Le revêtement se choisit modèle par modèle, échantillons en main, avec une photo de votre pièce. Pour un salon en tissu, le [Coffee](https://fony.be/salon-max-divani-coffee) offre des dossiers qui avancent ou reculent. Le [Zebra](https://fony.be/salon-max-divani-zebra) existe aussi en tissu, avec un relax en option. À côté du canapé, le fauteuil [Dana](https://fony.be/salon-max-divani-dana) se choisit lui aussi en cuir ou en tissu.
 
 (Photo : Canapé d’angle Zebra en tissu gris vu de trois quarts, appuie-têtes relevés, chaise longue à droite)
 

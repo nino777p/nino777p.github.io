@@ -66,7 +66,7 @@ Trois fabricants
   Des pieds fins et la ligne d’un canapé. Ils peuvent s’accorder avec un canapé fixe ou un fauteuil, pour un salon harmonisé. Revêtement en tissu, en microfibre ou en cuir.
 - ### Vitarelax : Mirage
 
-  Une méridienne avec coffre et une têtière réglable. Matelas de 140 ou 160 cm de large, épais de 17 cm. En option, un matelas d’une densité de 50 kg/m³, que le fabricant destine à une utilisation quotidienne.
+  Une méridienne avec coffre et une têtière réglable. Matelas de 140 ou 160 cm de large, épais de 17 cm. En option, un matelas d’une densité de 50 kg/m³, que le fabricant destine à une utilisation quotidienne. Ces largeurs sont celles du matelas : avant de choisir, demandez la largeur totale du canapé et sa profondeur une fois ouvert.
 - ### Confortplus : Jazz
 
   Il s’ouvre par le coussin de dossier. Matelas de 16 cm. Le revêtement en tissu est entièrement déhoussable. Le Jazz existe aussi en version avec méridienne à coffre.

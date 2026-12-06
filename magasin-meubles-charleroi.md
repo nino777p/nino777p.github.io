@@ -125,6 +125,10 @@ Oui. Nous livrons et installons nous-mêmes à Charleroi, comme dans le reste du
 
 Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
 
+### Où voir une table en céramique ou une table extensible près de Charleroi ?
+
+Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
+
 ### Y a-t-il un magasin de literie près de Charleroi ?
 
 Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, à environ 22 minutes du centre de Charleroi par la N90.

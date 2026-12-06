@@ -51,7 +51,7 @@ Vos questions
 
 ### Comment savoir si un canapé d’angle entre dans ma pièce ?
 
-Chaque fiche indique la largeur et la profondeur des compositions d’angle. Apportez les dimensions de votre pièce, ou demandez une visite chez vous avec [le formulaire](https://fony.be/magasin-contact?projet=salon#visite).
+Prenez les mesures des deux côtés de votre angle. Par exemple, la version d’angle du [Coffee](https://fony.be/salon-max-divani-coffee) occupe 316 × 316 cm. Celle du [Zebra avec un relax](https://fony.be/salon-max-divani-zebra) mesure 291 × 238 cm. Tracez le retour au sol pour vérifier l’ouverture des portes. Apportez les dimensions de votre pièce, ou demandez une visite chez vous avec [le formulaire](https://fony.be/magasin-contact?projet=salon#visite).
 
 ### Un canapé d’angle peut-il avoir un relax ?
 

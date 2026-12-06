@@ -69,7 +69,7 @@ Pas forcément : un trois places n’a pas toujours trois relax. Chaque fiche p
 
 ### Quelle place faut-il prévoir devant le canapé ?
 
-La profondeur varie selon le modèle et la position du relax. Consultez les dimensions de la fiche et apportez les mesures de votre pièce au magasin.
+La profondeur varie selon le modèle et la position du relax. Sur le [Curry](https://fony.be/salon-max-divani-curry), comptez 98 cm de profondeur fermé et 156 cm relax ouvert. Reportez les deux mesures sur votre plan pour voir le passage qu’il vous reste. Pour une seule personne, comparez aussi nos [fauteuils relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
 
 Voir aussi
 

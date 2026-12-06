@@ -83,7 +83,7 @@ Non, venez librement pendant les heures d’ouverture. Pour une cuisine ou un pr
 
 ### Jusqu’où livrez-vous ?
 
-Nous livrons et installons nous-mêmes dans le Hainaut et la province de Namur : Binche, La Louvière, Charleroi, Mons, Nivelles et leurs alentours. La livraison est comprise dans nos prix. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. La livraison est comprise dans nos prix. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 Mon projet
 
