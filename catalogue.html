@@ -119,28 +119,18 @@
     <div id="lignes-devis"></div>
     <p id="etat-devis" aria-live="polite"></p>
     <section id="section-contact" hidden>
-      <h3>Préparer ma visite</h3>
-      <p id="devis-local" hidden>Dans cette copie sur le Mac, vous pouvez revoir votre sélection. Pour préparer une visite, <a href="/magasin-contact#visite">contacter le magasin</a>.</p>
-      <form id="formulaire-devis" method="post" action="https://formsubmit.co/info@fony.be" hidden>
-        <p>Envoyez votre sélection à notre équipe pour en discuter au magasin.</p>
-        <p>Vous pouvez aussi demander votre devis par e-mail à <a href="mailto:info@fony.be">info@fony.be</a> ou par téléphone au <a href="tel:+3264460772">064 46 07 72</a> en indiquant le modèle et la configuration.</p>
-        <input type="hidden" name="_subject" value="Demande de devis Catalogue — visite en magasin">
-        <input type="hidden" name="_url" value="https://fony.be/catalogue">
-        <input type="hidden" name="_next" value="https://fony.be/merci-devis">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_blacklist" value="backlinks, guest post, link building, seo services, buy followers, viagra">
-        <input type="hidden" name="source" value="Catalogue de meubles">
-        <input type="hidden" name="selection">
-        <label hidden>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off"></label>
-        <label>Prénom (obligatoire)<input name="prenom" autocomplete="given-name" required></label>
-        <fieldset><legend>Votre e-mail ou votre téléphone</legend>
-          <label>E-mail<input type="email" name="email" autocomplete="email"></label>
-          <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
-        </fieldset>
-        <label class="accord"><input type="checkbox" name="consentement" value="oui" required><span>J’accepte que FONY utilise ces informations pour me recontacter au sujet de ma demande.</span></label>
-        <a href="/confidentialite" target="_blank" rel="noopener">Politique de confidentialité (nouvel onglet)</a>
-        <button class="action-principale" type="submit">Envoyer ma demande au magasin</button>
-      </form>
+      <h3>Demander mon devis</h3>
+      <div id="contact-whatsapp">
+        <p>Votre sélection s’ouvre dans WhatsApp. Vous pouvez relire le message avant de l’envoyer au magasin.</p>
+        <p id="devis-tronque" role="status" hidden></p>
+        <div id="suite-devis" hidden>
+          <label for="texte-suite-devis">Articles à copier dans un deuxième message</label>
+          <textarea id="texte-suite-devis" rows="4" readonly></textarea>
+        </div>
+        <a id="envoyer-whatsapp" data-whatsapp="https://wa.me/3264460772" class="action-principale" aria-describedby="devis-tronque">Ouvrir mon devis dans WhatsApp</a>
+      </div>
+      <p>Vous pouvez aussi appeler le <a data-telephone href="tel:+3264460772">064 46 07 72</a> ou écrire à <a data-email href="mailto:info@fony.be">info@fony.be</a>.</p>
+      <a href="/confidentialite">Politique de confidentialité</a>
     </section>
   </dialog>
 </body>

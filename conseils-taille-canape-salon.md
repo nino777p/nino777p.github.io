@@ -50,7 +50,7 @@ Quatre exemples dessinés à la même échelle, pour un mur fictif de 3,80 m.
 
 ## À tracer chez vous.
 
-Ces dimensions sont des **exemples à tracer chez vous**. Un mètre de mur libre à côté du canapé peut déboucher sur un passage beaucoup plus étroit devant une chaise. Deux bandes de ruban au sol, l’une pour le canapé et l’autre pour le bout du retour, suffisent pour repérer cet endroit. Pour un relax, demandez la profondeur totale en position ouverte et l’espace nécessaire derrière le dossier. Avant de commander, vérifiez aussi le trajet du plus grand élément, surtout si l’escalier tourne sur un palier.
+Ces dimensions sont des **exemples à tracer chez vous**. Un mètre de mur libre à côté du canapé peut déboucher sur un passage beaucoup plus étroit devant une chaise. Deux bandes de ruban au sol, l’une pour le canapé et l’autre pour le bout du retour, suffisent pour repérer cet endroit. Pour un relax, demandez la profondeur totale en position ouverte et l’espace nécessaire derrière le dossier. Avant de commander, vérifiez aussi [le trajet du plus grand élément](https://fony.be/conseils-mesurer-sa-piece#escalier), surtout si l’escalier tourne sur un palier.
 
 [Voir les salons](https://fony.be/salon)
 

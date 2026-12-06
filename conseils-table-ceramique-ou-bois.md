@@ -66,6 +66,21 @@ Comparer
 
 Pour une table à rallonge, demandez dans quelle matière est la rallonge et où elle se range. Retrouvez Cattelan Italia et Sedit parmi nos [marques italiennes de salle à manger](https://fony.be/meubles-italiens#salle-a-manger).
 
+En résumé
+
+## Céramique et bois, côte à côte.
+
+Comparaison d’un plateau de table en céramique et d’un plateau en bois
+
+| Critère | Céramique | Bois |
+| --- | --- | --- |
+| Au toucher | Fraîche et lisse | Tiède, avec un veinage que l’on sent |
+| Au quotidien | Appréciée pour sa facilité d’entretien et sa résistance au quotidien | Des nuances et un toucher naturels ; il se marque et se patine avec le temps |
+| Entretien | Selon la finition et le fabricant | Selon la finition, huilée ou vernie |
+| À demander au magasin | La notice du plateau choisi, par exemple pour un plat chaud | La finition du plateau et son entretien |
+
+Ce tableau résume des repères généraux. Les propriétés exactes dépendent du plateau choisi et de la notice de son fabricant.
+
 Vos questions
 
 ## Avant de choisir.

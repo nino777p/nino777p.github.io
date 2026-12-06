@@ -103,6 +103,10 @@ Comme point de départ, essayez un diamètre de 120 à 130 cm pour six personne
 
 Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
 
+### Comment calculer la place que prend une table ?
+
+Ajoutez à chaque dimension de la table les deux dégagements opposés. Une table de 180 × 90 cm, avec 90 cm tout autour, demande une zone d’environ 360 × 270 cm. Dans l’autre sens, pour une table centrée, le passage de chaque côté vaut la dimension de la pièce moins celle de la table, divisée par deux. Refaites le calcul table ouverte. C’est un repère : essayez-le chez vous avec une chaise occupée, après avoir [mesuré votre pièce](https://fony.be/conseils-mesurer-sa-piece).
+
 ### Table ronde ou rectangulaire dans une petite pièce ?
 
 Une table ronde se contourne plus facilement et convient bien à une pièce carrée. Une table rectangulaire se place mieux le long d’un mur ou dans une pièce en longueur.

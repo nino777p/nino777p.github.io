@@ -2772,7 +2772,7 @@ Depuis 1991
 
 FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez notre showroom sur la route de Charleroi, entre Binche et La Louvière, du lundi au samedi.
 
-[Mon projet](https://fony.be/magasin-contact#visite) [Appeler](tel:+3264460772)
+[Écrire sur WhatsApp](https://wa.me/3264460772) [Mon projet](https://fony.be/magasin-contact#visite) [Appeler](tel:+3264460772)
 
 ## Infos pratiques
 
@@ -2852,6 +2852,8 @@ Mon projet
 ## Préparons votre visite.
 
 Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous vous répondons ou nous convenons d’un rendez-vous pour préparer votre visite.
+
+[Écrire sur WhatsApp](https://wa.me/3264460772) Le plus rapide : nous vous répondons pendant les heures d’ouverture. Vous pouvez aussi remplir le formulaire.
 
 - Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
 - Une photo de la pièce, si vous l’avez.
@@ -4423,6 +4425,32 @@ Notez tout en centimètres, sur un simple croquis.
 
   Les dimensions des meubles qui restent : table, canapé, buffet. Ils donnent l’échelle du nouveau meuble.
 
+La fiche de mesures
+
+## Ce qu’il faut relever, ligne par ligne.
+
+Avant de choisir un meuble, mesurez l’espace dans lequel il devra vivre et le chemin qu’il devra emprunter pour y arriver. Une largeur de mur ne suffit pas : une porte, une plinthe, un radiateur, un angle d’escalier ou le sens d’ouverture d’une fenêtre peuvent réduire l’espace utilisable. Gardez cette fiche à portée de main pendant vos mesures, puis apportez-la lors de votre projet.
+
+Fiche de mesures à remplir avant de choisir un meuble
+
+| À relever | Valeur ou remarque à noter |
+| --- | --- |
+| Longueur et largeur utiles de la pièce | … cm × … cm |
+| Hauteur sous plafond, et sous la pente s’il y en a une | … cm |
+| Murs disponibles, d’un obstacle à l’autre | … cm |
+| Portes et fenêtres : largeur libre, hauteur, sens d’ouverture | … |
+| Prises, radiateurs, plinthes, poteaux | … |
+| Accès depuis la rue : marches, porte, largeur libre du couloir | … |
+| Escalier et tournant : largeur, hauteur, espace du palier | … |
+| Dimensions du plus grand élément ou colis, si elles sont connues | … |
+| Photos et croquis utiles | … |
+
+Repérez les dimensions du meuble fermé et ouvert lorsqu’il possède un mécanisme. Pour la livraison, demandez les dimensions des éléments réellement transportés : une composition peut être livrée en plusieurs colis.
+
+Ces mesures ne garantissent pas qu’un meuble passe.
+
+Pour la suite, voyez [quelle taille de canapé pour votre salon](https://fony.be/conseils-taille-canape-salon), [le sur-mesure](https://fony.be/sur-mesure) ou [le Catalogue](https://fony.be/catalogue).
+
 Les photos
 
 ## Trois photos qui aident vraiment.
@@ -4464,6 +4492,14 @@ Mesurez l’espace entre le point le plus avancé du meuble et l’obstacle en f
 ### Comment savoir si un canapé passera par la porte ?
 
 Relevez la largeur libre de la porte ouverte, le virage et la hauteur au palier. Demandez ensuite les dimensions du plus grand élément tel qu’il sera livré : nous regardons le passage avec vous.
+
+### Un meuble est-il livré en un seul élément ?
+
+Pas toujours : une composition peut être livrée en plusieurs colis. Demandez les dimensions des éléments réellement transportés, puis comparez-les à votre porte, à votre couloir et à votre palier.
+
+### Faut-il mesurer un meuble ouvert ?
+
+Oui, lorsqu’il possède un mécanisme. Repérez ses dimensions fermé et ouvert, puis tracez les deux contours au sol.
 
 ### Faut-il un plan précis ?
 
@@ -4572,7 +4608,7 @@ Alignez deux paires de chaussures l’une derrière l’autre. Devez-vous sortir
 
 ## Relevez la pente aux bons endroits
 
-Prenez la longueur disponible au sol et la hauteur aux deux extrémités. Relevez aussi la hauteur à l’endroit où vous imaginez la penderie. Une photo de profil avec la première et la dernière marche aidera à retrouver ces points sur le dessin.
+Prenez la longueur disponible au sol et la hauteur aux deux extrémités. Relevez aussi la hauteur à l’endroit où vous imaginez la penderie. Une photo de profil avec la première et la dernière marche aidera à retrouver ces points sur le dessin. Pour une penderie, voyez aussi [quelle profondeur prévoir](https://fony.be/conseils-profondeur-dressing).
 
 Si la pente demande une pièce particulière, voyez [comment nous préparons votre aménagement sur mesure](https://fony.be/sur-mesure#projet).
 
@@ -4683,7 +4719,7 @@ Devant le dressing
 
   Marquez au sol la façade et le bord du lit. Placez-vous entre les deux avec un cintre à la main, puis simulez l’ouverture du tiroir le plus profond. Notez le passage encore libre.
 
-Sous une pente, relevez la hauteur près du mur puis à l’emplacement prévu pour les façades. Ces deux repères nous aident à voir si des modules conviennent ou si la pente demande une [fabrication spécifique](https://fony.be/sur-mesure).
+Sous une pente, relevez la hauteur près du mur puis à l’emplacement prévu pour les façades. Ces deux repères nous aident à voir si des modules conviennent ou si la pente demande une [fabrication spécifique](https://fony.be/sur-mesure). Sous un escalier, voyez [que ranger sous un escalier](https://fony.be/conseils-placard-sous-escalier).
 
 L’essai à la maison
 
@@ -4703,6 +4739,10 @@ Vos questions
 ### Peut-on faire un dressing de moins de 60 cm de profondeur ?
 
 Oui, avec une penderie de face : les vêtements sont suspendus face à vous sur une tringle sortante. La profondeur possible dépend du système : nous la vérifions avec vous sur la gamme retenue.
+
+### Que faut-il relever avant de dessiner un dressing ?
+
+La largeur du mur, la hauteur sous plafond et, sous une pente, la hauteur près du mur puis à l’emplacement des façades. Notez aussi les obstacles : plinthes, prises, interrupteurs, radiateur, porte et fenêtre. Un croquis suffit : voyez [comment mesurer votre pièce](https://fony.be/conseils-mesurer-sa-piece).
 
 ### Quelle largeur prévoir par personne ?
 
@@ -4926,6 +4966,21 @@ Comparer
 
 Pour une table à rallonge, demandez dans quelle matière est la rallonge et où elle se range. Retrouvez Cattelan Italia et Sedit parmi nos [marques italiennes de salle à manger](https://fony.be/meubles-italiens#salle-a-manger).
 
+En résumé
+
+## Céramique et bois, côte à côte.
+
+Comparaison d’un plateau de table en céramique et d’un plateau en bois
+
+| Critère | Céramique | Bois |
+| --- | --- | --- |
+| Au toucher | Fraîche et lisse | Tiède, avec un veinage que l’on sent |
+| Au quotidien | Appréciée pour sa facilité d’entretien et sa résistance au quotidien | Des nuances et un toucher naturels ; il se marque et se patine avec le temps |
+| Entretien | Selon la finition et le fabricant | Selon la finition, huilée ou vernie |
+| À demander au magasin | La notice du plateau choisi, par exemple pour un plat chaud | La finition du plateau et son entretien |
+
+Ce tableau résume des repères généraux. Les propriétés exactes dépendent du plateau choisi et de la notice de son fabricant.
+
 Vos questions
 
 ## Avant de choisir.
@@ -5055,7 +5110,7 @@ Quatre exemples dessinés à la même échelle, pour un mur fictif de 3,80 m.
 
 ## À tracer chez vous.
 
-Ces dimensions sont des **exemples à tracer chez vous**. Un mètre de mur libre à côté du canapé peut déboucher sur un passage beaucoup plus étroit devant une chaise. Deux bandes de ruban au sol, l’une pour le canapé et l’autre pour le bout du retour, suffisent pour repérer cet endroit. Pour un relax, demandez la profondeur totale en position ouverte et l’espace nécessaire derrière le dossier. Avant de commander, vérifiez aussi le trajet du plus grand élément, surtout si l’escalier tourne sur un palier.
+Ces dimensions sont des **exemples à tracer chez vous**. Un mètre de mur libre à côté du canapé peut déboucher sur un passage beaucoup plus étroit devant une chaise. Deux bandes de ruban au sol, l’une pour le canapé et l’autre pour le bout du retour, suffisent pour repérer cet endroit. Pour un relax, demandez la profondeur totale en position ouverte et l’espace nécessaire derrière le dossier. Avant de commander, vérifiez aussi [le trajet du plus grand élément](https://fony.be/conseils-mesurer-sa-piece#escalier), surtout si l’escalier tourne sur un palier.
 
 [Voir les salons](https://fony.be/salon)
 
@@ -5361,6 +5416,10 @@ Comme point de départ, essayez un diamètre de 120 à 130 cm pour six personne
 ### Quelle place faut-il autour d’une table ?
 
 Pour vous lever, essayez de réserver 90 à 100 cm entre le bord du plateau et le mur. Si quelqu’un passe derrière vous pendant le repas, tracez plutôt 120 à 140 cm et essayez avec la chaise occupée.
+
+### Comment calculer la place que prend une table ?
+
+Ajoutez à chaque dimension de la table les deux dégagements opposés. Une table de 180 × 90 cm, avec 90 cm tout autour, demande une zone d’environ 360 × 270 cm. Dans l’autre sens, pour une table centrée, le passage de chaque côté vaut la dimension de la pièce moins celle de la table, divisée par deux. Refaites le calcul table ouverte. C’est un repère : essayez-le chez vous avec une chaise occupée, après avoir [mesuré votre pièce](https://fony.be/conseils-mesurer-sa-piece).
 
 ### Table ronde ou rectangulaire dans une petite pièce ?
 
@@ -8429,7 +8488,7 @@ Partager cet article
 
 ## Le même veinage, de la salle à manger au salon
 
-Regardez le plateau de la table Goliath d’Akante, puis les tables basses devant le canapé en bouclette. On y retrouve le même veinage Fiorentino. Le dressoir et le meuble TV viennent de chez Tomasella.
+Regardez le plateau de la table Goliath d’[Akante](https://fony.be/tables-akante), puis les tables basses devant le canapé en bouclette. On y retrouve le même veinage Fiorentino. Le dressoir et le meuble TV viennent de chez [Tomasella](https://fony.be/tomasella).
 
 La console et son miroir sont arrivés plus tard, quand les premiers meubles avaient déjà trouvé leur place. La deuxième vidéo montre cet ajout dans le séjour.
 

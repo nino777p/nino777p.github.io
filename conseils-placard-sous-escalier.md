@@ -40,7 +40,7 @@ Alignez deux paires de chaussures l’une derrière l’autre. Devez-vous sortir
 
 ## Relevez la pente aux bons endroits
 
-Prenez la longueur disponible au sol et la hauteur aux deux extrémités. Relevez aussi la hauteur à l’endroit où vous imaginez la penderie. Une photo de profil avec la première et la dernière marche aidera à retrouver ces points sur le dessin.
+Prenez la longueur disponible au sol et la hauteur aux deux extrémités. Relevez aussi la hauteur à l’endroit où vous imaginez la penderie. Une photo de profil avec la première et la dernière marche aidera à retrouver ces points sur le dessin. Pour une penderie, voyez aussi [quelle profondeur prévoir](https://fony.be/conseils-profondeur-dressing).
 
 Si la pente demande une pièce particulière, voyez [comment nous préparons votre aménagement sur mesure](https://fony.be/sur-mesure#projet).
 

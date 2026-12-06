@@ -64,7 +64,7 @@ Devant le dressing
 
   Marquez au sol la façade et le bord du lit. Placez-vous entre les deux avec un cintre à la main, puis simulez l’ouverture du tiroir le plus profond. Notez le passage encore libre.
 
-Sous une pente, relevez la hauteur près du mur puis à l’emplacement prévu pour les façades. Ces deux repères nous aident à voir si des modules conviennent ou si la pente demande une [fabrication spécifique](https://fony.be/sur-mesure).
+Sous une pente, relevez la hauteur près du mur puis à l’emplacement prévu pour les façades. Ces deux repères nous aident à voir si des modules conviennent ou si la pente demande une [fabrication spécifique](https://fony.be/sur-mesure). Sous un escalier, voyez [que ranger sous un escalier](https://fony.be/conseils-placard-sous-escalier).
 
 L’essai à la maison
 
@@ -84,6 +84,10 @@ Vos questions
 ### Peut-on faire un dressing de moins de 60 cm de profondeur ?
 
 Oui, avec une penderie de face : les vêtements sont suspendus face à vous sur une tringle sortante. La profondeur possible dépend du système : nous la vérifions avec vous sur la gamme retenue.
+
+### Que faut-il relever avant de dessiner un dressing ?
+
+La largeur du mur, la hauteur sous plafond et, sous une pente, la hauteur près du mur puis à l’emplacement des façades. Notez aussi les obstacles : plinthes, prises, interrupteurs, radiateur, porte et fenêtre. Un croquis suffit : voyez [comment mesurer votre pièce](https://fony.be/conseils-mesurer-sa-piece).
 
 ### Quelle largeur prévoir par personne ?
 

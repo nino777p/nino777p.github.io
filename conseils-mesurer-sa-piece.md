@@ -55,6 +55,32 @@ Notez tout en centimètres, sur un simple croquis.
 
   Les dimensions des meubles qui restent : table, canapé, buffet. Ils donnent l’échelle du nouveau meuble.
 
+La fiche de mesures
+
+## Ce qu’il faut relever, ligne par ligne.
+
+Avant de choisir un meuble, mesurez l’espace dans lequel il devra vivre et le chemin qu’il devra emprunter pour y arriver. Une largeur de mur ne suffit pas : une porte, une plinthe, un radiateur, un angle d’escalier ou le sens d’ouverture d’une fenêtre peuvent réduire l’espace utilisable. Gardez cette fiche à portée de main pendant vos mesures, puis apportez-la lors de votre projet.
+
+Fiche de mesures à remplir avant de choisir un meuble
+
+| À relever | Valeur ou remarque à noter |
+| --- | --- |
+| Longueur et largeur utiles de la pièce | … cm × … cm |
+| Hauteur sous plafond, et sous la pente s’il y en a une | … cm |
+| Murs disponibles, d’un obstacle à l’autre | … cm |
+| Portes et fenêtres : largeur libre, hauteur, sens d’ouverture | … |
+| Prises, radiateurs, plinthes, poteaux | … |
+| Accès depuis la rue : marches, porte, largeur libre du couloir | … |
+| Escalier et tournant : largeur, hauteur, espace du palier | … |
+| Dimensions du plus grand élément ou colis, si elles sont connues | … |
+| Photos et croquis utiles | … |
+
+Repérez les dimensions du meuble fermé et ouvert lorsqu’il possède un mécanisme. Pour la livraison, demandez les dimensions des éléments réellement transportés : une composition peut être livrée en plusieurs colis.
+
+Ces mesures ne garantissent pas qu’un meuble passe.
+
+Pour la suite, voyez [quelle taille de canapé pour votre salon](https://fony.be/conseils-taille-canape-salon), [le sur-mesure](https://fony.be/sur-mesure) ou [le Catalogue](https://fony.be/catalogue).
+
 Les photos
 
 ## Trois photos qui aident vraiment.
@@ -96,6 +122,14 @@ Mesurez l’espace entre le point le plus avancé du meuble et l’obstacle en f
 ### Comment savoir si un canapé passera par la porte ?
 
 Relevez la largeur libre de la porte ouverte, le virage et la hauteur au palier. Demandez ensuite les dimensions du plus grand élément tel qu’il sera livré : nous regardons le passage avec vous.
+
+### Un meuble est-il livré en un seul élément ?
+
+Pas toujours : une composition peut être livrée en plusieurs colis. Demandez les dimensions des éléments réellement transportés, puis comparez-les à votre porte, à votre couloir et à votre palier.
+
+### Faut-il mesurer un meuble ouvert ?
+
+Oui, lorsqu’il possède un mécanisme. Repérez ses dimensions fermé et ouvert, puis tracez les deux contours au sol.
 
 ### Faut-il un plan précis ?
 

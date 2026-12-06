@@ -22,7 +22,7 @@ Partager cet article
 
 ## Le même veinage, de la salle à manger au salon
 
-Regardez le plateau de la table Goliath d’Akante, puis les tables basses devant le canapé en bouclette. On y retrouve le même veinage Fiorentino. Le dressoir et le meuble TV viennent de chez Tomasella.
+Regardez le plateau de la table Goliath d’[Akante](https://fony.be/tables-akante), puis les tables basses devant le canapé en bouclette. On y retrouve le même veinage Fiorentino. Le dressoir et le meuble TV viennent de chez [Tomasella](https://fony.be/tomasella).
 
 La console et son miroir sont arrivés plus tard, quand les premiers meubles avaient déjà trouvé leur place. La deuxième vidéo montre cet ajout dans le séjour.
 

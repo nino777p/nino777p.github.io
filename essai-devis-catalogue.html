@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Essai de réception du devis Osaka · FONY</title>
+  <title>Essai du devis Osaka sur WhatsApp · FONY</title>
   <style>
     * { box-sizing: border-box }
     body { margin: 0; background: #f6f4ef; color: #242523; font: 1rem/1.5 system-ui, sans-serif }
@@ -15,89 +15,26 @@
     .piece { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; border-block: 1px solid #c9c7c1; margin: 1.5rem 0; padding-block: 1.25rem }
     .piece img { width: min(100%, 13rem); height: auto; border-radius: .25rem }
     .piece p { margin: .2rem 0 }
-    label, input, button { display: block }
-    label { font-weight: 650 }
-    input, button { font: inherit; padding: .7rem .85rem; border-radius: .3rem }
-    input { width: min(100%, 24rem); margin: .5rem 0 1rem; border: 1px solid #787a73; background: white }
-    button { min-height: 44px; color: white; background: #27372f; border: 0; cursor: pointer }
-    button:disabled { opacity: .65 }
+    .essayer { display: inline-flex; align-items: center; min-height: 44px; margin-block: .5rem; padding: .6rem 1rem; border-radius: .3rem; background: #27372f; color: white }
     :focus-visible { outline: 3px solid #186987; outline-offset: 3px }
   </style>
 </head>
 <body>
   <main>
-    <header><img src="/assets/logo-fony.webp" alt="FONY Meubles" width="365" height="120"></header>
-    <h1>Essai de réception du devis Osaka</h1>
-    <p>Cet essai interne envoie une sélection de démonstration à l’adresse de contact du magasin. Le message portera le repère <strong>OSAKA-WEB-2911</strong>.</p>
+    <header><img src="assets/logo-fony.webp" alt="FONY Meubles" width="365" height="120"></header>
+    <h1>Essai du devis Osaka sur WhatsApp</h1>
+    <p>Cet essai ouvre la version Osaka ci-dessous dans le Catalogue et utilise votre sélection habituelle.</p>
     <div class="piece">
-      <img src="/assets/img/md-osaka-salon-600.webp" alt="Canapés Osaka en cuir brun." width="600" height="365">
+      <img src="assets/img/md-osaka-salon-600.webp" alt="Canapés Osaka en cuir brun." width="600" height="365">
       <div><strong>Max Divani · Osaka</strong><p>Chaise longue, accoudoir à gauche sur le plan</p>
       <p>Module 244 · L 102 × P 159 cm · 1 pièce</p></div>
     </div>
-    <form method="post" id="essai">
-      <input type="hidden" name="_subject" value="TEST FONY OSAKA-WEB-2911 — devis depuis fony.be">
-      <input type="hidden" name="_url" value="https://fony.be/essai-devis-catalogue">
-      <input type="hidden" name="_next" value="https://fony.be/merci-devis">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_honey" value="">
-      <input type="hidden" name="source" value="Catalogue de meubles">
-      <input type="hidden" name="prenom" value="TEST FONY OSAKA-WEB-2911 — essai interne, sans rappel">
-      <input type="hidden" name="tel" value="064 46 07 72">
-      <input type="hidden" name="selection">
-      <input type="hidden" name="selection_json">
-      <label for="boite">Adresse de contact du magasin FONY</label>
-      <input id="boite" type="email" required autocomplete="off" autocapitalize="none" spellcheck="false">
-      <button type="submit" disabled>Envoyer le devis d’essai</button>
-      <noscript>Activez JavaScript pour effectuer l’essai.</noscript>
-      <p id="etat" role="status"></p>
-    </form>
+    <ol>
+      <li>Ouvrez la version Osaka et choisissez « Ajouter au devis », puis « Voir mon devis ».</li>
+      <li>Choisissez « Ouvrir mon devis dans WhatsApp ». Vérifiez le destinataire FONY, le module 244, ses dimensions et la quantité choisie.</li>
+      <li>Pour tester la réception au magasin, ajoutez « Essai Osaka » au message et envoyez-le. Si vous voulez seulement vérifier le contenu, revenez au Catalogue.</li>
+    </ol>
+    <a class="essayer" href="catalogue.html#produit=osaka&amp;variante=chaise+longue+accoudoir+a+gauche+sur+le+plan">Ouvrir la version Osaka</a>
   </main>
-  <script>
-    const formulaire = document.getElementById("essai");
-    const boite = document.getElementById("boite");
-    const bouton = formulaire.querySelector("button");
-    const etat = document.getElementById("etat");
-    const destinataireAttendu = "209149cdeca2f754fe4d59dba56483feec04bc8ae5a89f78b62f1a785ba9de1f";
-    bouton.disabled = false;
-    boite.addEventListener("input", () => boite.setCustomValidity(""));
-    window.addEventListener("pageshow", () => { bouton.disabled = false; etat.textContent = ""; });
-    formulaire.addEventListener("submit", async event => {
-      event.preventDefault();
-      if (bouton.disabled) return;
-      bouton.disabled = true;
-      try {
-        const adresse = boite.value.trim().toLowerCase();
-        const octets = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(adresse));
-        const empreinte = Array.from(new Uint8Array(octets), v => v.toString(16).padStart(2, "0")).join("");
-        if (empreinte !== destinataireAttendu) {
-          boite.setCustomValidity("Saisissez l’adresse de contact du magasin FONY.");
-          boite.reportValidity();
-          bouton.disabled = false;
-          return;
-        }
-        const creeLe = new Date().toISOString();
-        const ligne = {
-          produit: "osaka", marque: "Max Divani", modele: "Osaka",
-          variante: "chaise longue accoudoir a gauche sur le plan", reference: "",
-          codeVersion: "osaka-102-159-244", configuration: "Chaise longue, accoudoir à gauche sur le plan",
-          dimensions: "L 102 × P 159 cm", modules: "Modules du plan 244", quantite: 1,
-          prixUnitaire: null, montantLigne: null, devise: "EUR"
-        };
-        formulaire.elements.selection.value = "Sélection du " + creeLe + "\n" +
-          [ligne.marque, ligne.modele, ligne.configuration, ligne.modules, "Code FONY " + ligne.codeVersion,
-           "Quantité 1", ligne.dimensions, "Sur devis"].join(" · ");
-        formulaire.elements.selection_json.value = JSON.stringify({
-          version: 1, catalogue: "essai-osaka-web-2911", creeLe,
-          bilan: { montant: null, complet: false, aChiffrer: 1 }, lignes: [ligne]
-        });
-        formulaire.action = "https://formsubmit.co/" + adresse;
-        etat.textContent = "Transmission du devis d’essai…";
-        formulaire.submit();
-      } catch {
-        bouton.disabled = false;
-        etat.textContent = "Impossible de préparer le devis. Ouvrez cette page sur fony.be pour effectuer l’essai.";
-      }
-    });
-  </script>
 </body>
 </html>

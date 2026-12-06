@@ -74,7 +74,24 @@ globalThis.moteurCatalogue = (() => {
     img.srcset = [...sources].map(([largeur, chemin]) => chemin + " " + largeur + "w").join(", ");
     img.src = chemin(petite ? 480 : 1400);
   }
-  return {normaliser, indexerRecherche, paginer, panacher, adapterImage};
+  function preparerDevisWhatsApp(base, lignes) {
+    // Plafond de l’atelier, appliqué à l’URL complète après encodage.
+    const limite = 2000;
+    const suite = encodeURIComponent("\n(Sélection partielle, suite dans un deuxième message.)");
+    let url = base + "?text=" + encodeURIComponent("Bonjour FONY, je souhaite un devis pour ma sélection.");
+    const fins = [url.length];
+    for (const ligne of lignes) {
+      const ajout = encodeURIComponent("\n" + ligne);
+      if (url.length + ajout.length > limite) {
+        while (fins[fins.length - 1] + suite.length > limite) fins.pop();
+        return {url: url.slice(0, fins[fins.length - 1]) + suite, inclus: fins.length - 1};
+      }
+      url += ajout;
+      fins.push(url.length);
+    }
+    return {url, inclus: lignes.length};
+  }
+  return {normaliser, indexerRecherche, paginer, panacher, adapterImage, preparerDevisWhatsApp};
 })();
 
 "use strict";
@@ -157,7 +174,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const commercial = parId("selection-commerciale");
   const motifDestockage = parId("motif-destockage");
   const collections = { prix: "Sélection prix", "en-vue": "Modèles en vue", "meilleures-ventes": "Meilleures ventes FONY", promotions: "Promotions FONY" };
-  const fiche = parId("fiche"), devis = parId("devis"), formulaire = parId("formulaire-devis");
+  const fiche = parId("fiche"), devis = parId("devis"), lienWhatsApp = parId("envoyer-whatsapp");
   const lignes = parId("lignes-devis"), etat = parId("etat-devis");
   const boutonsRayons = [...parId("rayons").querySelectorAll("[data-rayon]")];
   const boutonsVues = [...document.querySelectorAll("#navigation-commerciale [data-vue]")];
@@ -170,7 +187,6 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const rayonInitial = parId("rayon-courant").textContent;
   const stockage = document.body.dataset.stockageDevis || "fony.apercu.boutique.devis.v1";
   const session = "boutique-" + Date.now();
-  const heberge = !document.body.hasAttribute("data-devis-local") && ["https:", "http:"].includes(location.protocol);
   const euro = new Intl.NumberFormat("fr-BE", { style: "currency", currency: "EUR" });
   const ordre = new Intl.Collator("fr-BE", { sensitivity: "base", numeric: true });
   const {normaliser, indexerRecherche, paginer, adapterImage} = globalThis.moteurCatalogue;
@@ -690,10 +706,6 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
 
   const cleLigne = (p, v) => JSON.stringify([p.id, v.cle]);
   const instantanePanier = () => JSON.stringify([...panier.values()].map(({ p, v, q }) => [p.id, v.cle, q]));
-  // Posé au moment de l'envoi : /merci-devis n'efface la sélection enregistrée que si elle est encore celle de cet envoi
-  // (design/scripts/65-devis-envoye.js). Une ancienne page de confirmation rechargée n'efface donc rien.
-  const marqueEnvoi = stockage + ".envoi";
-  let envoiEnCours = false;
   function garder() {
     parId("compteur-devis").textContent = String(panier.size);
     try { localStorage.setItem(stockage, instantanePanier()); }
@@ -992,11 +1004,37 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     return (bilan.complet ? "Total des articles tarifés · " : "Sous-total des articles tarifés · ")
       + euro.format(bilan.montant) + (bilan.aChiffrer ? " · " + bilan.aChiffrer + " configuration(s) à chiffrer" : "");
   }
-  function recapitulatif() {
-    return "Sélection du " + new Date().toISOString() + "\n" + [...panier.values()].map(({ p, v, q }) =>
-      [p.marque, p.modele, v.libelleChoix, modulesDuPlan(v), v.pietement, referenceDevis(v),
-        estChaise(p) ? q + (q > 1 ? " chaises" : " chaise") : "Quantité " + q, v.dimensions, tarif(p, v)]
-        .filter(Boolean).join(" · ")).join("\n") + (libelleTotal() ? "\n" + libelleTotal() : "");
+  function ligneWhatsApp({p, v, q}) {
+    return [q + " × " + p.marque + " " + p.modele, v.libelleChoix, v.dimensions,
+      v.pietement && "Piètement " + v.pietement, modulesDuPlan(v), referenceDevis(v),
+      prixDuJour(v) != null && tarif(p, v)].filter(Boolean).join(" · ");
+  }
+
+  function actualiserWhatsApp() {
+    const base = lienWhatsApp.dataset.whatsapp;
+    parId("contact-whatsapp").hidden = !base;
+    const invalide = [...lignes.querySelectorAll(".champ-quantite")].find(champ =>
+      !compteValide(champ.value, panier.get(champ.dataset.ligne).v));
+    const selection = [...panier.values()].map(ligneWhatsApp);
+    const demande = base && selection.length && !invalide
+      ? globalThis.moteurCatalogue.preparerDevisWhatsApp(base, selection) : null;
+    if (demande) {
+      lienWhatsApp.href = demande.url;
+      lienWhatsApp.removeAttribute("aria-disabled");
+    } else {
+      lienWhatsApp.removeAttribute("href");
+      lienWhatsApp.setAttribute("aria-disabled", "true");
+    }
+    const tronque = demande && demande.inclus < selection.length;
+    const avis = parId("devis-tronque");
+    avis.hidden = !tronque;
+    avis.textContent = tronque ? "Votre sélection est longue. Le premier message reprend " + demande.inclus
+      + (demande.inclus > 1 ? " lignes sur " : " ligne sur ") + selection.length
+      + ". Copiez la suite pour l’envoyer dans WhatsApp." : "";
+    parId("suite-devis").hidden = !tronque;
+    parId("texte-suite-devis").value = tronque ? selection.slice(demande.inclus).join("\n") : "";
+    etat.textContent = invalide ? "Vérifiez la quantité pour " + panier.get(invalide.dataset.ligne).p.modele + "."
+      : !panier.size ? "Votre devis est vide. Choisissez un modèle pour préparer votre visite." : "";
   }
 
   function actualiserTotal() {
@@ -1016,10 +1054,6 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     lignes.replaceChildren();
     const vide = !panier.size;
     parId("section-contact").hidden = vide;
-    formulaire.hidden = vide || !heberge;
-    parId("devis-local").hidden = vide || heberge;
-    etat.textContent = vide ? "Votre devis est vide. Choisissez un modèle pour préparer votre visite." : "";
-    formulaire.elements.selection.value = recapitulatif();
     actualiserTotal();
     for (const [cle, entree] of panier) {
       const { p, v, q } = entree;
@@ -1028,13 +1062,13 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       info.append(element("strong", "", p.modele), element("span", "", [p.marque, v.libelleChoix, v.pietement, referenceDevis(v), v.dimensions, modulesDuPlan(v)].filter(Boolean).join(" · ")),
         element("span", "", tarif(p, v)));
       const label = element("label", "fiche-champ", "Quantité"), champ = quantite(v, q, "Quantité pour " + p.modele + ", " + v.libelleChoix);
-      champ.dataset.ligne = cle; champ.setAttribute("form", formulaire.id);
+      champ.dataset.ligne = cle;
       if (drafts.has(cle)) champ.value = drafts.get(cle);
       champ.addEventListener("input", () => {
         if (compteValide(champ.value, v)) {
-          entree.q = Number(champ.value); garder(); formulaire.elements.selection.value = recapitulatif(); actualiserTotal();
-          etat.textContent = "";
-        } else etat.textContent = "Vérifiez la quantité pour " + p.modele + ".";
+          entree.q = Number(champ.value); garder(); actualiserTotal();
+        }
+        actualiserWhatsApp();
       });
       label.append(champ);
       const retirer = bouton("retirer-ligne", "Retirer", () => {
@@ -1046,6 +1080,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       retirer.setAttribute("aria-label", "Retirer " + p.modele + ", " + v.libelleChoix);
       actions.append(label, retirer); ligne.append(info, actions); lignes.append(ligne);
     }
+    actualiserWhatsApp();
   }
 
   async function montrerDevis(origine) {
@@ -1100,47 +1135,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   window.addEventListener("hashchange", lireAncre);
   window.addEventListener("popstate", lireAncre);
 
-  const { prenom, email, tel } = formulaire.elements;
-  function verifierContact() {
-    prenom.setCustomValidity(prenom.value.trim() ? "" : "Indiquez votre prénom.");
-    email.setCustomValidity(email.value.trim() || tel.value.trim() ? "" : "Indiquez un e-mail ou un téléphone.");
-    const numero = tel.value.trim(), chiffres = numero.replace(/\D/g, "");
-    tel.setCustomValidity(!numero || (/^\+?[0-9\s()./-]+$/.test(numero) && chiffres.length >= 6 && chiffres.length <= 15)
-      ? "" : "Vérifiez votre numéro de téléphone.");
-  }
-  formulaire.addEventListener("input", verifierContact);
-  formulaire.addEventListener("submit", e => {
-    if (!heberge || !panier.size || verifierJour()) { e.preventDefault(); return; }
-    for (const n of lignes.querySelectorAll(".champ-quantite")) {
-      if (!verifierQuantite(n, panier.get(n.dataset.ligne).v)) { e.preventDefault(); return; }
-    }
-    verifierContact();
-    if (!formulaire.reportValidity()) { e.preventDefault(); return; }
-    formulaire.elements.selection.value = recapitulatif();
-    let instantane = formulaire.elements.selection_json;
-    if (!instantane) {
-      instantane = element("input"); instantane.type = "hidden"; instantane.name = "selection_json"; formulaire.append(instantane);
-    }
-    instantane.value = JSON.stringify({
-      version: 1, catalogue: window.versionCatalogue || "atelier", creeLe: new Date().toISOString(), bilan: totalSelection(),
-      lignes: [...panier.values()].map(({p,v,q}) => ({
-        produit: p.id, marque: p.marque, modele: p.modele, variante: v.cle, reference: v.reference || "",
-        ...(v.codeVersion ? { codeVersion: v.codeVersion } : {}),
-        configuration: v.libelleChoix, dimensions: v.dimensions || "", modules: modulesDuPlan(v),
-        quantite: q, prixUnitaire: prixDuJour(v) ?? null,
-        montantLigne: prixDuJour(v) == null ? null : Math.round(prixDuJour(v) * 100) * q / 100, devise: "EUR"
-      }))
-    });
-    // Chaque envoi porte un numéro tiré au hasard, écrit dans la marque et dans l'adresse de retour (_next). /merci-devis
-    // n'efface la sélection que si son adresse porte ce numéro : une ancienne confirmation, ou un envoi qui a échoué,
-    // n'effacent rien. Si le numéro se perd en route, la sélection reste simplement enregistrée.
-    const numero = Array.from(crypto.getRandomValues(new Uint8Array(12)), o => o.toString(16).padStart(2, "0")).join("");
-    const retour = formulaire.elements._next;
-    try {
-      localStorage.setItem(marqueEnvoi, JSON.stringify({ le: Date.now(), numero, selection: instantanePanier() }));
-      if (retour) retour.value = retour.value.split("?")[0] + "?envoi=" + numero;
-      envoiEnCours = true;
-    } catch { envoiEnCours = false; /* Sans marque, la sélection reste enregistrée après l'envoi. */ }
+  lienWhatsApp.addEventListener("click", e => {
+    if (verifierJour() || !lienWhatsApp.hasAttribute("href")) e.preventDefault();
   });
 
   function verifierJour() {
@@ -1160,14 +1156,6 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     document.addEventListener("visibilitychange", () => { if (!document.hidden) verifierJour(); });
     window.setInterval(verifierJour, 60000);
   }
-  // Retour par « page précédente » après un envoi accepté : /merci-devis a effacé la sélection enregistrée et la marque
-  // de cet envoi ; la page gardée en mémoire par le navigateur vide alors la sienne. Sans envoi lancé d'ici, rien ne bouge.
-  window.addEventListener("pageshow", e => {
-    if (!e.persisted || !envoiEnCours) return;
-    envoiEnCours = false;
-    try { if (localStorage.getItem(stockage) !== null || localStorage.getItem(marqueEnvoi) !== null) return; } catch { return; }
-    panier.clear(); garder(); afficherPanier();
-  });
   rendreGrille();
   restauration = restaurerPanier();
   restauration.catch(() => {});
