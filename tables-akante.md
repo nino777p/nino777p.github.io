@@ -142,7 +142,7 @@ En céramique ou en verre, pour accompagner le canapé.
 
   ### [Galet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 
-  Plateau en céramique en forme de galet, 92 × 76 cm, hauteur 33 cm.
+  Plateau en céramique en forme de galet, 92 × 76 cm, hauteur 33 cm. Voir la fiche de la [table basse Akante Galet](https://fony.be/catalogue-modele-galet).
 
   En parler au magasin
 - (Photo : Table basse ronde Akante Tamara sur fond blanc : plateau en céramique marbrée blanche, structure en acier poli)

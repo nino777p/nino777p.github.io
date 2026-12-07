@@ -1,6 +1,8 @@
-# Modulax Messina
+# Modulax Messina, tabouret de bar
 
-Un tabouret de bar à dossier capitonné, illustré en tissu beige sur un piètement noir.
+> Tabouret de bar Modulax Messina, hauteurs d’assise et finitions selon la référence. Préparez votre choix pour un îlot ou un comptoir.
+
+Le tabouret Messina 6555 associe dossier ajouré, accoudoirs aux formes enveloppantes, repose-pieds et assise pivotante à 360° avec retour automatique. Modulax annonce deux hauteurs d’assise, 65 et 75 cm, et plusieurs piètements. Mesurez votre plan de travail ainsi que le dégagement sous le plateau avant de choisir la hauteur. Le revêtement et les finitions sont à préciser au devis.
 
 ## Configurations et dimensions
 

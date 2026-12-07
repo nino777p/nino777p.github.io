@@ -1,6 +1,8 @@
 # Cattelan Italia Napoleon Keramik
 
-Le plateau et le pied central se répondent dans le même décor de céramique. Deux ambiances sont illustrées.
+> La Napoleon Keramik associe plateau et base en céramique. Découvrez les formes et dimensions de 200 à 320 cm proposées par Cattelan Italia.
+
+La céramique ne se limite pas au plateau : Cattelan Italia l’utilise également pour habiller la base centrale arrondie de Napoleon Keramik. La continuité entre ces deux surfaces donne à cette table une présence sculpturale autour de laquelle on compose la salle à manger. Le fabricant propose plusieurs formes de plateau, du rectangle à la forme ovale. La fabrication de la base peut laisser de légères variations de teinte et de surface. Comparez le format retenu à votre espace de circulation avant le devis.
 
 ## Configurations et dimensions
 

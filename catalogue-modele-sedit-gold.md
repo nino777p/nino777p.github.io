@@ -1,6 +1,8 @@
-# Sedit Gold
+# Sedit Gold, table de repas en céramique
 
-Un plateau en céramique marbrée sur un piètement croisé doré.
+> Table Sedit Gold à piètement métal, plateau céramique et formats fixes ou extensibles. Comparez les dimensions et décors avec FONY.
+
+Une base en métal aux lignes croisées accompagne le grand plateau de Gold. Le fabricant propose des formes rectangulaires ou tonneau, en table fixe ou extensible. Les finitions de céramique et de métal modifient l’ambiance : une base dorée n’est qu’une des possibilités. Avec le système Up, la table peut s’adapter entre les repas du quotidien et les grandes tablées. Le choix du format doit aussi tenir compte du passage autour des chaises lorsque la table est ouverte.
 
 ## Configurations et dimensions
 

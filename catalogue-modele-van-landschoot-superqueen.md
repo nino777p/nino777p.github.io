@@ -1,4 +1,4 @@
-# Van Landschoot Superqueen
+# Matelas Van Landschoot Superqueen
 
 Ce matelas à ressorts ensachés mesure 23 cm de haut. Son accueil de 4 cm se décline en mousse à froid, en latex ou en mousse à gel. La housse se sépare en deux pour un lavage à 60 °C.
 

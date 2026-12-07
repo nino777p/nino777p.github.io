@@ -1,6 +1,8 @@
-# Maxfurn Jane
+# Maxfurn Jane, chaise de salle à manger pivotante
 
-Chaise de salle à manger en tissu. Piètement pivotant noir.
+> Découvrez la chaise de salle à manger Maxfurn Jane chez FONY et préparez votre devis avec les dimensions de votre table.
+
+La chaise Jane de Maxfurn combine une assise en tissu et un piètement pivotant noir. Vérifiez la largeur utile entre les pieds de votre table et l’espace nécessaire pour les rotations, notamment si les chaises sont rapprochées. Présentez à l’équipe vos dimensions et le décor de votre table pour préparer le devis.
 
 ## Configurations et dimensions
 

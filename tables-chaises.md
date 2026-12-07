@@ -250,7 +250,7 @@ Movis
 
 ## Une salle à manger, des meubles assortis.
 
-Table, chaises, buffet et vaisselier s’accordent dans un même ensemble. Photos du fabricant.
+Table, chaises, buffet et vaisselier s’accordent dans un même ensemble. Photos du fabricant. Voir la fiche du [buffet Movis Radius](https://fony.be/catalogue-modele-radius).
 
 - (Photo : Table ovale au plateau en céramique veinée d’or sur pied en bois, vue de près)
 
@@ -302,7 +302,7 @@ Les chaises
 
 ## Le confort autour de la table.
 
-Une chaise se choisit autant pour son assise que pour son allure : comparez les dossiers, les accoudoirs, les revêtements et les piètements. Notre sélection comprend notamment les chaises Modulax (ici le modèle Bari, en trois coloris).
+Une chaise se choisit autant pour son assise que pour son allure : comparez les dossiers, les accoudoirs, les revêtements et les piètements. Notre sélection comprend notamment les chaises Modulax (ici le modèle Bari, en trois coloris) et la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
 
 Choisissez la table et les chaises ensemble, pour que les hauteurs s’accordent, et partez du nombre de convives plutôt que de la longueur.
 
@@ -326,9 +326,9 @@ Assise enveloppante, dossier haut, piètement pivotant ou tabouret de bar : cha
 - (Photo : Deux tabourets de bar arrondis, tissu gris et tissu blanc, piétement noir)
 
   Lazio en tabouret de bar, deux tissus.
-- (Photo : Tabouret de bar en tissu beige capitonné, piétement noir, devant une cuisine sombre)
+- (Photo : Deux tabourets de bar Messina en tissu clair, à dossier ajouré, devant un îlot blanc.)
 
-  Messina, tabouret capitonné, pour l’îlot.
+  Messina, tabouret à dossier ajouré, pour l’îlot. Voir la fiche du [tabouret de bar Modulax Messina](https://fony.be/catalogue-modele-modulax-bar-messina).
 - (Photo : Chaise pivotante en tissu rayé crème, piétement noir en étoile)
 
   Lecce, pivotante, tissu rayé.

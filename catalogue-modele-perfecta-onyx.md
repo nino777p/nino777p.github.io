@@ -1,8 +1,10 @@
-# Perfecta Onyx
+# Perfecta Onyx, table de salle à manger
 
-Un pied central croisé en acier dégage les angles de la table. La vue présente un plateau décor chêne, aux angles arrondis.
+> Découvrez la table Perfecta Onyx à pied central, formats 150 × 90 et 180 × 100 cm. Choisissez le décor et les finitions chez FONY à Binche.
+
+Le piètement central croisé de la table Onyx laisse les angles dégagés. Les deux formats ovales danois référencés ici, 150 × 90 cm (159C) et 180 × 100 cm (181C), permettent de comparer l’encombrement dans une cuisine ou une salle à manger. Le décor du plateau et la couleur du pied se précisent lors du devis. Avant de choisir, mesurez aussi l’espace dont vous disposez pour reculer les chaises.
 
 ## Configurations et dimensions
 
-- 159C · plateau et pied à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=159c+plateau+et+pied+a+preciser)
-- 181C · plateau et pied à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=181c+plateau+et+pied+a+preciser)
+- 159C · plateau et pied à préciser · 150 × 90 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=159c+plateau+et+pied+a+preciser)
+- 181C · plateau et pied à préciser · 180 × 100 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=181c+plateau+et+pied+a+preciser)

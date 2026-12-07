@@ -13,7 +13,7 @@ Offres
 
 # Déstockage de l’exposition.
 
-Le Black Friday est terminé. Le déstockage de l’exposition continue. Les prix sont affichés en magasin et dans nos publications Facebook et Instagram.
+Le déstockage de l’exposition continue. Les prix sont affichés en magasin et dans nos publications Facebook et Instagram.
 
 [Voir les pièces sur Facebook](https://www.facebook.com/fonymeubles/) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 

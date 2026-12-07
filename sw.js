@@ -1,6 +1,6 @@
-/* Fony — cache des images, polices et logo. Version : 80e7fcf10d9d
+/* Fony — cache des images, polices et logo. Version : b12d9cbaa422
    Ne met en cache que /assets/. Les pages et campagne.txt passent toujours par le réseau. */
-const V = 'fony-assets-80e7fcf10d9d';
+const V = 'fony-assets-b12d9cbaa422';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));

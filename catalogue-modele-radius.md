@@ -1,6 +1,8 @@
-# Movis Radius
+# Movis Radius, buffet aux formes arrondies
 
-Ce buffet aux angles arrondis se reconnaît à sa poignée lumineuse. Voyez comment la façade et le plateau s’accordent en vert sapin ou en gris clair.
+> Buffet Movis Radius aux angles arrondis. Comparez les finitions et préparez vos mesures pour le devis.
+
+Le buffet Radius offre une présence douce par ses lignes arrondies. Choisissez son emplacement en tenant compte de la table, des passages et de l’ouverture des portes ; comparez ensuite la finition du plateau et de la façade. Les mesures et la configuration exactes sont à préciser pour le devis.
 
 ## Configurations et dimensions
 

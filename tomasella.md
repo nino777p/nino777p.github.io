@@ -103,7 +103,7 @@ Composition de séjour · Time
 
 ## Et si le meuble se prolongeait le long du mur ?
 
-Dans cette ambiance Time, la laque et le bois rythment la composition murale. Si votre table ou votre canapé reste en place, apportez-en une photo pour comparer les teintes au magasin.
+Dans cette ambiance Time, la laque et le bois rythment la composition murale. Si votre table ou votre canapé reste en place, apportez-en une photo pour comparer les teintes au magasin. Voir la fiche de la [composition de séjour Tomasella Time](https://fony.be/catalogue-modele-time).
 
 Ambiance de la collection Time, photo Tomasella.
 

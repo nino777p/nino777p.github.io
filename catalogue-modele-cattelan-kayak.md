@@ -1,6 +1,8 @@
-# Cattelan Italia Kayak
+# Cattelan Italia Kayak, dressoir design
 
-Les façades à facettes de ce dressoir dessiné par Andrea Lucatello accrochent la lumière. Choisissez sa largeur et sa hauteur. Les portes existent en titane laqué brillant, en bronze brossé ou en gris brossé.
+> Kayak d’Andrea Lucatello : dressoir 147 ou 220 cm, étagères en verre, portes à facettes et finitions brossées ou laquées.
+
+Les façades à facettes du dressoir Kayak, imaginé par Andrea Lucatello, jouent avec la lumière du séjour. Il existe en deux largeurs, avec deux ou trois portes, et en deux hauteurs. À l’intérieur, les étagères en verre accueillent la vaisselle ou les objets que l’on souhaite garder à portée de main. Un tiroir intérieur peut être demandé en option selon la configuration. Les pieds et les façades se choisissent parmi les finitions prévues par le fabricant. Pour intégrer le buffet, prévoyez la place nécessaire pour ouvrir les portes.
 
 ## Configurations et dimensions
 

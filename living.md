@@ -146,6 +146,8 @@ Rangements
 
 Le système Time associe laque et bois dans des compositions aux lignes simples. Choisissez les surfaces et les rangements en fonction de ce que vous utilisez chaque jour.
 
+- [Composition de séjour Tomasella Time](https://fony.be/catalogue-modele-time)
+
 (Photo : Table et buffet Tomasella dans un séjour urbain)
 
 Buffet
@@ -156,6 +158,7 @@ Retrouvez les bois et les laques du meuble TV dans votre buffet. Nous vous aidon
 
 - [Voir les buffets et dressoirs](https://fony.be/tables-chaises#buffets)
 - [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak)
+- [Buffet Radius de Movis](https://fony.be/catalogue-modele-radius)
 
 Du canapé au séjour complet : notre façon de faire
 
