@@ -96,7 +96,7 @@
     select.dispatchEvent(new Event('change', { bubbles: true }));
   }
   const source = formulaire.elements.namedItem('source');
-  const sujet = formulaire.elements.namedItem('_subject');
+  const sujet = formulaire.elements.namedItem('subject');
   if (source) source.value = 'Catalogue · Salons Max Divani à composer';
   if (sujet) sujet.value = 'Demande de devis FONY · Salon Max Divani';
   formulaire.addEventListener('reset', () => setTimeout(() => {

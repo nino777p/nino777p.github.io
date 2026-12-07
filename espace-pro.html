@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://fony.be/espace-pro">
 <link rel="alternate" type="text/markdown" href="espace-pro.md" title="Version texte pour les assistants">
 <meta name="theme-color" content="#F3F1EC">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -162,12 +162,12 @@
     <div class="formulaire-texte">
       <div class="tete-section"><p class="surtitre">Mon projet pro</p><h2 class="titre-section">Parlons de votre projet.</h2><p class="chapo">Décrivez votre espace et son usage : nous organisons une visite, ou nous vous aiguillons par téléphone.</p></div><p class="formulaire-magasin">Vous préférez en parler de vive voix ? Appelez le <a data-goatcounter-click="appel" data-goatcounter-title="Appel" data-goatcounter-referrer="/espace-pro" href="tel:+3264460772">064 46 07 72</a> ou passez au magasin, <a data-goatcounter-click="itineraire" data-goatcounter-title="Itinéraire" data-goatcounter-referrer="/espace-pro" href="https://www.google.com/maps/search/?api=1&amp;query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&amp;query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY" target="_blank" rel="noopener">Route de Charleroi 160/1, 7134 Leval-Trahegnies<span class="visuellement-cache"> (nouvel onglet)</span></a>. <a href="magasin-contact">Horaires et accès</a>.</p><p class="formulaire-magasin">Vous pouvez aussi nous écrire à <a data-goatcounter-click="email" data-goatcounter-title="E-mail" data-goatcounter-referrer="/espace-pro" href="mailto:info@fony.be">info@fony.be</a> ou sur <a href="https://wa.me/3264460772" target="_blank" rel="noopener">WhatsApp<span class="visuellement-cache"> (nouvel onglet)</span></a>.</p>
     </div>
-    <form class="formulaire" action="https://formsubmit.co/info@fony.be" method="post" enctype="multipart/form-data" data-formulaire>
-      <input type="hidden" name="_subject" value="Demande pro via fony.be">
-      <input type="hidden" name="_captcha" value="false"><input type="hidden" name="_blacklist" value="backlinks, guest post, link building, seo services, buy followers, viagra">
-      <input type="hidden" name="_next" value="https://fony.be/merci">
-      <input type="hidden" name="source" value="espace-pro">
-      <div class="formulaire-pot" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+    <form class="formulaire" action="https://api.web3forms.com/submit" method="post" data-formulaire>
+      <input type="hidden" name="access_key" value="fd1edf5b-b095-41c1-b0fb-580b4a380f1f">
+      <input type="hidden" name="subject" value="Demande pro via fony.be">
+      <input type="hidden" name="from_name" value="Site fony.be">
+      <input type="hidden" name="redirect" value="https://fony.be/merci">
+      <input type="hidden" name="source" value="espace-pro"><div class="formulaire-pot" aria-hidden="true"><label>Ne pas cocher <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <p class="formulaire-note">Les champs marqués <span aria-hidden="true">*</span><span class="visuellement-cache">d’un astérisque</span> sont obligatoires.</p>
       <div class="champ"><label for="f-societe">Société (si vous en avez une)</label>
         <input id="f-societe" name="societe" type="text" autocomplete="organization"></div>
@@ -182,9 +182,7 @@
       <div class="champ"><label for="f-tel">Téléphone</label>
         <input id="f-tel" name="tel" type="tel" autocomplete="tel" aria-describedby="f-tel-aide"></div>
       <p class="formulaire-erreur champ--large" id="f-erreur-contact" data-erreur-contact hidden>Indiquez un e-mail ou un téléphone pour que nous puissions vous répondre.</p>
-<p class="formulaire-note champ--large" id="f-tel-aide">E-mail ou téléphone, au choix.</p>      <div class="champ champ--large"><label for="f-photo">Une photo ou un plan (facultatif)</label><input id="f-photo" name="attachment" type="file" accept="image/jpeg,image/png" aria-describedby="f-photo-aide"><p class="formulaire-note" id="f-photo-aide">Une seule image, JPG ou PNG, 10 Mo maximum.</p></div>
-      <p class="formulaire-erreur champ--large" id="f-photo-erreur" data-erreur-photo hidden>La photo dépasse 10 Mo : choisissez-en une plus légère ou envoyez-la-nous par e-mail.</p>
-      <div class="champ champ--large"><label for="f-message">Votre projet</label><textarea id="f-message" name="message" rows="5"></textarea></div>
+<p class="formulaire-note champ--large" id="f-tel-aide">E-mail ou téléphone, au choix.</p>      <div class="champ champ--large"><label for="f-message">Votre projet</label><textarea id="f-message" name="message" rows="5"></textarea></div>
 <div class="champ champ--large champ--case"><input id="f-consentement" name="consentement" type="checkbox" required><label for="f-consentement">J’accepte que Fony utilise ces informations pour me recontacter au sujet de ma demande.</label></div>
       <p class="formulaire-note formulaire-confidentialite champ--large"><a href="confidentialite" target="_blank" rel="noopener">Politique de confidentialité<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
       <div class="champ--large"><button class="bouton bouton--plein" type="submit">Envoyer la demande</button></div>

@@ -74,29 +74,7 @@ globalThis.moteurCatalogue = (() => {
     img.srcset = [...sources].map(([largeur, chemin]) => chemin + " " + largeur + "w").join(", ");
     img.src = chemin(petite ? 480 : 1400);
   }
-  function preparerLiensDevis(whatsapp, email, lignes) {
-    const destinataire = encodeURIComponent(email).replace("%40", "@");
-    const prefixeEmail = "mailto:" + destinataire + "?subject=" + encodeURIComponent("Demande de devis – Catalogue FONY") + "&body=";
-    const prefixeWhatsApp = whatsapp ? whatsapp + "?text=" : "";
-    // Garder les mêmes articles dans les deux messages, même si les liens n’ont pas la même longueur.
-    const limite = 2000 - Math.max(prefixeEmail.length, prefixeWhatsApp.length);
-    const suite = encodeURIComponent("\r\n(Sélection partielle, suite dans un deuxième message.)");
-    let corps = encodeURIComponent("Bonjour FONY, je souhaite un devis pour ma sélection.");
-    const fins = [corps.length];
-    for (const ligne of lignes) {
-      const ajout = encodeURIComponent("\r\n" + ligne.replace(/\r\n|\r|\n/g, "\r\n"));
-      if (corps.length + ajout.length > limite) {
-        while (fins[fins.length - 1] + suite.length > limite) fins.pop();
-        corps = corps.slice(0, fins[fins.length - 1]) + suite;
-        break;
-      }
-      corps += ajout;
-      fins.push(corps.length);
-    }
-    return {email: prefixeEmail + corps, whatsapp: whatsapp ? prefixeWhatsApp + corps.replaceAll("%0D%0A", "%0A") : "",
-      inclus: fins.length - 1};
-  }
-  return {normaliser, indexerRecherche, paginer, panacher, adapterImage, preparerLiensDevis};
+  return {normaliser, indexerRecherche, paginer, panacher, adapterImage};
 })();
 
 "use strict";
@@ -171,10 +149,21 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
 
 "use strict";
 
+function lienMessageWhatsApp(numero, message) {
+  if (!/^https:\/\/wa\.me\/[1-9]\d{6,14}$/.test(numero)) throw new Error("Numéro WhatsApp international invalide.");
+  const lien = numero + "?text=" + encodeURIComponent(message);
+  // Pour un lien très long, le client copie le message complet dans la conversation.
+  const aCopier = lien.length > 6000;
+  return {message, aCopier, url: aCopier ? numero : lien};
+}
+
 globalThis.whatsappCatalogue = Object.freeze({
+  preparerDevis(numero, lignes) {
+    if (!numero || !lignes.length) return null;
+    return lienMessageWhatsApp(numero, ["Bonjour FONY, je souhaite un devis pour ma sélection.", ...lignes].join("\n"));
+  },
   preparerDemande(numero, lignes, {question = false} = {}) {
     if (!numero || !lignes.length) return null;
-    if (!/^https:\/\/wa\.me\/[1-9]\d{6,14}$/.test(numero)) throw new Error("Numéro WhatsApp international invalide.");
     const articles = lignes.map((ligne, i) => {
       if (!ligne.nom || !/^https:\/\/fony\.be\//.test(ligne.url)) throw new Error("Modèle ou lien FONY manquant.");
       if (ligne.quantite != null && (!Number.isSafeInteger(ligne.quantite) || ligne.quantite < 1)) {
@@ -193,12 +182,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       ? "Bonjour FONY, je souhaite des renseignements sur ce modèle :"
       : "Bonjour FONY, voici ma sélection pour préparer une visite au magasin :")
       + "\n\n" + articles.join("\n\n");
-    const conversation = numero;
-    const lien = conversation + "?text=" + encodeURIComponent(message);
-    // Seuil de précaution du site, pas une limite annoncée par WhatsApp.
-    // Au-delà, le texte complet reste à copier : aucune ligne n'est tronquée.
-    const aCopier = lien.length > 6000;
-    return {message, aCopier, url: aCopier ? conversation : lien};
+    return lienMessageWhatsApp(numero, message);
   }
 });
 
@@ -213,7 +197,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   const motifDestockage = parId("motif-destockage");
   const collections = { prix: "Sélection prix", "en-vue": "Modèles en vue", "meilleures-ventes": "Meilleures ventes FONY", promotions: "Promotions FONY" };
   const fiche = parId("fiche"), devis = parId("devis");
-  const lienWhatsApp = parId("envoyer-whatsapp"), lienEmail = parId("envoyer-email");
+  const lienWhatsApp = parId("envoyer-whatsapp");
   const lignes = parId("lignes-devis"), etat = parId("etat-devis");
   const boutonsRayons = [...parId("rayons").querySelectorAll("[data-rayon]")];
   const boutonsVues = [...document.querySelectorAll("#navigation-commerciale [data-vue]")];
@@ -1105,31 +1089,22 @@ globalThis.whatsappCatalogue = Object.freeze({
       + "\nhttps://fony.be/catalogue" + ancre(p, v);
   }
 
-  function actualiserLiensDevis() {
+  function actualiserLienDevis() {
     const whatsapp = lienWhatsApp.dataset.whatsapp;
-    lienWhatsApp.hidden = !whatsapp;
+    parId("contact-whatsapp").hidden = !whatsapp;
     const invalide = [...lignes.querySelectorAll(".champ-quantite")].find(champ =>
       !compteValide(champ.value, panier.get(champ.dataset.ligne).v));
-    const selection = [...panier.values()].map(ligneDevis);
-    const demande = selection.length && !invalide
-      ? globalThis.moteurCatalogue.preparerLiensDevis(whatsapp, lienEmail.dataset.email, selection) : null;
-    for (const [lien, url] of [[lienWhatsApp, demande?.whatsapp], [lienEmail, demande?.email]]) {
-      if (url) {
-        lien.href = url;
-        lien.removeAttribute("aria-disabled");
-      } else {
-        lien.removeAttribute("href");
-        lien.setAttribute("aria-disabled", "true");
-      }
+    const demande = invalide ? null : globalThis.whatsappCatalogue.preparerDevis(whatsapp, Array.from(panier.values(), ligneDevis));
+    if (demande) {
+      lienWhatsApp.href = demande.url;
+      lienWhatsApp.removeAttribute("aria-disabled");
+    } else {
+      lienWhatsApp.removeAttribute("href");
+      lienWhatsApp.setAttribute("aria-disabled", "true");
     }
-    const tronque = demande && demande.inclus < selection.length;
-    const avis = parId("devis-tronque");
-    avis.hidden = !tronque;
-    avis.textContent = tronque ? "Votre sélection est longue. Le premier message reprend " + demande.inclus
-      + (demande.inclus > 1 ? " lignes sur " : " ligne sur ") + selection.length
-      + ". Copiez les articles restants avant d’ouvrir votre message." : "";
-    parId("suite-devis").hidden = !tronque;
-    parId("texte-suite-devis").value = tronque ? selection.slice(demande.inclus).join("\n") : "";
+    lienWhatsApp.textContent = demande?.aCopier ? "Ouvrir WhatsApp après copie" : "Ouvrir mon devis dans WhatsApp";
+    parId("copie-devis").hidden = !demande?.aCopier;
+    parId("message-devis").value = demande?.aCopier ? demande.message : "";
     etat.textContent = invalide ? "Vérifiez la quantité pour " + panier.get(invalide.dataset.ligne).p.modele + "."
       : !panier.size ? "Votre devis est vide. Choisissez un modèle pour préparer votre visite." : "";
   }
@@ -1165,7 +1140,7 @@ globalThis.whatsappCatalogue = Object.freeze({
         if (compteValide(champ.value, v)) {
           entree.q = Number(champ.value); garder(); actualiserTotal();
         }
-        actualiserLiensDevis();
+        actualiserLienDevis();
       });
       label.append(champ);
       const retirer = bouton("retirer-ligne", "Retirer", () => {
@@ -1177,7 +1152,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       retirer.setAttribute("aria-label", "Retirer " + p.modele + ", " + v.libelleChoix);
       actions.append(label, retirer); ligne.append(info, actions); lignes.append(ligne);
     }
-    actualiserLiensDevis();
+    actualiserLienDevis();
   }
 
   async function montrerDevis(origine) {
@@ -1232,11 +1207,9 @@ globalThis.whatsappCatalogue = Object.freeze({
   window.addEventListener("hashchange", lireAncre);
   window.addEventListener("popstate", lireAncre);
 
-  for (const lien of [lienWhatsApp, lienEmail]) {
-    lien.addEventListener("click", e => {
-      if (verifierJour() || !lien.hasAttribute("href")) e.preventDefault();
-    });
-  }
+  lienWhatsApp.addEventListener("click", e => {
+    if (verifierJour() || !lienWhatsApp.hasAttribute("href")) e.preventDefault();
+  });
 
   function verifierJour() {
     if (!offresDuJour()) return false;

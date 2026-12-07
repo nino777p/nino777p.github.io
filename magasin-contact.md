@@ -13,7 +13,7 @@ Depuis 1991
 
 FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez notre showroom sur la route de Charleroi, entre Binche et La Louvière, du lundi au samedi.
 
-[Écrire sur WhatsApp](https://wa.me/3264460772) [Mon projet](https://fony.be/magasin-contact#visite) [Appeler](tel:+3264460772)
+[Mon projet](https://fony.be/magasin-contact#visite) [Écrire sur WhatsApp](https://wa.me/3264460772) [Appeler](tel:+3264460772)
 
 ## Infos pratiques
 
@@ -94,10 +94,7 @@ Mon projet
 
 Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous vous répondons ou nous convenons d’un rendez-vous pour préparer votre visite.
 
-[Écrire sur WhatsApp](https://wa.me/3264460772) Le plus rapide : nous vous répondons pendant les heures d’ouverture. Vous pouvez aussi remplir le formulaire.
-
 - Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
-- Une photo de la pièce, si vous l’avez.
 
 Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be) ou sur [WhatsApp](https://wa.me/3264460772).
 

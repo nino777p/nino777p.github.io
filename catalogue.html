@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://fony.be/catalogue">
 <link rel="alternate" type="text/markdown" href="catalogue.md" title="Version texte pour les assistants">
 <meta name="theme-color" content="#F3F1EC">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fony.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://fony.goatcounter.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
@@ -120,17 +120,15 @@
     <p id="etat-devis" aria-live="polite"></p>
     <section id="section-contact" hidden>
       <h3>Demander mon devis</h3>
-      <p>Votre sélection s’ouvre dans votre application. Vous pouvez relire le message avant de l’envoyer au magasin.</p>
-      <p id="devis-tronque" role="status" hidden></p>
-      <div id="suite-devis" hidden>
-        <label for="texte-suite-devis">Articles à copier dans un deuxième message</label>
-        <textarea id="texte-suite-devis" rows="4" readonly></textarea>
+      <div id="contact-whatsapp" class="canal-whatsapp">
+        <p>Vous pouvez relire votre sélection dans WhatsApp avant de l’envoyer au magasin.</p>
+        <div id="copie-devis" hidden>
+          <label for="message-devis">Copiez le message complet ci-dessous, puis collez-le dans WhatsApp.</label>
+          <textarea id="message-devis" rows="4" readonly></textarea>
+        </div>
+        <a id="envoyer-whatsapp" data-whatsapp="https://wa.me/3264460772" class="action-principale">Ouvrir mon devis dans WhatsApp</a>
       </div>
-      <div class="envois-devis">
-        <a id="envoyer-whatsapp" data-whatsapp="https://wa.me/3264460772" class="action-principale" aria-describedby="devis-tronque">Ouvrir mon devis dans WhatsApp</a>
-        <a id="envoyer-email" data-email="info@fony.be" class="action-secondaire" aria-describedby="devis-tronque">Envoyer par e-mail</a>
-      </div>
-      <p>Vous pouvez aussi appeler le <a data-telephone href="tel:+3264460772">064 46 07 72</a>.</p>
+      <p>Sans WhatsApp, vous pouvez appeler le <a data-telephone href="tel:+3264460772">064 46 07 72</a> ou passer au magasin.</p>
       <a href="/confidentialite">Politique de confidentialité</a>
     </section>
   </dialog>
