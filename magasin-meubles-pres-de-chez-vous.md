@@ -82,7 +82,7 @@ Chez vous
 
 - ### Livraison et installation
 
-  Nous livrons et installons nous-mêmes dans toutes ces localités, comme dans le reste du Hainaut et la province de Namur.
+  Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon.
 - ### Côté français
 
   Nous livrons aussi dans le nord de la France, principalement près de la frontière : Jeumont, Marpent et les communes voisines d’Erquelinnes.
@@ -145,7 +145,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Oui : nous livrons nous-mêmes dans toutes les localités citées sur cette page. La livraison est comprise dans nos prix.
+Oui, si vous habitez le Hainaut, la province de Namur, Nivelles ou le nord de la France près de la frontière, même si votre commune n’est pas citée sur notre site. Nous livrons et installons nous-mêmes. La livraison est comprise dans nos prix. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour. Ailleurs en Belgique, dont Bruxelles : sur demande, indiquez-nous votre code postal.
 
 ### Combien de temps faut-il pour venir au magasin ?
 

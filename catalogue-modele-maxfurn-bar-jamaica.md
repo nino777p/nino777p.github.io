@@ -1,4 +1,6 @@
-# Maxfurn Jamaica
+# Jamaica
+
+> Chaise de bar Maxfurn Jamaica aux formes arrondies : dossier galbé échancré, tissu Zorro (Anthracite, Clay, Sand), repose-pieds. H 106 cm.
 
 Chaise de bar en tissu. Pieds noirs.
 

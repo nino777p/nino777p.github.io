@@ -1,4 +1,6 @@
-# Maxfurn Mace
+# Mace
+
+> Chaise Maxfurn Mace, style industriel : dossier galbé à poignée et surpiqûres, tissu Zorro aspect vieilli, pieds noirs. H 87 × L 53 cm.
 
 Chaise de salle à manger en tissu. Pieds noirs.
 

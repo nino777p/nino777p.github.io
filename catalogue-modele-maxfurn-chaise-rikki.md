@@ -1,4 +1,6 @@
-# Maxfurn Rikki
+# Rikki
+
+> Chaise Maxfurn Rikki, style rétro : dossier arrondi détaché de l’assise, surpiqûres horizontales, tissu Zorro, pieds fins noirs. H 84 cm.
 
 Chaise de salle à manger en tissu. Pieds noirs.
 

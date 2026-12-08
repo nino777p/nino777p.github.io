@@ -1,4 +1,6 @@
-# Maxfurn Tesla
+# Tesla
+
+> Chaise Maxfurn Tesla : dossier aux facettes géométriques, tissu Softyl Cognac aspect cuir vieilli, pieds fuselés noirs. H 90 × L 52 cm.
 
 Chaise de salle à manger en tissu. Pieds noirs.
 

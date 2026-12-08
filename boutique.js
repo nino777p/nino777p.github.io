@@ -220,7 +220,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   const prixUnitaire = (p, montant) => montant == null ? "Sur devis" : euro.format(montant) + " " + unite(p);
   function explicationDevis(p) {
     const debut = p.rayon === "Salon" ? "Le prix dépend de la composition et du revêtement." : "Le prix dépend des dimensions et de la finition.";
-    return debut + " Choisissez votre version et demandez un devis gratuit, livraison comprise.";
+    return [debut, "Choisissez votre version et demandez un devis gratuit.", window.contactFony?.livraison].filter(Boolean).join(" ");
   }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
   function dateISO(texte) {

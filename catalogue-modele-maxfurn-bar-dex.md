@@ -1,4 +1,6 @@
-# Maxfurn Dex
+# Dex
+
+> Chaise de bar Maxfurn Dex : dossier capitonné à carreaux, tissu Zorro (Anthracite, Cognac, Moss), pieds noirs et repose-pieds. H 103 cm.
 
 Chaise de bar en tissu. Pieds noirs.
 

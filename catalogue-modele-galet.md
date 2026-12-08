@@ -4,6 +4,10 @@
 
 La forme arrondie du plateau Galet adoucit les lignes du salon. La configuration Marquina CT214MM référencée mesure 92 × 76 × H33 cm ; son plateau associe 6 mm de céramique à 6 mm de verre et repose sur un piètement en acier laqué noir mat. Pour vérifier que la table s’intègre devant votre canapé, tracez son encombrement au sol et comparez la hauteur à celle de l’assise. Le fabricant propose d’autres finitions et hauteurs : confirmez la configuration au devis.
 
+## Voir aussi
+
+- [Les tables basses Akante](https://fony.be/tables-akante#tables-basses)
+
 ## Configurations et dimensions
 
 - Marquina · 92 × 76 cm · 92 × 76 × H33 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=galet&variante=CT214MM)

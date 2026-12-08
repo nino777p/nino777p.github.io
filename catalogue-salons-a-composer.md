@@ -1,5 +1,14 @@
 # Salons Max Divani à composer
 
+**Un salon à composer selon votre pièce.** Un canapé vous plaît en magasin, mais sa taille ne convient pas à votre pièce ? La plupart de nos salons se composent autrement. Selon le modèle, vous choisissez :
+
+- deux canapés face à face (un trois places et un deux places) ;
+- un canapé d’angle ou une méridienne ;
+- les éléments et leurs dimensions ;
+- le tissu ou le cuir.
+
+Mesurez chaque mur séparément, puis venez au magasin avec ces mesures : nous vous conseillons sur place. Comparez aussi les versions de chaque modèle ci-dessous.
+
 [Mon devis](https://fony.be/catalogue#devis)
 
 ## Coffee

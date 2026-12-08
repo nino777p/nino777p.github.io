@@ -1,4 +1,6 @@
-# Maxfurn Argentina
+# Maxfurn Argentina, chaise de salle à manger pivotante
+
+> Chaise Maxfurn Argentina, style contemporain aux formes arrondies : dossier enveloppant en tissu Sneak, piètement pivotant noir, avec ou sans accoudoirs.
 
 Chaise de salle à manger en tissu. Piètement pivotant noir.
 

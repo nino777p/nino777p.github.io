@@ -1,4 +1,6 @@
-# Maxfurn Bologna
+# Bologna
+
+> Chaise de bar Maxfurn Bologna, style contemporain : accoudoirs, tissu Miami, pieds noirs et repose-pieds. H 104 × L 58 × P 65 cm.
 
 Chaise de bar en tissu. Pieds noirs.
 

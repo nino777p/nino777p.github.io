@@ -1,4 +1,6 @@
-# Maxfurn Scala
+# Scala
+
+> Chaise Maxfurn Scala, style industriel : dossier facetté à poignée, tissu Luxor aspect vieilli, pieds noirs à croisillon. H 91 × L 51 cm.
 
 Chaise de salle à manger en tissu. Pieds noirs.
 

@@ -1,4 +1,6 @@
-# Maxfurn Argentina
+# Maxfurn Argentina, chaise de bar (chaise haute)
+
+> Chaise de bar Maxfurn Argentina, style contemporain aux formes arrondies : tissu Sneak, pieds noirs et repose-pieds. Hauteur totale 135 cm.
 
 Chaise de bar en tissu. Pieds noirs.
 

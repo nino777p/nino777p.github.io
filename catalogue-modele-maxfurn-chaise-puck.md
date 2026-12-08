@@ -1,4 +1,6 @@
-# Maxfurn Puck
+# Puck
+
+> Chaise Maxfurn Puck, style industriel : accoudoirs, dossier à poignée et surpiqûres verticales, tissu Zorro, pieds noirs. H 90 × L 57 cm.
 
 Chaise de salle à manger en tissu. Pieds noirs.
 

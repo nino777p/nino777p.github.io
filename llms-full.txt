@@ -4,7 +4,7 @@
 
 FONY — MEUBLES SRL, magasin de meubles depuis 1991. Adresse : Route de Charleroi 160/1, 7134 Leval-Trahegnies (Hainaut, Belgique). Téléphone : 064 46 07 72. E-mail : info@fony.be.
 Horaires : lundi 13h30–18h30 ; mardi au samedi 10h30–18h30 ; fermé le dimanche.
-Livraison et installation par nos soins dans le Hainaut et la province de Namur (Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l'Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur et alentours). Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. La livraison est comprise dans nos prix. Communes desservies, notamment : Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l'Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, et les localités alentour. Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
 Aucun prix n’est publié sur ce site.
 
 ## À savoir
@@ -3146,6 +3146,8 @@ Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur de
 ---
 
 # Catalogue de meubles FONY
+
+La livraison est comprise dans nos prix.
 
 - [Maxfurn Dario](https://fony.be/catalogue-modele-dario)
 - [Akante Kheops](https://fony.be/tables-akante-kheops)
@@ -7734,7 +7736,7 @@ Chez vous
 
 - ### Livraison et installation
 
-  Nous livrons et installons nous-mêmes dans toutes ces localités, comme dans le reste du Hainaut et la province de Namur.
+  Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon.
 - ### Côté français
 
   Nous livrons aussi dans le nord de la France, principalement près de la frontière : Jeumont, Marpent et les communes voisines d’Erquelinnes.
@@ -7797,7 +7799,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Oui : nous livrons nous-mêmes dans toutes les localités citées sur cette page. La livraison est comprise dans nos prix.
+Oui, si vous habitez le Hainaut, la province de Namur, Nivelles ou le nord de la France près de la frontière, même si votre commune n’est pas citée sur notre site. Nous livrons et installons nous-mêmes. La livraison est comprise dans nos prix. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour. Ailleurs en Belgique, dont Bruxelles : sur demande, indiquez-nous votre code postal.
 
 ### Combien de temps faut-il pour venir au magasin ?
 
@@ -11667,7 +11669,7 @@ Les soldes d’hiver ont lieu du samedi 2 janvier au 31 janvier 2027. Vous n’�
 
 - Du 2 au 31 janvier 2027
 - Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Livraison comprise, par nos soins
+- Nous livrons nous-mêmes. La livraison est comprise dans nos prix.
 
 Comment ça se passe
 
@@ -14205,6 +14207,15 @@ Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur de
 ---
 
 # Salons Max Divani à composer
+
+**Un salon à composer selon votre pièce.** Un canapé vous plaît en magasin, mais sa taille ne convient pas à votre pièce ? La plupart de nos salons se composent autrement. Selon le modèle, vous choisissez :
+
+- deux canapés face à face (un trois places et un deux places) ;
+- un canapé d’angle ou une méridienne ;
+- les éléments et leurs dimensions ;
+- le tissu ou le cuir.
+
+Mesurez chaque mur séparément, puis venez au magasin avec ces mesures : nous vous conseillons sur place. Comparez aussi les versions de chaque modèle ci-dessous.
 
 [Mon devis](https://fony.be/catalogue#devis)
 

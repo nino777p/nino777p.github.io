@@ -20,7 +20,7 @@ Les soldes d’hiver ont lieu du samedi 2 janvier au 31 janvier 2027. Vous n’�
 
 - Du 2 au 31 janvier 2027
 - Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Livraison comprise, par nos soins
+- Nous livrons nous-mêmes. La livraison est comprise dans nos prix.
 
 Comment ça se passe
 

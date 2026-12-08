@@ -3,3 +3,6 @@
 .raccord-configurations th, .raccord-configurations td { padding: .8rem; border-bottom: 1px solid currentColor; text-align: start; vertical-align: top; }
 .raccord-configurations td:first-child { min-width: 12rem; }
 .raccord-configurations a { text-decoration: underline; text-underline-offset: .15rem; }
+/* (08/12/2026) Salons à composer : liste « selon le modèle, vous choisissez » du bloc d'introduction */
+.sc-intro .sc-conseil-choix { max-width: 65ch; margin-top: .5rem; padding-left: 1.3rem; list-style: disc; color: var(--encre-2); }
+.sc-intro .sc-conseil-choix li + li { margin-top: .2rem; }

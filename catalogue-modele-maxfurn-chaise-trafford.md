@@ -1,4 +1,6 @@
-# Maxfurn Trafford
+# Trafford
+
+> Chaise Maxfurn Trafford, style contemporain : coque enveloppante, intérieur en tissu Art, extérieur en tissu Chicago, piètement pivotant noir.
 
 Chaise de salle à manger en tissu. Piètement pivotant noir.
 

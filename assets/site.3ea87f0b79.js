@@ -418,7 +418,7 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
     function texteErreur(c) {
       if (c.type === 'checkbox') return 'Cochez cette case pour que nous puissions vous recontacter.';
       if (c.name === 'tel' && c.required) return 'Indiquez un téléphone pour être rappelé ou recevoir une visite chez vous.';
-      if (c.type === 'email' && c.value.trim()) return 'Cette adresse e-mail semble incomplète (exemple : nom@domaine.be).';
+      if (c.type === 'email' && c.value.trim()) return 'Cette adresse e-mail semble incomplète. Vérifiez le nom et le domaine de votre adresse.';
       var l = f.querySelector('label[for="' + c.id + '"]');
       return 'Indiquez ' + (l ? 'votre ' + l.textContent.replace(/\*|\(facultatif\)/g, '').trim().toLowerCase() : 'ce champ') + '.';
     }
