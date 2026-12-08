@@ -193,6 +193,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   const recherche = parId("recherche"), famille = parId("famille"), marque = parId("marque");
   const budget = parId("budget"), tri = parId("tri"), grille = parId("grille");
   const facettes = ["couleur", "matiere", "style"].map(parId).filter(Boolean);
+  const style = parId("style");
   const commercial = parId("selection-commerciale");
   const motifDestockage = parId("motif-destockage");
   const collections = { prix: "Sélection prix", "en-vue": "Modèles en vue", "meilleures-ventes": "Meilleures ventes FONY", promotions: "Promotions FONY" };
@@ -473,10 +474,24 @@ globalThis.whatsappCatalogue = Object.freeze({
     }
   }
 
+  function actualiserTitreRayon() {
+    parId("titre-rayon").textContent = vue === "catalogue"
+      ? [rayon, style?.value].filter(Boolean).join(" · ") || titreInitial : titresVues[vue];
+  }
+
   async function afficherGrille() {
     const demande = ++revisionAffichage;
     try {
       if (bibliotheque && !bibliotheque.indexCharge(rayon)) {
+        actualiserTitreRayon();
+        if (style?.value) {
+          grille.replaceChildren();
+          parId("compte").textContent = "";
+          parId("pagination").hidden = true;
+          parId("vide").hidden = true;
+          const vedette = parId("dario-vedette");
+          if (vedette) vedette.hidden = true;
+        }
         messageChargement("Recherche dans le catalogue…");
         await bibliotheque.chargerIndex(rayon);
         jour = ""; offresDuJour();
@@ -508,7 +523,10 @@ globalThis.whatsappCatalogue = Object.freeze({
     for (const f of facettes) {
       const valeurs = new Set(duRayon.flatMap(({ p, variantes }) => variantes.flatMap(v => attributs(p, v, f.id))));
       f.closest("[data-facette]").hidden = !valeurs.size;
-      if (!valeurs.has(f.value)) f.value = "";
+      if (f.value && !valeurs.has(f.value)) {
+        f.value = "";
+        if (f === style && location.hash.startsWith("#style=")) naviguer("", true);
+      }
     }
     const candidats = [];
     for (const { p, variantes: offertes } of duRayon) {
@@ -596,7 +614,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const total = bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value && vue === "catalogue"
       ? catalogueProgressif.total : visibles.length;
     parId("compte").textContent = total + (total > 1 ? " modèles" : " modèle");
-    parId("titre-rayon").textContent = vue === "catalogue" ? rayon || titreInitial : titresVues[vue];
+    actualiserTitreRayon();
     parId("rayon-courant").textContent = [titresVues[vue], rayon].filter(Boolean).join(" / ") || rayonInitial;
     document.body.dataset.vue = vue;
     for (const b of boutonsVues) {
@@ -633,12 +651,24 @@ globalThis.whatsappCatalogue = Object.freeze({
     }
   }
 
-  function effacer() {
+  const codeStyle = libelle => normaliser(libelle).replaceAll(" ", "-");
+  const stylesCatalogue = catalogueProgressif?.filtres?.facettes?.style
+    ?? [...new Set(produits.flatMap(p => p.variantes.flatMap(v => attributs(p, v, "style"))))];
+  function ecrireAncreStyle() {
+    if (!style) return;
+    if (style.value) naviguer("#style=" + codeStyle(style.value), true);
+    else if (location.hash.startsWith("#style=")) naviguer("", true);
+  }
+  function reinitialiserFiltres() {
     rayon = recherche.value = famille.value = marque.value = budget.value = "";
     if (commercial) commercial.value = "";
     if (motifDestockage) motifDestockage.value = "";
     for (const f of facettes) f.value = "";
     tri.value = "selection";
+  }
+  function effacer(actualiserAncre = true) {
+    reinitialiserFiltres();
+    if (actualiserAncre) ecrireAncreStyle();
     afficherGrille();
   }
 
@@ -666,7 +696,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       && (valeur !== "evenement" || evenementVisible);
     const cible = disponible ? valeur : "catalogue";
     if (valeur && !disponible) remplacerVueURL(cible, true);
-    if (cible !== vue) { vue = cible; effacer(); }
+    if (cible !== vue) { vue = cible; effacer(false); }
   }
   for (const b of boutonsVues) b.addEventListener("click", () => choisirVue(b.dataset.vue));
   for (const b of boutonsRayons) b.addEventListener("click", () => {
@@ -688,8 +718,16 @@ globalThis.whatsappCatalogue = Object.freeze({
     });
   }
   parId("reessayer-chargement").addEventListener("click", () => {
-    if (location.hash) lireAncre(); else afficherGrille();
+    if (location.hash && !location.hash.startsWith("#style=")) lireAncre(); else afficherGrille();
   });
+  parId("aller-aux-meubles")?.addEventListener("click", e => {
+    if (!location.hash.startsWith("#style=") || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    const collection = parId("collection");
+    collection.focus({preventScroll:true});
+    collection.scrollIntoView({block:"start"});
+  });
+  style?.addEventListener("change", ecrireAncreStyle);
   for (const n of [famille, marque, budget, tri, commercial, motifDestockage, ...facettes].filter(Boolean)) n.addEventListener("change", afficherGrille);
   for (const n of document.querySelectorAll("#reinitialiser,[data-effacer-filtres]")) n.addEventListener("click", () => {
     if (n.dataset.retourCatalogue === "true") {
@@ -1182,7 +1220,22 @@ globalThis.whatsappCatalogue = Object.freeze({
     try { p = params.get("produit") ? await trouverModele(params.get("produit")) : null; }
     catch { messageChargement("Ce modèle n’a pas pu être chargé. Réessayez ou contactez le magasin.", true); return; }
     if (location.hash !== adresse) return;
-    if (!p) { fermer(fiche); return; }
+    if (!p) {
+      fermer(fiche);
+      if (!style) return;
+      const code = params.get("style");
+      const valeur = stylesCatalogue.find(libelle => codeStyle(libelle) === code) || "";
+      if (style.value !== valeur) {
+        if (valeur) {
+          reinitialiserFiltres();
+          assortirOptions(style, stylesCatalogue);
+          style.closest("[data-facette]").hidden = false;
+        }
+        style.value = valeur;
+        await afficherGrille();
+      }
+      return;
+    }
     const section = p.variantes.filter(dansVue);
     const cible = params.get("variante");
     const depuisGrille = fiche.open && produitOuvert?.id === p.id && optionsFiche.some(v => v.cle === cible);
