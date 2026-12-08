@@ -223,6 +223,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     return [debut, "Choisissez votre version et demandez un devis gratuit.", window.contactFony?.livraison].filter(Boolean).join(" ");
   }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
+  const tarifDevis = (p, v) => prixDuJour(v) == null ? "À chiffrer" : tarif(p, v);
   function dateISO(texte) {
     if (typeof texte !== "string" || !/^\d{4}-\d\d-\d\d$/.test(texte)) return false;
     const date = new Date(texte + "T00:00:00Z");
@@ -1085,7 +1086,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const reference = referenceDevis(v);
     return [q + " × " + p.marque + " " + p.modele, !reference && p.famille, v.libelleChoix, v.dimensions,
       v.pietement && "Piètement " + v.pietement, modulesDuPlan(v), reference,
-      prixDuJour(v) != null && tarif(p, v)].filter(Boolean).join(" · ")
+      tarifDevis(p, v)].filter(Boolean).join(" · ")
       + "\nhttps://fony.be/catalogue" + ancre(p, v);
   }
 
@@ -1132,7 +1133,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       const ligne = element(lignes.matches("ol,ul") ? "li" : "div", "ligne-devis");
       const info = element("div", "ligne-info"), actions = element("div", "ligne-actions");
       info.append(element("strong", "", p.modele), element("span", "", [p.marque, v.libelleChoix, v.pietement, referenceDevis(v), v.dimensions, modulesDuPlan(v)].filter(Boolean).join(" · ")),
-        element("span", "", tarif(p, v)));
+        element("span", "", tarifDevis(p, v)));
       const label = element("label", "fiche-champ", "Quantité"), champ = quantite(v, q, "Quantité pour " + p.modele + ", " + v.libelleChoix);
       champ.dataset.ligne = cle;
       if (drafts.has(cle)) champ.value = drafts.get(cle);
