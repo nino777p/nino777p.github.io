@@ -277,7 +277,7 @@ Buffets et dressoirs
 
 ## Le rangement qui accompagne la table.
 
-Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak).
+Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak).
 
 - (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
 
@@ -288,7 +288,7 @@ Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Ca
   Voir la collection Movis
 - (Photo : Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris)
 
-  ### [Cattelan Italia](https://fony.be/tables-cattelan#dressoirs)
+  ### [Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
 
   Le dressoir Kayak et ses façades à facettes. Sur commande.
 

@@ -51,6 +51,8 @@ Ce site ne dépose aucun cookie : ni cookie de mesure d’audience, ni cookie p
 
 Les vidéos de nos réalisations sont hébergées par Instagram (Meta). Leur lecteur ne se charge que si vous cliquez sur « Lire la vidéo ici » : avant ce clic, aucune donnée n’est envoyée à Instagram. Une fois le lecteur chargé, Instagram peut déposer ses propres cookies et collecter des données selon sa politique. Vous pouvez aussi ouvrir la vidéo directement sur Instagram, ou ne pas la lancer.
 
+Sur les fiches produits qui proposent une vidéo YouTube, l’image d’aperçu est servie par FONY. Si vous cliquez sur « Lire la vidéo », votre navigateur se connecte à youtube-nocookie.com pour charger le lecteur YouTube. Le lien « Voir sur YouTube » ouvre la vidéo sur le site de YouTube.
+
 Des mécanismes techniques travaillent dans votre navigateur, sans nous transmettre quoi que ce soit : une petite mémoire locale retient qu’une fenêtre d’information vous a déjà été montrée, pour ne pas vous la remontrer pendant sept jours ; et un agent de service garde les images, les polices et le logo dans le cache de votre navigateur, pour que vos visites suivantes soient plus rapides. Le Catalogue garde également votre sélection sur votre appareil pour que vous puissiez retrouver votre devis. Ces données restent sur votre appareil et s’effacent quand vous videz les données du site dans votre navigateur.
 
 ## Vos droits

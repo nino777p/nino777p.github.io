@@ -1,4 +1,4 @@
-# Tesla
+# Maxfurn Tesla
 
 > Chaise Maxfurn Tesla : dossier aux facettes géométriques, tissu Softyl Cognac aspect cuir vieilli, pieds fuselés noirs. H 90 × L 52 cm.
 

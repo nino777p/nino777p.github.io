@@ -1,4 +1,4 @@
-# Splash
+# Maxfurn Splash
 
 > Chaise Maxfurn Splash, style industriel : dossier galbé à poignée et passepoil, tissu Luxor Cognac, pieds noirs à croisillon. H 87 cm.
 

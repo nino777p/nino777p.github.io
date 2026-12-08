@@ -1,4 +1,4 @@
-# Puebla
+# Maxfurn Puebla
 
 > Chaise Maxfurn Puebla, style contemporain : accoudoirs fins, dossier facetté, tissu Miami, piètement pivotant noir. H 92 × L 56 × P 64 cm.
 

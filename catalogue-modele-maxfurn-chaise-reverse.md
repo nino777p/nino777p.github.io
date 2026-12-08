@@ -1,4 +1,4 @@
-# Reverse
+# Maxfurn Reverse
 
 > Chaise Maxfurn Reverse aux formes arrondies : dossier ovale en tissu Art (Anthracite, Beige, Dolphin), pieds fins noirs. H 91 × L 53 cm.
 

@@ -1247,7 +1247,8 @@
   "ratio": [
    3543,
    2657
-  ]
+  ],
+  "og": "ct-tyron-ambiance-og.jpg"
  },
  "ct-tyron-salle": {
   "id": "ct-tyron-salle",
@@ -4778,7 +4779,8 @@
   "ratio": [
    1920,
    937
-  ]
+  ],
+  "og": "ct-kayak-ambiance-og.jpg"
  },
  "ct-kayak-bronze": {
   "id": "ct-kayak-bronze",
@@ -8980,6 +8982,505 @@
   "ratio": [
    1500,
    830
+  ]
+ },
+ "ct-tyron-noir": {
+  "id": "ct-tyron-noir",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Table Tyron au plateau noir veiné d’or, avec des chaises grises et un buffet en métal",
+  "source": "ct-tyron-noir.jpg",
+  "w": 1200,
+  "h": 735,
+  "files": {
+   "600": "ct-tyron-noir-600.webp",
+   "900": "ct-tyron-noir-900.webp",
+   "1200": "ct-tyron-noir-1200.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-noir-600.avif",
+   "900": "ct-tyron-noir-900.avif",
+   "1200": "ct-tyron-noir-1200.avif"
+  },
+  "ratio": [
+   1200,
+   735
+  ]
+ },
+ "ct-tyron-ovale": {
+  "id": "ct-tyron-ovale",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Plateau clair aux bords arrondis, entouré de chaises en velours jaune sous des suspensions",
+  "source": "ct-tyron-ovale.jpg",
+  "w": 1200,
+  "h": 735,
+  "files": {
+   "600": "ct-tyron-ovale-600.webp",
+   "900": "ct-tyron-ovale-900.webp",
+   "1200": "ct-tyron-ovale-1200.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-ovale-600.avif",
+   "900": "ct-tyron-ovale-900.avif",
+   "1200": "ct-tyron-ovale-1200.avif"
+  },
+  "ratio": [
+   1200,
+   735
+  ]
+ },
+ "ct-tyron-pietement": {
+  "id": "ct-tyron-pietement",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Piètement croisé de la table Tyron et plateau blanc veiné, vus de près",
+  "source": "ct-tyron-pietement.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-tyron-pietement-600.webp",
+   "735": "ct-tyron-pietement-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-pietement-600.avif",
+   "735": "ct-tyron-pietement-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-tyron-vert": {
+  "id": "ct-tyron-vert",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Plateau aux veines vertes sur une base claire et foncée",
+  "source": "ct-tyron-vert.jpg",
+  "w": 1200,
+  "h": 735,
+  "files": {
+   "600": "ct-tyron-vert-600.webp",
+   "900": "ct-tyron-vert-900.webp",
+   "1200": "ct-tyron-vert-1200.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-vert-600.avif",
+   "900": "ct-tyron-vert-900.avif",
+   "1200": "ct-tyron-vert-1200.avif"
+  },
+  "ratio": [
+   1200,
+   735
+  ]
+ },
+ "ct-tyron-plateau": {
+  "id": "ct-tyron-plateau",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Deux coupes en métal sur le plateau blanc veiné de brun",
+  "source": "ct-tyron-plateau.jpg",
+  "w": 1200,
+  "h": 735,
+  "files": {
+   "600": "ct-tyron-plateau-600.webp",
+   "900": "ct-tyron-plateau-900.webp",
+   "1200": "ct-tyron-plateau-1200.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-plateau-600.avif",
+   "900": "ct-tyron-plateau-900.avif",
+   "1200": "ct-tyron-plateau-1200.avif"
+  },
+  "ratio": [
+   1200,
+   735
+  ]
+ },
+ "ct-tyron-video": {
+  "id": "ct-tyron-video",
+  "use": [
+   "table-cattelan-tyron"
+  ],
+  "credit": "Cattelan Italia Tyron Keramik",
+  "alt": "Table au plateau veiné entourée de chaises, avec le titre « Tyron Keramik Table »",
+  "source": "ct-tyron-video.jpg",
+  "w": 1280,
+  "h": 720,
+  "files": {
+   "600": "ct-tyron-video-600.webp",
+   "900": "ct-tyron-video-900.webp",
+   "1280": "ct-tyron-video-1280.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-tyron-video-600.avif",
+   "900": "ct-tyron-video-900.avif",
+   "1280": "ct-tyron-video-1280.avif"
+  },
+  "ratio": [
+   1280,
+   720
+  ]
+ },
+ "ct-kayak-miroir": {
+  "id": "ct-kayak-miroir",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Dressoir Kayak à trois portes de ton bronze, sous un miroir octogonal",
+  "source": "ct-kayak-miroir.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-kayak-miroir-600.webp",
+   "735": "ct-kayak-miroir-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-miroir-600.avif",
+   "735": "ct-kayak-miroir-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-kayak-clair": {
+  "id": "ct-kayak-clair",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Dressoir Kayak à trois portes laquées claires sous un miroir carré",
+  "source": "ct-kayak-clair.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-kayak-clair-600.webp",
+   "735": "ct-kayak-clair-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-clair-600.avif",
+   "735": "ct-kayak-clair-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-kayak-gris": {
+  "id": "ct-kayak-gris",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Dressoir Kayak à trois portes gris brossé sous un miroir ovale",
+  "source": "ct-kayak-gris.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-kayak-gris-600.webp",
+   "735": "ct-kayak-gris-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-gris-600.avif",
+   "735": "ct-kayak-gris-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-kayak-pieds": {
+  "id": "ct-kayak-pieds",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Vue rasante des façades à facettes gris brossé et des pieds fins",
+  "source": "ct-kayak-pieds.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-kayak-pieds-600.webp",
+   "735": "ct-kayak-pieds-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-pieds-600.avif",
+   "735": "ct-kayak-pieds-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-kayak-dessus": {
+  "id": "ct-kayak-dessus",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Angle du dessus du dressoir, façades à facettes et bouquet de fleurs",
+  "source": "ct-kayak-dessus.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-kayak-dessus-600.webp",
+   "735": "ct-kayak-dessus-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-dessus-600.avif",
+   "735": "ct-kayak-dessus-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-kayak-video": {
+  "id": "ct-kayak-video",
+  "use": [
+   "dressoir-cattelan-kayak"
+  ],
+  "credit": "Cattelan Italia Kayak",
+  "alt": "Façades à facettes de ton bronze, avec le titre « Kayak Sideboard »",
+  "source": "ct-kayak-video.jpg",
+  "w": 1280,
+  "h": 720,
+  "files": {
+   "600": "ct-kayak-video-600.webp",
+   "900": "ct-kayak-video-900.webp",
+   "1280": "ct-kayak-video-1280.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-kayak-video-600.avif",
+   "900": "ct-kayak-video-900.avif",
+   "1280": "ct-kayak-video-1280.avif"
+  },
+  "ratio": [
+   1280,
+   720
+  ]
+ },
+ "ct-scarlett-face": {
+  "id": "ct-scarlett-face",
+  "use": [
+   "chaise-cattelan-scarlett:hero"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaise Scarlett ML en cuir gris sur pieds en métal foncé, de trois quarts face sur fond blanc",
+  "source": "ct-scarlett-face.jpg",
+  "w": 960,
+  "h": 848,
+  "files": {
+   "600": "ct-scarlett-face-600.webp",
+   "900": "ct-scarlett-face-900.webp",
+   "960": "ct-scarlett-face-960.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-face-600.avif",
+   "900": "ct-scarlett-face-900.avif",
+   "960": "ct-scarlett-face-960.avif"
+  },
+  "ratio": [
+   960,
+   848
+  ],
+  "og": "ct-scarlett-face-og.jpg"
+ },
+ "ct-scarlett-dos": {
+  "id": "ct-scarlett-dos",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaise Scarlett ML en cuir gris, vue de trois quarts arrière sur fond blanc",
+  "source": "ct-scarlett-dos.jpg",
+  "w": 960,
+  "h": 848,
+  "files": {
+   "600": "ct-scarlett-dos-600.webp",
+   "900": "ct-scarlett-dos-900.webp",
+   "960": "ct-scarlett-dos-960.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-dos-600.avif",
+   "900": "ct-scarlett-dos-900.avif",
+   "960": "ct-scarlett-dos-960.avif"
+  },
+  "ratio": [
+   960,
+   848
+  ]
+ },
+ "ct-scarlett-table": {
+  "id": "ct-scarlett-table",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaises Scarlett ML en cuir crème autour d’une table en bois foncé",
+  "source": "ct-scarlett-table.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-table-600.webp",
+   "735": "ct-scarlett-table-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-table-600.avif",
+   "735": "ct-scarlett-table-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-scarlett-ceramique": {
+  "id": "ct-scarlett-ceramique",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaises en cuir crème autour d’une table à plateau en céramique, sur un tapis",
+  "source": "ct-scarlett-ceramique.jpg",
+  "w": 1200,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-ceramique-600.webp",
+   "900": "ct-scarlett-ceramique-900.webp",
+   "1200": "ct-scarlett-ceramique-1200.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-ceramique-600.avif",
+   "900": "ct-scarlett-ceramique-900.avif",
+   "1200": "ct-scarlett-ceramique-1200.avif"
+  },
+  "ratio": [
+   1200,
+   735
+  ]
+ },
+ "ct-scarlett-cognac": {
+  "id": "ct-scarlett-cognac",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaise Scarlett ML en cuir cognac sur pieds en métal foncé, sur un tapis",
+  "source": "ct-scarlett-cognac.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-cognac-600.webp",
+   "735": "ct-scarlett-cognac-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-cognac-600.avif",
+   "735": "ct-scarlett-cognac-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-scarlett-gris": {
+  "id": "ct-scarlett-gris",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaise en cuir gris sur pieds en métal clair près d’une table ronde en bois",
+  "source": "ct-scarlett-gris.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-gris-600.webp",
+   "735": "ct-scarlett-gris-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-gris-600.avif",
+   "735": "ct-scarlett-gris-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-scarlett-ronde": {
+  "id": "ct-scarlett-ronde",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Chaises en cuir clair sur pieds couleur bronze autour d’une table ronde, sur un tapis beige",
+  "source": "ct-scarlett-ronde.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-ronde-600.webp",
+   "735": "ct-scarlett-ronde-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-ronde-600.avif",
+   "735": "ct-scarlett-ronde-735.avif"
+  },
+  "ratio": [
+   735,
+   735
+  ]
+ },
+ "ct-scarlett-coutures": {
+  "id": "ct-scarlett-coutures",
+  "use": [
+   "chaise-cattelan-scarlett"
+  ],
+  "credit": "Cattelan Italia Scarlett ML",
+  "alt": "Détail du dossier en cuir, avec les coutures qui dessinent la coque et l’accoudoir",
+  "source": "ct-scarlett-coutures.jpg",
+  "w": 735,
+  "h": 735,
+  "files": {
+   "600": "ct-scarlett-coutures-600.webp",
+   "735": "ct-scarlett-coutures-735.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "ct-scarlett-coutures-600.avif",
+   "735": "ct-scarlett-coutures-735.avif"
+  },
+  "ratio": [
+   735,
+   735
   ]
  }
 }

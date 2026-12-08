@@ -1,4 +1,4 @@
-# Miracle
+# Maxfurn Miracle
 
 > Chaise Maxfurn Miracle, style industriel : dossier coque à poignée, tissu Softyl aspect vieilli, pieds fuselés noirs. H 88 × L 54 cm.
 

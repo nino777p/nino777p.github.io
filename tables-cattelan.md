@@ -1,28 +1,48 @@
-# Cattelan Italia : tables et dressoirs à Binche — Fony Meubles
+# Cattelan Italia | Tyron, Scarlett ML et Kayak | FONY
 
-> Cattelan Italia, design italien depuis 1979 : tables en céramique et dressoir Kayak, sur catalogue. Prix sur demande au magasin, près de Binche.
+> Tables Cattelan Italia, chaise Scarlett ML en cuir et dressoir Kayak chez FONY, près de Binche. Sur commande, conseil et devis au magasin.
 
 Adresse de la page : https://fony.be/tables-cattelan
 
-(Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+(Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
 
-(Photo : Table ovale sur pied central arrondi, chaises écrues, sous des suspensions en verre)
+(Photo : Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris)
 
 1. [Accueil](https://fony.be/)
 2. [Salle à manger](https://fony.be/tables-chaises)
 3. Cattelan Italia
 
-L’excellence du design italien
+Salle à manger et séjour
 
 # Cattelan Italia
 
-Fondée en 1979 par Giorgio et Silvia Cattelan, la maison donne du caractère aux intérieurs par les matières, les lignes et les détails de finition.
+Table Tyron Keramik, chaise Scarlett ML et dressoir Kayak. Sur commande, conseil et devis au magasin.
 
-[Mon projet table](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Découvrir Tyron, Scarlett ML et Kayak](https://fony.be/tables-cattelan#modeles) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 - Maison fondée en 1979
 - Tables fabriquées en Italie
 - Première visite et conseil offerts
+
+Notre sélection
+
+## Tyron, Scarlett ML et Kayak.
+
+- ### Table Tyron Keramik
+
+  2020 · Base en acier, plateau en céramique Marmi. Huit formats de 200 à 300 cm de long, hauteur 74 cm.
+
+  [Voir la table Tyron Keramik](https://fony.be/table-cattelan-tyron)
+- ### Chaise Scarlett ML
+
+  2024 · Chaise avec accoudoirs, pieds en métal et revêtement en cuir. 64 × 61 × 84 h cm.
+
+  [Voir la chaise Scarlett ML](https://fony.be/chaise-cattelan-scarlett)
+- ### Dressoir Kayak
+
+  2009 · Dressoir à deux ou trois portes. Largeur 147 ou 220 cm, profondeur 53 cm, hauteur 73 ou 83 cm.
+
+  [Voir le dressoir Kayak](https://fony.be/dressoir-cattelan-kayak)
 
 (Photo : Dressoir clair à facettes dans une salle à manger, près d’une table au plateau en céramique)
 
@@ -30,15 +50,15 @@ La maison
 
 ## Des tables aux dressoirs, un même goût du détail.
 
-L’univers Cattelan Italia va des tables et des chaises aux buffets et dressoirs, bibliothèques, consoles et luminaires. Au magasin, nous vous accompagnons dans le choix des modèles de notre sélection et de leurs finitions.
+Fondée en 1979 par Giorgio et Silvia Cattelan, la maison dessine aussi des bibliothèques, des consoles et des luminaires. Au magasin, nous vous accompagnons dans le choix des modèles de notre sélection et de leurs finitions.
 
 Notre sélection ne reprend pas tout le catalogue du fabricant : demandez-nous les références disponibles.
 
-[Voir notre sélection](https://fony.be/tables-cattelan#modeles)
+[Découvrir les autres tables](https://fony.be/tables-cattelan#autres-tables)
 
-Notre sélection
+Les autres tables
 
-## Des tables à choisir sur catalogue.
+## Napoleon et Botero Keramik.
 
 1. (Photo : Table en céramique noire veinée sur pied central, chaises en cuir orange, lumière du soir)
 
@@ -50,7 +70,7 @@ Notre sélection
 
    ### Napoleon Keramik
 
-   Plateau en céramique effet travertin clair ou effet marbre sombre, et pied central assorti. Voir la fiche de la [table Napoleon Keramik de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-napoleon).
+   Le pied central arrondi reprend le décor en céramique du plateau. L’effet travertin clair et l’effet marbre sombre donnent deux lectures différentes de ce volume. Retrouvez nos repères pour [choisir entre plateau en céramique et plateau en bois](https://fony.be/conseils-table-ceramique-ou-bois), ou [sélectionnez la Napoleon pour votre devis](https://fony.be/catalogue#produit=cattelan-napoleon).
 2. (Photo : Table ovale sur pied central arrondi, chaises écrues, sous des suspensions en verre)
 
    (Photo : Table ronde sur pied central galbé, posée sur un tapis rond)
@@ -59,34 +79,7 @@ Notre sélection
 
    ### Botero Keramik
 
-   Un pied central aux formes rondes, plateau ovale ou rond en céramique.
-3. (Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
-
-   (Photo : Table sur piètement croisé, chaises cognac, devant une baie vitrée)
-
-   (Photo : Plateau en céramique marbrée blanc et brun, vu de dessus, avec trois coupes en cuivre)
-
-   03
-
-   ### Tyron Keramik
-
-   Piètement croisé en métal, grand plateau en céramique marbrée.
-
-Buffets et dressoirs
-
-## Un dressoir qui accroche la lumière.
-
-1. (Photo : Dressoir trois portes aux façades à facettes bronze brossé, dans un séjour sombre)
-
-   (Photo : Angle du dressoir vu de près : les facettes brossées se rejoignent en pointe)
-
-   (Photo : Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris)
-
-   01
-
-   ### Kayak
-
-   Dessiné par Andrea Lucatello, avec des façades à facettes. En deux portes (147 cm) ou trois portes (220 cm), profondeur 53 cm, hauteur 73 ou 83 cm. Finition titane, bronze brossé ou gris brossé. Sur commande. Dimensions et configurations sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak).
+   Un pied central aux formes rondes porte un plateau ovale ou rond en céramique. [Sélectionner la Botero pour mon devis](https://fony.be/catalogue#produit=cattelan-botero).
 
 Voir aussi
 
@@ -148,9 +141,9 @@ Tables et dressoirs Cattelan Italia se choisissent sur catalogue : dimensions, 
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Cattelan%20Italia%20%3A%20tables%20et%20dressoirs%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-cattelan)
+- [WhatsApp](https://wa.me/?text=Cattelan%20Italia%20%7C%20Tyron%2C%20Scarlett%20ML%20et%20Kayak%20%7C%20FONY%20https%3A//fony.be/tables-cattelan)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-cattelan)
-- [E-mail](mailto:?subject=Cattelan%20Italia%20%3A%20tables%20et%20dressoirs%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-cattelan)
+- [E-mail](mailto:?subject=Cattelan%20Italia%20%7C%20Tyron%2C%20Scarlett%20ML%20et%20Kayak%20%7C%20FONY&body=https%3A//fony.be/tables-cattelan)
 
 Adresse
 :   [Route de Charleroi 160/1

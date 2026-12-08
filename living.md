@@ -157,7 +157,7 @@ Buffet
 Retrouvez les bois et les laques du meuble TV dans votre buffet. Nous vous aidons à composer un ensemble cohérent avec votre table et votre canapé.
 
 - [Voir les buffets et dressoirs](https://fony.be/tables-chaises#buffets)
-- [Dressoir Kayak de Cattelan Italia](https://fony.be/catalogue-modele-cattelan-kayak)
+- [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
 - [Buffet Radius de Movis](https://fony.be/catalogue-modele-radius)
 
 Du canapé au séjour complet : notre façon de faire

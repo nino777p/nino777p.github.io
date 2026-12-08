@@ -1,4 +1,4 @@
-# Niels
+# Maxfurn Niels
 
 > Chaise Maxfurn Niels : dossier droit à surpiqûres horizontales, tissu Chicago, pieds noirs reliés par une entretoise. H 89 × L 47 cm.
 

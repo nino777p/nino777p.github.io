@@ -1,4 +1,4 @@
-# Torro
+# Maxfurn Torro
 
 > Chaise Maxfurn Torro, style industriel : dossier à poignée et surpiqûres verticales, tissu Luxor, pieds noirs à croisillon. H 90 × L 53 cm.
 

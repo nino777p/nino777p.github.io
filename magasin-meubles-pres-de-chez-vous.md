@@ -145,7 +145,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Oui, si vous habitez le Hainaut, la province de Namur, Nivelles ou le nord de la France près de la frontière, même si votre commune n’est pas citée sur notre site. Nous livrons et installons nous-mêmes. La livraison est comprise dans nos prix. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour. Ailleurs en Belgique, dont Bruxelles : sur demande, indiquez-nous votre code postal.
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour, même si votre commune n’est pas citée sur notre site. La livraison est comprise dans nos prix. Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande. Côté français, la zone habituelle se situe près de la frontière. Pour une autre destination en Belgique, indiquez-nous votre code postal.
 
 ### Combien de temps faut-il pour venir au magasin ?
 
