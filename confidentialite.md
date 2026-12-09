@@ -25,13 +25,13 @@ L’hébergement du site est assuré par GitHub, Inc. (États-Unis). Quand vous 
 
 Nous traitons les informations que vous nous communiquez pour votre projet, notamment votre nom, vos coordonnées et les éléments de votre demande. Pour une demande professionnelle, nous collectons également, si vous l’indiquez, le nom de votre société, le type d’espace et la localisation du projet.
 
-Ces informations servent exclusivement à vous répondre, à préparer votre visite en magasin et à établir votre projet ou votre devis. Elles ne servent à rien d’autre.
+Ces informations servent à vous répondre, à préparer votre visite en magasin et à établir votre projet ou votre devis. Une seule exception, facultative : si vous avez accepté le pixel de Meta, Meta peut aussi recevoir une empreinte (hachage) de votre e-mail ou de votre téléphone, qui lui sert à retrouver le compte Facebook ou Instagram correspondant, à des fins publicitaires (voir « Publicité sur Facebook et Instagram » ci-dessous).
 
 La base légale de ce traitement est votre demande elle-même : les mesures précontractuelles prises à votre initiative, et votre consentement lorsque vous nous écrivez.
 
 ## Ce que nous ne faisons pas
 
-Nous ne vendons pas vos données. Nous ne les louons pas. Nous ne les transmettons à aucun tiers à des fins commerciales ou publicitaires.
+Nous ne vendons pas vos données. Nous ne les louons pas. Nous ne les transmettons à aucun tiers à des fins commerciales ou publicitaires, à une exception près, que vous choisissez : le pixel de Meta, décrit plus bas, qui ne fonctionne que si vous l’acceptez.
 
 ## Qui peut y accéder
 
@@ -47,13 +47,25 @@ Pour savoir quelles pages sont lues et d’où viennent nos visiteurs, le site u
 
 ## Cookies
 
-Ce site ne dépose aucun cookie : ni cookie de mesure d’audience, ni cookie publicitaire. Il n’y a donc pas de bandeau à accepter. Les polices et les photos sont servies depuis ce site, et le plan d’accès est un simple lien vers Google Maps, qui ne s’ouvre que si vous cliquez dessus.
+Le site ne dépose aucun cookie de mesure d’audience. Le seul cookie publicitaire est celui du pixel de Meta, décrit ci-dessous, et seulement si vous l’acceptez dans le bandeau. Les polices et les photos sont servies depuis ce site, et le plan d’accès est un simple lien vers Google Maps, qui ne s’ouvre que si vous cliquez dessus.
 
 Les vidéos de nos réalisations sont hébergées par Instagram (Meta). Leur lecteur ne se charge que si vous cliquez sur « Lire la vidéo ici » : avant ce clic, aucune donnée n’est envoyée à Instagram. Une fois le lecteur chargé, Instagram peut déposer ses propres cookies et collecter des données selon sa politique. Vous pouvez aussi ouvrir la vidéo directement sur Instagram, ou ne pas la lancer.
 
 Sur les fiches produits qui proposent une vidéo YouTube, l’image d’aperçu est servie par FONY. Si vous cliquez sur « Lire la vidéo », votre navigateur se connecte à youtube-nocookie.com pour charger le lecteur YouTube. Le lien « Voir sur YouTube » ouvre la vidéo sur le site de YouTube.
 
-Des mécanismes techniques travaillent dans votre navigateur, sans nous transmettre quoi que ce soit : une petite mémoire locale retient qu’une fenêtre d’information vous a déjà été montrée, pour ne pas vous la remontrer pendant sept jours ; et un agent de service garde les images, les polices et le logo dans le cache de votre navigateur, pour que vos visites suivantes soient plus rapides. Le Catalogue garde également votre sélection sur votre appareil pour que vous puissiez retrouver votre devis. Ces données restent sur votre appareil et s’effacent quand vous videz les données du site dans votre navigateur.
+Des mécanismes techniques travaillent dans votre navigateur, sans nous transmettre quoi que ce soit : une petite mémoire locale retient votre choix dans le bandeau cookies pendant six mois, puis vous le redemande ; elle retient aussi qu’une fenêtre d’information vous a déjà été montrée, pour ne pas vous la remontrer pendant sept jours ; et un agent de service garde les images, les polices et le logo dans le cache de votre navigateur, pour que vos visites suivantes soient plus rapides. Le Catalogue garde également votre sélection sur votre appareil pour que vous puissiez retrouver votre devis. Ces données restent sur votre appareil et s’effacent quand vous videz les données du site dans votre navigateur.
+
+## Publicité sur Facebook et Instagram (pixel de Meta)
+
+Si vous cliquez sur « Accepter » dans le bandeau cookies, le site charge le pixel de Meta (Meta Platforms Ireland Limited), l’outil publicitaire de Facebook et d’Instagram. Il nous sert à deux choses : mesurer l’effet de nos publicités (visites, appels et demandes qui suivent une publicité) et montrer nos publicités aux personnes qui s’intéressent à nos meubles, dont les visiteurs du site. Si vous refusez, ou si vous ne choisissez pas, le pixel ne se charge pas et n’envoie rien à Meta. Ce choix concerne le pixel seulement : une vidéo Instagram que vous lancez vous-même se charge comme décrit plus haut.
+
+Avec votre accord, Meta reçoit l’adresse des pages que vous consultez, des informations techniques sur votre navigateur et votre appareil, votre adresse IP et les actions suivantes : la visite d’une page, un clic sur « Appeler » ou sur « WhatsApp », l’envoi d’une demande. Nous n’envoyons ni prix ni contenu de vos messages. Quand vous remplissez un formulaire, le pixel peut aussi lire l’adresse e-mail ou le téléphone saisis et les transformer dans votre navigateur en une suite de caractères illisible (hachage) avant de l’envoyer, pour que Meta la rapproche d’un compte Facebook ou Instagram.
+
+Le pixel dépose deux cookies sur ce site : \_fbp, qui reconnaît votre navigateur d’une visite à l’autre, et \_fbc, qui retient que vous êtes arrivé par une publicité. Ils sont posés pour 90 jours, et chaque nouvelle visite peut les prolonger.
+
+La base légale est votre consentement. Pour la collecte et la transmission de ces données, FONY — MEUBLES SRL et Meta sont responsables conjoints ; Meta reste seul responsable de l’usage qu’il en fait ensuite, y compris d’éventuels transferts hors de l’Union européenne, selon sa [politique de confidentialité](https://www.facebook.com/privacy/policy). Vous pouvez aussi régler les publicités que vous voyez dans les [paramètres publicitaires](https://www.facebook.com/adpreferences) de votre compte Meta.
+
+Pour retirer votre accord à tout moment, revenez sur cette page (fony.be/confidentialite), cliquez sur « Gérer les cookies » en bas de page, puis sur « Refuser » ; le même lien figure en bas des autres pages du site, hors Catalogue : le pixel s’arrête et les cookies \_fbp et \_fbc sont effacés de ce site. Les données déjà transmises restent chez Meta, selon sa politique.
 
 ## Vos droits
 

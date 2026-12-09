@@ -2,7 +2,7 @@
   var entete = document.querySelector('.entete'), bouton = document.querySelector('.menu-bouton');
   if (!entete || !bouton) return;
   var texte = bouton.querySelector('.menu-bouton-texte'), nav = document.getElementById('navigation');
-  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement'];
+  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement', '.consentement'];
   function visible(e) { return e && e.offsetParent !== null && getComputedStyle(e).visibility !== 'hidden'; }
   function entrees() {
     return Array.prototype.filter.call(nav.querySelectorAll('a[href], button:not([disabled])'), visible);
@@ -50,7 +50,7 @@
   var large = window.matchMedia('(min-width:1120px)'), tactile = window.matchMedia('(pointer:coarse)');
   var doux = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var pieces = panneau.querySelectorAll('[data-cp]'), menuBouton = entete.querySelector('.menu-bouton');
-  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement'];
+  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement', '.consentement'];
   var tic = (function () {
     if (!tactile.matches) return function () {};
     if (navigator.vibrate) return function () { try { navigator.vibrate(8); } catch (e) {} };
@@ -157,6 +157,206 @@
   });
   panneau.addEventListener('click', function (e) { if (!e.defaultPrevented && e.target.closest('a[href]')) regler(false, false); });
   large.addEventListener('change', function () { regler(false, false); });
+})();
+(function () {
+  var CLE = 'fony.cookies.v1', DUREE = 183 * 24 * 3600 * 1000;
+  var bandeau = document.querySelector('[data-consentement]');
+  var pixel = bandeau && bandeau.getAttribute('data-pixel');
+  var version = bandeau && bandeau.getAttribute('data-version');
+  var production = ['fony.be', 'www.fony.be'].indexOf(location.hostname) > -1;
+  var choixPage = null;
+  function lire() {
+    if (choixPage) return choixPage;
+    try {
+      var c = JSON.parse(localStorage.getItem(CLE) || 'null');
+      if (c && (c.choix === 'accepte' || c.choix === 'refuse') && Date.now() - c.le < DUREE && valable(c)) return c.choix;
+    } catch (e) {}
+    return null;
+  }
+  function valable(c) { return c.choix === 'refuse' || (c.pixel === pixel && c.version === version); }
+  function accordBrut() {
+    try {
+      var c = JSON.parse(localStorage.getItem(CLE) || 'null');
+      return c && c.choix === 'accepte' && Date.now() - c.le < DUREE ? 'accepte' : 'autre';
+    } catch (e) { return 'illisible'; }
+  }
+  function dateChoix() { try { return (JSON.parse(localStorage.getItem(CLE) || 'null') || {}).le || 0; } catch (e) { return 0; } }
+  function ecrire(choix) {
+    try { localStorage.setItem(CLE, JSON.stringify({ choix: choix, le: Date.now(), pixel: pixel, version: version })); choixPage = null; return true; }
+    catch (e) { if (choix === 'refuse') choixPage = choix; return false; }
+  }
+  function echeance() {
+    try { var c = JSON.parse(localStorage.getItem(CLE) || 'null'); return c ? c.le + DUREE : 0; } catch (e) { return 0; }
+  }
+  var actif = false, sdk = false, initie = false;
+  var minuterie = null;
+  function planifier() {
+    clearTimeout(minuterie);
+    minuterie = setTimeout(function () { aligner(); }, Math.min(Math.max(echeance() - Date.now(), 0) + 1000, 2147483647));
+  }
+  function charger() {
+    if (actif || !pixel || choixPage) return;
+    actif = true;
+    planifier();
+    if (!production) { fonyMeta('PageView'); return; }
+    if (sdk) {
+      window.fbq('consent', 'grant');
+      if (!initie) { window.fbq('set', 'autoConfig', false, pixel); window.fbq('init', pixel); initie = true; }
+      fonyMeta('PageView');
+      return;
+    }
+    sdk = true;
+    var n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!window._fbq) window._fbq = n;
+    n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+    document.head.appendChild(s);
+    window.fbq('set', 'autoConfig', false, pixel);
+    window.fbq('init', pixel);
+    initie = true;
+    fonyMeta('PageView');
+  }
+  var fonyMeta = window.fonyMeta = function (evenement, details) {
+    if (!actif) return;
+    if (lire() !== 'accepte') { aligner(); return; }
+    if (production && window.fbq) window.fbq('track', evenement, details || {});
+    else { fonyMeta.journal.push([evenement, details || {}]); if (window.console) console.info('[pixel Meta, aperçu] ' + evenement, details || {}); }
+  };
+  fonyMeta.journal = [];
+  fonyMeta.accepte = function () { return actif && lire() === 'accepte'; };
+  if (!bandeau || !pixel) {
+    try { localStorage.removeItem(CLE); } catch (e) {}
+    effacerCookies();
+    return;
+  }
+  function effacerCookies() {
+    if (!production) return;
+    try {
+      ['_fbp', '_fbc'].forEach(function (nom) {
+        ['', location.hostname, '.fony.be'].forEach(function (d) {
+          document.cookie = nom + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+        });
+      });
+    } catch (e) {}
+  }
+  function lireStocke() {
+    try {
+      var c = JSON.parse(localStorage.getItem(CLE) || 'null');
+      return c && (c.choix === 'accepte' || c.choix === 'refuse') && Date.now() - c.le < DUREE && valable(c) ? c.choix : null;
+    } catch (e) { return 'illisible'; }
+  }
+  var saisie = false;
+  ['input', 'change', 'click'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      if (e.isTrusted && e.target.closest && e.target.closest(t === 'click' ? '[data-quiz] button' : '[data-formulaire]')) saisie = true;
+    }, true);
+  });
+  function saisieEnCours() { return saisie; }
+  function retirer(explicite) {
+    if (explicite || accordBrut() !== 'accepte') effacerCookies();
+    var nonEcarte = false;
+    if (explicite) {
+      if (accordBrut() === 'accepte') { try { localStorage.removeItem(CLE); } catch (e) {} }
+      nonEcarte = accordBrut() !== 'autre';
+    } else {
+      var reste = lireStocke();
+      nonEcarte = reste === 'accepte' || reste === 'illisible';
+    }
+    if (!actif) { if (nonEcarte && choixPage === 'refuse') avertir(); return; }
+    actif = false;
+    clearTimeout(minuterie);
+    if (window.fbq) try {
+      if (!window.fbq.callMethod && window.fbq.queue) { window.fbq.queue.length = 0; initie = false; }
+      window.fbq('consent', 'revoke');
+    } catch (e) {}
+    if (nonEcarte) { avertir(); return; }
+    if (!saisieEnCours()) location.reload();
+  }
+  var averti = false;
+  function avertir() {
+    var p = bandeau.querySelector('[data-consentement-avertissement]');
+    if (!p || averti) return;
+    averti = true; p.hidden = false; bandeau.hidden = false; gerer = true;
+    var f = bandeau.querySelector('[data-consentement-fermer]');
+    if (f) f.focus();
+  }
+  var avantOuverture = null, gerer = false;
+  function reserver() {
+    var r = document.documentElement;
+    if (bandeau.hidden) { r.classList.remove('avec-consentement'); return; }
+    r.style.setProperty('--consentement-h', bandeau.offsetHeight + 'px');
+    r.classList.add('avec-consentement');
+  }
+  if (window.MutationObserver) new MutationObserver(reserver).observe(bandeau, { attributes: true, attributeFilter: ['hidden'] });
+  if (window.ResizeObserver) new ResizeObserver(function () { if (!bandeau.hidden) reserver(); }).observe(bandeau);
+  addEventListener('resize', function () { if (!bandeau.hidden) reserver(); });
+  function montrer() {
+    avantOuverture = document.activeElement;
+    bandeau.hidden = false;
+  }
+  function cacher() {
+    gerer = false;
+    bandeau.hidden = true;
+    if (avantOuverture && avantOuverture.focus && document.contains(avantOuverture)) avantOuverture.focus({ preventScroll: true });
+    avantOuverture = null;
+  }
+  Array.prototype.forEach.call(bandeau.querySelectorAll('[data-consentement-choix]'), function (b) {
+    b.addEventListener('click', function () {
+      var choix = b.getAttribute('data-consentement-choix');
+      var garde = ecrire(choix);
+      if (choix === 'refuse' && !garde && canal) try { canal.postMessage({ choix: 'refuse', le: Date.now() }); } catch (e) {}
+      cacher();
+      if (choix === 'accepte') { if (garde) charger(); } else retirer(true);
+    });
+  });
+  var fermer = bandeau.querySelector('[data-consentement-fermer]');
+  if (fermer) fermer.addEventListener('click', function () { cacher(); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-consentement-gerer]'), function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      montrer();
+      gerer = true;
+      bandeau.querySelector('[data-consentement-choix]').focus();
+    });
+  });
+  function aligner() {
+    if (!bandeau || !pixel) return;
+    var choix = lire();
+    if (choix === 'accepte') { if (!gerer) bandeau.hidden = true; charger(); if (actif) planifier(); return; }
+    retirer(choix === 'refuse');
+    if (choix === 'refuse') { if (!gerer) bandeau.hidden = true; } else if (bandeau.hidden) montrer();
+  }
+  var canal = null;
+  try { canal = new BroadcastChannel('fony-cookies'); } catch (e) {}
+  if (canal) canal.onmessage = function (e) {
+    if (!e.data || e.data.choix !== 'refuse' || dateChoix() > e.data.le) return;
+    choixPage = 'refuse';
+    gerer = false;
+    if (!bandeau.hidden && !averti) bandeau.hidden = true;
+    retirer(true);
+  };
+  addEventListener('storage', function (e) { if (e.key === CLE || e.key === null) { choixPage = null; gerer = false; aligner(); } });
+  addEventListener('pageshow', function (e) {
+    if (!e.persisted) return;
+    var avant = actif;
+    aligner();
+    if (avant && actif) fonyMeta('PageView');
+  });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) aligner(); });
+  function clic(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href');
+    if (/^tel:/.test(h)) fonyMeta('Contact', { content_name: 'Appeler' });
+    else if (/^https:\/\/wa\.me\/\d/.test(h)) fonyMeta('Contact', { content_name: 'WhatsApp' });
+  }
+  document.addEventListener('click', clic);
+  document.addEventListener('auxclick', clic);
+  var choix = lire();
+  if (choix === 'accepte') charger();
+  else { effacerCookies(); if (!choix) montrer(); }
 })();
 (function () {
   if (!('IntersectionObserver' in window)) return;
@@ -464,9 +664,31 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
         var msg = ids.map(function (i) { return document.getElementById(i); }).filter(function (m) { return m && !m.hidden && m.classList.contains('formulaire-erreur'); })[0];
         (msg || premier).scrollIntoView({ block: 'center' });
         premier.focus({ preventScroll: true });
+      } else {
+        var retourBase = f.querySelector('input[name=redirect]');
+        if (retourBase) retourBase.value = retourBase.value.split('#')[0];
+        if (!(window.fonyMeta && window.fonyMeta.accepte())) return;
+        try {
+          var numero = Math.random().toString(36).slice(2, 12), retour = f.querySelector('input[name=redirect]');
+          if (retour) {
+            sessionStorage.setItem('fony.formulaire.envoi', JSON.stringify({ numero: numero, le: Date.now(), type: /espace-pro/.test(location.pathname) ? 'Demande professionnelle' : 'Demande de projet' }));
+            retour.value = retour.value.split('#')[0] + '#envoi=' + numero;
+          }
+        } catch (x) {}
       }
     });
   });
+})();
+(function () {
+  if (!/\/merci(\.html)?\/?$/.test(location.pathname)) return;
+  try {
+    var m = JSON.parse(sessionStorage.getItem('fony.formulaire.envoi') || 'null');
+    var numero = (location.hash.match(/^#envoi=([a-z0-9]+)$/) || [])[1];
+    if (numero && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    if (!m || !numero || m.numero !== numero) return;
+    sessionStorage.removeItem('fony.formulaire.envoi');
+    if (Date.now() - m.le < 3600000 && window.fonyMeta) window.fonyMeta('Lead', { content_name: m.type });
+  } catch (e) {}
 })();
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('[data-onglets]'), function (bloc) {
