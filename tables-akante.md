@@ -1,6 +1,6 @@
-# Tables Akante en céramique, revendeur à Binche — Fony Meubles
+# Tables Akante en céramique : modèles et dimensions — Fony Meubles
 
-> Tables Akante extensibles, à rallonge intégrée et plateaux en céramique. Prix sur demande chez Fony Meubles, revendeur Akante près de Binche.
+> Huit tables Akante en céramique à rallonge, de 120 à 200 cm fermées et jusqu’à 300 cm ouvertes : Phoenix, Kheops, Missouri, Ontario… Revendeur près de Binche.
 
 Adresse de la page : https://fony.be/tables-akante
 
@@ -204,9 +204,9 @@ Au magasin, essayez les mécanismes des tables exposées : c’est la meilleure
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tables%20Akante%20en%20c%C3%A9ramique%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-akante)
+- [WhatsApp](https://wa.me/?text=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-akante)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-akante)
-- [E-mail](mailto:?subject=Tables%20Akante%20en%20c%C3%A9ramique%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-akante)
+- [E-mail](mailto:?subject=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-akante)
 
 Adresse
 :   [Route de Charleroi 160/1

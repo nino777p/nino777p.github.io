@@ -66,6 +66,23 @@ Comparer
 
 Pour une table à rallonge, demandez dans quelle matière est la rallonge et où elle se range. Retrouvez Cattelan Italia et Sedit parmi nos [marques italiennes de salle à manger](https://fony.be/meubles-italiens#salle-a-manger).
 
+Fixe ou à rallonge ?
+
+## Deux façons d’avoir une table en céramique.
+
+- ### Une table en huit formats
+
+  La [Tyron Keramik de Cattelan Italia](https://fony.be/table-cattelan-tyron) se choisit en huit formats, de 200 à 300 cm de long, avec un plateau en céramique posé sur une base en acier. Vous choisissez la longueur qui convient à votre pièce.
+
+  [Voir la Tyron Keramik](https://fony.be/table-cattelan-tyron)
+- ### Une table à rallonge
+
+  Les [tables Akante en céramique](https://fony.be/tables-extensibles-ceramique) ont une rallonge centrale ou des rallonges latérales, rangées sous le plateau ou au centre : de 120 à 200 cm fermées, elles s’ouvrent pour les repas à plusieurs.
+
+  [Comparer les tables à rallonge](https://fony.be/tables-extensibles-ceramique)
+
+Un grand repas de temps en temps, une pièce plutôt étroite : la rallonge y répond. Une table qui reste en place toute l’année se choisit à sa longueur exacte.
+
 En résumé
 
 ## Céramique et bois, côte à côte.

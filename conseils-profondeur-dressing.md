@@ -1,6 +1,6 @@
-# Quelle profondeur pour un dressing ? — Fony Meubles
+# Profondeur d’un dressing : 62 à 69 cm, repères — Fony Meubles
 
-> Profondeur d’une penderie, hauteur des tringles, place devant les portes : les repères pour dessiner un dressing, avant de composer le vôtre près de Binche.
+> Penderie fermée : 62 cm à portes battantes, 68,6 cm à portes coulissantes (Tomasella). Les repères pour dessiner votre dressing près de Binche.
 
 Adresse de la page : https://fony.be/conseils-profondeur-dressing
 
@@ -12,15 +12,30 @@ Conseils · Dressing
 
 # Quelle profondeur pour un dressing ?
 
-Partez de vos vêtements les plus encombrants. Ce sont eux qui donnent la profondeur.
+Pour une penderie fermée, deux compositions Tomasella donnent le repère : 62 cm de profondeur extérieure à portes battantes, 68,6 cm à portes coulissantes. Partez de vos vêtements les plus encombrants : ce sont eux qui donnent la vôtre.
 
 [Parler de mon dressing](https://fony.be/magasin-contact?projet=sur-mesure#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20profondeur%20pour%20un%20dressing%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
+- [WhatsApp](https://wa.me/?text=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-profondeur-dressing)
-- [E-mail](mailto:?subject=Quelle%20profondeur%20pour%20un%20dressing%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
+- [E-mail](mailto:?subject=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
+
+## La profondeur selon le système.
+
+Profondeur extérieure d’une penderie selon le système de portes
+
+| Système | Profondeur extérieure | À retenir |
+| --- | --- | --- |
+| Penderie, portes battantes | 62 cm (Liscia, Tomasella) | Prévoir la place devant pour ouvrir |
+| Penderie, portes coulissantes | 68,6 cm (Primafila, Tomasella) | Pas de débattement, mais les rails prennent de la profondeur |
+| Penderie de face, tringle sortante | Moins de 60 cm possible, selon le système | Nous la vérifions avec vous sur la gamme retenue |
+| Étagères et tiroirs | La profondeur d’une pile de linge plié | Plus profond, les piles du fond deviennent difficiles à atteindre |
+
+Pour une pièce sous pente, un renfoncement ou un mur à mesure exacte, voyez [le sur-mesure](https://fony.be/sur-mesure).
+
+Ces deux mesures sont celles des compositions illustrées par Tomasella, en profondeur extérieure. Votre dressing peut demander plus ou moins : mesurez vos propres vêtements ci-dessous.
 
 (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
 
@@ -130,9 +145,9 @@ Largeur, hauteur sous plafond, emplacement de la porte et de la fenêtre : nous
 
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20profondeur%20pour%20un%20dressing%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
+- [WhatsApp](https://wa.me/?text=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-profondeur-dressing)
-- [E-mail](mailto:?subject=Quelle%20profondeur%20pour%20un%20dressing%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
+- [E-mail](mailto:?subject=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
 
 Adresse
 :   [Route de Charleroi 160/1
