@@ -1,0 +1,55 @@
+/* Feuille chargée uniquement sur la réalisation Goliath. */
+.entete-barre {
+  background: #f2ede5;
+  border-bottom: 0;
+  box-shadow: none;
+}
+.entete-ligne { min-height: clamp(76px, 7vw, 94px); }
+.entete .logo { padding-block: .55rem; background: transparent; border: 0; box-shadow: none; }
+.entete .logo-signature { border-left: 0; margin-left: 1.4rem; padding-left: 0; }
+
+.tete-page, .video-projet { background: #24231f; color: #f6f1e9; }
+.tete-page { padding: clamp(1.5rem, 3.4vw, 3.4rem) 0 .5rem; }
+.tete-page .titre-affiche {
+  font-size: clamp(2rem, 5vw, 4rem);
+  max-width: 24ch;
+  margin: .3em 0;
+}
+.tete-page .ariane, .tete-page .surtitre { color: #f6f1e9; }
+.tete-page .ariane li, .tete-page .ariane a, .tete-page .ariane li::before { color: #e5ded2; }
+
+.video-projet { padding: .5rem 0 clamp(2rem, 5vw, 4rem); }
+.video-projet__corps, .video-projet__liste { display: block; }
+.video-projet__liste li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: .85rem;
+  padding: clamp(1.2rem, 3.5vw, 3rem);
+  min-height: clamp(11rem, 26vh, 20rem);
+  background: #34332c;
+  border: 1px solid #6e685c;
+}
+.video-projet__liste h2 {
+  font: inherit;
+  font-weight: 700;
+  margin: 0 0 .75rem;
+}
+.video-projet__liste h2, .video-projet__mention, .video-projet__mention a,
+.video-projet__liste .lien-fleche, .video-projet__etat { color: #f6f1e9; }
+
+.recit-composition { background: #292823; color: #eee7db; }
+.recit-composition :is(.texte, .chapo, .titre-section, .lien-fleche, a, h3) { color: inherit; }
+.recit-composition .video-projet__texte { display: grid; gap: 1rem; max-width: 65ch; }
+
+.meubles-projet, .suite-projet { background: #262521; color: #f6f1e9; padding: clamp(2.25rem, 5vw, 4.5rem) 0; }
+.montage { display: grid; grid-template-columns: 1.22fr 1fr; align-items: start; gap: 1rem; margin-top: 1.4rem; }
+.montage details { border: 1px solid #706c60; background: #312f29; color: inherit; }
+.montage summary { padding: 1.3rem; cursor: pointer; list-style: none; display: grid; gap: .6rem; }
+.montage summary::-webkit-details-marker { display: none; }
+.montage summary strong { font: 400 clamp(1.3rem, 3vw, 2.2rem) Georgia, serif; }
+.montage-lien, .suite-projet a, .meubles-projet a { color: inherit; text-decoration: underline; text-underline-offset: .23em; }
+.montage details > p, .montage details > a { margin: 0 1.3rem 1rem; display: block; }
+.suite-projet a { margin-inline-end: 1.3rem; }
+@media (max-width: 550px) { .montage { grid-template-columns: 1fr; } }

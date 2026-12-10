@@ -9,23 +9,29 @@ Adresse de la page : https://fony.be/tables-chaises
 1. [Accueil](https://fony.be/)
 2. Salle à manger
 
-Salle à manger
-
-# Tables et chaises
+# Salle à manger
 
 Une table se choisit pour tout ce qui va s’y passer.
 
-[Mon projet table](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+Une question ou envie de passer en magasin ? On peut en parler et convenir d’un rendez-vous.
+
+[Échanger sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement%20sur%20votre%20rayon%20salle%20%C3%A0%20manger.)
 
 - Tables fixes et extensibles
 - Du lundi au samedi, avec ou sans rendez-vous
 - Première visite et conseil offerts
+
+Dans le séjour Goliath, le veinage de la table se retrouve côté salon.
+
+[Projet : découvrir Goliath](https://fony.be/realisation-sejour-goliath)
 
 (Photo : Table ronde et chaises Tomasella Dada devant un buffet en bois sombre)
 
 Tous les jours
 
 ## Le matin, elle est à vous.
+
+[Tables, chaises et buffets](https://fony.be/tables-chaises#autour)
 
 Photo Tomasella.
 
@@ -45,7 +51,7 @@ Les grandes occasions
 
 ## Les grandes tablées.
 
-[Voir le Catalogue](https://fony.be/catalogue)
+[Découvrir la Tyron Keramik](https://fony.be/table-cattelan-tyron) [Nos collections](https://fony.be/collections-salle-a-manger/)
 
 Photo Cattelan Italia.
 
@@ -77,23 +83,25 @@ Autour de la table
 
   L’ensemble
 
-  [Voir les fabricants](https://fony.be/tables-chaises#fabricants)
+  [Voir les tables](https://fony.be/tables-chaises#fabricants)
 - (Photo : Cuisine bleu profond avec table en chêne et vitrines éclairées)
 
   La cuisine ouverte
 
   [Voir la cuisine](https://fony.be/cuisine)
 
+[Choisir les dimensions de sa table](https://fony.be/conseils-taille-table-salle-a-manger)
+
+[Comparer les mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique) · [Céramique ou bois ?](https://fony.be/conseils-table-ceramique-ou-bois#tableau) · [Accorder les chaises à une table en bois](https://fony.be/conseils-chaises-table-en-bois)
+
 ## Venez essayer nos tables et nos chaises.
 
-Apportez les dimensions de votre salle à manger et, si possible, une photo de la pièce. Venez essayer les chaises et ouvrir les rallonges au magasin, entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons), avec ou sans rendez-vous. Parking facile d’accès.
+Apportez les dimensions de votre salle à manger et, si possible, une photo de la pièce. Sur place, vous pouvez essayer les chaises et manipuler le mécanisme des tables à rallonge exposées. Les autres modèles se commandent sur catalogue. Retrouvez-nous entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons), avec ou sans rendez-vous. Parking facile d’accès.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tables%20et%20chaises%20de%20salle%20%C3%A0%20manger%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-chaises)
 - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-chaises)
 - [E-mail](mailto:?subject=Tables%20et%20chaises%20de%20salle%20%C3%A0%20manger%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-chaises)
 
@@ -193,56 +201,6 @@ Plateaux, matières et dimensions se comparent au magasin : apportez les mesure
    Tables et buffets dans les finitions du mobilier de séjour.
 
    [Voir le séjour](https://fony.be/living)
-
-Formes, rallonges et nombre de convives
-
-Explorer les tables
-
-## Des tables extensibles pensées pour votre quotidien.
-
-Une table à rallonge adapte l’espace au nombre de convives. Au magasin, comparez les formes, les matières et les mécanismes des tables exposées.
-
-(Photo : Table ronde sur pied central galbé, posée sur un tapis rond)
-
-Forme et plateau
-
-### Ronde, ovale ou rectangulaire.
-
-Ronde, ovale ou rectangulaire, la table s’adapte à la circulation dans la pièce. Céramique, bois ou effet bois : comparez les finitions et les piètements.
-
-- [Voir les marques de tables](https://fony.be/tables-chaises#fabricants)
-- [Buffets et dressoirs](https://fony.be/tables-chaises#buffets)
-
-(Photo : Grande table à rallonge au plateau céramique marbré, chaises vertes, parquet en bois)
-
-Rallonge
-
-### Rangée dans la table, ou déployée par un mécanisme.
-
-Selon le modèle, la rallonge se range dans la table ou se déploie à l’aide d’un mécanisme intégré. Venez essayer l’ouverture pour choisir celle qui vous convient. D’autres tables restent fixes, pour les pièces où la place ne manque pas.
-
-- [Comparer les mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique)
-- [Voir les tables Akante](https://fony.be/tables-akante)
-
-(Photo : Longue table en céramique claire sur piètement croisé, dix chaises en cuir brun, vue en plongée)
-
-Convives
-
-### Du repas de tous les jours aux grandes tablées.
-
-Pensez à vos repas quotidiens et aux occasions où vous recevez. Certains modèles atteignent trois mètres et reçoivent jusqu’à douze convives.
-
-- [Les chaises](https://fony.be/tables-chaises#chaises)
-
-Les tables à rallonge, modèle par modèle
-
-Modèle par modèle
-
-## Choisir sa table à rallonge.
-
-Découvrez les mécanismes de rallonge. Chaque fiche indique les dimensions de la table fermée et ouverte.
-
-- [Tables extensibles en céramique : 8 modèles Voir](https://fony.be/tables-extensibles-ceramique)
 
 Movis : table, chaises et buffet assortis
 
@@ -388,18 +346,6 @@ Demandez-nous les modèles : pour les nouvelles collections, nous vous préveno
 
   [Voir les fauteuils relax](https://fony.be/salon-fauteuils-relax-releveurs)
 
-Vos questions
-
-## Avant de choisir.
-
-### Peut-on voir une table extensible ouverte au magasin ?
-
-Oui. Des tables à rallonge sont exposées ; vous pouvez manipuler leur mécanisme au magasin. Les autres modèles se commandent sur catalogue, dans les dimensions et finitions choisies.
-
-### Céramique ou bois ?
-
-La céramique est appréciée pour sa facilité d’entretien et sa résistance au quotidien ; le bois offre des nuances et un toucher naturels. Les propriétés et l’entretien dépendent de la finition : nous vous aidons à comparer.
-
 Dans la pièce
 
 ## À associer à votre table.
@@ -420,23 +366,3 @@ La salle à manger fait partie de l’[espace de vie](https://fony.be/espace-de-
   Quand la cuisine s’ouvre sur la table, les deux se dessinent ensemble.
 
   Voir la cuisine
-
-Conseils
-
-## Pour aller plus loin.
-
-- ### Quelle taille de table pour 4, 6 ou 8 personnes ?
-
-  Les repères à prendre chez vous, avant de venir.
-
-  [Lire le guide](https://fony.be/conseils-taille-table-salle-a-manger)
-- ### Table en céramique ou en bois ?
-
-  Ce qui change à l’usage et à l’entretien.
-
-  [Lire le guide](https://fony.be/conseils-table-ceramique-ou-bois)
-- ### Quelles chaises avec une table en bois ?
-
-  Accorder les chaises à la table.
-
-  [Lire le guide](https://fony.be/conseils-chaises-table-en-bois)

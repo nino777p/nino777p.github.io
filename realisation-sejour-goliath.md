@@ -12,13 +12,15 @@ Réalisations
 
 # Goliath · Le fil d’un séjour lumineux
 
+- ## Le séjour Goliath
+
+  [Ouvrir sur Instagram](https://www.instagram.com/reel/DLpibUFstV6/)
+
+Vidéo hébergée par Instagram (Meta) : son lecteur ne se charge qu’après votre clic. [En savoir plus](https://fony.be/confidentialite#cookies)
+
+Réalisé en 2025, ce projet nous tient encore à cœur. Au fil de plusieurs rendez-vous, nous avons choisi les teintes avec les clients et composé une planche d’ambiances. Nous avons ensuite pris les mesures pour adapter l’aménagement à la pièce.
+
 La cuisine blanche donnait déjà le ton. Dans son prolongement, le séjour devait garder la même lumière tout en laissant au salon et à la salle à manger leur caractère.
-
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Goliath%20%C2%B7%20Un%20s%C3%A9jour%20lumineux%20en%20deux%20temps%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/realisation-sejour-goliath)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisation-sejour-goliath)
-- [E-mail](mailto:?subject=Goliath%20%C2%B7%20Un%20s%C3%A9jour%20lumineux%20en%20deux%20temps%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/realisation-sejour-goliath)
 
 ## Le même veinage, de la salle à manger au salon
 
@@ -28,14 +30,34 @@ La console et son miroir sont arrivés plus tard, quand les premiers meubles ava
 
 [Aménager mon séjour](https://fony.be/living)
 
-- ### Le séjour Goliath
+### La console et son miroir
 
-  [Ouvrir sur Instagram](https://www.instagram.com/reel/DLpibUFstV6/)
-- ### La console et son miroir
+[Voir la vidéo sur Instagram](https://www.instagram.com/reel/DQcCYyQDLex/)
 
-  [Voir la vidéo sur Instagram](https://www.instagram.com/reel/DQcCYyQDLex/)
+Partager cet article
 
-Vidéo hébergée par Instagram (Meta) : son lecteur ne se charge qu’après votre clic. [En savoir plus](https://fony.be/confidentialite#cookies)
+- [WhatsApp](https://wa.me/?text=Goliath%20%C2%B7%20Un%20s%C3%A9jour%20lumineux%20en%20deux%20temps%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/realisation-sejour-goliath)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisation-sejour-goliath)
+- [E-mail](mailto:?subject=Goliath%20%C2%B7%20Un%20s%C3%A9jour%20lumineux%20en%20deux%20temps%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/realisation-sejour-goliath)
+
+## Les meubles du projet
+
+Akante **Table de repas Goliath** Voir le détail
+
+Le veinage Fiorentino de la table se retrouve sur les tables basses du salon.
+
+[Parler de la table Goliath](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+
+Tomasella **Meuble TV Tomasella** Voir le détail
+
+Le meuble TV accompagne le dressoir Tomasella dans le prolongement de la salle à manger.
+
+[Découvrir le programme Atlante](https://fony.be/catalogue-modele-tomasella-atlante)
+
+## [Nos collections](https://fony.be/collections-salle-a-manger/)
+
+[Voir les salles à manger complètes](https://fony.be/collections-salle-a-manger/)
+[Retour à la salle à manger](https://fony.be/tables-chaises#collections)
 
 Ce que ce séjour montre
 
