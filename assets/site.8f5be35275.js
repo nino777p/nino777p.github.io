@@ -572,6 +572,8 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
   Array.prototype.forEach.call(fs, function (f) {
     var mail = f.querySelector('[name=email]'), tel = f.querySelector('[name=tel]'), erreur = f.querySelector('[data-erreur-contact]');
     var choix = f.querySelector('[data-telephone-si]');
+    if (mail && mail.hasAttribute('data-ou-tel')) mail.required = false;
+    Array.prototype.forEach.call(f.querySelectorAll('[data-aide-js]'), function (e) { e.hidden = false; });
     function maj() {
       if (!choix || !tel) return;
       var besoin = choix.getAttribute('data-telephone-si').split('|').indexOf(choix.value) > -1;
