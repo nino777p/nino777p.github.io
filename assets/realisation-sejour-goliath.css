@@ -53,3 +53,20 @@
 .montage details > p, .montage details > a { margin: 0 1.3rem 1rem; display: block; }
 .suite-projet a { margin-inline-end: 1.3rem; }
 @media (max-width: 550px) { .montage { grid-template-columns: 1fr; } }
+
+/* Affiche issue du projet, conservée dans son cadrage horizontal validé. */
+.video-projet--visuel .video-projet__media { max-width: 45rem; margin-inline: auto; }
+.video-projet--visuel .video-projet__visuel .cadre { aspect-ratio: 4 / 3; }
+.video-projet--visuel .video-projet__visuel img { object-fit: contain; }
+.video-projet--visuel .video-projet__jouer {
+  inset: auto auto 1rem 1rem;
+  transform: none;
+  background: #24231f;
+}
+.video-projet--visuel .video-projet__jouer:hover { transform: none; background: #151511; }
+.video-projet--visuel .video-projet__liste li { min-height: 0; gap: 0; }
+.video-projet--visuel .video-projet__liste h2 { margin-bottom: 0; }
+@media (min-width: 961px) {
+  .video-projet--visuel .video-projet__media { max-width: min(45rem, 68vh); }
+  .video-projet--visuel .video-projet__jouer { top: 1rem; bottom: auto; }
+}

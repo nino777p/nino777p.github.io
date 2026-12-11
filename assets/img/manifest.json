@@ -9754,5 +9754,24 @@
    735,
    735
   ]
+ },
+ "goliath-sejour-table-et-chaises": {
+  "id": "goliath-sejour-table-et-chaises",
+  "use": [
+   "realisation-sejour-goliath:video-projet"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.",
+  "source": "https://www.instagram.com/reel/DLpibUFstV6/",
+  "w": 720,
+  "h": 540,
+  "files": {
+   "720": "goliath-sejour-table-et-chaises.jpg"
+  },
+  "ratio": [
+   720,
+   540
+  ],
+  "og": "goliath-sejour-table-et-chaises.jpg"
  }
 }

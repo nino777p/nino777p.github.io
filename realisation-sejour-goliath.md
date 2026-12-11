@@ -12,6 +12,8 @@ Réalisations
 
 # Goliath · Le fil d’un séjour lumineux
 
+(Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+
 - ## Le séjour Goliath
 
   [Ouvrir sur Instagram](https://www.instagram.com/reel/DLpibUFstV6/)
