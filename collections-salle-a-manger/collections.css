@@ -29,7 +29,7 @@ h3 {font-size: clamp(1.35rem,2.5vw,2.1rem);margin-top: .6rem}
 .intro {padding: clamp(2rem,4.9vw,4.5rem) 0 1.6rem}
 .list,.variants {display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: clamp(1rem,2.3vw,2rem)}
 .collection {display: block;background: #eae2d6;text-decoration: none}
-.collection img,.hero>img {display:block;width:100%;height:auto}
+.collection img,.hero img {display:block;width:100%;height:auto}
 .collection>div {padding: 1.4rem}
 .collection span,.hero a,.back {display:inline-block;margin-top:.7rem;text-decoration:underline;text-underline-offset:.23em}
 .hero {margin: clamp(1rem,2.6vw,2.2rem) 0;background: #eae2d6;display: grid;grid-template-columns: 1.45fr 1fr;align-items: center}

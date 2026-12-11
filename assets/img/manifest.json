@@ -19,6 +19,7 @@
   "avif": {
    "600": "tom-living-panorama-600.avif",
    "900": "tom-living-panorama-900.avif",
+   "1100": "tom-living-panorama-1100.avif",
    "1400": "tom-living-panorama-1400.avif",
    "1900": "tom-living-panorama-1900.avif"
   },
@@ -48,6 +49,7 @@
   "avif": {
    "600": "tom-atlante-villa-600.avif",
    "900": "tom-atlante-villa-900.avif",
+   "1100": "tom-atlante-villa-1100.avif",
    "1400": "tom-atlante-villa-1400.avif",
    "1900": "tom-atlante-villa-1900.avif"
   },
@@ -76,6 +78,7 @@
   "avif": {
    "600": "tom-time-600.avif",
    "900": "tom-time-900.avif",
+   "1100": "tom-time-1100.avif",
    "1400": "tom-time-1400.avif",
    "1900": "tom-time-1900.avif"
   },
@@ -105,6 +108,7 @@
   "avif": {
    "600": "tom-table-600.avif",
    "900": "tom-table-900.avif",
+   "1100": "tom-table-1100.avif",
    "1400": "tom-table-1400.avif",
    "1651": "tom-table-1651.avif"
   },
@@ -134,6 +138,7 @@
   "avif": {
    "600": "tom-chambre-600.avif",
    "900": "tom-chambre-900.avif",
+   "1100": "tom-chambre-1100.avif",
    "1400": "tom-chambre-1400.avif",
    "1900": "tom-chambre-1900.avif"
   },
@@ -164,6 +169,7 @@
   "avif": {
    "600": "tom-walkin-600.avif",
    "900": "tom-walkin-900.avif",
+   "1100": "tom-walkin-1100.avif",
    "1400": "tom-walkin-1400.avif",
    "1431": "tom-walkin-1431.avif"
   },
@@ -193,6 +199,7 @@
   "avif": {
    "600": "tom-dressing-600.avif",
    "900": "tom-dressing-900.avif",
+   "1100": "tom-dressing-1100.avif",
    "1400": "tom-dressing-1400.avif",
    "1900": "tom-dressing-1900.avif"
   },
@@ -221,6 +228,7 @@
   "avif": {
    "600": "tom-bibliotheque-600.avif",
    "900": "tom-bibliotheque-900.avif",
+   "1100": "tom-bibliotheque-1100.avif",
    "1400": "tom-bibliotheque-1400.avif",
    "1900": "tom-bibliotheque-1900.avif"
   },
@@ -249,6 +257,7 @@
   "avif": {
    "600": "tom-meuble-tv-600.avif",
    "900": "tom-meuble-tv-900.avif",
+   "1100": "tom-meuble-tv-1100.avif",
    "1400": "tom-meuble-tv-1400.avif",
    "1900": "tom-meuble-tv-1900.avif"
   },
@@ -277,6 +286,7 @@
   "avif": {
    "600": "tom-armoire-600.avif",
    "900": "tom-armoire-900.avif",
+   "1100": "tom-armoire-1100.avif",
    "1400": "tom-armoire-1400.avif",
    "1900": "tom-armoire-1900.avif"
   },
@@ -305,6 +315,7 @@
   "avif": {
    "600": "tom-finition-600.avif",
    "900": "tom-finition-900.avif",
+   "1100": "tom-finition-1100.avif",
    "1400": "tom-finition-1400.avif",
    "1900": "tom-finition-1900.avif"
   },
@@ -335,6 +346,7 @@
   "avif": {
    "600": "tom-appartement-600.avif",
    "900": "tom-appartement-900.avif",
+   "1100": "tom-appartement-1100.avif",
    "1400": "tom-appartement-1400.avif",
    "1920": "tom-appartement-1920.avif"
   },
@@ -549,6 +561,7 @@
   "avif": {
    "600": "stosa-hero-600.avif",
    "900": "stosa-hero-900.avif",
+   "1100": "stosa-hero-1100.avif",
    "1400": "stosa-hero-1400.avif",
    "1900": "stosa-hero-1900.avif"
   },
@@ -578,6 +591,7 @@
   "avif": {
    "600": "stosa-ilot-600.avif",
    "900": "stosa-ilot-900.avif",
+   "1100": "stosa-ilot-1100.avif",
    "1400": "stosa-ilot-1400.avif",
    "1900": "stosa-ilot-1900.avif"
   },
@@ -633,6 +647,7 @@
   "avif": {
    "600": "stosa-living-600.avif",
    "900": "stosa-living-900.avif",
+   "1100": "stosa-living-1100.avif",
    "1400": "stosa-living-1400.avif",
    "1900": "stosa-living-1900.avif"
   },
@@ -687,6 +702,7 @@
   "avif": {
    "600": "stosa-accueil-600.avif",
    "900": "stosa-accueil-900.avif",
+   "1100": "stosa-accueil-1100.avif",
    "1400": "stosa-accueil-1400.avif",
    "1900": "stosa-accueil-1900.avif"
   },
@@ -715,6 +731,7 @@
   "avif": {
    "600": "stosa-bois-macro-600.avif",
    "900": "stosa-bois-macro-900.avif",
+   "1100": "stosa-bois-macro-1100.avif",
    "1400": "stosa-bois-macro-1400.avif",
    "1900": "stosa-bois-macro-1900.avif"
   },
@@ -743,6 +760,7 @@
   "avif": {
    "600": "stosa-hpl-600.avif",
    "900": "stosa-hpl-900.avif",
+   "1100": "stosa-hpl-1100.avif",
    "1400": "stosa-hpl-1400.avif",
    "1648": "stosa-hpl-1648.avif"
   },
@@ -773,6 +791,7 @@
   "avif": {
    "600": "md-coffee-ambiance-600.avif",
    "900": "md-coffee-ambiance-900.avif",
+   "1100": "md-coffee-ambiance-1100.avif",
    "1400": "md-coffee-ambiance-1400.avif",
    "2000": "md-coffee-ambiance-2000.avif",
    "2400": "md-coffee-ambiance-2400.avif",
@@ -802,6 +821,7 @@
   "avif": {
    "600": "md-coffee-angle-600.avif",
    "900": "md-coffee-angle-900.avif",
+   "1100": "md-coffee-angle-1100.avif",
    "1400": "md-coffee-angle-1400.avif",
    "2000": "md-coffee-angle-2000.avif"
   },
@@ -831,6 +851,7 @@
   "avif": {
    "600": "md-osaka-relax-600.avif",
    "900": "md-osaka-relax-900.avif",
+   "1100": "md-osaka-relax-1100.avif",
    "1400": "md-osaka-relax-1400.avif",
    "2000": "md-osaka-relax-2000.avif"
   },
@@ -857,6 +878,7 @@
   "avif": {
    "600": "md-zebra-relax-600.avif",
    "900": "md-zebra-relax-900.avif",
+   "1100": "md-zebra-relax-1100.avif",
    "1400": "md-zebra-relax-1400.avif",
    "2000": "md-zebra-relax-2000.avif"
   },
@@ -883,6 +905,7 @@
   "avif": {
    "600": "md-zebra-angle-600.avif",
    "900": "md-zebra-angle-900.avif",
+   "1100": "md-zebra-angle-1100.avif",
    "1400": "md-zebra-angle-1400.avif",
    "2000": "md-zebra-angle-2000.avif"
   },
@@ -910,6 +933,7 @@
   "avif": {
    "600": "md-zebra-detail-600.avif",
    "900": "md-zebra-detail-900.avif",
+   "1100": "md-zebra-detail-1100.avif",
    "1400": "md-zebra-detail-1400.avif",
    "2000": "md-zebra-detail-2000.avif"
   },
@@ -938,6 +962,7 @@
   "avif": {
    "600": "md-gala-ambiance-600.avif",
    "900": "md-gala-ambiance-900.avif",
+   "1100": "md-gala-ambiance-1100.avif",
    "1400": "md-gala-ambiance-1400.avif",
    "2000": "md-gala-ambiance-2000.avif",
    "2400": "md-gala-ambiance-2400.avif",
@@ -967,6 +992,7 @@
   "avif": {
    "600": "md-curry-relax-600.avif",
    "900": "md-curry-relax-900.avif",
+   "1100": "md-curry-relax-1100.avif",
    "1400": "md-curry-relax-1400.avif",
    "2000": "md-curry-relax-2000.avif"
   },
@@ -994,6 +1020,7 @@
   "avif": {
    "600": "eu-chaises-quatre-600.avif",
    "900": "eu-chaises-quatre-900.avif",
+   "1100": "eu-chaises-quatre-1100.avif",
    "1400": "eu-chaises-quatre-1400.avif",
    "2000": "eu-chaises-quatre-2000.avif"
   },
@@ -1020,6 +1047,7 @@
   "avif": {
    "600": "eu-chaise-vues-600.avif",
    "900": "eu-chaise-vues-900.avif",
+   "1100": "eu-chaise-vues-1100.avif",
    "1400": "eu-chaise-vues-1400.avif",
    "2000": "eu-chaise-vues-2000.avif"
   },
@@ -1046,6 +1074,7 @@
   "avif": {
    "600": "eu-salon-arrondi-600.avif",
    "900": "eu-salon-arrondi-900.avif",
+   "1100": "eu-salon-arrondi-1100.avif",
    "1400": "eu-salon-arrondi-1400.avif",
    "2000": "eu-salon-arrondi-2000.avif"
   },
@@ -1072,6 +1101,7 @@
   "avif": {
    "600": "eu-salon-arrondi-pack-600.avif",
    "900": "eu-salon-arrondi-pack-900.avif",
+   "1100": "eu-salon-arrondi-pack-1100.avif",
    "1400": "eu-salon-arrondi-pack-1400.avif",
    "1772": "eu-salon-arrondi-pack-1772.avif"
   },
@@ -1100,6 +1130,7 @@
   "avif": {
    "600": "ct-napoleon-ambiance-600.avif",
    "900": "ct-napoleon-ambiance-900.avif",
+   "1100": "ct-napoleon-ambiance-1100.avif",
    "1400": "ct-napoleon-ambiance-1400.avif",
    "2000": "ct-napoleon-ambiance-2000.avif"
   },
@@ -1129,6 +1160,7 @@
   "avif": {
    "600": "ct-napoleon-salle-600.avif",
    "900": "ct-napoleon-salle-900.avif",
+   "1100": "ct-napoleon-salle-1100.avif",
    "1400": "ct-napoleon-salle-1400.avif",
    "2000": "ct-napoleon-salle-2000.avif"
   },
@@ -1157,6 +1189,7 @@
   "avif": {
    "600": "ct-napoleon-detail-600.avif",
    "900": "ct-napoleon-detail-900.avif",
+   "1100": "ct-napoleon-detail-1100.avif",
    "1400": "ct-napoleon-detail-1400.avif",
    "2000": "ct-napoleon-detail-2000.avif"
   },
@@ -1185,6 +1218,7 @@
   "avif": {
    "600": "ct-botero-ambiance-600.avif",
    "900": "ct-botero-ambiance-900.avif",
+   "1100": "ct-botero-ambiance-1100.avif",
    "1400": "ct-botero-ambiance-1400.avif",
    "2000": "ct-botero-ambiance-2000.avif"
   },
@@ -1213,6 +1247,7 @@
   "avif": {
    "600": "ct-botero-rond-600.avif",
    "900": "ct-botero-rond-900.avif",
+   "1100": "ct-botero-rond-1100.avif",
    "1400": "ct-botero-rond-1400.avif",
    "2000": "ct-botero-rond-2000.avif"
   },
@@ -1241,6 +1276,7 @@
   "avif": {
    "600": "ct-tyron-ambiance-600.avif",
    "900": "ct-tyron-ambiance-900.avif",
+   "1100": "ct-tyron-ambiance-1100.avif",
    "1400": "ct-tyron-ambiance-1400.avif",
    "2000": "ct-tyron-ambiance-2000.avif"
   },
@@ -1270,6 +1306,7 @@
   "avif": {
    "600": "ct-tyron-salle-600.avif",
    "900": "ct-tyron-salle-900.avif",
+   "1100": "ct-tyron-salle-1100.avif",
    "1400": "ct-tyron-salle-1400.avif",
    "2000": "ct-tyron-salle-2000.avif"
   },
@@ -1298,6 +1335,7 @@
   "avif": {
    "600": "ct-tyron-detail-600.avif",
    "900": "ct-tyron-detail-900.avif",
+   "1100": "ct-tyron-detail-1100.avif",
    "1400": "ct-tyron-detail-1400.avif",
    "2000": "ct-tyron-detail-2000.avif"
   },
@@ -1326,6 +1364,7 @@
   "avif": {
    "600": "sd-gold-ambiance-600.avif",
    "900": "sd-gold-ambiance-900.avif",
+   "1100": "sd-gold-ambiance-1100.avif",
    "1400": "sd-gold-ambiance-1400.avif",
    "1440": "sd-gold-ambiance-1440.avif"
   },
@@ -1407,6 +1446,7 @@
   "avif": {
    "600": "sd-arcus-ambiance-600.avif",
    "900": "sd-arcus-ambiance-900.avif",
+   "1100": "sd-arcus-ambiance-1100.avif",
    "1400": "sd-arcus-ambiance-1400.avif",
    "1613": "sd-arcus-ambiance-1613.avif"
   },
@@ -1435,6 +1475,7 @@
   "avif": {
    "600": "sd-arcus-salle-600.avif",
    "900": "sd-arcus-salle-900.avif",
+   "1100": "sd-arcus-salle-1100.avif",
    "1400": "sd-arcus-salle-1400.avif",
    "1920": "sd-arcus-salle-1920.avif"
   },
@@ -1489,6 +1530,7 @@
   "avif": {
    "600": "ak-impulsion-ambiance-600.avif",
    "900": "ak-impulsion-ambiance-900.avif",
+   "1100": "ak-impulsion-ambiance-1100.avif",
    "1400": "ak-impulsion-ambiance-1400.avif",
    "2000": "ak-impulsion-ambiance-2000.avif"
   },
@@ -1518,6 +1560,7 @@
   "avif": {
    "600": "ak-impulsion-salle-600.avif",
    "900": "ak-impulsion-salle-900.avif",
+   "1100": "ak-impulsion-salle-1100.avif",
    "1400": "ak-impulsion-salle-1400.avif",
    "2000": "ak-impulsion-salle-2000.avif"
   },
@@ -1546,6 +1589,7 @@
   "avif": {
    "600": "ak-phoenix-ambiance-600.avif",
    "900": "ak-phoenix-ambiance-900.avif",
+   "1100": "ak-phoenix-ambiance-1100.avif",
    "1400": "ak-phoenix-ambiance-1400.avif",
    "2000": "ak-phoenix-ambiance-2000.avif"
   },
@@ -1575,6 +1619,7 @@
   "avif": {
    "600": "ak-missouri-ambiance-600.avif",
    "900": "ak-missouri-ambiance-900.avif",
+   "1100": "ak-missouri-ambiance-1100.avif",
    "1400": "ak-missouri-ambiance-1400.avif",
    "2000": "ak-missouri-ambiance-2000.avif"
   },
@@ -1603,6 +1648,7 @@
   "avif": {
    "600": "cu-sauge-600.avif",
    "900": "cu-sauge-900.avif",
+   "1100": "cu-sauge-1100.avif",
    "1400": "cu-sauge-1400.avif",
    "2000": "cu-sauge-2000.avif"
   },
@@ -1631,6 +1677,7 @@
   "avif": {
    "600": "cu-terre-600.avif",
    "900": "cu-terre-900.avif",
+   "1100": "cu-terre-1100.avif",
    "1400": "cu-terre-1400.avif",
    "2000": "cu-terre-2000.avif"
   },
@@ -1685,6 +1732,7 @@
   "avif": {
    "600": "cu-marbre-600.avif",
    "900": "cu-marbre-900.avif",
+   "1100": "cu-marbre-1100.avif",
    "1400": "cu-marbre-1400.avif",
    "2000": "cu-marbre-2000.avif"
   },
@@ -1739,6 +1787,7 @@
   "avif": {
    "600": "cu-classique-600.avif",
    "900": "cu-classique-900.avif",
+   "1100": "cu-classique-1100.avif",
    "1400": "cu-classique-1400.avif",
    "2000": "cu-classique-2000.avif"
   },
@@ -1767,6 +1816,7 @@
   "avif": {
    "600": "ve-chambre-pierre-600.avif",
    "900": "ve-chambre-pierre-900.avif",
+   "1100": "ve-chambre-pierre-1100.avif",
    "1400": "ve-chambre-pierre-1400.avif",
    "2000": "ve-chambre-pierre-2000.avif"
   },
@@ -1796,6 +1846,7 @@
   "avif": {
    "600": "ve-chambre-claire-600.avif",
    "900": "ve-chambre-claire-900.avif",
+   "1100": "ve-chambre-claire-1100.avif",
    "1400": "ve-chambre-claire-1400.avif",
    "1600": "ve-chambre-claire-1600.avif"
   },
@@ -1825,6 +1876,7 @@
   "avif": {
    "600": "ve-chambre-rose-600.avif",
    "900": "ve-chambre-rose-900.avif",
+   "1100": "ve-chambre-rose-1100.avif",
    "1400": "ve-chambre-rose-1400.avif",
    "1600": "ve-chambre-rose-1600.avif"
   },
@@ -1853,6 +1905,7 @@
   "avif": {
    "600": "ve-fly-poche-600.avif",
    "900": "ve-fly-poche-900.avif",
+   "1100": "ve-fly-poche-1100.avif",
    "1400": "ve-fly-poche-1400.avif",
    "1600": "ve-fly-poche-1600.avif"
   },
@@ -1881,6 +1934,7 @@
   "avif": {
    "600": "ni-relax-ferme-600.avif",
    "900": "ni-relax-ferme-900.avif",
+   "1100": "ni-relax-ferme-1100.avif",
    "1400": "ni-relax-ferme-1400.avif",
    "2000": "ni-relax-ferme-2000.avif"
   },
@@ -1909,6 +1963,7 @@
   "avif": {
    "600": "ni-relax-ouvert-600.avif",
    "900": "ni-relax-ouvert-900.avif",
+   "1100": "ni-relax-ouvert-1100.avif",
    "1400": "ni-relax-ouvert-1400.avif",
    "2000": "ni-relax-ouvert-2000.avif"
   },
@@ -1938,6 +1993,7 @@
   "avif": {
    "600": "ni-relax-profil-600.avif",
    "900": "ni-relax-profil-900.avif",
+   "1100": "ni-relax-profil-1100.avif",
    "1400": "ni-relax-profil-1400.avif",
    "2000": "ni-relax-profil-2000.avif"
   },
@@ -1966,6 +2022,7 @@
   "avif": {
    "600": "ni-oakland-ouvert-600.avif",
    "900": "ni-oakland-ouvert-900.avif",
+   "1100": "ni-oakland-ouvert-1100.avif",
    "1400": "ni-oakland-ouvert-1400.avif",
    "2000": "ni-oakland-ouvert-2000.avif"
   },
@@ -1995,6 +2052,7 @@
   "avif": {
    "600": "mv-egg-600.avif",
    "900": "mv-egg-900.avif",
+   "1100": "mv-egg-1100.avif",
    "1400": "mv-egg-1400.avif",
    "2000": "mv-egg-2000.avif"
   },
@@ -2023,6 +2081,7 @@
   "avif": {
    "600": "mv-egg-detail-600.avif",
    "900": "mv-egg-detail-900.avif",
+   "1100": "mv-egg-detail-1100.avif",
    "1400": "mv-egg-detail-1400.avif",
    "1920": "mv-egg-detail-1920.avif"
   },
@@ -2051,6 +2110,7 @@
   "avif": {
    "600": "mv-cahors-600.avif",
    "900": "mv-cahors-900.avif",
+   "1100": "mv-cahors-1100.avif",
    "1400": "mv-cahors-1400.avif",
    "1439": "mv-cahors-1439.avif"
   },
@@ -2079,6 +2139,7 @@
   "avif": {
    "600": "mv-radius-600.avif",
    "900": "mv-radius-900.avif",
+   "1100": "mv-radius-1100.avif",
    "1400": "mv-radius-1400.avif",
    "2000": "mv-radius-2000.avif"
   },
@@ -2107,6 +2168,7 @@
   "avif": {
    "600": "mv-radius-vert-600.avif",
    "900": "mv-radius-vert-900.avif",
+   "1100": "mv-radius-vert-1100.avif",
    "1400": "mv-radius-vert-1400.avif",
    "2000": "mv-radius-vert-2000.avif"
   },
@@ -2135,6 +2197,7 @@
   "avif": {
    "600": "mv-riga-buffet-600.avif",
    "900": "mv-riga-buffet-900.avif",
+   "1100": "mv-riga-buffet-1100.avif",
    "1400": "mv-riga-buffet-1400.avif",
    "2000": "mv-riga-buffet-2000.avif"
   },
@@ -2163,6 +2226,7 @@
   "avif": {
    "600": "mv-riga-vaisselier-600.avif",
    "900": "mv-riga-vaisselier-900.avif",
+   "1100": "mv-riga-vaisselier-1100.avif",
    "1400": "mv-riga-vaisselier-1400.avif",
    "2000": "mv-riga-vaisselier-2000.avif"
   },
@@ -2191,6 +2255,7 @@
   "avif": {
    "600": "mv-walk-600.avif",
    "900": "mv-walk-900.avif",
+   "1100": "mv-walk-1100.avif",
    "1400": "mv-walk-1400.avif",
    "1920": "mv-walk-1920.avif"
   },
@@ -2219,6 +2284,7 @@
   "avif": {
    "600": "mx-bari-collection-600.avif",
    "900": "mx-bari-collection-900.avif",
+   "1100": "mx-bari-collection-1100.avif",
    "1400": "mx-bari-collection-1400.avif",
    "2000": "mx-bari-collection-2000.avif"
   },
@@ -2247,6 +2313,7 @@
   "avif": {
    "600": "mx-bari-detail-600.avif",
    "900": "mx-bari-detail-900.avif",
+   "1100": "mx-bari-detail-1100.avif",
    "1400": "mx-bari-detail-1400.avif",
    "2000": "mx-bari-detail-2000.avif"
   },
@@ -2275,6 +2342,7 @@
   "avif": {
    "600": "mx-bari-bar-600.avif",
    "900": "mx-bari-bar-900.avif",
+   "1100": "mx-bari-bar-1100.avif",
    "1400": "mx-bari-bar-1400.avif",
    "2000": "mx-bari-bar-2000.avif"
   },
@@ -2303,6 +2371,7 @@
   "avif": {
    "600": "mx-flavia-600.avif",
    "900": "mx-flavia-900.avif",
+   "1100": "mx-flavia-1100.avif",
    "1400": "mx-flavia-1400.avif",
    "2000": "mx-flavia-2000.avif"
   },
@@ -2331,6 +2400,7 @@
   "avif": {
    "600": "mx-lecce-600.avif",
    "900": "mx-lecce-900.avif",
+   "1100": "mx-lecce-1100.avif",
    "1400": "mx-lecce-1400.avif",
    "1792": "mx-lecce-1792.avif"
   },
@@ -2359,6 +2429,7 @@
   "avif": {
    "600": "mx-lazio-bar-600.avif",
    "900": "mx-lazio-bar-900.avif",
+   "1100": "mx-lazio-bar-1100.avif",
    "1400": "mx-lazio-bar-1400.avif",
    "2000": "mx-lazio-bar-2000.avif"
   },
@@ -2387,6 +2458,7 @@
   "avif": {
    "600": "mx-messina-bar-600.avif",
    "900": "mx-messina-bar-900.avif",
+   "1100": "mx-messina-bar-1100.avif",
    "1400": "mx-messina-bar-1400.avif",
    "2000": "mx-messina-bar-2000.avif"
   },
@@ -2415,6 +2487,7 @@
   "avif": {
    "600": "mx-bari-table-600.avif",
    "900": "mx-bari-table-900.avif",
+   "1100": "mx-bari-table-1100.avif",
    "1400": "mx-bari-table-1400.avif",
    "2000": "mx-bari-table-2000.avif"
   },
@@ -2443,6 +2516,7 @@
   "avif": {
    "600": "mx-flavia-table-600.avif",
    "900": "mx-flavia-table-900.avif",
+   "1100": "mx-flavia-table-1100.avif",
    "1400": "mx-flavia-table-1400.avif",
    "2000": "mx-flavia-table-2000.avif"
   },
@@ -2471,6 +2545,7 @@
   "avif": {
    "600": "mx-harmony-table-600.avif",
    "900": "mx-harmony-table-900.avif",
+   "1100": "mx-harmony-table-1100.avif",
    "1400": "mx-harmony-table-1400.avif",
    "2000": "mx-harmony-table-2000.avif"
   },
@@ -2499,6 +2574,7 @@
   "avif": {
    "600": "mx-julien-table-600.avif",
    "900": "mx-julien-table-900.avif",
+   "1100": "mx-julien-table-1100.avif",
    "1400": "mx-julien-table-1400.avif",
    "2000": "mx-julien-table-2000.avif"
   },
@@ -2527,6 +2603,7 @@
   "avif": {
    "600": "mx-gabrielle-table-600.avif",
    "900": "mx-gabrielle-table-900.avif",
+   "1100": "mx-gabrielle-table-1100.avif",
    "1400": "mx-gabrielle-table-1400.avif",
    "2000": "mx-gabrielle-table-2000.avif"
   },
@@ -2555,6 +2632,7 @@
   "avif": {
    "600": "mx-pavia-table-600.avif",
    "900": "mx-pavia-table-900.avif",
+   "1100": "mx-pavia-table-1100.avif",
    "1400": "mx-pavia-table-1400.avif",
    "2000": "mx-pavia-table-2000.avif"
   },
@@ -2583,6 +2661,7 @@
   "avif": {
    "600": "ct-botero-nuit-600.avif",
    "900": "ct-botero-nuit-900.avif",
+   "1100": "ct-botero-nuit-1100.avif",
    "1400": "ct-botero-nuit-1400.avif",
    "2000": "ct-botero-nuit-2000.avif"
   },
@@ -2612,6 +2691,7 @@
   "avif": {
    "600": "ct-napoleon-nuit-600.avif",
    "900": "ct-napoleon-nuit-900.avif",
+   "1100": "ct-napoleon-nuit-1100.avif",
    "1400": "ct-napoleon-nuit-1400.avif",
    "2000": "ct-napoleon-nuit-2000.avif"
   },
@@ -2640,6 +2720,7 @@
   "avif": {
    "600": "ct-tyron-reunion-600.avif",
    "900": "ct-tyron-reunion-900.avif",
+   "1100": "ct-tyron-reunion-1100.avif",
    "1400": "ct-tyron-reunion-1400.avif",
    "2000": "ct-tyron-reunion-2000.avif"
   },
@@ -2668,6 +2749,7 @@
   "avif": {
    "600": "sd-gold-cheminee-600.avif",
    "900": "sd-gold-cheminee-900.avif",
+   "1100": "sd-gold-cheminee-1100.avif",
    "1400": "sd-gold-cheminee-1400.avif",
    "1440": "sd-gold-cheminee-1440.avif"
   },
@@ -2696,6 +2778,7 @@
   "avif": {
    "600": "ni-memphis-trois-quarts-600.avif",
    "900": "ni-memphis-trois-quarts-900.avif",
+   "1100": "ni-memphis-trois-quarts-1100.avif",
    "1400": "ni-memphis-trois-quarts-1400.avif",
    "2000": "ni-memphis-trois-quarts-2000.avif"
   },
@@ -2724,6 +2807,7 @@
   "avif": {
    "600": "ni-memphis-tissu-600.avif",
    "900": "ni-memphis-tissu-900.avif",
+   "1100": "ni-memphis-tissu-1100.avif",
    "1400": "ni-memphis-tissu-1400.avif",
    "2000": "ni-memphis-tissu-2000.avif"
   },
@@ -2752,6 +2836,7 @@
   "avif": {
    "600": "ni-oakland-relax-600.avif",
    "900": "ni-oakland-relax-900.avif",
+   "1100": "ni-oakland-relax-1100.avif",
    "1400": "ni-oakland-relax-1400.avif",
    "2000": "ni-oakland-relax-2000.avif"
   },
@@ -2780,6 +2865,7 @@
   "avif": {
    "600": "ni-oakland-commande-600.avif",
    "900": "ni-oakland-commande-900.avif",
+   "1100": "ni-oakland-commande-1100.avif",
    "1400": "ni-oakland-commande-1400.avif",
    "2000": "ni-oakland-commande-2000.avif"
   },
@@ -2808,6 +2894,7 @@
   "avif": {
    "600": "ni-oakland-dos-600.avif",
    "900": "ni-oakland-dos-900.avif",
+   "1100": "ni-oakland-dos-1100.avif",
    "1400": "ni-oakland-dos-1400.avif",
    "2000": "ni-oakland-dos-2000.avif"
   },
@@ -2836,6 +2923,7 @@
   "avif": {
    "600": "ni-oakland-tissu-600.avif",
    "900": "ni-oakland-tissu-900.avif",
+   "1100": "ni-oakland-tissu-1100.avif",
    "1400": "ni-oakland-tissu-1400.avif",
    "2000": "ni-oakland-tissu-2000.avif"
   },
@@ -2864,6 +2952,7 @@
   "avif": {
    "600": "md-kuma-600.avif",
    "900": "md-kuma-900.avif",
+   "1100": "md-kuma-1100.avif",
    "1400": "md-kuma-1400.avif",
    "1897": "md-kuma-1897.avif"
   },
@@ -2893,6 +2982,7 @@
   "avif": {
    "600": "md-nest-600.avif",
    "900": "md-nest-900.avif",
+   "1100": "md-nest-1100.avif",
    "1400": "md-nest-1400.avif",
    "1897": "md-nest-1897.avif"
   },
@@ -2922,6 +3012,7 @@
   "avif": {
    "600": "md-tata-600.avif",
    "900": "md-tata-900.avif",
+   "1100": "md-tata-1100.avif",
    "1400": "md-tata-1400.avif",
    "1897": "md-tata-1897.avif"
   },
@@ -2950,6 +3041,7 @@
   "avif": {
    "600": "md-willy-600.avif",
    "900": "md-willy-900.avif",
+   "1100": "md-willy-1100.avif",
    "1400": "md-willy-1400.avif",
    "1897": "md-willy-1897.avif"
   },
@@ -2979,6 +3071,7 @@
   "avif": {
    "600": "md-curry-face-600.avif",
    "900": "md-curry-face-900.avif",
+   "1100": "md-curry-face-1100.avif",
    "1400": "md-curry-face-1400.avif",
    "2000": "md-curry-face-2000.avif"
   },
@@ -3007,6 +3100,7 @@
   "avif": {
    "600": "md-curry-ferme-600.avif",
    "900": "md-curry-ferme-900.avif",
+   "1100": "md-curry-ferme-1100.avif",
    "1400": "md-curry-ferme-1400.avif",
    "2000": "md-curry-ferme-2000.avif"
   },
@@ -3035,6 +3129,7 @@
   "avif": {
    "600": "md-gala-chaise-longue-600.avif",
    "900": "md-gala-chaise-longue-900.avif",
+   "1100": "md-gala-chaise-longue-1100.avif",
    "1400": "md-gala-chaise-longue-1400.avif",
    "2000": "md-gala-chaise-longue-2000.avif"
   },
@@ -3064,6 +3159,7 @@
   "avif": {
    "600": "md-gala-profil-600.avif",
    "900": "md-gala-profil-900.avif",
+   "1100": "md-gala-profil-1100.avif",
    "1400": "md-gala-profil-1400.avif",
    "2000": "md-gala-profil-2000.avif"
   },
@@ -3092,6 +3188,7 @@
   "avif": {
    "600": "md-osaka-duo-600.avif",
    "900": "md-osaka-duo-900.avif",
+   "1100": "md-osaka-duo-1100.avif",
    "1400": "md-osaka-duo-1400.avif",
    "2000": "md-osaka-duo-2000.avif"
   },
@@ -3121,6 +3218,7 @@
   "avif": {
    "600": "md-osaka-salon-600.avif",
    "900": "md-osaka-salon-900.avif",
+   "1100": "md-osaka-salon-1100.avif",
    "1400": "md-osaka-salon-1400.avif",
    "2000": "md-osaka-salon-2000.avif"
   },
@@ -3149,6 +3247,7 @@
   "avif": {
    "600": "ni-charleston-angle-600.avif",
    "900": "ni-charleston-angle-900.avif",
+   "1100": "ni-charleston-angle-1100.avif",
    "1400": "ni-charleston-angle-1400.avif",
    "2000": "ni-charleston-angle-2000.avif"
   },
@@ -3178,6 +3277,7 @@
   "avif": {
    "600": "ni-charleston-dos-600.avif",
    "900": "ni-charleston-dos-900.avif",
+   "1100": "ni-charleston-dos-1100.avif",
    "1400": "ni-charleston-dos-1400.avif",
    "2000": "ni-charleston-dos-2000.avif"
   },
@@ -3206,6 +3306,7 @@
   "avif": {
    "600": "ni-charleston-detail-600.avif",
    "900": "ni-charleston-detail-900.avif",
+   "1100": "ni-charleston-detail-1100.avif",
    "1400": "ni-charleston-detail-1400.avif",
    "2000": "ni-charleston-detail-2000.avif"
   },
@@ -3234,6 +3335,7 @@
   "avif": {
    "600": "md-dana-600.avif",
    "900": "md-dana-900.avif",
+   "1100": "md-dana-1100.avif",
    "1400": "md-dana-1400.avif",
    "2000": "md-dana-2000.avif"
   },
@@ -3366,6 +3468,7 @@
   "avif": {
    "600": "ak-phoenix-face-600.avif",
    "900": "ak-phoenix-face-900.avif",
+   "1100": "ak-phoenix-face-1100.avif",
    "1400": "ak-phoenix-face-1400.avif",
    "2000": "ak-phoenix-face-2000.avif"
   },
@@ -3395,6 +3498,7 @@
   "avif": {
    "600": "ak-phoenix-longue-600.avif",
    "900": "ak-phoenix-longue-900.avif",
+   "1100": "ak-phoenix-longue-1100.avif",
    "1400": "ak-phoenix-longue-1400.avif",
    "2000": "ak-phoenix-longue-2000.avif"
   },
@@ -3423,6 +3527,7 @@
   "avif": {
    "600": "ak-phoenix-salle-600.avif",
    "900": "ak-phoenix-salle-900.avif",
+   "1100": "ak-phoenix-salle-1100.avif",
    "1400": "ak-phoenix-salle-1400.avif",
    "2000": "ak-phoenix-salle-2000.avif"
   },
@@ -3451,6 +3556,7 @@
   "avif": {
    "600": "ak-kheops-fermee-600.avif",
    "900": "ak-kheops-fermee-900.avif",
+   "1100": "ak-kheops-fermee-1100.avif",
    "1400": "ak-kheops-fermee-1400.avif",
    "2000": "ak-kheops-fermee-2000.avif"
   },
@@ -3480,6 +3586,7 @@
   "avif": {
    "600": "ak-kheops-ouverte-600.avif",
    "900": "ak-kheops-ouverte-900.avif",
+   "1100": "ak-kheops-ouverte-1100.avif",
    "1400": "ak-kheops-ouverte-1400.avif",
    "2000": "ak-kheops-ouverte-2000.avif"
   },
@@ -3508,6 +3615,7 @@
   "avif": {
    "600": "ak-kheops-ambiance-600.avif",
    "900": "ak-kheops-ambiance-900.avif",
+   "1100": "ak-kheops-ambiance-1100.avif",
    "1400": "ak-kheops-ambiance-1400.avif",
    "2000": "ak-kheops-ambiance-2000.avif"
   },
@@ -3536,6 +3644,7 @@
   "avif": {
    "600": "ak-milazzo-fermee-600.avif",
    "900": "ak-milazzo-fermee-900.avif",
+   "1100": "ak-milazzo-fermee-1100.avif",
    "1400": "ak-milazzo-fermee-1400.avif",
    "2000": "ak-milazzo-fermee-2000.avif"
   },
@@ -3565,6 +3674,7 @@
   "avif": {
    "600": "ak-milazzo-rotation-600.avif",
    "900": "ak-milazzo-rotation-900.avif",
+   "1100": "ak-milazzo-rotation-1100.avif",
    "1400": "ak-milazzo-rotation-1400.avif",
    "2000": "ak-milazzo-rotation-2000.avif"
   },
@@ -3593,6 +3703,7 @@
   "avif": {
    "600": "ak-milazzo-ouverte-600.avif",
    "900": "ak-milazzo-ouverte-900.avif",
+   "1100": "ak-milazzo-ouverte-1100.avif",
    "1400": "ak-milazzo-ouverte-1400.avif",
    "2000": "ak-milazzo-ouverte-2000.avif"
   },
@@ -3621,6 +3732,7 @@
   "avif": {
    "600": "ak-milazzo-ambiance-600.avif",
    "900": "ak-milazzo-ambiance-900.avif",
+   "1100": "ak-milazzo-ambiance-1100.avif",
    "1400": "ak-milazzo-ambiance-1400.avif",
    "2000": "ak-milazzo-ambiance-2000.avif"
   },
@@ -3649,6 +3761,7 @@
   "avif": {
    "600": "ak-missouri-face-600.avif",
    "900": "ak-missouri-face-900.avif",
+   "1100": "ak-missouri-face-1100.avif",
    "1400": "ak-missouri-face-1400.avif",
    "2000": "ak-missouri-face-2000.avif"
   },
@@ -3678,6 +3791,7 @@
   "avif": {
    "600": "ak-missouri-noire-600.avif",
    "900": "ak-missouri-noire-900.avif",
+   "1100": "ak-missouri-noire-1100.avif",
    "1400": "ak-missouri-noire-1400.avif",
    "2000": "ak-missouri-noire-2000.avif"
   },
@@ -3706,6 +3820,7 @@
   "avif": {
    "600": "ak-missouri-salle-600.avif",
    "900": "ak-missouri-salle-900.avif",
+   "1100": "ak-missouri-salle-1100.avif",
    "1400": "ak-missouri-salle-1400.avif",
    "2000": "ak-missouri-salle-2000.avif"
   },
@@ -3734,6 +3849,7 @@
   "avif": {
    "600": "pf-canvas-ambiance-600.avif",
    "900": "pf-canvas-ambiance-900.avif",
+   "1100": "pf-canvas-ambiance-1100.avif",
    "1400": "pf-canvas-ambiance-1400.avif",
    "1600": "pf-canvas-ambiance-1600.avif"
   },
@@ -3763,6 +3879,7 @@
   "avif": {
    "600": "pf-canvas-face-600.avif",
    "900": "pf-canvas-face-900.avif",
+   "1100": "pf-canvas-face-1100.avif",
    "1400": "pf-canvas-face-1400.avif",
    "1600": "pf-canvas-face-1600.avif"
   },
@@ -3791,6 +3908,7 @@
   "avif": {
    "600": "pf-onyx-ambiance-600.avif",
    "900": "pf-onyx-ambiance-900.avif",
+   "1100": "pf-onyx-ambiance-1100.avif",
    "1400": "pf-onyx-ambiance-1400.avif",
    "1800": "pf-onyx-ambiance-1800.avif"
   },
@@ -3819,6 +3937,7 @@
   "avif": {
    "600": "pf-onyx-face-600.avif",
    "900": "pf-onyx-face-900.avif",
+   "1100": "pf-onyx-face-1100.avif",
    "1400": "pf-onyx-face-1400.avif",
    "1600": "pf-onyx-face-1600.avif"
   },
@@ -3847,6 +3966,7 @@
   "avif": {
    "600": "ak-vancouver-fermee-600.avif",
    "900": "ak-vancouver-fermee-900.avif",
+   "1100": "ak-vancouver-fermee-1100.avif",
    "1400": "ak-vancouver-fermee-1400.avif",
    "2000": "ak-vancouver-fermee-2000.avif"
   },
@@ -3876,6 +3996,7 @@
   "avif": {
    "600": "ak-vancouver-ouverte-600.avif",
    "900": "ak-vancouver-ouverte-900.avif",
+   "1100": "ak-vancouver-ouverte-1100.avif",
    "1400": "ak-vancouver-ouverte-1400.avif",
    "2000": "ak-vancouver-ouverte-2000.avif"
   },
@@ -3904,6 +4025,7 @@
   "avif": {
    "600": "ak-vancouver-chene-600.avif",
    "900": "ak-vancouver-chene-900.avif",
+   "1100": "ak-vancouver-chene-1100.avif",
    "1400": "ak-vancouver-chene-1400.avif",
    "2000": "ak-vancouver-chene-2000.avif"
   },
@@ -3932,6 +4054,7 @@
   "avif": {
    "600": "ak-influence-fermee-600.avif",
    "900": "ak-influence-fermee-900.avif",
+   "1100": "ak-influence-fermee-1100.avif",
    "1400": "ak-influence-fermee-1400.avif",
    "2000": "ak-influence-fermee-2000.avif"
   },
@@ -3961,6 +4084,7 @@
   "avif": {
    "600": "ak-influence-ouverte-600.avif",
    "900": "ak-influence-ouverte-900.avif",
+   "1100": "ak-influence-ouverte-1100.avif",
    "1400": "ak-influence-ouverte-1400.avif",
    "2000": "ak-influence-ouverte-2000.avif"
   },
@@ -3989,6 +4113,7 @@
   "avif": {
    "600": "ak-influence-chene-600.avif",
    "900": "ak-influence-chene-900.avif",
+   "1100": "ak-influence-chene-1100.avif",
    "1400": "ak-influence-chene-1400.avif",
    "2000": "ak-influence-chene-2000.avif"
   },
@@ -4017,6 +4142,7 @@
   "avif": {
    "600": "ak-ontario-fermee-600.avif",
    "900": "ak-ontario-fermee-900.avif",
+   "1100": "ak-ontario-fermee-1100.avif",
    "1400": "ak-ontario-fermee-1400.avif",
    "2000": "ak-ontario-fermee-2000.avif"
   },
@@ -4046,6 +4172,7 @@
   "avif": {
    "600": "ak-ontario-ouverte-600.avif",
    "900": "ak-ontario-ouverte-900.avif",
+   "1100": "ak-ontario-ouverte-1100.avif",
    "1400": "ak-ontario-ouverte-1400.avif",
    "2000": "ak-ontario-ouverte-2000.avif"
   },
@@ -4074,6 +4201,7 @@
   "avif": {
    "600": "ak-ontario-ambiance-600.avif",
    "900": "ak-ontario-ambiance-900.avif",
+   "1100": "ak-ontario-ambiance-1100.avif",
    "1400": "ak-ontario-ambiance-1400.avif",
    "2000": "ak-ontario-ambiance-2000.avif"
   },
@@ -4102,6 +4230,7 @@
   "avif": {
    "600": "ak-goliath-basse-600.avif",
    "900": "ak-goliath-basse-900.avif",
+   "1100": "ak-goliath-basse-1100.avif",
    "1400": "ak-goliath-basse-1400.avif",
    "2000": "ak-goliath-basse-2000.avif"
   },
@@ -4130,6 +4259,7 @@
   "avif": {
    "600": "ak-venezia-basse-600.avif",
    "900": "ak-venezia-basse-900.avif",
+   "1100": "ak-venezia-basse-1100.avif",
    "1400": "ak-venezia-basse-1400.avif",
    "2000": "ak-venezia-basse-2000.avif"
   },
@@ -4158,6 +4288,7 @@
   "avif": {
    "600": "ak-tamara-basse-600.avif",
    "900": "ak-tamara-basse-900.avif",
+   "1100": "ak-tamara-basse-1100.avif",
    "1400": "ak-tamara-basse-1400.avif",
    "2000": "ak-tamara-basse-2000.avif"
   },
@@ -4186,6 +4317,7 @@
   "avif": {
    "600": "ak-galet-basse-600.avif",
    "900": "ak-galet-basse-900.avif",
+   "1100": "ak-galet-basse-1100.avif",
    "1400": "ak-galet-basse-1400.avif",
    "2000": "ak-galet-basse-2000.avif"
   },
@@ -4214,6 +4346,7 @@
   "avif": {
    "600": "ak-austin-fermee-600.avif",
    "900": "ak-austin-fermee-900.avif",
+   "1100": "ak-austin-fermee-1100.avif",
    "1400": "ak-austin-fermee-1400.avif",
    "2000": "ak-austin-fermee-2000.avif"
   },
@@ -4243,6 +4376,7 @@
   "avif": {
    "600": "ak-austin-ouverte-600.avif",
    "900": "ak-austin-ouverte-900.avif",
+   "1100": "ak-austin-ouverte-1100.avif",
    "1400": "ak-austin-ouverte-1400.avif",
    "2000": "ak-austin-ouverte-2000.avif"
   },
@@ -4271,6 +4405,7 @@
   "avif": {
    "600": "ak-austin-ambiance-600.avif",
    "900": "ak-austin-ambiance-900.avif",
+   "1100": "ak-austin-ambiance-1100.avif",
    "1400": "ak-austin-ambiance-1400.avif",
    "2000": "ak-austin-ambiance-2000.avif"
   },
@@ -4325,6 +4460,7 @@
   "avif": {
    "600": "pf-bargirona-600.avif",
    "900": "pf-bargirona-900.avif",
+   "1100": "pf-bargirona-1100.avif",
    "1400": "pf-bargirona-1400.avif",
    "1973": "pf-bargirona-1973.avif"
   },
@@ -4379,6 +4515,7 @@
   "avif": {
    "600": "md-tata-angle-600.avif",
    "900": "md-tata-angle-900.avif",
+   "1100": "md-tata-angle-1100.avif",
    "1400": "md-tata-angle-1400.avif",
    "2000": "md-tata-angle-2000.avif"
   },
@@ -4408,6 +4545,7 @@
   "avif": {
    "600": "md-tata-relax-600.avif",
    "900": "md-tata-relax-900.avif",
+   "1100": "md-tata-relax-1100.avif",
    "1400": "md-tata-relax-1400.avif",
    "2000": "md-tata-relax-2000.avif"
   },
@@ -4436,6 +4574,7 @@
   "avif": {
    "600": "md-tata-face-600.avif",
    "900": "md-tata-face-900.avif",
+   "1100": "md-tata-face-1100.avif",
    "1400": "md-tata-face-1400.avif",
    "2000": "md-tata-face-2000.avif"
   },
@@ -4464,6 +4603,7 @@
   "avif": {
    "600": "md-tata-dessus-600.avif",
    "900": "md-tata-dessus-900.avif",
+   "1100": "md-tata-dessus-1100.avif",
    "1400": "md-tata-dessus-1400.avif",
    "2000": "md-tata-dessus-2000.avif"
   },
@@ -4492,6 +4632,7 @@
   "avif": {
    "600": "md-tata-detail-600.avif",
    "900": "md-tata-detail-900.avif",
+   "1100": "md-tata-detail-1100.avif",
    "1400": "md-tata-detail-1400.avif",
    "2000": "md-tata-detail-2000.avif"
   },
@@ -4520,6 +4661,7 @@
   "avif": {
    "600": "md-zebra-trois-quarts-600.avif",
    "900": "md-zebra-trois-quarts-900.avif",
+   "1100": "md-zebra-trois-quarts-1100.avif",
    "1400": "md-zebra-trois-quarts-1400.avif",
    "2000": "md-zebra-trois-quarts-2000.avif"
   },
@@ -4548,6 +4690,7 @@
   "avif": {
    "600": "md-zebra-dessus-600.avif",
    "900": "md-zebra-dessus-900.avif",
+   "1100": "md-zebra-dessus-1100.avif",
    "1400": "md-zebra-dessus-1400.avif",
    "2000": "md-zebra-dessus-2000.avif"
   },
@@ -4576,6 +4719,7 @@
   "avif": {
    "600": "md-zebra-cote-600.avif",
    "900": "md-zebra-cote-900.avif",
+   "1100": "md-zebra-cote-1100.avif",
    "1400": "md-zebra-cote-1400.avif",
    "2000": "md-zebra-cote-2000.avif"
   },
@@ -4604,6 +4748,7 @@
   "avif": {
    "600": "md-zebra-dos-600.avif",
    "900": "md-zebra-dos-900.avif",
+   "1100": "md-zebra-dos-1100.avif",
    "1400": "md-zebra-dos-1400.avif",
    "2000": "md-zebra-dos-2000.avif"
   },
@@ -4632,6 +4777,7 @@
   "avif": {
    "600": "md-curry-cuir-600.avif",
    "900": "md-curry-cuir-900.avif",
+   "1100": "md-curry-cuir-1100.avif",
    "1400": "md-curry-cuir-1400.avif",
    "2000": "md-curry-cuir-2000.avif"
   },
@@ -4660,6 +4806,7 @@
   "avif": {
    "600": "md-curry-cuir-relax-600.avif",
    "900": "md-curry-cuir-relax-900.avif",
+   "1100": "md-curry-cuir-relax-1100.avif",
    "1400": "md-curry-cuir-relax-1400.avif",
    "2000": "md-curry-cuir-relax-2000.avif"
   },
@@ -4688,6 +4835,7 @@
   "avif": {
    "600": "md-curry-detail-600.avif",
    "900": "md-curry-detail-900.avif",
+   "1100": "md-curry-detail-1100.avif",
    "1400": "md-curry-detail-1400.avif",
    "2000": "md-curry-detail-2000.avif"
   },
@@ -4716,6 +4864,7 @@
   "avif": {
    "600": "md-osaka-studio-relax-600.avif",
    "900": "md-osaka-studio-relax-900.avif",
+   "1100": "md-osaka-studio-relax-1100.avif",
    "1400": "md-osaka-studio-relax-1400.avif",
    "2000": "md-osaka-studio-relax-2000.avif"
   },
@@ -4744,6 +4893,7 @@
   "avif": {
    "600": "md-osaka-detail-600.avif",
    "900": "md-osaka-detail-900.avif",
+   "1100": "md-osaka-detail-1100.avif",
    "1400": "md-osaka-detail-1400.avif",
    "2000": "md-osaka-detail-2000.avif"
   },
@@ -4773,6 +4923,7 @@
   "avif": {
    "600": "ct-kayak-ambiance-600.avif",
    "900": "ct-kayak-ambiance-900.avif",
+   "1100": "ct-kayak-ambiance-1100.avif",
    "1400": "ct-kayak-ambiance-1400.avif",
    "1920": "ct-kayak-ambiance-1920.avif"
   },
@@ -5070,6 +5221,7 @@
   "avif": {
    "600": "ve-imagine-ambiance-600.avif",
    "900": "ve-imagine-ambiance-900.avif",
+   "1100": "ve-imagine-ambiance-1100.avif",
    "1400": "ve-imagine-ambiance-1400.avif",
    "1600": "ve-imagine-ambiance-1600.avif"
   },
@@ -5098,6 +5250,7 @@
   "avif": {
    "600": "vl-superqueen-studio-600.avif",
    "900": "vl-superqueen-studio-900.avif",
+   "1100": "vl-superqueen-studio-1100.avif",
    "1400": "vl-superqueen-studio-1400.avif",
    "2000": "vl-superqueen-studio-2000.avif"
   },
@@ -5150,6 +5303,7 @@
   "avif": {
    "600": "st-evolution-600.avif",
    "900": "st-evolution-900.avif",
+   "1100": "st-evolution-1100.avif",
    "1400": "st-evolution-1400.avif",
    "2000": "st-evolution-2000.avif"
   },
@@ -5178,6 +5332,7 @@
   "avif": {
    "600": "st-modern-600.avif",
    "900": "st-modern-900.avif",
+   "1100": "st-modern-1100.avif",
    "1400": "st-modern-1400.avif",
    "2000": "st-modern-2000.avif"
   },
@@ -5206,6 +5361,7 @@
   "avif": {
    "600": "st-classic-600.avif",
    "900": "st-classic-900.avif",
+   "1100": "st-classic-1100.avif",
    "1400": "st-classic-1400.avif",
    "2000": "st-classic-2000.avif"
   },
@@ -5604,6 +5760,7 @@
   "avif": {
    "600": "md-gala-dessus-600.avif",
    "900": "md-gala-dessus-900.avif",
+   "1100": "md-gala-dessus-1100.avif",
    "1400": "md-gala-dessus-1400.avif",
    "2000": "md-gala-dessus-2000.avif"
   },
@@ -5632,6 +5789,7 @@
   "avif": {
    "600": "md-zebra-cadre-600.avif",
    "900": "md-zebra-cadre-900.avif",
+   "1100": "md-zebra-cadre-1100.avif",
    "1400": "md-zebra-cadre-1400.avif",
    "2000": "md-zebra-cadre-2000.avif"
   },
@@ -5660,6 +5818,7 @@
   "avif": {
    "600": "md-tata-cadre-600.avif",
    "900": "md-tata-cadre-900.avif",
+   "1100": "md-tata-cadre-1100.avif",
    "1400": "md-tata-cadre-1400.avif",
    "2000": "md-tata-cadre-2000.avif"
   },
@@ -5688,6 +5847,7 @@
   "avif": {
    "600": "ni-relax-ferme-cadre-600.avif",
    "900": "ni-relax-ferme-cadre-900.avif",
+   "1100": "ni-relax-ferme-cadre-1100.avif",
    "1400": "ni-relax-ferme-cadre-1400.avif",
    "2000": "ni-relax-ferme-cadre-2000.avif"
   },
@@ -5716,6 +5876,7 @@
   "avif": {
    "600": "ni-relax-ouvert-cadre-600.avif",
    "900": "ni-relax-ouvert-cadre-900.avif",
+   "1100": "ni-relax-ouvert-cadre-1100.avif",
    "1400": "ni-relax-ouvert-cadre-1400.avif",
    "2000": "ni-relax-ouvert-cadre-2000.avif"
   },
@@ -5744,6 +5905,7 @@
   "avif": {
    "600": "md-coffee-portrait-600.avif",
    "900": "md-coffee-portrait-900.avif",
+   "1100": "md-coffee-portrait-1100.avif",
    "1400": "md-coffee-portrait-1400.avif",
    "2000": "md-coffee-portrait-2000.avif"
   },
@@ -5772,6 +5934,7 @@
   "avif": {
    "600": "st-natural-1-600.avif",
    "900": "st-natural-1-900.avif",
+   "1100": "st-natural-1-1100.avif",
    "1400": "st-natural-1-1400.avif",
    "2000": "st-natural-1-2000.avif"
   },
@@ -5826,6 +5989,7 @@
   "avif": {
    "600": "st-metropolis-6-600.avif",
    "900": "st-metropolis-6-900.avif",
+   "1100": "st-metropolis-6-1100.avif",
    "1400": "st-metropolis-6-1400.avif",
    "2000": "st-metropolis-6-2000.avif"
   },
@@ -5854,6 +6018,7 @@
   "avif": {
    "600": "st-metropolis-1-600.avif",
    "900": "st-metropolis-1-900.avif",
+   "1100": "st-metropolis-1-1100.avif",
    "1400": "st-metropolis-1-1400.avif",
    "2000": "st-metropolis-1-2000.avif"
   },
@@ -5882,6 +6047,7 @@
   "avif": {
    "600": "st-aliant-2-600.avif",
    "900": "st-aliant-2-900.avif",
+   "1100": "st-aliant-2-1100.avif",
    "1400": "st-aliant-2-1400.avif",
    "2000": "st-aliant-2-2000.avif"
   },
@@ -5910,6 +6076,7 @@
   "avif": {
    "600": "st-aliant-3-600.avif",
    "900": "st-aliant-3-900.avif",
+   "1100": "st-aliant-3-1100.avif",
    "1400": "st-aliant-3-1400.avif",
    "2000": "st-aliant-3-2000.avif"
   },
@@ -5938,6 +6105,7 @@
   "avif": {
    "600": "st-aliant-11-600.avif",
    "900": "st-aliant-11-900.avif",
+   "1100": "st-aliant-11-1100.avif",
    "1400": "st-aliant-11-1400.avif",
    "2000": "st-aliant-11-2000.avif"
   },
@@ -5966,6 +6134,7 @@
   "avif": {
    "600": "st-color-trend-5-600.avif",
    "900": "st-color-trend-5-900.avif",
+   "1100": "st-color-trend-5-1100.avif",
    "1400": "st-color-trend-5-1400.avif",
    "2000": "st-color-trend-5-2000.avif"
   },
@@ -5994,6 +6163,7 @@
   "avif": {
    "600": "st-color-trend-8-600.avif",
    "900": "st-color-trend-8-900.avif",
+   "1100": "st-color-trend-8-1100.avif",
    "1400": "st-color-trend-8-1400.avif",
    "2000": "st-color-trend-8-2000.avif"
   },
@@ -6022,6 +6192,7 @@
   "avif": {
    "600": "st-color-trend-7-600.avif",
    "900": "st-color-trend-7-900.avif",
+   "1100": "st-color-trend-7-1100.avif",
    "1400": "st-color-trend-7-1400.avif",
    "2000": "st-color-trend-7-2000.avif"
   },
@@ -6050,6 +6221,7 @@
   "avif": {
    "600": "st-palio-6-600.avif",
    "900": "st-palio-6-900.avif",
+   "1100": "st-palio-6-1100.avif",
    "1400": "st-palio-6-1400.avif",
    "2000": "st-palio-6-2000.avif"
   },
@@ -6078,6 +6250,7 @@
   "avif": {
    "600": "st-palio-3-600.avif",
    "900": "st-palio-3-900.avif",
+   "1100": "st-palio-3-1100.avif",
    "1400": "st-palio-3-1400.avif",
    "2000": "st-palio-3-2000.avif"
   },
@@ -6106,6 +6279,7 @@
   "avif": {
    "600": "st-palio-7-600.avif",
    "900": "st-palio-7-900.avif",
+   "1100": "st-palio-7-1100.avif",
    "1400": "st-palio-7-1400.avif",
    "2000": "st-palio-7-2000.avif"
   },
@@ -6186,6 +6360,7 @@
   "avif": {
    "600": "st-young-11-600.avif",
    "900": "st-young-11-900.avif",
+   "1100": "st-young-11-1100.avif",
    "1400": "st-young-11-1400.avif",
    "2000": "st-young-11-2000.avif"
   },
@@ -6214,6 +6389,7 @@
   "avif": {
    "600": "st-beverly-1-600.avif",
    "900": "st-beverly-1-900.avif",
+   "1100": "st-beverly-1-1100.avif",
    "1400": "st-beverly-1-1400.avif",
    "2000": "st-beverly-1-2000.avif"
   },
@@ -6242,6 +6418,7 @@
   "avif": {
    "600": "st-beverly-6-600.avif",
    "900": "st-beverly-6-900.avif",
+   "1100": "st-beverly-6-1100.avif",
    "1400": "st-beverly-6-1400.avif",
    "2000": "st-beverly-6-2000.avif"
   },
@@ -6270,6 +6447,7 @@
   "avif": {
    "600": "st-bolgheri-3-600.avif",
    "900": "st-bolgheri-3-900.avif",
+   "1100": "st-bolgheri-3-1100.avif",
    "1400": "st-bolgheri-3-1400.avif",
    "1555": "st-bolgheri-3-1555.avif"
   },
@@ -6298,6 +6476,7 @@
   "avif": {
    "600": "st-bolgheri-7-600.avif",
    "900": "st-bolgheri-7-900.avif",
+   "1100": "st-bolgheri-7-1100.avif",
    "1400": "st-bolgheri-7-1400.avif",
    "1500": "st-bolgheri-7-1500.avif"
   },
@@ -6326,6 +6505,7 @@
   "avif": {
    "600": "st-dolcevita-2-600.avif",
    "900": "st-dolcevita-2-900.avif",
+   "1100": "st-dolcevita-2-1100.avif",
    "1400": "st-dolcevita-2-1400.avif",
    "1750": "st-dolcevita-2-1750.avif"
   },
@@ -6354,6 +6534,7 @@
   "avif": {
    "600": "st-dolcevita-4-600.avif",
    "900": "st-dolcevita-4-900.avif",
+   "1100": "st-dolcevita-4-1100.avif",
    "1400": "st-dolcevita-4-1400.avif",
    "1750": "st-dolcevita-4-1750.avif"
   },
@@ -6382,6 +6563,7 @@
   "avif": {
    "600": "st-dolcevita-6-600.avif",
    "900": "st-dolcevita-6-900.avif",
+   "1100": "st-dolcevita-6-1100.avif",
    "1400": "st-dolcevita-6-1400.avif",
    "1750": "st-dolcevita-6-1750.avif"
   },
@@ -6410,6 +6592,7 @@
   "avif": {
    "600": "st-kaya-7-600.avif",
    "900": "st-kaya-7-900.avif",
+   "1100": "st-kaya-7-1100.avif",
    "1400": "st-kaya-7-1400.avif",
    "1600": "st-kaya-7-1600.avif"
   },
@@ -6438,6 +6621,7 @@
   "avif": {
    "600": "st-kaya-4-600.avif",
    "900": "st-kaya-4-900.avif",
+   "1100": "st-kaya-4-1100.avif",
    "1400": "st-kaya-4-1400.avif",
    "1600": "st-kaya-4-1600.avif"
   },
@@ -6466,6 +6650,7 @@
   "avif": {
    "600": "st-lumia-6-600.avif",
    "900": "st-lumia-6-900.avif",
+   "1100": "st-lumia-6-1100.avif",
    "1400": "st-lumia-6-1400.avif",
    "1600": "st-lumia-6-1600.avif"
   },
@@ -6494,6 +6679,7 @@
   "avif": {
    "600": "st-lumia-2-600.avif",
    "900": "st-lumia-2-900.avif",
+   "1100": "st-lumia-2-1100.avif",
    "1400": "st-lumia-2-1400.avif",
    "1600": "st-lumia-2-1600.avif"
   },
@@ -6522,6 +6708,7 @@
   "avif": {
    "600": "st-sveva-2-600.avif",
    "900": "st-sveva-2-900.avif",
+   "1100": "st-sveva-2-1100.avif",
    "1400": "st-sveva-2-1400.avif",
    "1600": "st-sveva-2-1600.avif"
   },
@@ -6550,6 +6737,7 @@
   "avif": {
    "600": "st-sveva-4-600.avif",
    "900": "st-sveva-4-900.avif",
+   "1100": "st-sveva-4-1100.avif",
    "1400": "st-sveva-4-1400.avif",
    "1600": "st-sveva-4-1600.avif"
   },
@@ -6578,6 +6766,7 @@
   "avif": {
    "600": "st-karma-1-600.avif",
    "900": "st-karma-1-900.avif",
+   "1100": "st-karma-1-1100.avif",
    "1400": "st-karma-1-1400.avif",
    "2000": "st-karma-1-2000.avif"
   },
@@ -6632,6 +6821,7 @@
   "avif": {
    "600": "tom-aragona-table-600.avif",
    "900": "tom-aragona-table-900.avif",
+   "1100": "tom-aragona-table-1100.avif",
    "1400": "tom-aragona-table-1400.avif",
    "1920": "tom-aragona-table-1920.avif"
   },
@@ -6660,6 +6850,7 @@
   "avif": {
    "600": "tom-dada-table-600.avif",
    "900": "tom-dada-table-900.avif",
+   "1100": "tom-dada-table-1100.avif",
    "1400": "tom-dada-table-1400.avif",
    "1920": "tom-dada-table-1920.avif"
   },
@@ -6688,6 +6879,7 @@
   "avif": {
    "600": "tom-bliss-table-600.avif",
    "900": "tom-bliss-table-900.avif",
+   "1100": "tom-bliss-table-1100.avif",
    "1400": "tom-bliss-table-1400.avif",
    "1920": "tom-bliss-table-1920.avif"
   },
@@ -6716,6 +6908,7 @@
   "avif": {
    "600": "tom-calipso-buffet-600.avif",
    "900": "tom-calipso-buffet-900.avif",
+   "1100": "tom-calipso-buffet-1100.avif",
    "1400": "tom-calipso-buffet-1400.avif",
    "1920": "tom-calipso-buffet-1920.avif"
   },
@@ -6744,6 +6937,7 @@
   "avif": {
    "600": "tom-adele-chaises-600.avif",
    "900": "tom-adele-chaises-900.avif",
+   "1100": "tom-adele-chaises-1100.avif",
    "1400": "tom-adele-chaises-1400.avif",
    "1920": "tom-adele-chaises-1920.avif"
   },
@@ -6772,6 +6966,7 @@
   "avif": {
    "600": "tom-cocoon-chambre-600.avif",
    "900": "tom-cocoon-chambre-900.avif",
+   "1100": "tom-cocoon-chambre-1100.avif",
    "1400": "tom-cocoon-chambre-1400.avif",
    "1920": "tom-cocoon-chambre-1920.avif"
   },
@@ -6800,6 +6995,7 @@
   "avif": {
    "600": "tom-ophelia-chambre-600.avif",
    "900": "tom-ophelia-chambre-900.avif",
+   "1100": "tom-ophelia-chambre-1100.avif",
    "1400": "tom-ophelia-chambre-1400.avif",
    "1920": "tom-ophelia-chambre-1920.avif"
   },
@@ -6828,6 +7024,7 @@
   "avif": {
    "600": "tom-denver-armoire-600.avif",
    "900": "tom-denver-armoire-900.avif",
+   "1100": "tom-denver-armoire-1100.avif",
    "1400": "tom-denver-armoire-1400.avif",
    "2000": "tom-denver-armoire-2000.avif"
   },
@@ -6856,6 +7053,7 @@
   "avif": {
    "600": "tom-doxa-dressing-600.avif",
    "900": "tom-doxa-dressing-900.avif",
+   "1100": "tom-doxa-dressing-1100.avif",
    "1400": "tom-doxa-dressing-1400.avif",
    "1920": "tom-doxa-dressing-1920.avif"
   },
@@ -6884,6 +7082,7 @@
   "avif": {
    "600": "tom-bravo-chambre-600.avif",
    "900": "tom-bravo-chambre-900.avif",
+   "1100": "tom-bravo-chambre-1100.avif",
    "1400": "tom-bravo-chambre-1400.avif",
    "1920": "tom-bravo-chambre-1920.avif"
   },
@@ -6912,6 +7111,7 @@
   "avif": {
    "600": "tom-anubis-chambre-600.avif",
    "900": "tom-anubis-chambre-900.avif",
+   "1100": "tom-anubis-chambre-1100.avif",
    "1400": "tom-anubis-chambre-1400.avif",
    "1920": "tom-anubis-chambre-1920.avif"
   },
@@ -6940,6 +7140,7 @@
   "avif": {
    "600": "tom-yuki-chevet-600.avif",
    "900": "tom-yuki-chevet-900.avif",
+   "1100": "tom-yuki-chevet-1100.avif",
    "1400": "tom-yuki-chevet-1400.avif",
    "1920": "tom-yuki-chevet-1920.avif"
   },
@@ -6968,6 +7169,7 @@
   "avif": {
    "600": "tom-cabine-ouverte-600.avif",
    "900": "tom-cabine-ouverte-900.avif",
+   "1100": "tom-cabine-ouverte-1100.avif",
    "1400": "tom-cabine-ouverte-1400.avif",
    "1920": "tom-cabine-ouverte-1920.avif"
   },
@@ -6996,6 +7198,7 @@
   "avif": {
    "600": "tom-at152-sejour-600.avif",
    "900": "tom-at152-sejour-900.avif",
+   "1100": "tom-at152-sejour-1100.avif",
    "1400": "tom-at152-sejour-1400.avif",
    "1920": "tom-at152-sejour-1920.avif"
   },
@@ -7024,6 +7227,7 @@
   "avif": {
    "600": "tom-at150-sejour-600.avif",
    "900": "tom-at150-sejour-900.avif",
+   "1100": "tom-at150-sejour-1100.avif",
    "1400": "tom-at150-sejour-1400.avif",
    "1920": "tom-at150-sejour-1920.avif"
   },
@@ -7052,6 +7256,7 @@
   "avif": {
    "600": "tom-andromeda-bibliotheque-600.avif",
    "900": "tom-andromeda-bibliotheque-900.avif",
+   "1100": "tom-andromeda-bibliotheque-1100.avif",
    "1400": "tom-andromeda-bibliotheque-1400.avif",
    "1920": "tom-andromeda-bibliotheque-1920.avif"
   },
@@ -7080,6 +7285,7 @@
   "avif": {
    "600": "tom-mur-bureau-600.avif",
    "900": "tom-mur-bureau-900.avif",
+   "1100": "tom-mur-bureau-1100.avif",
    "1400": "tom-mur-bureau-1400.avif",
    "1920": "tom-mur-bureau-1920.avif"
   },
@@ -7108,6 +7314,7 @@
   "avif": {
    "600": "tom-at148-sejour-600.avif",
    "900": "tom-at148-sejour-900.avif",
+   "1100": "tom-at148-sejour-1100.avif",
    "1400": "tom-at148-sejour-1400.avif",
    "1920": "tom-at148-sejour-1920.avif"
   },
@@ -7136,6 +7343,7 @@
   "avif": {
    "600": "tom-at233-sejour-600.avif",
    "900": "tom-at233-sejour-900.avif",
+   "1100": "tom-at233-sejour-1100.avif",
    "1400": "tom-at233-sejour-1400.avif",
    "1920": "tom-at233-sejour-1920.avif"
   },
@@ -7164,6 +7372,7 @@
   "avif": {
    "600": "tom-at231-bibliotheque-600.avif",
    "900": "tom-at231-bibliotheque-900.avif",
+   "1100": "tom-at231-bibliotheque-1100.avif",
    "1400": "tom-at231-bibliotheque-1400.avif",
    "1920": "tom-at231-bibliotheque-1920.avif"
   },
@@ -7192,6 +7401,7 @@
   "avif": {
    "600": "tom-angle-sejour-600.avif",
    "900": "tom-angle-sejour-900.avif",
+   "1100": "tom-angle-sejour-1100.avif",
    "1400": "tom-angle-sejour-1400.avif",
    "1920": "tom-angle-sejour-1920.avif"
   },
@@ -7220,6 +7430,7 @@
   "avif": {
    "600": "sd-soleil-salle-600.avif",
    "900": "sd-soleil-salle-900.avif",
+   "1100": "sd-soleil-salle-1100.avif",
    "1400": "sd-soleil-salle-1400.avif",
    "1440": "sd-soleil-salle-1440.avif"
   },
@@ -7249,6 +7460,7 @@
   "avif": {
    "600": "sd-atelier-etincelles-600.avif",
    "900": "sd-atelier-etincelles-900.avif",
+   "1100": "sd-atelier-etincelles-1100.avif",
    "1400": "sd-atelier-etincelles-1400.avif",
    "1928": "sd-atelier-etincelles-1928.avif"
   },
@@ -7277,6 +7489,7 @@
   "avif": {
    "600": "sd-ceramique-claire-600.avif",
    "900": "sd-ceramique-claire-900.avif",
+   "1100": "sd-ceramique-claire-1100.avif",
    "1400": "sd-ceramique-claire-1400.avif",
    "1920": "sd-ceramique-claire-1920.avif"
   },
@@ -7305,6 +7518,7 @@
   "avif": {
    "600": "sd-pied-arc-600.avif",
    "900": "sd-pied-arc-900.avif",
+   "1100": "sd-pied-arc-1100.avif",
    "1400": "sd-pied-arc-1400.avif",
    "1920": "sd-pied-arc-1920.avif"
   },
@@ -7333,6 +7547,7 @@
   "avif": {
    "600": "sd-rallonge-ouverte-600.avif",
    "900": "sd-rallonge-ouverte-900.avif",
+   "1100": "sd-rallonge-ouverte-1100.avif",
    "1400": "sd-rallonge-ouverte-1400.avif",
    "1920": "sd-rallonge-ouverte-1920.avif"
   },
@@ -7361,6 +7576,7 @@
   "avif": {
    "600": "sd-salle-rayee-600.avif",
    "900": "sd-salle-rayee-900.avif",
+   "1100": "sd-salle-rayee-1100.avif",
    "1400": "sd-salle-rayee-1400.avif",
    "1613": "sd-salle-rayee-1613.avif"
   },
@@ -7389,6 +7605,7 @@
   "avif": {
    "600": "sd-salle-ocre-600.avif",
    "900": "sd-salle-ocre-900.avif",
+   "1100": "sd-salle-ocre-1100.avif",
    "1400": "sd-salle-ocre-1400.avif",
    "1613": "sd-salle-ocre-1613.avif"
   },
@@ -7417,6 +7634,7 @@
   "avif": {
    "600": "sd-verre-jardin-600.avif",
    "900": "sd-verre-jardin-900.avif",
+   "1100": "sd-verre-jardin-1100.avif",
    "1400": "sd-verre-jardin-1400.avif",
    "1613": "sd-verre-jardin-1613.avif"
   },
@@ -7445,6 +7663,7 @@
   "avif": {
    "600": "sd-ronde-cheminee-600.avif",
    "900": "sd-ronde-cheminee-900.avif",
+   "1100": "sd-ronde-cheminee-1100.avif",
    "1400": "sd-ronde-cheminee-1400.avif",
    "1440": "sd-ronde-cheminee-1440.avif"
   },
@@ -7473,6 +7692,7 @@
   "avif": {
    "600": "sd-fauteuil-table-600.avif",
    "900": "sd-fauteuil-table-900.avif",
+   "1100": "sd-fauteuil-table-1100.avif",
    "1400": "sd-fauteuil-table-1400.avif",
    "1920": "sd-fauteuil-table-1920.avif"
   },
@@ -7501,6 +7721,7 @@
   "avif": {
    "600": "mb-table-sculptee-600.avif",
    "900": "mb-table-sculptee-900.avif",
+   "1100": "mb-table-sculptee-1100.avif",
    "1400": "mb-table-sculptee-1400.avif",
    "2000": "mb-table-sculptee-2000.avif"
   },
@@ -7529,6 +7750,7 @@
   "avif": {
    "600": "cs-table-ronde-600.avif",
    "900": "cs-table-ronde-900.avif",
+   "1100": "cs-table-ronde-1100.avif",
    "1400": "cs-table-ronde-1400.avif",
    "1613": "cs-table-ronde-1613.avif"
   },
@@ -7558,6 +7780,7 @@
   "avif": {
    "600": "cs-meuble-tv-600.avif",
    "900": "cs-meuble-tv-900.avif",
+   "1100": "cs-meuble-tv-1100.avif",
    "1400": "cs-meuble-tv-1400.avif",
    "1920": "cs-meuble-tv-1920.avif"
   },
@@ -7587,6 +7810,7 @@
   "avif": {
    "600": "cs-dressing-ouvert-600.avif",
    "900": "cs-dressing-ouvert-900.avif",
+   "1100": "cs-dressing-ouvert-1100.avif",
    "1400": "cs-dressing-ouvert-1400.avif",
    "1920": "cs-dressing-ouvert-1920.avif"
   },
@@ -7616,6 +7840,7 @@
   "avif": {
    "600": "cs-canape-angle-600.avif",
    "900": "cs-canape-angle-900.avif",
+   "1100": "cs-canape-angle-1100.avif",
    "1400": "cs-canape-angle-1400.avif",
    "2000": "cs-canape-angle-2000.avif"
   },
@@ -7645,6 +7870,7 @@
   "avif": {
    "600": "cs-cuisine-ilot-600.avif",
    "900": "cs-cuisine-ilot-900.avif",
+   "1100": "cs-cuisine-ilot-1100.avif",
    "1400": "cs-cuisine-ilot-1400.avif",
    "2000": "cs-cuisine-ilot-2000.avif"
   },
@@ -7674,6 +7900,7 @@
   "avif": {
    "600": "cs-sejour-plan-600.avif",
    "900": "cs-sejour-plan-900.avif",
+   "1100": "cs-sejour-plan-1100.avif",
    "1400": "cs-sejour-plan-1400.avif",
    "1920": "cs-sejour-plan-1920.avif"
   },
@@ -7703,6 +7930,7 @@
   "avif": {
    "600": "cs-chaises-tissu-600.avif",
    "900": "cs-chaises-tissu-900.avif",
+   "1100": "cs-chaises-tissu-1100.avif",
    "1400": "cs-chaises-tissu-1400.avif",
    "1500": "cs-chaises-tissu-1500.avif"
   },
@@ -7732,6 +7960,7 @@
   "avif": {
    "600": "cs-plateau-ceramique-600.avif",
    "900": "cs-plateau-ceramique-900.avif",
+   "1100": "cs-plateau-ceramique-1100.avif",
    "1400": "cs-plateau-ceramique-1400.avif",
    "2000": "cs-plateau-ceramique-2000.avif"
   },
@@ -7761,6 +7990,7 @@
   "avif": {
    "600": "cs-tissu-canape-600.avif",
    "900": "cs-tissu-canape-900.avif",
+   "1100": "cs-tissu-canape-1100.avif",
    "1400": "cs-tissu-canape-1400.avif",
    "2000": "cs-tissu-canape-2000.avif"
   },
@@ -7790,6 +8020,7 @@
   "avif": {
    "600": "cs-salon-angle-600.avif",
    "900": "cs-salon-angle-900.avif",
+   "1100": "cs-salon-angle-1100.avif",
    "1400": "cs-salon-angle-1400.avif",
    "1920": "cs-salon-angle-1920.avif"
   },
@@ -7819,6 +8050,7 @@
   "avif": {
    "600": "cs-lit-chambre-600.avif",
    "900": "cs-lit-chambre-900.avif",
+   "1100": "cs-lit-chambre-1100.avif",
    "1400": "cs-lit-chambre-1400.avif",
    "1920": "cs-lit-chambre-1920.avif"
   },
@@ -7848,6 +8080,7 @@
   "avif": {
    "600": "cs-table-basse-600.avif",
    "900": "cs-table-basse-900.avif",
+   "1100": "cs-table-basse-1100.avif",
    "1400": "cs-table-basse-1400.avif",
    "1500": "cs-table-basse-1500.avif"
   },
@@ -7877,6 +8110,7 @@
   "avif": {
    "600": "cs-maison-ouverte-600.avif",
    "900": "cs-maison-ouverte-900.avif",
+   "1100": "cs-maison-ouverte-1100.avif",
    "1400": "cs-maison-ouverte-1400.avif",
    "1920": "cs-maison-ouverte-1920.avif"
   },
@@ -7906,6 +8140,7 @@
   "avif": {
    "600": "cs-coin-lecture-600.avif",
    "900": "cs-coin-lecture-900.avif",
+   "1100": "cs-coin-lecture-1100.avif",
    "1400": "cs-coin-lecture-1400.avif",
    "1920": "cs-coin-lecture-1920.avif"
   },
@@ -7935,6 +8170,7 @@
   "avif": {
    "600": "cs-piece-deux-usages-600.avif",
    "900": "cs-piece-deux-usages-900.avif",
+   "1100": "cs-piece-deux-usages-1100.avif",
    "1400": "cs-piece-deux-usages-1400.avif",
    "1920": "cs-piece-deux-usages-1920.avif"
   },
@@ -7991,6 +8227,7 @@
   "avif": {
    "600": "dd-long-beach-ambiance-600.avif",
    "900": "dd-long-beach-ambiance-900.avif",
+   "1100": "dd-long-beach-ambiance-1100.avif",
    "1400": "dd-long-beach-ambiance-1400.avif",
    "1536": "dd-long-beach-ambiance-1536.avif"
   },
@@ -8019,6 +8256,7 @@
   "avif": {
    "600": "dd-rocky-ambiance-600.avif",
    "900": "dd-rocky-ambiance-900.avif",
+   "1100": "dd-rocky-ambiance-1100.avif",
    "1400": "dd-rocky-ambiance-1400.avif",
    "1672": "dd-rocky-ambiance-1672.avif"
   },
@@ -8047,6 +8285,7 @@
   "avif": {
    "600": "tom-r-mur-penderie-600.avif",
    "900": "tom-r-mur-penderie-900.avif",
+   "1100": "tom-r-mur-penderie-1100.avif",
    "1400": "tom-r-mur-penderie-1400.avif",
    "1920": "tom-r-mur-penderie-1920.avif"
   },
@@ -8076,6 +8315,7 @@
   "avif": {
    "600": "tom-r-sous-escalier-600.avif",
    "900": "tom-r-sous-escalier-900.avif",
+   "1100": "tom-r-sous-escalier-1100.avif",
    "1400": "tom-r-sous-escalier-1400.avif",
    "1920": "tom-r-sous-escalier-1920.avif"
   },
@@ -8105,6 +8345,7 @@
   "avif": {
    "600": "tom-r-entree-600.avif",
    "900": "tom-r-entree-900.avif",
+   "1100": "tom-r-entree-1100.avif",
    "1400": "tom-r-entree-1400.avif",
    "1920": "tom-r-entree-1920.avif"
   },
@@ -8133,6 +8374,7 @@
   "avif": {
    "600": "tom-r-buanderie-600.avif",
    "900": "tom-r-buanderie-900.avif",
+   "1100": "tom-r-buanderie-1100.avif",
    "1400": "tom-r-buanderie-1400.avif",
    "1920": "tom-r-buanderie-1920.avif"
   },
@@ -8161,6 +8403,7 @@
   "avif": {
    "600": "tom-r-escalier-tiroirs-600.avif",
    "900": "tom-r-escalier-tiroirs-900.avif",
+   "1100": "tom-r-escalier-tiroirs-1100.avif",
    "1400": "tom-r-escalier-tiroirs-1400.avif",
    "1590": "tom-r-escalier-tiroirs-1590.avif"
   },
@@ -8189,6 +8432,7 @@
   "avif": {
    "600": "tom-r-vestiaire-600.avif",
    "900": "tom-r-vestiaire-900.avif",
+   "1100": "tom-r-vestiaire-1100.avif",
    "1400": "tom-r-vestiaire-1400.avif",
    "1583": "tom-r-vestiaire-1583.avif"
   },
@@ -8217,6 +8461,7 @@
   "avif": {
    "600": "tom-r-buanderie-ouverte-600.avif",
    "900": "tom-r-buanderie-ouverte-900.avif",
+   "1100": "tom-r-buanderie-ouverte-1100.avif",
    "1400": "tom-r-buanderie-ouverte-1400.avif",
    "1583": "tom-r-buanderie-ouverte-1583.avif"
   },
@@ -8245,6 +8490,7 @@
   "avif": {
    "600": "tom-r-penderie-ouverte-600.avif",
    "900": "tom-r-penderie-ouverte-900.avif",
+   "1100": "tom-r-penderie-ouverte-1100.avif",
    "1400": "tom-r-penderie-ouverte-1400.avif",
    "1592": "tom-r-penderie-ouverte-1592.avif"
   },
@@ -8273,6 +8519,7 @@
   "avif": {
    "600": "tom-s-vitrine-repas-600.avif",
    "900": "tom-s-vitrine-repas-900.avif",
+   "1100": "tom-s-vitrine-repas-1100.avif",
    "1400": "tom-s-vitrine-repas-1400.avif",
    "1920": "tom-s-vitrine-repas-1920.avif"
   },
@@ -8302,6 +8549,7 @@
   "avif": {
    "600": "tom-s-angle-600.avif",
    "900": "tom-s-angle-900.avif",
+   "1100": "tom-s-angle-1100.avif",
    "1400": "tom-s-angle-1400.avif",
    "1920": "tom-s-angle-1920.avif"
   },
@@ -8330,6 +8578,7 @@
   "avif": {
    "600": "tom-s-lit-pont-600.avif",
    "900": "tom-s-lit-pont-900.avif",
+   "1100": "tom-s-lit-pont-1100.avif",
    "1400": "tom-s-lit-pont-1400.avif",
    "1920": "tom-s-lit-pont-1920.avif"
   },
@@ -8358,6 +8607,7 @@
   "avif": {
    "600": "tom-s-chambre-bureau-600.avif",
    "900": "tom-s-chambre-bureau-900.avif",
+   "1100": "tom-s-chambre-bureau-1100.avif",
    "1400": "tom-s-chambre-bureau-1400.avif",
    "1920": "tom-s-chambre-bureau-1920.avif"
   },
@@ -8386,6 +8636,7 @@
   "avif": {
    "600": "tom-s-vitrine-detail-600.avif",
    "900": "tom-s-vitrine-detail-900.avif",
+   "1100": "tom-s-vitrine-detail-1100.avif",
    "1400": "tom-s-vitrine-detail-1400.avif",
    "1920": "tom-s-vitrine-detail-1920.avif"
   },
@@ -8414,6 +8665,7 @@
   "avif": {
    "600": "tom-s-vitrine-verre-600.avif",
    "900": "tom-s-vitrine-verre-900.avif",
+   "1100": "tom-s-vitrine-verre-1100.avif",
    "1400": "tom-s-vitrine-verre-1400.avif",
    "1581": "tom-s-vitrine-verre-1581.avif"
   },
@@ -8442,6 +8694,7 @@
   "avif": {
    "600": "tom-s-etageres-bois-600.avif",
    "900": "tom-s-etageres-bois-900.avif",
+   "1100": "tom-s-etageres-bois-1100.avif",
    "1400": "tom-s-etageres-bois-1400.avif",
    "1590": "tom-s-etageres-bois-1590.avif"
   },
@@ -8470,6 +8723,7 @@
   "avif": {
    "600": "tom-s-coiffeuse-600.avif",
    "900": "tom-s-coiffeuse-900.avif",
+   "1100": "tom-s-coiffeuse-1100.avif",
    "1400": "tom-s-coiffeuse-1400.avif",
    "1920": "tom-s-coiffeuse-1920.avif"
   },
@@ -8498,6 +8752,7 @@
   "avif": {
    "600": "tom-v-grand-sejour-600.avif",
    "900": "tom-v-grand-sejour-900.avif",
+   "1100": "tom-v-grand-sejour-1100.avif",
    "1400": "tom-v-grand-sejour-1400.avif",
    "1920": "tom-v-grand-sejour-1920.avif"
   },
@@ -8527,6 +8782,7 @@
   "avif": {
    "600": "tom-v-sejour-urbain-600.avif",
    "900": "tom-v-sejour-urbain-900.avif",
+   "1100": "tom-v-sejour-urbain-1100.avif",
    "1400": "tom-v-sejour-urbain-1400.avif",
    "1920": "tom-v-sejour-urbain-1920.avif"
   },
@@ -8555,6 +8811,7 @@
   "avif": {
    "600": "tom-v-arches-600.avif",
    "900": "tom-v-arches-900.avif",
+   "1100": "tom-v-arches-1100.avif",
    "1400": "tom-v-arches-1400.avif",
    "1920": "tom-v-arches-1920.avif"
   },
@@ -8583,6 +8840,7 @@
   "avif": {
    "600": "tom-v-ouvert-600.avif",
    "900": "tom-v-ouvert-900.avif",
+   "1100": "tom-v-ouvert-1100.avif",
    "1400": "tom-v-ouvert-1400.avif",
    "1920": "tom-v-ouvert-1920.avif"
   },
@@ -8611,6 +8869,7 @@
   "avif": {
    "600": "tom-v-table-buffet-600.avif",
    "900": "tom-v-table-buffet-900.avif",
+   "1100": "tom-v-table-buffet-1100.avif",
    "1400": "tom-v-table-buffet-1400.avif",
    "1668": "tom-v-table-buffet-1668.avif"
   },
@@ -8639,6 +8898,7 @@
   "avif": {
    "600": "tom-v-table-dessus-600.avif",
    "900": "tom-v-table-dessus-900.avif",
+   "1100": "tom-v-table-dessus-1100.avif",
    "1400": "tom-v-table-dessus-1400.avif",
    "1680": "tom-v-table-dessus-1680.avif"
   },
@@ -8667,6 +8927,7 @@
   "avif": {
    "600": "tom-v-coin-tv-600.avif",
    "900": "tom-v-coin-tv-900.avif",
+   "1100": "tom-v-coin-tv-1100.avif",
    "1400": "tom-v-coin-tv-1400.avif",
    "1920": "tom-v-coin-tv-1920.avif"
   },
@@ -8695,6 +8956,7 @@
   "avif": {
    "600": "tom-v-cheminee-600.avif",
    "900": "tom-v-cheminee-900.avif",
+   "1100": "tom-v-cheminee-1100.avif",
    "1400": "tom-v-cheminee-1400.avif",
    "1920": "tom-v-cheminee-1920.avif"
   },
@@ -8723,6 +8985,7 @@
   "avif": {
    "600": "tom-n-chambre-jardin-600.avif",
    "900": "tom-n-chambre-jardin-900.avif",
+   "1100": "tom-n-chambre-jardin-1100.avif",
    "1400": "tom-n-chambre-jardin-1400.avif",
    "1920": "tom-n-chambre-jardin-1920.avif"
   },
@@ -8752,6 +9015,7 @@
   "avif": {
    "600": "tom-n-lit-dressing-600.avif",
    "900": "tom-n-lit-dressing-900.avif",
+   "1100": "tom-n-lit-dressing-1100.avif",
    "1400": "tom-n-lit-dressing-1400.avif",
    "1920": "tom-n-lit-dressing-1920.avif"
   },
@@ -8780,6 +9044,7 @@
   "avif": {
    "600": "tom-n-chambre-bois-600.avif",
    "900": "tom-n-chambre-bois-900.avif",
+   "1100": "tom-n-chambre-bois-1100.avif",
    "1400": "tom-n-chambre-bois-1400.avif",
    "1920": "tom-n-chambre-bois-1920.avif"
   },
@@ -8808,6 +9073,7 @@
   "avif": {
    "600": "tom-n-arche-600.avif",
    "900": "tom-n-arche-900.avif",
+   "1100": "tom-n-arche-1100.avif",
    "1400": "tom-n-arche-1400.avif",
    "1920": "tom-n-arche-1920.avif"
   },
@@ -8836,6 +9102,7 @@
   "avif": {
    "600": "tom-n-tete-de-lit-600.avif",
    "900": "tom-n-tete-de-lit-900.avif",
+   "1100": "tom-n-tete-de-lit-1100.avif",
    "1400": "tom-n-tete-de-lit-1400.avif",
    "1431": "tom-n-tete-de-lit-1431.avif"
   },
@@ -8864,6 +9131,7 @@
   "avif": {
    "600": "tom-n-commodes-600.avif",
    "900": "tom-n-commodes-900.avif",
+   "1100": "tom-n-commodes-1100.avif",
    "1400": "tom-n-commodes-1400.avif",
    "1646": "tom-n-commodes-1646.avif"
   },
@@ -8892,6 +9160,7 @@
   "avif": {
    "600": "tom-n-dressing-600.avif",
    "900": "tom-n-dressing-900.avif",
+   "1100": "tom-n-dressing-1100.avif",
    "1400": "tom-n-dressing-1400.avif",
    "1446": "tom-n-dressing-1446.avif"
   },
@@ -8920,6 +9189,7 @@
   "avif": {
    "600": "tom-n-chambre-dressing-600.avif",
    "900": "tom-n-chambre-dressing-900.avif",
+   "1100": "tom-n-chambre-dressing-1100.avif",
    "1400": "tom-n-chambre-dressing-1400.avif",
    "1920": "tom-n-chambre-dressing-1920.avif"
   },
@@ -8948,6 +9218,7 @@
   "avif": {
    "600": "vr-mirage-ambiance-600.avif",
    "900": "vr-mirage-ambiance-900.avif",
+   "1100": "vr-mirage-ambiance-1100.avif",
    "1400": "vr-mirage-ambiance-1400.avif",
    "1600": "vr-mirage-ambiance-1600.avif"
   },
@@ -8976,6 +9247,7 @@
   "avif": {
    "600": "cp-jazz-ambiance-600.avif",
    "900": "cp-jazz-ambiance-900.avif",
+   "1100": "cp-jazz-ambiance-1100.avif",
    "1400": "cp-jazz-ambiance-1400.avif",
    "1500": "cp-jazz-ambiance-1500.avif"
   },
