@@ -1,0 +1,38 @@
+:root{--nuit:#2B241F;--sur-nuit:#F2EBE1;--rayon:0px;--t-petit:16px;--courbe:cubic-bezier(.23,1,.32,1);}
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid transparent;border-radius:var(--rayon);
+  font-size:var(--t-petit);font-weight:600;letter-spacing:.01em;line-height:1.2;text-decoration:none;cursor:pointer;
+  transition:background-color .2s var(--courbe),color .2s var(--courbe),border-color .2s var(--courbe),transform .15s var(--courbe)}
+.bouton:active{transform:scale(.98)}
+.visuellement-cache{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Bandeau cookies (09/12/2026, nino : pixel Meta) : posé en bas de l'écran, sans voile ni blocage ; sur téléphone, juste
+   au-dessus de la barre d'actions. « Refuser » et « Accepter » : même taille, même style, côte à côte. */
+.consentement{position:fixed;z-index:46;left:24px;bottom:24px;max-width:560px;display:grid;gap:14px;padding:18px 20px;
+  background:var(--nuit);color:var(--sur-nuit);border:1px solid rgba(255,255,255,.14);border-radius:var(--rayon);box-shadow:0 18px 48px rgba(0,0,0,.28)}
+.consentement[hidden]{display:none}
+.consentement-titre{margin:0 0 6px;font-family:inherit;font-size:16px;font-weight:700;letter-spacing:0;line-height:1.3;color:var(--sur-nuit)}
+.consentement p{margin:0;font-size:15px;line-height:1.45;color:var(--sur-nuit)}
+.consentement a{color:var(--sur-nuit);text-decoration:underline;text-underline-offset:3px}
+.consentement-avertissement{margin-top:10px!important;font-weight:600}
+.consentement-fermer{min-height:44px;padding:0 4px;background:none;border:0;color:var(--sur-nuit);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.consentement-choix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consentement-bouton{min-height:48px;padding:0 18px;border-color:var(--sur-nuit);background:transparent;color:var(--sur-nuit);font-weight:600}
+.consentement-bouton:focus-visible,.consentement a:focus-visible{outline:2px solid var(--sur-nuit);outline-offset:3px}
+@media (hover:hover){.consentement-bouton:hover{background:var(--sur-nuit);color:var(--nuit)}}
+@media (max-width:960px){
+  .consentement{left:12px;right:12px;bottom:calc(61px + 12px + env(safe-area-inset-bottom));max-width:none;padding:14px 16px;gap:12px;
+    max-height:calc(100vh - 73px - 80px - env(safe-area-inset-bottom));max-height:calc(100dvh - 73px - 80px - env(safe-area-inset-bottom));overflow:auto}
+  /* 73 px : barre d'actions et marge ; 80 px : en-tête mobile (68 px) et marge, pour que le haut du bandeau reste visible en paysage */
+  .consentement p{font-size:14px;line-height:1.4}
+  .consentement-choix{gap:10px}
+  .consentement-bouton{min-height:46px;padding:0 12px}
+}
+/* bandeau visible : sa hauteur est réservée pour que l'élément qui reçoit le focus reste au-dessus (15-consentement.js) */
+html.avec-consentement{scroll-padding-bottom:calc(var(--consentement-h,0px) + 24px)}
+html.avec-consentement body{padding-bottom:calc(var(--consentement-h,0px) + 24px)}
+@media (max-width:960px){
+  html.avec-consentement{scroll-padding-bottom:calc(var(--consentement-h,0px) + 61px + 20px + env(safe-area-inset-bottom))}
+  html.avec-consentement body{padding-bottom:calc(var(--consentement-h,0px) + 12px)}
+}
+@media (max-width:960px){.consentement{bottom:calc(12px + env(safe-area-inset-bottom));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px)}html.avec-consentement{scroll-padding-bottom:calc(var(--consentement-h,0px) + 24px)}html.avec-consentement body{padding-bottom:calc(var(--consentement-h,0px) + 12px)}}
+.pied-cookies{margin-left:.9rem}.pied-cookies a,.pied-cookies-seul a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.pied-cookies-seul p{margin:2rem 0 1.5rem;font-size:.9rem}.pied-cookies-seul a,.pied-cookies a{display:inline-flex;align-items:center;min-height:44px}

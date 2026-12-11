@@ -253,6 +253,7 @@
     }, true);
   });
   function saisieEnCours() { return saisie; }
+  var recharge = false;
   function retirer(explicite) {
     if (explicite || accordBrut() !== 'accepte') effacerCookies();
     var nonEcarte = false;
@@ -271,7 +272,7 @@
       window.fbq('consent', 'revoke');
     } catch (e) {}
     if (nonEcarte) { avertir(); return; }
-    if (!saisieEnCours()) location.reload();
+    if (!saisieEnCours()) { recharge = true; location.reload(); }
   }
   var averti = false;
   function avertir() {
@@ -291,6 +292,14 @@
   if (window.MutationObserver) new MutationObserver(reserver).observe(bandeau, { attributes: true, attributeFilter: ['hidden'] });
   if (window.ResizeObserver) new ResizeObserver(function () { if (!bandeau.hidden) reserver(); }).observe(bandeau);
   addEventListener('resize', function () { if (!bandeau.hidden) reserver(); });
+  function premiereFois() {
+    try {
+      var cle = 'fony.cookies.vu.' + pixel + '.' + version;
+      if (sessionStorage.getItem(cle)) return false;
+      sessionStorage.setItem(cle, '1');
+    } catch (e) {}
+    return true;
+  }
   function montrer() {
     avantOuverture = document.activeElement;
     bandeau.hidden = false;
@@ -325,7 +334,7 @@
     var choix = lire();
     if (choix === 'accepte') { if (!gerer) bandeau.hidden = true; charger(); if (actif) planifier(); return; }
     retirer(choix === 'refuse');
-    if (choix === 'refuse') { if (!gerer) bandeau.hidden = true; } else if (bandeau.hidden) montrer();
+    if (choix === 'refuse') { if (!gerer) bandeau.hidden = true; } else if (bandeau.hidden && !recharge && premiereFois()) montrer();
   }
   var canal = null;
   try { canal = new BroadcastChannel('fony-cookies'); } catch (e) {}
@@ -337,8 +346,11 @@
     retirer(true);
   };
   addEventListener('storage', function (e) { if (e.key === CLE || e.key === null) { choixPage = null; gerer = false; aligner(); } });
+  var visibleAvantDepart = false;
+  addEventListener('pagehide', function () { visibleAvantDepart = !bandeau.hidden; });
   addEventListener('pageshow', function (e) {
     if (!e.persisted) return;
+    if (visibleAvantDepart && !bandeau.hidden && !gerer && !averti && !lire()) bandeau.hidden = true;
     var avant = actif;
     aligner();
     if (avant && actif) fonyMeta('PageView');
@@ -356,7 +368,7 @@
   document.addEventListener('auxclick', clic);
   var choix = lire();
   if (choix === 'accepte') charger();
-  else { effacerCookies(); if (!choix) montrer(); }
+  else { effacerCookies(); if (!choix && premiereFois()) montrer(); }
 })();
 (function () {
   if (!('IntersectionObserver' in window)) return;
