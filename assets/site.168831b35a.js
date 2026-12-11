@@ -475,6 +475,35 @@
 })();
 if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 (function () {
+  var c = navigator.connection || {};
+  if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '') || !window.fetch || !window.URL || !Element.prototype.closest) return;
+  var deja = {}, nombre = 0, minuteur = null, CLE = 'fony-prefetch';
+  try { var etat = JSON.parse(sessionStorage.getItem(CLE) || '{}'); deja = etat.deja || {}; nombre = etat.nombre || 0; } catch (_) {}
+  function retenir() { try { sessionStorage.setItem(CLE, JSON.stringify({ deja: deja, nombre: nombre })); } catch (_) {} }
+  function cible(e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href]');
+    if (!a || (a.target && a.target !== '_self') || a.hasAttribute('download')) return null;
+    var u; try { u = new URL(a.href, location.href); } catch (_) { return null; }
+    if (u.origin !== location.origin || !/^https?:$/.test(u.protocol)) return null;
+    if (u.pathname === location.pathname && u.search === location.search) return null;
+    if (/\/assets\//.test(u.pathname) || /\.(?:pdf|jpe?g|png|webp|avif|svg|mp4|zip|xml|txt|json|md)$/i.test(u.pathname)) return null;
+    u.hash = '';
+    return u.href;
+  }
+  function charger(h) {
+    if (!h || deja[h] || nombre >= 12) return;
+    deja[h] = 1; nombre++; retenir();
+    try { fetch(h, { credentials: 'same-origin', priority: 'low' }).catch(function () {}); } catch (_) {}
+  }
+  document.addEventListener('pointerdown', function (e) { charger(cible(e)); }, { passive: true });
+  document.addEventListener('pointerover', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var h = cible(e); clearTimeout(minuteur);
+    if (h) minuteur = setTimeout(function () { charger(h); }, 120);
+  }, { passive: true });
+  document.addEventListener('pointerout', function () { clearTimeout(minuteur); }, { passive: true });
+})();
+(function () {
   var lignes = document.querySelectorAll('[data-horaires] [data-jours]'); if (!lignes.length) return;
   var jour; try { jour = new Intl.DateTimeFormat('en-US', { weekday: 'long', timeZone: 'Europe/Brussels' }).format(new Date()); } catch (e) { return; }
   Array.prototype.forEach.call(lignes, function (l) {

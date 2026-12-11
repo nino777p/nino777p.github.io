@@ -283,6 +283,27 @@ globalThis.whatsappCatalogue = Object.freeze({
     indexerRecherche(ajoutes, attributs, textesRecherche);
     Object.assign(window.imagesCatalogue, images);
   }) : null;
+  // (11/12/2026, lot vitesse) Téléchargements d'avance : de simples requêtes qui remplissent le cache du navigateur, sans toucher
+  // à l'état de la page. Les index des rayons après l'affichage (le premier filtre n'attend plus le réseau), la fiche d'un
+  // modèle dès l'appui sur sa carte ou après un court survol à la souris. Coupé avec l'économiseur de données.
+  const connexion = (typeof navigator !== "undefined" && navigator.connection) || {};
+  const economie = connexion.saveData || /(^|-)2g$/.test(connexion.effectiveType || "");
+  const dejaDemande = new Set();
+  function prechauffer(url) {
+    if (economie || !url || dejaDemande.has(url) || typeof fetch !== "function") return Promise.resolve();
+    dejaDemande.add(url);
+    try { return fetch(url, { priority: "low" }).then(r => r.arrayBuffer()).catch(() => { dejaDemande.delete(url); }); }
+    catch { dejaDemande.delete(url); return Promise.resolve(); }
+  }
+  if (bibliotheque && !economie && typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("load", () => setTimeout(() => {
+      const auRepos = window.requestIdleCallback || (f => setTimeout(f, 300));
+      // Une partie à la fois (jamais 40 requêtes d'un coup), les 8 premières au plus : le reste vient à la demande.
+      auRepos(async () => {
+        for (const partie of catalogueProgressif.parties.slice(0, 8)) await prechauffer(partie.url);
+      }, { timeout: 3000 });
+    }, 800), { once: true });
+  }
   const prixGrille = v => vue === "catalogue" ? v.prix : prixDuJour(v);
 
   function messageChargement(texte, erreur = false) {
@@ -433,6 +454,10 @@ globalThis.whatsappCatalogue = Object.freeze({
       event.preventDefault();
       ouvrirFiche(p, variantes, choix, n);
     });
+    const prechaufferFiche = () => prechauffer(p.detailCatalogue?.url);
+    let survol;
+    n.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") survol = setTimeout(prechaufferFiche, 120); }, { passive: true });
+    n.addEventListener("pointerleave", () => clearTimeout(survol), { passive: true });
     n.dataset.produit = p.id;
     const corps = element("span", "carte-contenu");
     const plusieursPrix = prixGrille(choix) != null && variantes.some(v => prixGrille(v) !== prixGrille(choix));
