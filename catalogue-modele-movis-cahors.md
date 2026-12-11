@@ -1,5 +1,7 @@
 # Movis Cahors
 
+> Sur la table de salle à manger Movis Cahors illustrée dans cette fiche, le plateau sombre contraste avec les pieds en bois clair.
+
 La table illustrée associe un plateau sombre à des pieds en bois clair.
 
 ## Configurations et dimensions

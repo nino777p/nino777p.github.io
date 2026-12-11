@@ -1,5 +1,7 @@
 # Maxfurn Raf
 
+> La chaise de salle à manger Maxfurn Raf associe une assise en tissu à des roulettes pour parquet de type W9.
+
 Chaise de salle à manger en tissu. Roulettes pour parquet W9.
 
 ## Configurations et dimensions

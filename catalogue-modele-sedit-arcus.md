@@ -1,5 +1,7 @@
 # Sedit Arcus
 
+> La table de salle à manger Sedit Arcus se reconnaît à son pied en arc. Il se combine avec un plateau en bois ou en céramique.
+
 Le pied en arc se combine avec un plateau en bois ou en céramique.
 
 ## Configurations et dimensions

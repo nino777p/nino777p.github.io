@@ -1,6 +1,6 @@
 # Maxfurn Dario
 
-Dario associe une assise en tissu Venga à un piètement finition Anodic Brown. Choisissez le coloris qui ira autour de votre table et envoyez votre sélection au magasin de Binche.
+Dario associe une assise en tissu Venga à un piètement finition Anodic Brown. Choisissez le coloris qui ira autour de votre table et envoyez votre sélection au magasin de Leval-Trahegnies.
 
 ## Configurations et dimensions
 

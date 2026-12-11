@@ -1,5 +1,7 @@
 # Perfecta Girona
 
+> Le tabouret de bar pivotant Perfecta Girona accompagne une table haute. Le modèle illustré dans cette fiche est gris.
+
 Un tabouret pivotant pour une table haute, présenté ici en gris.
 
 ## Configurations et dimensions

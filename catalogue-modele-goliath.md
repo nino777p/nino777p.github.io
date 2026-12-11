@@ -1,5 +1,7 @@
 # Akante Goliath
 
+> La table basse ovale Akante Goliath mesure 140 × 70 cm pour 38 cm de haut. Son plateau en céramique finition Fiorentino repose sur un piètement noir.
+
 Cette table de salon ovale associe un plateau en céramique finition Fiorentino à un piètement noir.
 
 ## Configurations et dimensions

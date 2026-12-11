@@ -1,5 +1,7 @@
 # Modulax Lazio
 
+> Le tabouret de bar Modulax Lazio associe un dossier arrondi à un pied noir. Les photos le présentent en tissu gris et en tissu blanc.
+
 Un tabouret à dossier arrondi, illustré en tissu gris et en tissu blanc, sur un pied noir.
 
 ## Configurations et dimensions

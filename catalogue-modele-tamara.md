@@ -1,5 +1,7 @@
 # Akante Tamara
 
+> La table basse Akante Tamara associe un plateau rond en céramique finition marbre mat à une structure en inox poli.
+
 Un plateau rond en céramique finition marbre mat sur une structure en inox poli.
 
 ## Configurations et dimensions

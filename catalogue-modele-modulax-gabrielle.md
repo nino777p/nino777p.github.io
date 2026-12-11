@@ -1,5 +1,7 @@
 # Modulax Gabrielle
 
+> La chaise de salle à manger Modulax Gabrielle associe des pieds en bois et une assise en tissu, illustrée ici en jaune moutarde.
+
 Des pieds en bois accompagnent une assise en tissu, présentée ici en jaune moutarde.
 
 ## Configurations et dimensions

@@ -1,5 +1,7 @@
 # Modulax Pavia
 
+> La chaise de salle à manger Modulax Pavia possède une assise enveloppante. La photo la présente en tissu écru autour d’une table ronde.
+
 Une chaise enveloppante, présentée ici en tissu écru autour d’une table ronde.
 
 ## Configurations et dimensions
