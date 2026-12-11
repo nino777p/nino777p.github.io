@@ -30,6 +30,8 @@ Ces mesures sont des repères indicatifs. Pour une table rectangulaire, comptez 
 
 Une table de 180 × 90 cm, avec 90 cm de dégagement de chaque côté, demande une zone dégagée d’environ 360 × 270 cm. Si le passage derrière les chaises occupées mène à la cuisine ou à une porte, essayez 120 à 140 cm du côté concerné. Mesurez aussi la longueur de la table ouverte.
 
+[Comparer les dimensions fermées et ouvertes](https://fony.be/tables-extensibles-ceramique#modeles)
+
 Partager cet article
 
 - [WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)

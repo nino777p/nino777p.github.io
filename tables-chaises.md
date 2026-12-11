@@ -328,18 +328,16 @@ Aussi chez nous
 
 ## Maxfurn, et bientôt Cerata.
 
-Demandez-nous les modèles : pour les nouvelles collections, nous vous prévenons dès leur arrivée.
+Pour les nouvelles collections, nous vous prévenons dès leur arrivée.
 
 - ### Maxfurn
 
   Des tables et des chaises de salle à manger, à commander au magasin. Un exemple : la [chaise Maxfurn Jane](https://fony.be/catalogue-modele-maxfurn-chaise-jane).
-
-  [Demandez-nous les modèles](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 - ### Cerata
 
   Des tables de salle à manger en céramique, en différents modèles et finitions. Cerata est une collection de De Eiken Zetel, maison familiale d’Eeklo. Bientôt au magasin.
 
-  [Demandez-nous les modèles](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+  [Se renseigner sur Maxfurn et Cerata](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
 - ### De Eiken Zetel
 
   Des tables et des chaises de la maison qui signe nos fauteuils relax, prochainement au magasin.
