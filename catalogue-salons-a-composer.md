@@ -67,6 +67,8 @@ Arrivé au magasin. Appelez-nous avant de venir l'essayer.
 
 ## Tata
 
+Un exemplaire du Tata est arrivé au magasin de Leval.
+
 - Angle arrondi avec relax · L 370 × P 230 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=angle+arrondi+avec+relax) · [Dessin coté](https://fony.be/assets/plans-salons/tata-370-230.png)
 - Trois places avec relax et chaise longue · L 305 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=trois+places+avec+relax+et+chaise+longue) · [Dessin coté](https://fony.be/assets/plans-salons/tata-305.png)
 - Angle avec relax et pouf · L 370 × P 260 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tata&variante=angle+avec+relax+et+pouf) · [Dessin coté](https://fony.be/assets/plans-salons/tata-370-260.png)

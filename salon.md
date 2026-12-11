@@ -45,11 +45,11 @@ Un canapé à appuie-têtes réglables, à composer selon votre pièce, en tissu
 
 (Photo : Grand canapé d’angle arrondi Tata en tissu camel, avec chaise longue arrondie à droite)
 
-Prochainement au magasin
+Au magasin
 
 ## Tata, un grand angle arrondi.
 
-Formes souples et assise profonde : Tata est attendu mi-janvier 2027.
+Formes souples et assise profonde. Un exemplaire du Tata est arrivé au magasin de Leval.
 
 [Découvrir Tata](https://fony.be/salon-max-divani-tata)
 

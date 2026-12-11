@@ -58,7 +58,7 @@ Au magasin et sur catalogue
 
    ### Tata
 
-   Un grand angle arrondi, à l’assise profonde. Arrivée prévue mi-janvier 2027.
+   Un grand angle arrondi, à l’assise profonde. Un exemplaire du Tata est arrivé au magasin de Leval.
 
    [Dimensions et versions de Tata](https://fony.be/salon-max-divani-tata)
 4. (Photo : Canapé d’angle en tissu gris, têtières réglables, piètement métal noir)

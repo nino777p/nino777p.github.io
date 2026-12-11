@@ -29,7 +29,7 @@ Un grand canapé d’angle à assise profonde et appuie-têtes réglables, avec 
 - Appuie-têtes réglables, à la main ou électriques
 - Fabriqué en Italie
 
-- Prochainement dans notre collection : arrivée prévue mi-janvier 2027
+- Un exemplaire du Tata est arrivé au magasin de Leval.
 - Sur commande : composition et revêtement au choix
 - Garantie du fabricant Max Divani, conditions détaillées au magasin.
 
