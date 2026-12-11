@@ -484,7 +484,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     try {
       if (bibliotheque && !bibliotheque.indexCharge(rayon)) {
         actualiserTitreRayon();
-        if (style?.value) {
+        if (style?.value || rayon || famille.value || tri.value !== "selection") {
           grille.replaceChildren();
           parId("compte").textContent = "";
           parId("pagination").hidden = true;
@@ -509,6 +509,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const mots = normaliser(recherche.value).split(" ").filter(Boolean);
     const dansSection = produits.map(p => ({ p, variantes: p.variantes.filter(dansVue) })).filter(item => item.variantes.length);
     let duRayon = dansSection.filter(({ p }) => !rayon || p.rayon === rayon);
+    if (rayon && famille.value && !duRayon.some(({p}) => p.famille === famille.value)) famille.value = "";
     if (motifDestockage) {
       const actif = vue === "destockage" && dansSection.length > 0;
       parId("filtre-destockage").hidden = !actif;
@@ -523,10 +524,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     for (const f of facettes) {
       const valeurs = new Set(duRayon.flatMap(({ p, variantes }) => variantes.flatMap(v => attributs(p, v, f.id))));
       f.closest("[data-facette]").hidden = !valeurs.size;
-      if (f.value && !valeurs.has(f.value)) {
-        f.value = "";
-        if (f === style && location.hash.startsWith("#style=")) naviguer("", true);
-      }
+      if (f.value && !valeurs.has(f.value)) f.value = "";
     }
     const candidats = [];
     for (const { p, variantes: offertes } of duRayon) {
@@ -654,11 +652,68 @@ globalThis.whatsappCatalogue = Object.freeze({
   const codeStyle = libelle => normaliser(libelle).replaceAll(" ", "-");
   const stylesCatalogue = catalogueProgressif?.filtres?.facettes?.style
     ?? [...new Set(produits.flatMap(p => p.variantes.flatMap(v => attributs(p, v, "style"))))];
-  function ecrireAncreStyle() {
-    if (!style) return;
-    if (style.value) naviguer("#style=" + codeStyle(style.value), true);
-    else if (location.hash.startsWith("#style=")) naviguer("", true);
+  function filtresAdresse() {
+    const params = new URLSearchParams();
+    if (rayon) params.set("rayon", rayon);
+    if (famille.value) params.set("famille", famille.value);
+    if (tri.value !== "selection") params.set("tri", tri.value);
+    if (style?.value) params.set("style", codeStyle(style.value));
+    return params.toString();
   }
+  function ecrireFiltres() {
+    const filtres = filtresAdresse();
+    const hash = filtres ? "#" + filtres : "";
+    if (hash !== location.hash) naviguer(hash, true);
+  }
+  async function changerFiltres() {
+    ecrireFiltres();
+    const adresse = location.href;
+    if (await afficherGrille() && location.href === adresse) ecrireFiltres();
+  }
+  function lireFiltres(params) {
+    const piece = boutonsRayons.find(b => b.dataset.rayon === params.get("rayon"))?.dataset.rayon || "";
+    const familles = catalogueProgressif?.filtres?.familles ?? produits.map(p => p.famille);
+    const type = familles.includes(params.get("famille")) ? params.get("famille") : "";
+    const ordre = [...tri.options].some(o => o.value === params.get("tri")) ? params.get("tri") : "selection";
+    const libelle = stylesCatalogue.find(s => codeStyle(s) === params.get("style")) || "";
+    if (rayon === piece && famille.value === type && tri.value === ordre && (style?.value || "") === libelle) return false;
+    reinitialiserFiltres();
+    rayon = piece;
+    tri.value = ordre;
+    assortirOptions(famille, familles);
+    famille.value = type;
+    if (style && libelle) {
+      assortirOptions(style, stylesCatalogue);
+      style.value = libelle;
+      style.closest("[data-facette]").hidden = false;
+    }
+    return true;
+  }
+  function cibler(element) {
+    element.focus({preventScroll:true});
+    element.scrollIntoView({block:"center"});
+  }
+  function carteVisible(id) {
+    return [...grille.children].find(n => n.dataset.produit === id);
+  }
+  function retrouverCarte(id) {
+    const rang = resultatsCourants.findIndex(({p}) => p.id === id);
+    if (rang < 0) return;
+    pageCourante = 1 + Math.floor(rang / 24);
+    afficherPage();
+    cibler(carteVisible(id));
+  }
+  function memoriserRetour(e) {
+    const lien = e.target.closest("[data-fiche-technique]");
+    if (!lien || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    try {
+      sessionStorage.setItem("fony.catalogue.retour", JSON.stringify({
+        modele: lien.dataset.ficheTechnique, depuisIndex: Boolean(lien.closest("#fiches-techniques")),
+        filtres: filtresAdresse(), vue: vue === "catalogue" ? "" : vue
+      }));
+    } catch { /* Le lien de la fiche fonctionne aussi sans stockage. */ }
+  }
+  document.addEventListener("click", memoriserRetour);
   function reinitialiserFiltres() {
     rayon = recherche.value = famille.value = marque.value = budget.value = "";
     if (commercial) commercial.value = "";
@@ -668,7 +723,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   }
   function effacer(actualiserAncre = true) {
     reinitialiserFiltres();
-    if (actualiserAncre) ecrireAncreStyle();
+    if (actualiserAncre) ecrireFiltres();
     afficherGrille();
   }
 
@@ -704,7 +759,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const possibles = produits.filter(p => !rayon || rayon === p.rayon);
     if (!possibles.some(p => p.famille === famille.value)) famille.value = "";
     if (!possibles.some(p => p.marque === marque.value && (!famille.value || p.famille === famille.value))) marque.value = "";
-    afficherGrille();
+    changerFiltres();
   });
   recherche.addEventListener("input", () => {
     clearTimeout(rechercheEnAttente);
@@ -718,17 +773,18 @@ globalThis.whatsappCatalogue = Object.freeze({
     });
   }
   parId("reessayer-chargement").addEventListener("click", () => {
-    if (location.hash && !location.hash.startsWith("#style=")) lireAncre(); else afficherGrille();
+    const params = new URLSearchParams(location.hash.slice(1));
+    if (location.hash === "#devis" || params.has("produit") || params.has("modele") || params.has("carte")) lireAncre();
+    else changerFiltres();
   });
   parId("aller-aux-meubles")?.addEventListener("click", e => {
-    if (!location.hash.startsWith("#style=") || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (!filtresAdresse() || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     const collection = parId("collection");
     collection.focus({preventScroll:true});
     collection.scrollIntoView({block:"start"});
   });
-  style?.addEventListener("change", ecrireAncreStyle);
-  for (const n of [famille, marque, budget, tri, commercial, motifDestockage, ...facettes].filter(Boolean)) n.addEventListener("change", afficherGrille);
+  for (const n of [famille, marque, budget, tri, commercial, motifDestockage, ...facettes].filter(Boolean)) n.addEventListener("change", changerFiltres);
   for (const n of document.querySelectorAll("#reinitialiser,[data-effacer-filtres]")) n.addEventListener("click", () => {
     if (n.dataset.retourCatalogue === "true") {
       choisirVue("catalogue");
@@ -1017,6 +1073,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     corps.append(label, plan, ref, dimensions, details, statut, prix, explication, renseignements, qLabel, actions, retour);
     if (p.pageCatalogue || p.lien) {
       const lien = element("a", "fiche-lien", p.pageCatalogue ? "Toutes les informations techniques" : "Découvrir " + p.modele + " sur fony.be");
+      lien.dataset.ficheTechnique = p.id;
       lien.href = p.pageCatalogue || p.lien; corps.append(lien);
     }
     if (p.caracteristiques?.length) {
@@ -1222,17 +1279,27 @@ globalThis.whatsappCatalogue = Object.freeze({
     if (location.hash !== adresse) return;
     if (!p) {
       fermer(fiche);
-      if (!style) return;
-      const code = params.get("style");
-      const valeur = stylesCatalogue.find(libelle => codeStyle(libelle) === code) || "";
-      if (style.value !== valeur) {
-        if (valeur) {
-          reinitialiserFiltres();
-          assortirOptions(style, stylesCatalogue);
-          style.closest("[data-facette]").hidden = false;
+      if (params.has("modele")) return;
+      const changement = lireFiltres(params);
+      const carte = params.get("carte");
+      const index = parId("fiches-techniques");
+      const modeleIndex = params.get("lien-fiche");
+      if (modeleIndex && index) {
+        const lien = [...index.querySelectorAll("[data-fiche-technique]")].find(n => n.dataset.ficheTechnique === modeleIndex);
+        if (lien) {
+          index.open = true;
+          cibler(lien);
         }
-        style.value = valeur;
-        await afficherGrille();
+      }
+      const visible = !changement && carte && carteVisible(carte);
+      if (!changement && (visible || modeleIndex)) {
+        if (visible) cibler(visible);
+        ecrireFiltres();
+        return;
+      }
+      if ((changement || carte) && await afficherGrille() && location.hash === adresse) {
+        if (carte) retrouverCarte(carte);
+        ecrireFiltres();
       }
       return;
     }
@@ -1245,7 +1312,8 @@ globalThis.whatsappCatalogue = Object.freeze({
   }
   function demanderFermeture(d) {
     if (history.state?.boutique === session) { history.back(); return; }
-    naviguer(d === devis && fiche.open ? ancre(produitOuvert, choixOuvert) : "", true);
+    if (d === devis && fiche.open) naviguer(ancre(produitOuvert, choixOuvert), true);
+    else ecrireFiltres();
     lireAncre();
   }
   for (const d of [fiche, devis]) {
