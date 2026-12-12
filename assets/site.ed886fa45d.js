@@ -574,6 +574,59 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
   else { premiere.addEventListener('load', charger, { once: true }); premiere.addEventListener('error', charger, { once: true }); }
 })();
 (function () {
+  var cadres = document.querySelectorAll('[data-defile]'); if (!cadres.length || !('IntersectionObserver' in window)) return;
+  var mq; try { mq = matchMedia('(prefers-reduced-motion: reduce)'); if (mq.matches) return; } catch (e) { return; }
+  if (navigator.connection && navigator.connection.saveData) return;
+  var DUREE = 7000, DECALAGE = 1900, TOURS = 2, enPause = false, arrete = false, restants = cadres.length, bouton = null;
+  function poser(c) {
+    Array.prototype.forEach.call(c.querySelectorAll('[data-srcset], [data-src]'), function (e) {
+      if (e.hasAttribute('data-srcset')) { e.setAttribute('srcset', e.getAttribute('data-srcset')); e.removeAttribute('data-srcset'); }
+      if (e.hasAttribute('data-src')) { e.setAttribute('src', e.getAttribute('data-src')); e.removeAttribute('data-src'); }
+    });
+  }
+  function prete(c) { var im = c.querySelector('img'); return !!im && im.complete && im.naturalWidth > 0 && !im.hasAttribute('data-src'); }
+  function fin() { if (--restants <= 0 && bouton) { bouton.disabled = true; bouton.style.visibility = 'hidden'; } }
+  function lancer(cadre, rang) {
+    var suite = cadre.querySelectorAll('.affiche-suite'), n = suite.length + 1, i = 0, tours = 0, vu = false, parti = false;
+    if (n < 2) { fin(); return; }
+    function pas() {
+      if (arrete) return;
+      if (enPause || !vu || document.hidden) { setTimeout(pas, 1000); return; }
+      var j = (i + 1) % n;
+      if (j > 0 && !prete(suite[j - 1])) { poser(suite[j - 1]); setTimeout(pas, 1500); return; }
+      if (j > 0) {
+        suite[j - 1].classList.add('active');
+        var dessous = i > 0 ? suite[i - 1] : null;
+        if (dessous) setTimeout(function () { dessous.classList.remove('active'); }, 2600);
+        if (j + 1 < n) poser(suite[j]);
+      } else {
+        suite[i - 1].classList.remove('active');
+        if (++tours >= TOURS) { fin(); return; }
+      }
+      i = j; setTimeout(pas, DUREE);
+    }
+    new IntersectionObserver(function (es) {
+      vu = es[es.length - 1].isIntersecting;
+      if (vu && !parti) { parti = true; poser(suite[0]); setTimeout(pas, 3200 + rang * DECALAGE); }
+    }, { threshold: 0.35 }).observe(cadre);
+  }
+  function demarrer() {
+    var place = document.querySelector('[data-defile-commande]');
+    if (place) {
+      bouton = document.createElement('button'); bouton.type = 'button'; bouton.textContent = 'Mettre les photos en pause';
+      bouton.addEventListener('click', function () { enPause = !enPause; bouton.textContent = enPause ? 'Reprendre les photos' : 'Mettre les photos en pause'; });
+      place.appendChild(bouton);
+    }
+    Array.prototype.forEach.call(cadres, lancer);
+    if (mq.addEventListener) mq.addEventListener('change', function () {
+      if (!mq.matches) return; arrete = true;
+      Array.prototype.forEach.call(document.querySelectorAll('.affiche-suite.active'), function (e) { e.classList.remove('active'); });
+      if (bouton) { bouton.disabled = true; bouton.style.visibility = 'hidden'; }
+    });
+  }
+  if (document.readyState === 'complete') demarrer(); else window.addEventListener('load', demarrer);
+})();
+(function () {
   var volets = document.querySelectorAll('[data-partage]'); if (!volets.length) return;
   var natif = !!navigator.share && window.matchMedia && window.matchMedia('(pointer:coarse)').matches;
   Array.prototype.forEach.call(volets, function (d) {

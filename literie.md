@@ -6,7 +6,7 @@ Adresse de la page : https://fony.be/literie
 
 (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
 
-Espace literie
+[Espace nuit](https://fony.be/espace-nuit) · Literie
 
 # Literie
 
@@ -40,6 +40,8 @@ Par où commencer
   ### [Je garde mon lit, je change le sommier](https://fony.be/literie-sommiers)
 
   Le sommier à lattes →
+
+Au Catalogue : [matelas Van Landschoot Superqueen](https://fony.be/catalogue-modele-van-landschoot-superqueen) · [boxspring Velda Imagine](https://fony.be/catalogue-modele-imagine) · [Voir la literie au Catalogue](https://fony.be/catalogue#rayon=Literie)
 
 À l’intérieur
 

@@ -33,47 +33,77 @@ Une cuisine ouverte, un placard dans l’entrée ou simplement une nouvelle tabl
 
 À Leval-Trahegnies, entre Binche et La Louvière : cuisines et rangements à concevoir avec vous, salons, tables et literie à voir et à essayer.
 
+- (Photo : Rendu du fabricant : salon en tissu beige aux formes souples, canapé, fauteuils et tables basses devant la baie vitrée)
+
+  (Photo : Canapé d’angle Zebra en tissu gris, appuie-têtes relevés, chaise longue à droite, piètement en métal noir)
+
+  (Photo : Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf)
+
+  ### [Le salon](https://fony.be/salon)
+
+  Choisir mon salon →
+- (Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
+
+  (Photo : Grande table à rallonge au plateau céramique marbré, chaises vertes, parquet en bois)
+
+  (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+
+  ### [La salle à manger](https://fony.be/tables-chaises)
+
+  Choisir ma table et mes chaises →
+- (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+
+  (Photo : Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé)
+
+  (Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
+
+  ### [Meubles TV et bibliothèques](https://fony.be/living)
+
+  Voir les meubles TV et bibliothèques →
 - (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+
+  (Photo : Cuisine Stosa Natural : colonnes au décor bois foncé rainuré, fours encastrés et vitrine éclairée aux étagères en verre)
+
+  (Photo : Cuisine Stosa Metropolis : îlot avec plan de snack foncé, colonnes bronze et vitrines éclairées sous un plafond sombre)
 
   ### [La cuisine](https://fony.be/cuisine)
 
   Concevoir ma cuisine →
-- (Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
-
-  ### [Dressings et placards](https://fony.be/rangements)
-
-  Trouver ma solution de rangement →
-- (Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
-
-  ### [Le séjour](https://fony.be/espace-de-vie)
-
-  Aménager mon espace de vie →
 - (Photo : Chambre Tomasella Corinto : lit tapissé et chevets assortis)
+
+  (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+
+  (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
 
   ### [Chambre et literie](https://fony.be/espace-nuit)
 
   Découvrir l’espace nuit →
+- (Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
+
+  (Photo : Mur d’armoires Tomasella clair avec une niche ouverte pour les manteaux)
+
+  (Photo : Dressing Tomasella Doxa derrière une paroi vitrée, à côté du lit)
+
+  ### [Dressings et placards](https://fony.be/rangements)
+
+  Trouver ma solution de rangement →
 
 ## Chez nos clients
 
-- Séjour
+- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
 
-  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
+  Séjour
+
+  ### [Découvrir le projet Goliath](https://fony.be/realisation-sejour-goliath)
 
   Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
-
-  Lire le récit →
-- (Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
-
-  Photo d’illustration Stosa, modèle Kaya : pas la cuisine livrée
+- (Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
 
   Cuisine
 
-  ### [Stosa · La première cuisine](https://fony.be/realisation-premiere-cuisine-stosa)
+  ### [La première cuisine Stosa réalisée par FONY](https://fony.be/realisation-premiere-cuisine-stosa)
 
   La première cuisine Stosa livrée par FONY, à découvrir en vidéo dans le journal des intérieurs.
-
-  Lire le récit →
 
 [Toutes les réalisations](https://fony.be/realisations)
 

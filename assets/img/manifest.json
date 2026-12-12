@@ -9773,5 +9773,44 @@
    540
   ],
   "og": "goliath-sejour-table-et-chaises.jpg"
+ },
+ "goliath-table-carte": {
+  "id": "goliath-table-carte",
+  "use": [
+   "index:clients"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.",
+  "source": "https://www.instagram.com/reel/DLpibUFstV6/",
+  "w": 720,
+  "h": 540,
+  "files": {
+   "480": "goliath-table-carte-480.webp",
+   "720": "goliath-table-carte-720.webp"
+  },
+  "ratio": [
+   720,
+   540
+  ]
+ },
+ "stosa-chantier-carte": {
+  "id": "stosa-chantier-carte",
+  "use": [
+   "index:clients",
+   "cuisine:video-projet"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.",
+  "source": "https://www.instagram.com/reel/Df7Ob6Hs7NU/",
+  "w": 720,
+  "h": 900,
+  "files": {
+   "480": "stosa-chantier-carte-480.webp",
+   "720": "stosa-chantier-carte-720.webp"
+  },
+  "ratio": [
+   720,
+   900
+  ]
  }
 }

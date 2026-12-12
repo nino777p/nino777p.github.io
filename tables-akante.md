@@ -187,7 +187,9 @@ Voir aussi
 
 ## Dans nos réalisations
 
-- Séjour
+- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+
+  Séjour
 
   ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
 

@@ -17,9 +17,7 @@ Un meuble donne parfois le premier élan. D’autres choix suivent. Dans ce jour
 
 ## Dans le journal
 
-- (Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
-
-  Photo d’illustration Stosa, modèle Kaya : pas la cuisine livrée
+- (Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
 
   Cuisine
 
@@ -28,7 +26,9 @@ Un meuble donne parfois le premier élan. D’autres choix suivent. Dans ce jour
   La première cuisine Stosa livrée par FONY, à découvrir en vidéo dans le journal des intérieurs.
 
   Lire le récit →
-- Séjour
+- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+
+  Séjour
 
   ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
 

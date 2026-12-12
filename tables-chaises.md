@@ -90,41 +90,140 @@ Autour de la table
 
   [Voir la cuisine](https://fony.be/cuisine)
 
-[Choisir les dimensions de sa table](https://fony.be/conseils-taille-table-salle-a-manger)
+(Photo : Trois chaises à accoudoirs enveloppantes, en tissu beige, gris et vert sauge, pieds noirs)
 
-[Comparer les mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique) · [Céramique ou bois ?](https://fony.be/conseils-table-ceramique-ou-bois#tableau) · [Accorder les chaises à une table en bois](https://fony.be/conseils-chaises-table-en-bois)
+Les chaises
 
-## Venez essayer nos tables et nos chaises.
+## Le confort autour de la table.
 
-Apportez les dimensions de votre salle à manger et, si possible, une photo de la pièce. Sur place, vous pouvez essayer les chaises et manipuler le mécanisme des tables à rallonge exposées. Les autres modèles se commandent sur catalogue. Retrouvez-nous entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons), avec ou sans rendez-vous. Parking facile d’accès.
+Une chaise se choisit autant pour son assise que pour son allure : comparez les dossiers, les accoudoirs, les revêtements et les piètements. Notre sélection comprend notamment les chaises Modulax (ici le modèle Bari, en trois coloris) et la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
 
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+Choisissez la table et les chaises ensemble, pour que les hauteurs s’accordent, et partez du nombre de convives plutôt que de la longueur.
 
-Partager cette page
+Chaises Modulax, modèle par modèle
 
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-chaises)
-- [E-mail](mailto:?subject=Tables%20et%20chaises%20de%20salle%20%C3%A0%20manger%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-chaises)
+Modulax
 
-Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+## Des chaises à essayer.
 
-Lundi
-:   13h30 – 18h30
+Assise enveloppante, dossier haut, piètement pivotant ou tabouret de bar : chaque modèle répond à un usage différent. Voir la fiche de la [chaise Modulax Bari](https://fony.be/catalogue-modele-modulax-bari).
 
-Mardi au samedi
-:   10h30 – 18h30
+- (Photo : Chaise en tissu chiné gris vert, accoudoir enveloppant, vue de près)
 
-Dimanche
-:   Fermé
+  Bari de près : l’accoudoir qui enveloppe.
+- (Photo : Tabouret de bar enveloppant en tissu gris clair, pieds noirs et repose-pieds, devant un îlot en marbre)
 
-Téléphone
-:   [064 46 07 72](tel:+3264460772)
+  Bari existe aussi en tabouret de bar.
+- (Photo : Chaise en tissu clair, dossier haut, piétement métal en étoile, devant un bureau)
 
-Livraison
-:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+  Flavia, dossier haut, piètement en étoile.
+- (Photo : Deux tabourets de bar arrondis, tissu gris et tissu blanc, piétement noir)
 
-Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+  Lazio en tabouret de bar, deux tissus.
+- (Photo : Deux tabourets de bar Messina en tissu clair, à dossier ajouré, devant un îlot blanc.)
+
+  Messina, tabouret à dossier ajouré, pour l’îlot. Voir la fiche du [tabouret de bar Modulax Messina](https://fony.be/catalogue-modele-modulax-bar-messina).
+- (Photo : Chaise pivotante en tissu rayé crème, piétement noir en étoile)
+
+  Lecce, pivotante, tissu rayé.
+
+[Les voir avec leur table](https://fony.be/tables-chaises#chaises-et-tables)
+
+Chaises et tables : mises en situation Six associations, en photos du fabricant
+
+Modulax
+
+## Mises en situation.
+
+Découvrez comment les chaises s’accordent avec différents styles de tables.
+
+- (Photo : Salle à manger lumineuse : chaises à accoudoirs en tissu gris clair autour d’une table rectangulaire claire)
+
+  Bari, autour de la table Yari.
+- (Photo : Chaises aux dossiers ronds en bois et tissu écru autour d’une table ovale en bois foncé)
+
+  Harmony, dossier rond, autour de la table Forest, plateau ovale.
+- (Photo : Chaises pivotantes en tissu beige, piétement en étoile, autour d’une table au pied central en X)
+
+  Flavia, pivotante, autour de la table Triumph.
+- (Photo : Chaises en tissu moutarde sur pieds en bois autour d’une table ronde au pied central en bois)
+
+  Gabrielle, pieds bois, autour de la table Tom.
+- (Photo : Chaises pivotantes en cuir noir autour d’une table au plateau blanc sur pieds croisés)
+
+  Julien, cuir noir, autour de la table Spider.
+- (Photo : Chaises enveloppantes en tissu écru autour d’une table ronde au plateau marbré)
+
+  Pavia, enveloppante, autour de la table Tom.
+
+[Choisir la table](https://fony.be/tables-chaises#fabricants)
+
+Buffets et dressoirs
+
+## Le rangement qui accompagne la table.
+
+Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak).
+
+- (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
+
+  ### [Movis](https://fony.be/tables-chaises#movis)
+
+  Les buffets Radius et Riga, assortis aux tables. Au magasin.
+
+  Voir la collection Movis
+- (Photo : Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris)
+
+  ### [Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
+
+  Le dressoir Kayak et ses façades à facettes. Sur commande.
+
+  Voir le dressoir Kayak
+
+Nos collections
+
+## La salle à manger en ensemble.
+
+- (Photo : Mobilier Marnix en situation dans une salle à manger en décor chêne clair.)
+
+  ### [Marnix](https://fony.be/collections-salle-a-manger/marnix)
+
+  Dressoir en deux largeurs : 189 cm ou 248 cm. Vitrine et meuble TV assortis, en décor chêne clair.
+
+  Découvrir la collection
+- (Photo : Salle à manger Valerio, avec le bar haut à gauche et le dressoir à tiroirs à droite.)
+
+  ### [Valerio](https://fony.be/collections-salle-a-manger/valerio)
+
+  Deux façades de dressoir et un bar haut en décor noyer clair.
+
+  Découvrir la collection
+
+Movis : table, chaises et buffet assortis
+
+Movis
+
+## Une salle à manger, des meubles assortis.
+
+Table, chaises, buffet et vaisselier s’accordent dans un même ensemble. Photos du fabricant. Voir la fiche du [buffet Movis Radius](https://fony.be/catalogue-modele-radius).
+
+- (Photo : Table ovale au plateau en céramique veinée d’or sur pied en bois, vue de près)
+
+  Table Egg : plateau ovale en céramique, pied central en bois. Au magasin.
+- (Photo : Table au plateau sombre sur pieds en bois clair, chaises grises, buffet vert d’eau)
+
+  Table Cahors. Au magasin.
+- (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
+
+  Buffet Radius : angles arrondis, poignée lumineuse. Au magasin.
+- (Photo : Vaisselier en chêne noueux, vitrine centrale éclairée)
+
+  Vaisselier Riga en chêne. Au magasin.
+- (Photo : Buffet aux angles arrondis, laque gris clair et plateau bois, poignée lumineuse)
+
+  Le buffet Radius dans une autre laque.
+- (Photo : Chaise en tissu vert au dossier piqué, pieds noirs en étoile)
+
+  Chaise Walk, sur commande.
 
 Données techniques · Les fabricants de tables Cattelan Italia, Sedit, Akante, Perfecta, Capodarte, Movis, Tomasella
 
@@ -202,126 +301,6 @@ Plateaux, matières et dimensions se comparent au magasin : apportez les mesure
 
    [Voir le séjour](https://fony.be/living)
 
-Movis : table, chaises et buffet assortis
-
-Movis
-
-## Une salle à manger, des meubles assortis.
-
-Table, chaises, buffet et vaisselier s’accordent dans un même ensemble. Photos du fabricant. Voir la fiche du [buffet Movis Radius](https://fony.be/catalogue-modele-radius).
-
-- (Photo : Table ovale au plateau en céramique veinée d’or sur pied en bois, vue de près)
-
-  Table Egg : plateau ovale en céramique, pied central en bois. Au magasin.
-- (Photo : Table au plateau sombre sur pieds en bois clair, chaises grises, buffet vert d’eau)
-
-  Table Cahors. Au magasin.
-- (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
-
-  Buffet Radius : angles arrondis, poignée lumineuse. Au magasin.
-- (Photo : Vaisselier en chêne noueux, vitrine centrale éclairée)
-
-  Vaisselier Riga en chêne. Au magasin.
-- (Photo : Buffet aux angles arrondis, laque gris clair et plateau bois, poignée lumineuse)
-
-  Le buffet Radius dans une autre laque.
-- (Photo : Chaise en tissu vert au dossier piqué, pieds noirs en étoile)
-
-  Chaise Walk, sur commande.
-
-Buffets et dressoirs
-
-Buffets et dressoirs
-
-## Le rangement qui accompagne la table.
-
-Les dimensions et les finitions du Kayak sont sur la fiche [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak).
-
-- (Photo : Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse)
-
-  ### [Movis](https://fony.be/tables-chaises#movis)
-
-  Les buffets Radius et Riga, assortis aux tables. Au magasin.
-
-  Voir la collection Movis
-- (Photo : Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris)
-
-  ### [Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
-
-  Le dressoir Kayak et ses façades à facettes. Sur commande.
-
-  Voir le dressoir Kayak
-
-Les chaises
-
-(Photo : Trois chaises à accoudoirs enveloppantes, en tissu beige, gris et vert sauge, pieds noirs)
-
-Les chaises
-
-## Le confort autour de la table.
-
-Une chaise se choisit autant pour son assise que pour son allure : comparez les dossiers, les accoudoirs, les revêtements et les piètements. Notre sélection comprend notamment les chaises Modulax (ici le modèle Bari, en trois coloris) et la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
-
-Choisissez la table et les chaises ensemble, pour que les hauteurs s’accordent, et partez du nombre de convives plutôt que de la longueur.
-
-Chaises Modulax, modèle par modèle
-
-Modulax
-
-## Des chaises à essayer.
-
-Assise enveloppante, dossier haut, piètement pivotant ou tabouret de bar : chaque modèle répond à un usage différent. Voir la fiche de la [chaise Modulax Bari](https://fony.be/catalogue-modele-modulax-bari).
-
-- (Photo : Chaise en tissu chiné gris vert, accoudoir enveloppant, vue de près)
-
-  Bari de près : l’accoudoir qui enveloppe.
-- (Photo : Tabouret de bar enveloppant en tissu gris clair, pieds noirs et repose-pieds, devant un îlot en marbre)
-
-  Bari existe aussi en tabouret de bar.
-- (Photo : Chaise en tissu clair, dossier haut, piétement métal en étoile, devant un bureau)
-
-  Flavia, dossier haut, piètement en étoile.
-- (Photo : Deux tabourets de bar arrondis, tissu gris et tissu blanc, piétement noir)
-
-  Lazio en tabouret de bar, deux tissus.
-- (Photo : Deux tabourets de bar Messina en tissu clair, à dossier ajouré, devant un îlot blanc.)
-
-  Messina, tabouret à dossier ajouré, pour l’îlot. Voir la fiche du [tabouret de bar Modulax Messina](https://fony.be/catalogue-modele-modulax-bar-messina).
-- (Photo : Chaise pivotante en tissu rayé crème, piétement noir en étoile)
-
-  Lecce, pivotante, tissu rayé.
-
-[Les voir avec leur table](https://fony.be/tables-chaises#chaises-et-tables)
-
-Chaises et tables : mises en situation Six associations, en photos du fabricant
-
-Modulax
-
-## Mises en situation.
-
-Découvrez comment les chaises s’accordent avec différents styles de tables.
-
-- (Photo : Salle à manger lumineuse : chaises à accoudoirs en tissu gris clair autour d’une table rectangulaire claire)
-
-  Bari, autour de la table Yari.
-- (Photo : Chaises aux dossiers ronds en bois et tissu écru autour d’une table ovale en bois foncé)
-
-  Harmony, dossier rond, autour de la table Forest, plateau ovale.
-- (Photo : Chaises pivotantes en tissu beige, piétement en étoile, autour d’une table au pied central en X)
-
-  Flavia, pivotante, autour de la table Triumph.
-- (Photo : Chaises en tissu moutarde sur pieds en bois autour d’une table ronde au pied central en bois)
-
-  Gabrielle, pieds bois, autour de la table Tom.
-- (Photo : Chaises pivotantes en cuir noir autour d’une table au plateau blanc sur pieds croisés)
-
-  Julien, cuir noir, autour de la table Spider.
-- (Photo : Chaises enveloppantes en tissu écru autour d’une table ronde au plateau marbré)
-
-  Pavia, enveloppante, autour de la table Tom.
-
-[Choisir la table](https://fony.be/tables-chaises#fabricants)
-
 Maxfurn, et bientôt Cerata
 
 Aussi chez nous
@@ -343,6 +322,42 @@ Pour les nouvelles collections, nous vous prévenons dès leur arrivée.
   Des tables et des chaises de la maison qui signe nos fauteuils relax, prochainement au magasin.
 
   [Voir les fauteuils relax](https://fony.be/salon-fauteuils-relax-releveurs)
+
+[Choisir les dimensions de sa table](https://fony.be/conseils-taille-table-salle-a-manger)
+
+[Comparer les mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique) · [Céramique ou bois ?](https://fony.be/conseils-table-ceramique-ou-bois#tableau) · [Accorder les chaises à une table en bois](https://fony.be/conseils-chaises-table-en-bois)
+
+## Venez essayer nos tables et nos chaises.
+
+Apportez les dimensions de votre salle à manger et, si possible, une photo de la pièce. Sur place, vous pouvez essayer les chaises et manipuler le mécanisme des tables à rallonge exposées. Les autres modèles se commandent sur catalogue. Retrouvez-nous entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons), avec ou sans rendez-vous. Parking facile d’accès.
+
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cette page
+
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-chaises)
+- [E-mail](mailto:?subject=Tables%20et%20chaises%20de%20salle%20%C3%A0%20manger%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-chaises)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
 
 Dans la pièce
 

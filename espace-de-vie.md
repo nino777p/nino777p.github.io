@@ -7,9 +7,9 @@ Adresse de la page : https://fony.be/espace-de-vie
 (Photo : Grande pièce de vie Tomasella : table de repas, salon et boiseries)
 
 1. [Accueil](https://fony.be/)
-2. Espace de vie
+2. Espace jour
 
-Espace de vie
+Espace jour
 
 # Un lieu où l’on aime se retrouver.
 
@@ -41,11 +41,11 @@ Dans cet univers
   Voir les tables →
 - (Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
 
-  ### [Séjour](https://fony.be/living)
+  ### [Meubles TV et bibliothèques](https://fony.be/living)
 
   Meubles TV, buffets et bibliothèques composés selon votre espace.
 
-  Voir le séjour →
+  Voir les meubles TV et bibliothèques →
 - (Photo : Îlot effet marbre clair et murs en bois, cuisine lumineuse)
 
   ### [Cuisine](https://fony.be/cuisine)

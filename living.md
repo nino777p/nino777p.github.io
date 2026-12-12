@@ -47,8 +47,6 @@ Derrière les portes
 
 ## Un bureau.
 
-[Voir le sur-mesure](https://fony.be/sur-mesure)
-
 Photo Tomasella.
 
 Ambiances
@@ -67,52 +65,6 @@ Ambiances
 - (Photo : Séjour Tomasella : armoires en angle autour de l’écran, canapé vert)
 
   Dans l’angle
-
-## Dans nos réalisations
-
-- Séjour
-
-  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
-
-  Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
-
-  Lire le récit →
-
-## Composons votre séjour.
-
-Apportez une photo du mur prise depuis votre canapé et, si vous les avez, sa largeur et sa hauteur. Nous pouvons y situer l’écran, les prises et les meubles que vous gardez, puis vous montrer la composition en 3D.
-
-[Mon projet](https://fony.be/magasin-contact?projet=sejour#visite)
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Partager cette page
-
-- [WhatsApp](https://wa.me/?text=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/living)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/living)
-- [E-mail](mailto:?subject=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/living)
-
-Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Lundi
-:   13h30 – 18h30
-
-Mardi au samedi
-:   10h30 – 18h30
-
-Dimanche
-:   Fermé
-
-Téléphone
-:   [064 46 07 72](tel:+3264460772)
-
-Livraison
-:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
-
-Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
-
-Données techniques · Meuble TV, bibliothèque, rangements, buffet
 
 Explorer le séjour
 
@@ -160,6 +112,52 @@ Retrouvez les bois et les laques du meuble TV dans votre buffet. Nous vous aidon
 - [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
 - [Buffet Radius de Movis](https://fony.be/catalogue-modele-radius)
 
+## Dans nos réalisations
+
+- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+
+  Séjour
+
+  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
+
+  Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
+
+  Lire le récit →
+
+## Composons votre séjour.
+
+Apportez une photo du mur prise depuis votre canapé et, si vous les avez, sa largeur et sa hauteur. Nous pouvons y situer l’écran, les prises et les meubles que vous gardez, puis vous montrer la composition en 3D.
+
+[Mon projet](https://fony.be/magasin-contact?projet=sejour#visite)
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cette page
+
+- [WhatsApp](https://wa.me/?text=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/living)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/living)
+- [E-mail](mailto:?subject=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/living)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
 Du canapé au séjour complet : notre façon de faire
 
 ## Du canapé au séjour complet.
@@ -186,8 +184,6 @@ Matières et finitions
 Comparez les échantillons avec une photo de votre pièce. Les buffets existent dans les mêmes finitions que le meuble TV.
 
 [Voir les matières](https://fony.be/tendances)
-
-Autour du séjour
 
 Autour du séjour
 

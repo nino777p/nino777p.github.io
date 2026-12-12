@@ -66,41 +66,7 @@ Ambiances
 
   Tout sous les yeux
 
-## Parlons de votre chambre.
-
-Apportez une photo des meubles que vous gardez et les dimensions du mur à aménager. Parking facile d’accès, avec ou sans rendez-vous.
-
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Partager cette page
-
-- [WhatsApp](https://wa.me/?text=Chambre%20%3A%20lits%2C%20chevets%2C%20armoires%20et%20dressings%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/chambre)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/chambre)
-- [E-mail](mailto:?subject=Chambre%20%3A%20lits%2C%20chevets%2C%20armoires%20et%20dressings%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/chambre)
-
-Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-Lundi
-:   13h30 – 18h30
-
-Mardi au samedi
-:   10h30 – 18h30
-
-Dimanche
-:   Fermé
-
-Téléphone
-:   [064 46 07 72](tel:+3264460772)
-
-Livraison
-:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
-
-Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
-
-Données techniques · Lits, armoires et dressings
+Boxsprings, matelas et sommiers s’essaient allongé au magasin : [Choisir son confort](https://fony.be/literie).
 
 Explorer la chambre
 
@@ -145,6 +111,40 @@ L’ensemble
 Une armoire Tomasella, un boxspring belge, des chevets assortis : nous composons votre chambre en associant les fabricants. Le matelas et le boxspring, eux, se choisissent allongé, au magasin. Par quoi commencer ? L’[espace nuit](https://fony.be/espace-nuit) réunit la literie et la chambre.
 
 - [Voir la literie](https://fony.be/literie)
+
+## Parlons de votre chambre.
+
+Apportez une photo des meubles que vous gardez et les dimensions du mur à aménager. Parking facile d’accès, avec ou sans rendez-vous.
+
+[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Partager cette page
+
+- [WhatsApp](https://wa.me/?text=Chambre%20%3A%20lits%2C%20chevets%2C%20armoires%20et%20dressings%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/chambre)
+- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/chambre)
+- [E-mail](mailto:?subject=Chambre%20%3A%20lits%2C%20chevets%2C%20armoires%20et%20dressings%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/chambre)
+
+Adresse
+:   [Route de Charleroi 160/1
+    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lundi
+:   13h30 – 18h30
+
+Mardi au samedi
+:   10h30 – 18h30
+
+Dimanche
+:   Fermé
+
+Téléphone
+:   [064 46 07 72](tel:+3264460772)
+
+Livraison
+:   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
+
+Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
 
 Les fabricants de la chambre
 

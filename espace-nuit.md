@@ -23,22 +23,22 @@ Le plaisir d’un bon lit, et une chambre où chaque meuble trouve sa place.
 
 Dans cet univers
 
-## Le lit, puis la chambre.
+## Deux façons de commencer votre chambre.
 
-- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
-
-  ### [Literie](https://fony.be/literie)
-
-  Boxsprings belges, fixes ou électriques, matelas et sommiers à essayer.
-
-  Voir la literie →
 - (Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
 
-  ### [Chambre](https://fony.be/chambre)
+  ### [Aménager sa chambre](https://fony.be/chambre)
 
   Lits, chevets, armoires et dressings aux finitions assorties.
 
   Voir la chambre →
+- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+
+  ### [Choisir son confort](https://fony.be/literie)
+
+  Boxsprings belges, fixes ou électriques, matelas et sommiers à essayer.
+
+  Voir la literie →
 
 (Photo : Chambre Tomasella aux murs boisés, lit clair et commode)
 
