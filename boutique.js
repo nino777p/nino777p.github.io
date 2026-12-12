@@ -158,6 +158,12 @@ function lienMessageWhatsApp(numero, message) {
 }
 
 globalThis.whatsappCatalogue = Object.freeze({
+  preparerDiscussion(numero, modele, variante) {
+    const reference = variante.reference ? "Réf. " + variante.reference
+      : variante.codeVersion ? "Code FONY " + variante.codeVersion : "";
+    const description = [modele.marque, modele.modele, modele.famille, variante.finition, reference].filter(Boolean).join(" · ");
+    return lienMessageWhatsApp(numero, "Bonjour FONY, je souhaite discuter de ce modèle : " + description);
+  },
   preparerDevis(numero, lignes) {
     if (!numero || !lignes.length) return null;
     return lienMessageWhatsApp(numero, ["Bonjour FONY, je souhaite un devis pour ma sélection.", ...lignes].join("\n"));
@@ -897,9 +903,10 @@ globalThis.whatsappCatalogue = Object.freeze({
       url: "https://fony.be/catalogue" + ancre(p, v)};
   }
 
-  function creerQuestionWhatsApp(libelle, question = false) {
+  function creerQuestionWhatsApp(numero, discussion) {
     const bloc = element("div", "canal-whatsapp");
-    const lien = element("a", "action-secondaire", libelle);
+    const libelle = discussion ? "En discuter sur WhatsApp" : "Poser une question sur WhatsApp";
+    const lien = element("a", discussion ? "action-principale" : "action-secondaire", libelle);
     lien.target = "_blank"; lien.rel = "noopener noreferrer";
     const note = element("p"), copie = element("div");
     const texte = element("textarea"); texte.readOnly = true;
@@ -914,21 +921,25 @@ globalThis.whatsappCatalogue = Object.freeze({
         retour.textContent = "Sélectionnez puis copiez le texte avant de le coller dans WhatsApp.";
       }
     });
-    copie.append(texte, copier, retour); bloc.append(lien, note, copie);
+    copie.append(texte, copier, retour);
     lien.addEventListener("click", e => {
       if (lien.getAttribute("aria-disabled") === "true") e.preventDefault();
       // L'ouverture ne prouve pas l'envoi : aucun effacement du devis ni marque de réception.
     });
-    return {element: bloc, actualiser(lignes, quantitesValides = true) {
-      bloc.hidden = !window.contactFony?.whatsapp || !lignes.length;
+    return {element: bloc, actualiser(p, v, quantite) {
+      bloc.hidden = !numero;
       retour.textContent = ""; copie.hidden = true;
       if (bloc.hidden) return;
-      if (!quantitesValides) {
+      if (!discussion && !compteValide(quantite, v)) {
+        bloc.replaceChildren(lien, note, copie);
         lien.removeAttribute("href"); lien.setAttribute("aria-disabled", "true");
         note.textContent = "Vérifiez les quantités avant d’ouvrir WhatsApp.";
         return;
       }
-      const demande = globalThis.whatsappCatalogue.preparerDemande(window.contactFony.whatsapp, lignes, {question});
+      const demande = discussion ? globalThis.whatsappCatalogue.preparerDiscussion(numero, p, v)
+        : globalThis.whatsappCatalogue.preparerDemande(numero, [ligneQuestionWhatsApp(p, v, Number(quantite))], {question: true});
+      if (discussion && !demande.aCopier) bloc.replaceChildren(lien);
+      else bloc.replaceChildren(lien, note, copie);
       lien.href = demande.url; lien.removeAttribute("aria-disabled");
       lien.textContent = demande.aCopier ? "Ouvrir WhatsApp après copie" : libelle;
       note.textContent = demande.aCopier
@@ -1041,9 +1052,14 @@ globalThis.whatsappCatalogue = Object.freeze({
     const prix = element("p", "fiche-prix"), ref = element("p", "fiche-reference");
     const explication = element("p", "fiche-details", explicationDevis(p));
     const renseignements = element("div", "fiche-contact");
-    const contact = element("a", "action-secondaire", "Demander plus d’informations");
-    contact.href = window.contactFony?.url || "https://fony.be/magasin-contact#visite";
-    renseignements.append(contact);
+    const sansPrix = p.variantes.every(v => prixDuJour(v) == null);
+    const numero = window.contactFony?.whatsapp ?? (sansPrix ? lienWhatsApp.dataset.whatsapp : "");
+    const discussion = sansPrix && Boolean(numero);
+    if (!discussion) {
+      const contact = element("a", "action-secondaire", "Demander plus d’informations");
+      contact.href = window.contactFony?.url || "https://fony.be/magasin-contact#visite";
+      renseignements.append(contact);
+    }
     const telephone = window.contactFony?.telephone;
     const telExistant = document.querySelector('a[href^="tel:"]');
     if (telephone || telExistant) {
@@ -1057,19 +1073,20 @@ globalThis.whatsappCatalogue = Object.freeze({
     const plan = element("section", "fiche-plan");
     const qLabel = element("label", "fiche-champ", "Quantité"), q = quantite(choix, choix.minimum, "Quantité pour " + p.modele);
     q.id = "quantite-fiche"; qLabel.append(q);
-    const canalWhatsApp = creerQuestionWhatsApp("Poser une question sur WhatsApp", true);
+    const canalWhatsApp = creerQuestionWhatsApp(numero, discussion);
     renseignements.append(canalWhatsApp.element);
-    const actualiserWhatsApp = () => canalWhatsApp.actualiser(
-      [ligneQuestionWhatsApp(p, choixOuvert, Number(q.value))], compteValide(q.value, choixOuvert));
-    q.addEventListener("input", actualiserWhatsApp);
+    const actualiserWhatsApp = () => canalWhatsApp.actualiser(p, choixOuvert, q.value);
+    if (!discussion) q.addEventListener("input", actualiserWhatsApp);
     const retour = element("p", "feedback"); retour.setAttribute("role", "status");
     const actions = element("div", "fiche-actions");
+    let lienTechnique;
     function actualiserPrix() {
       prix.textContent = tarif(p, choixOuvert);
       explication.hidden = prixDuJour(choixOuvert) != null;
     }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
+      if (lienTechnique) lienTechnique.href = p.pageCatalogue + "?" + new URLSearchParams({variante: choixOuvert.cle});
       actualiserPrix();
       statut.hidden = !choixOuvert.destockage;
       statut.textContent = choixOuvert.destockage;
@@ -1087,7 +1104,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       retour.textContent = "";
     }
     select.addEventListener("change", () => { actualiser(); naviguer(ancre(p, choixOuvert), true); });
-    actions.append(bouton("action-principale", "Ajouter au devis", async () => {
+    actions.append(bouton(discussion ? "action-secondaire" : "action-principale", "Ajouter au devis", async () => {
       try { await restauration; } catch { retour.textContent = "Rechargez la page pour retrouver votre sélection."; return; }
       if (!verifierQuantite(q, choixOuvert)) return;
       const cle = cleLigne(p, choixOuvert), total = (panier.get(cle)?.q || 0) + Number(q.value);
@@ -1100,6 +1117,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       const lien = element("a", "fiche-lien", p.pageCatalogue ? "Toutes les informations techniques" : "Découvrir " + p.modele + " sur fony.be");
       lien.dataset.ficheTechnique = p.id;
       lien.href = p.pageCatalogue || p.lien; corps.append(lien);
+      if (discussion && p.pageCatalogue && !p.pageEditoriale) lienTechnique = lien;
     }
     if (p.caracteristiques?.length) {
       const technique = element("details", "fiche-technique");

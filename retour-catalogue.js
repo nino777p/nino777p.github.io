@@ -1,6 +1,12 @@
 "use strict";
 
 (() => {
+  const variante = new URLSearchParams(location.search).get("variante");
+  if (variante) {
+    const actions = [...document.querySelectorAll("[data-discussion-variante]")];
+    const choix = actions.find(action => action.dataset.discussionVariante === variante);
+    if (choix) for (const action of actions) action.hidden = action !== choix;
+  }
   const liens = document.querySelectorAll("[data-retour-modele]");
   if (!liens.length) return;
   const {retourModele: modele, filtresRetour} = liens[0].dataset;
