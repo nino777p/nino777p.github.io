@@ -41,8 +41,6 @@ Cattelan Italia · Chaise en cuir avec accoudoirs et pieds en métal
 
   Coutures du dossier et de l’accoudoir.
 
-Photos de Cattelan Italia.
-
 - Scarlett ML (2024), 64 × 61 × 84 h cm
 - Structure en acier, revêtement non déhoussable
 
@@ -84,3 +82,5 @@ Chaise Scarlett ML (2024)
 - [Cattelan Italia](https://fony.be/tables-cattelan)
 - [La table Tyron Keramik](https://fony.be/table-cattelan-tyron)
 - [Le dressoir Kayak](https://fony.be/dressoir-cattelan-kayak)
+
+Photos : Cattelan Italia.

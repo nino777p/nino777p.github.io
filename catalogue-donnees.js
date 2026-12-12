@@ -7,7 +7,7 @@ window.contactFony = {
     "international": "+3264460772",
     "international_affiche": "+32 64 46 07 72"
   },
-  "livraison": "La livraison est comprise dans nos prix.",
+  "livraison": "Livraison comprise.",
   "whatsapp": "https://wa.me/3264460772"
 };
 window.versionCatalogue = "9953725d7c33a363";

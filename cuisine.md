@@ -17,7 +17,7 @@ Stosa chez FONY
 
 Un îlot pour cuisiner face à la pièce ou une table où s’attarder ? Dessinons votre cuisine à partir de vos habitudes et de la place disponible.
 
-[Mon projet cuisine](https://fony.be/magasin-contact?projet=cuisine#visite) [Voir une cuisine livrée](https://fony.be/cuisine#premiere-cuisine-stosa)
+[Mon projet cuisine](https://fony.be/magasin-contact?projet=cuisine#visite) [Voir une cuisine réalisée](https://fony.be/cuisine#premiere-cuisine-stosa)
 
 - Première visite, mesures et devis offerts
 - Cuisines sur commande, façades et plans de travail sur échantillons au magasin
@@ -159,15 +159,15 @@ Photos Stosa. Toutes les collections sur commande.
 
 Réalisations
 
-## La première cuisine Stosa livrée par FONY
+## La première cuisine Stosa réalisée par FONY
 
 Pour cette cuisine, livrée à La Louvière, le choix s’est porté sur le modèle Kaya et un plan de travail en compact. La vidéo vous emmène dans la pièce après la livraison.
 
 [Voir la cuisine Kaya et son plan de travail en compact](https://fony.be/realisation-premiere-cuisine-stosa)
 
-(Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
+(Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
 
-Ambiance du fabricant Stosa, modèle Kaya. La vidéo montre la cuisine livrée par FONY.
+La première cuisine Stosa réalisée par FONY. Image tirée de la vidéo du chantier.
 
 - ### La première cuisine Stosa
 
@@ -296,6 +296,7 @@ Au magasin, vous trouverez les échantillons de façades et de plans de travail.
 
 [Mon projet](https://fony.be/magasin-contact?projet=cuisine#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/cuisine%29%20%3A%20)
 
 Partager cette page
 

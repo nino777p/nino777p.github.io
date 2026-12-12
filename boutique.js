@@ -505,9 +505,35 @@ globalThis.whatsappCatalogue = Object.freeze({
     }
   }
 
+  // (12/12/2026) Le nom affiché d'un rayon est celui de son bouton, le même que dans le menu du site : « Séjour » se lit
+  // « Meubles TV et bibliothèques ». La clé du rayon (adresses partagées, données) ne change pas.
+  const nomRayon = cle => boutonsRayons.find(b => b.dataset.rayon === cle)?.textContent.trim() || cle;
+  // (12/12/2026, nino) Un rayon de moins de 5 modèles n'est pas masqué : une courte mention dit qu'il est en construction et
+  // renvoie vers le magasin, le téléphone et WhatsApp (message déjà écrit avec le nom du rayon). Ni date ni nombre promis.
+  function actualiserNoteRayon() {
+    const note = parId("rayon-en-construction");
+    const total = rayon ? window.catalogueBibliotheque?.rayons?.[rayon] ?? produits.filter(p => p.rayon === rayon).length : 0;
+    note.hidden = vue !== "catalogue" || !rayon || total >= 5;
+    if (note.hidden || note.dataset.rayon === rayon) return;
+    note.dataset.rayon = rayon;
+    const lien = (texte, href, dehors) => {
+      const a = element("a", "", texte); a.href = href;
+      if (dehors) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+      return a;
+    };
+    const telephone = window.contactFony?.telephone, whatsapp = window.contactFony?.whatsapp;
+    const magasin = "https://fony.be/magasin-contact";
+    const contacts = [];
+    if (telephone) contacts.push("appelez le ", lien(telephone.affiche, "tel:" + telephone.international), ", ");
+    if (whatsapp) contacts.push(lien("écrivez-nous sur WhatsApp", whatsapp + "?text="
+      + encodeURIComponent("Bonjour, j’aimerais un renseignement sur votre rayon " + rayon.toLocaleLowerCase("fr") + "."), true), " ou ");
+    note.replaceChildren("Ce rayon est en construction : d’autres modèles sont à voir ",
+      lien("au magasin", magasin), " et dans nos catalogues. Pour un renseignement sur un produit, ",
+      ...contacts, lien(contacts.length ? "passez au magasin" : "Passez au magasin", magasin), ".");
+  }
   function actualiserTitreRayon() {
     parId("titre-rayon").textContent = vue === "catalogue"
-      ? [rayon, style?.value].filter(Boolean).join(" · ") || titreInitial : titresVues[vue];
+      ? [nomRayon(rayon), style?.value].filter(Boolean).join(" · ") || titreInitial : titresVues[vue];
   }
 
   async function afficherGrille() {
@@ -624,6 +650,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const sansSelection = !dansSection.length && vue !== "catalogue";
     document.body.classList.toggle("selection-vide", sansSelection);
     parId("lien-canapes-angle").hidden = vue !== "catalogue" || rayon !== "Salon";
+    actualiserNoteRayon();
     if (!visibles.length) {
       const titreVide = { offres: "Aucune offre en cours", destockage: "Aucun article en déstockage" };
       vide.querySelector("h2").textContent = sansSelection ? titreVide[vue] || "Aucun article pour le moment" : "Aucun meuble trouvé";
@@ -644,7 +671,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       ? catalogueProgressif.total : visibles.length;
     parId("compte").textContent = total + (total > 1 ? " modèles" : " modèle");
     actualiserTitreRayon();
-    parId("rayon-courant").textContent = [titresVues[vue], rayon].filter(Boolean).join(" / ") || rayonInitial;
+    parId("rayon-courant").textContent = [titresVues[vue], nomRayon(rayon)].filter(Boolean).join(" / ") || rayonInitial;
     document.body.dataset.vue = vue;
     for (const b of boutonsVues) {
       b.setAttribute("aria-pressed", String(b.dataset.vue === vue));

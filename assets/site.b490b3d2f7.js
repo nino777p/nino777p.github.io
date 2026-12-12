@@ -2,7 +2,7 @@
   var entete = document.querySelector('.entete'), bouton = document.querySelector('.menu-bouton');
   if (!entete || !bouton) return;
   var texte = bouton.querySelector('.menu-bouton-texte'), nav = document.getElementById('navigation');
-  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement', '.consentement'];
+  var dehors = ['main', '.pied', '.s2-bandeau', '.promo', '.evitement', '.consentement'];
   function visible(e) { return e && e.offsetParent !== null && getComputedStyle(e).visibility !== 'hidden'; }
   function entrees() {
     return Array.prototype.filter.call(nav.querySelectorAll('a[href], button:not([disabled])'), visible);
@@ -50,7 +50,7 @@
   var large = window.matchMedia('(min-width:1120px)'), tactile = window.matchMedia('(pointer:coarse)');
   var doux = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var pieces = panneau.querySelectorAll('[data-cp]'), menuBouton = entete.querySelector('.menu-bouton');
-  var dehors = ['main', '.pied', '.barre-mobile', '.promo', '.evitement', '.consentement'];
+  var dehors = ['main', '.pied', '.s2-bandeau', '.promo', '.evitement', '.consentement'];
   var tic = (function () {
     if (!tactile.matches) return function () {};
     if (navigator.vibrate) return function () { try { navigator.vibrate(8); } catch (e) {} };
@@ -473,6 +473,45 @@
     }
   }).catch(function () {}).then(fenetre);
 })();
+(function () {
+  var b = document.querySelector('[data-s2-bandeau]'); if (!b) return;
+  var fin = document.querySelector('[data-s2-fin]') || document.querySelector('.pied');
+  if (fin) fin = fin.querySelector('a[href^="tel:"],a[href^="https://wa.me"]') || fin;
+  var formulaires = document.querySelectorAll('main form');
+  var etroit = window.matchMedia('(max-width:960px)');
+  var saisie = false, vu = null, attente = false, gene = null;
+  function ouvertureGenee() {
+    if (gene !== null) return gene;
+    gene = false;
+    var bas = window.innerHeight - 12, haut = bas - 52, l = window.innerWidth;
+    for (var i = 0; i < 36 && !gene; i++) {
+      var pile = document.elementsFromPoint(16 + (l - 32) * (i % 12) / 11, haut - 6 + 26 * Math.floor(i / 12));
+      for (var k = 0; k < pile.length && !gene; k++) {
+        var e = pile[k];
+        if (e.closest('.s2-bandeau,.consentement,.entete')) continue;
+        if (e.closest('h1') || (e.closest('main') && e.closest('.bouton,.s2-bouton'))) gene = true;
+      }
+    }
+    return gene;
+  }
+  b.hidden = false; b.classList.add('s2-pret');
+  function etat() {
+    attente = false;
+    var vv = window.visualViewport, clavier = saisie || !!(vv && vv.scale <= 1.01 && vv.height < window.innerHeight * .72);
+    var haut = fin ? fin.getBoundingClientRect().top : Infinity;
+    var montrer = etroit.matches && !clavier && haut > window.innerHeight - 40 && haut + window.scrollY - window.innerHeight > window.innerHeight / 2;
+    if (montrer && window.scrollY < 24 && ouvertureGenee()) montrer = false;
+    for (var i = 0; montrer && i < formulaires.length; i++) { var r = formulaires[i].getBoundingClientRect(); if (r.top < window.innerHeight && r.bottom > 0) montrer = false; }
+    if (montrer !== vu) { vu = montrer; b.classList.toggle('s2-visible', montrer); document.documentElement.classList.toggle('bandeau-monte', montrer); }
+  }
+  function demander() { if (!attente) { attente = true; requestAnimationFrame(etat); } }
+  window.addEventListener('scroll', demander, { passive: true });
+  window.addEventListener('resize', function () { gene = null; demander(); }); window.addEventListener('load', function () { gene = null; demander(); });
+  document.addEventListener('focusin', function (e) { saisie = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) && e.target.type !== 'checkbox' && e.target.type !== 'radio'; demander(); });
+  document.addEventListener('focusout', function () { saisie = false; demander(); });
+  if (window.visualViewport) visualViewport.addEventListener('resize', demander);
+  etat();
+})();
 if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 (function () {
   var c = navigator.connection || {};
@@ -613,8 +652,11 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
   function demarrer() {
     var place = document.querySelector('[data-defile-commande]');
     if (place) {
-      bouton = document.createElement('button'); bouton.type = 'button'; bouton.textContent = 'Mettre les photos en pause';
-      bouton.addEventListener('click', function () { enPause = !enPause; bouton.textContent = enPause ? 'Reprendre les photos' : 'Mettre les photos en pause'; });
+      var PAUSE = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="1.5" y="1" width="3.2" height="10"/><rect x="7.3" y="1" width="3.2" height="10"/></svg>',
+          LIRE = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 1v10l8.5-5z"/></svg>';
+      function peindre() { bouton.innerHTML = enPause ? LIRE : PAUSE; bouton.setAttribute('aria-label', enPause ? 'Reprendre le défilement des photos' : 'Mettre le défilement des photos en pause'); }
+      bouton = document.createElement('button'); bouton.type = 'button'; peindre();
+      bouton.addEventListener('click', function () { enPause = !enPause; peindre(); });
       place.appendChild(bouton);
     }
     Array.prototype.forEach.call(cadres, lancer);

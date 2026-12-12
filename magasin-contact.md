@@ -13,7 +13,7 @@ Depuis 1991
 
 FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez notre showroom sur la route de Charleroi, entre Binche et La Louvière, du lundi au samedi.
 
-[Mon projet](https://fony.be/magasin-contact#visite) [Écrire sur WhatsApp](https://wa.me/3264460772) [Appeler](tel:+3264460772)
+[Mon projet](https://fony.be/magasin-contact#visite) [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.) [Appeler](tel:+3264460772)
 
 ## Infos pratiques
 
@@ -37,7 +37,7 @@ E-mail
 :   [info@fony.be](mailto:info@fony.be)
 
 WhatsApp
-:   [Écrire au magasin sur WhatsApp (nouvel onglet)](https://wa.me/3264460772)
+:   [Écrire au magasin sur WhatsApp (nouvel onglet)](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.)
 
 Réseaux
 :   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/)
@@ -86,7 +86,7 @@ Non, venez librement pendant les heures d’ouverture. Pour une cuisine ou un pr
 
 ### Jusqu’où livrez-vous ?
 
-Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. La livraison est comprise dans nos prix. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Livraison comprise. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
 Mon projet
 
@@ -96,6 +96,6 @@ Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous
 
 - Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
 
-Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be) ou sur [WhatsApp](https://wa.me/3264460772).
+Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be) ou sur [WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.).
 
 (Formulaire de contact sur cette page.)

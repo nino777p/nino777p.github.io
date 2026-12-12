@@ -101,7 +101,7 @@ C’est la première cuisine Stosa que nous avons livrée. Un modèle Kaya, avec
 
 (Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
 
-Ambiance du fabricant Stosa, modèle Kaya. La vidéo montre la cuisine livrée par FONY.
+Ambiance du fabricant Stosa, modèle Kaya. La vidéo montre la cuisine réalisée par FONY.
 
 - ### La première cuisine Stosa
 
@@ -155,6 +155,7 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/magasin-meubles-la-louviere%29%20%3A%20)
 
 Partager cette page
 

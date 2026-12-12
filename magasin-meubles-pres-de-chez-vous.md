@@ -145,7 +145,7 @@ Vos questions
 
 ### Livrez-vous dans ma commune ?
 
-Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour, même si votre commune n’est pas citée sur notre site. La livraison est comprise dans nos prix. Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande. Côté français, la zone habituelle se situe près de la frontière. Pour une autre destination en Belgique, indiquez-nous votre code postal.
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Nous livrons notamment à Binche, La Louvière, Charleroi, Morlanwelz, Mons, Anderlues, Fontaine-l’Évêque, Manage, Courcelles, Chapelle-lez-Herlaimont, Thuin, Estinnes, Châtelet, Soignies, Pont-à-Celles, Lobbes, Nivelles, Erquelinnes, Montigny-le-Tilleul, Seneffe, Beaumont, Namur, ainsi que dans les localités alentour, même si votre commune n’est pas citée sur notre site. Livraison comprise. Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande. Côté français, la zone habituelle se situe près de la frontière. Pour une autre destination en Belgique, indiquez-nous votre code postal.
 
 ### Combien de temps faut-il pour venir au magasin ?
 
@@ -161,6 +161,7 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/magasin-meubles-pres-de-chez-vous%29%20%3A%20)
 
 Partager cette page
 

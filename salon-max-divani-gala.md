@@ -18,7 +18,7 @@ Max Divani · Canapé modulable
 
   Avec chaise longue.
 
-Photos : Max Divani. Visuels du fabricant, coloris non contractuels.
+Visuels du fabricant, coloris non contractuels.
 
 Un canapé aux formes souples, garni de mousse et de plumes, à composer en canapé droit, avec chaise longue ou en angle. Un détail en cuir souligne l’accoudoir.
 
@@ -122,6 +122,7 @@ Notre équipe vous aide à choisir la composition, le revêtement et la version 
 
 [Mon projet](https://fony.be/catalogue#produit=gala)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20sur%20le%20mod%C3%A8le%20Max%20Divani%20Gala%20%28https%3A//fony.be/salon-max-divani-gala%29%20%3A%20)
 
 Partager cette page
 
@@ -149,6 +150,8 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+Photos : Max Divani.
 
 ## Configurations et dimensions
 

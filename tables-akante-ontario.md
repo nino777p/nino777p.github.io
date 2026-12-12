@@ -19,7 +19,7 @@ Akante · Table de repas extensible
 
   Grande Ontario, fermée.
 
-Photos : Akante. Visuels du fabricant, coloris non contractuels.
+Visuels du fabricant, coloris non contractuels.
 
 Une table rectangulaire à deux rallonges latérales indépendantes, sur quatre pieds inclinés en acier noir. Plateau en céramique, en trois longueurs : 150, 190 ou 200 cm fermée.
 
@@ -106,6 +106,7 @@ Notre équipe vous aide à choisir les dimensions, le plateau et les finitions q
 
 [Mon projet](https://fony.be/catalogue#produit=ontario)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20sur%20le%20mod%C3%A8le%20Akante%20Ontario%20%28https%3A//fony.be/tables-akante-ontario%29%20%3A%20)
 
 Partager cette page
 
@@ -133,6 +134,8 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+Photos : Akante.
 
 ## Configurations et dimensions
 

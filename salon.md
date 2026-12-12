@@ -89,7 +89,7 @@ Fiches techniques
 
 Le Catalogue présente les dimensions et les compositions illustrées. Pour les salons modulables, nous pouvons aussi étudier une autre disposition avec vous en magasin.
 
-[Voir les fiches au Catalogue](https://fony.be/catalogue#pieces)
+[Voir les salons au Catalogue](https://fony.be/catalogue#rayon=Salon)
 
 La matière
 
@@ -214,6 +214,7 @@ Venez essayer nos salons à Leval-Trahegnies, à quelques minutes de [Morlanwelz
 
 [Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/salon%29%20%3A%20)
 
 Partager cette page
 

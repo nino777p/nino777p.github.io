@@ -58,7 +58,7 @@ Deux savoir-faire
 
   Avec [Tomasella](https://fony.be/tomasella), nous combinons armoires, penderies et niches dans les dimensions de la collection. On peut ainsi prolonger un rangement jusque dans le séjour ou la chambre. Découvrez aussi nos [meubles italiens pour les autres pièces](https://fony.be/meubles-italiens).
 
-Modules ou sur mesure ? La page [Rangements et aménagement](https://fony.be/rangements) aide à choisir.
+Modules ou sur mesure ? La page [Rangements et aménagement](https://fony.be/rangements) aide à choisir. [Voir le sur-mesure au Catalogue](https://fony.be/catalogue#rayon=Sur+mesure)
 
 De près
 
@@ -264,6 +264,7 @@ Avez-vous déjà un plan ou simplement une idée ? Appelez le magasin ou décr
 
 [Mon projet](https://fony.be/magasin-contact?projet=sur-mesure#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/sur-mesure%29%20%3A%20)
 
 Partager cette page
 

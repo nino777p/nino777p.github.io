@@ -44,8 +44,6 @@ Cattelan Italia · Dressoir à deux ou trois portes
 
   Angle du dessus et facettes.
 
-Photos de Cattelan Italia.
-
 - Deux portes sur 147 cm ou trois portes sur 220 cm
 - Profondeur 53 cm, hauteur 73 ou 83 cm
 - Étagère en verre clair, tiroir interne en option
@@ -98,3 +96,5 @@ En cliquant sur « Lire la vidéo », vous chargez le lecteur YouTube depuis you
 - [Cattelan Italia](https://fony.be/tables-cattelan)
 - [La table Tyron Keramik](https://fony.be/table-cattelan-tyron)
 - [La chaise Scarlett ML](https://fony.be/chaise-cattelan-scarlett)
+
+Photos : Cattelan Italia.

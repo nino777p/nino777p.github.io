@@ -84,9 +84,9 @@ Une cuisine ouverte, un placard dans l’entrée ou simplement une nouvelle tabl
 
   (Photo : Dressing Tomasella Doxa derrière une paroi vitrée, à côté du lit)
 
-  ### [Dressings et placards](https://fony.be/rangements)
+  ### [Sur mesure](https://fony.be/sur-mesure)
 
-  Trouver ma solution de rangement →
+  Trouver ma solution sur mesure →
 
 ## Chez nos clients
 
@@ -103,7 +103,7 @@ Une cuisine ouverte, un placard dans l’entrée ou simplement une nouvelle tabl
 
   ### [La première cuisine Stosa réalisée par FONY](https://fony.be/realisation-premiere-cuisine-stosa)
 
-  La première cuisine Stosa livrée par FONY, à découvrir en vidéo dans le journal des intérieurs.
+  La première cuisine Stosa réalisée par FONY, à découvrir en vidéo dans le journal des intérieurs.
 
 [Toutes les réalisations](https://fony.be/realisations)
 

@@ -19,7 +19,7 @@ Nicoletti Home · Canapé relax électrique
 
   Relax ouvert, à côté du deux places en tissu.
 
-Photos : Nicoletti Home. Visuels du fabricant, coloris non contractuels.
+Visuels du fabricant, coloris non contractuels.
 
 Un canapé relax en fauteuil, deux ou trois places, ou composé d’éléments. Trois versions électriques au choix, en cuir fin, en tissu ou en microfibre.
 
@@ -156,6 +156,7 @@ Notre équipe vous aide à choisir la composition, le revêtement et la version 
 
 [Mon projet](https://fony.be/catalogue#produit=oakland)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20sur%20le%20mod%C3%A8le%20Nicoletti%20Oakland%20%28https%3A//fony.be/salon-nicoletti-oakland%29%20%3A%20)
 
 Partager cette page
 
@@ -183,6 +184,8 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
+
+Photos : Nicoletti Home.
 
 ## Configurations et dimensions
 

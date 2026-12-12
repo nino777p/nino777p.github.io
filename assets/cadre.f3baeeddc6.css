@@ -1,0 +1,198 @@
+@font-face{font-family:"Bodoni Moda";src:url("fonts/bodoni-moda-var.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("fonts/hanken-grotesk-var.woff2") format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url("fonts/fraunces-secours.woff") format("woff");font-weight:400 900;font-display:swap;unicode-range:U+005B,U+005D,U+00A0}
+@font-face{font-family:"Hanken Grotesk";src:url("fonts/manrope-secours.woff") format("woff");font-weight:300 800;font-display:swap;unicode-range:U+00A0,U+2190-2193}
+/* Jetons : direction A « Pierre », retenue par nino le 25/09/2026. Pierre claire, graphite, orange brûlé (réchauffés le 18/11/2026 : encres brunes, accent cognac) ; titres Bodoni Moda + texte Hanken Grotesk (nino, 17/11/2026 ; Fraunces + Manrope avant) ; angles droits.
+   Une ambiance de section (ex. Espace pro, design/directions/galerie.css) redéfinit ces jetons localement. */
+:root{
+  /* 18/11/2026 (cahier pilotage/maquettes/2026-11-18_teintes-site/CAHIER.md §2.1) : Pierre réchauffée, encres brunes du
+     salon, un seul accent cognac. Un seul noir sur tout le site : le tabac #2B241F (arbitrage en attendant nino). */
+  --fond:#F2EDE5;--fond-2:#EDE5D7;--carte:#FFFFFF;
+  --encre:#221C17;--encre-2:#5E5249;--trait:#D8CCBE;--trait-2:#C2B3A2;--trait-champ:#8F8070;
+  --accent:#8A4F33;--accent-2:#723F28;--accent-sur-nuit:#D89976;
+  --nuit:#2B241F;--nuit-carte:#302A25;--sur-nuit:#F2EBE1;--sur-nuit-2:#BDB2A4;
+  --serif:"Bodoni Moda",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;   /* nino, 17/11/2026 : Bodoni (italien) + Hanken Grotesk */
+  --serif-reglages:"opsz" 28;--serif-graisse:450;--serif-esp:-0.01em;
+  --t-affiche:clamp(46px,6.4vw,96px);--t-titre:clamp(34px,3.8vw,56px);--t-titre-carte:clamp(26px,2.3vw,34px);--t-nom:clamp(22px,1.9vw,28px);
+  --t-chapo:20px;--t-corps:18px;--t-petit:16px;--t-mini:12.5px;
+  --col:1280px;--marge:24px;--rythme:104px;--tete:56px;--gout:28px;--pad:32px;
+  --rayon:0px;--rayon-photo:0px;
+  --ombre:0 18px 44px rgba(34,28,23,.09);--ombre-forte:0 28px 70px rgba(34,28,23,.16);
+  --courbe:cubic-bezier(.23,1,.32,1);
+  /* Nuancier des teintes de section (« teinte: » dans le YAML, lu par outils/fabriquer.py ; CAHIER.md §2.2). Un seul espace
+     de noms : un nom déclaré deux fois avec deux couleurs arrête la fabrication. Deux familles, sans entre-deux :
+     claires (luminance ≥ 0,70 : encre #221C17 ≥ 12:1, #5E5249 ≥ 5,4:1, accent #8A4F33 ≥ 4,6:1) ;
+     sombres (luminance ≤ 0,043 : #F2EBE1 ≥ 9,6:1, #BDB2A4 ≥ 5,4:1, accent #D89976 ≥ 4,7:1).
+     lin, sable, greige, greige-chaud, terre, cognac, tabac : celles de l'espace salon (valeurs inchangées, 18/11/2026). */
+  --teinte-ivoire:#F5F0E8;--teinte-marbre:#F2EDE5;--teinte-lin:#F1EBE2;--teinte-rose-poudre:#F1E6DF;--teinte-abricot:#F1E3D3;
+  --teinte-travertin:#EDE5D7;--teinte-sable:#ECE0CF;--teinte-chene-blond:#EAE1D2;--teinte-lichen:#E7E3D4;--teinte-rose-argile:#EBDCD3;
+  --teinte-greige:#EADAC8;--teinte-greige-chaud:#E9D8C3;
+  --teinte-noyer:#382C23;--teinte-terre:#40372C;--teinte-cognac:#4C3529;--teinte-tabac:#2B241F;
+}
+@media (max-width:960px){:root{--rythme:64px;--tete:36px;--gout:16px;--pad:24px;--marge:20px;--t-chapo:18px}}
+
+.entete,.pied{font-family:var(--sans);font-size:var(--t-corps);line-height:1.6;color:var(--encre);-webkit-font-smoothing:antialiased;text-align:left}
+.entete *,.entete *::before,.entete *::after,.pied *,.pied *::before,.pied *::after{box-sizing:border-box}
+.entete ul,.pied ul{margin:0;padding:0;list-style:none}
+.entete p,.pied p{margin:0}
+.entete img,.entete picture,.pied img,.pied picture{display:block;max-width:100%;height:auto}
+.entete a,.pied a{color:inherit}
+.entete :focus-visible,.pied :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.conteneur{width:100%;max-width:var(--col);margin:0 auto;padding:0 var(--marge)}
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid transparent;border-radius:var(--rayon);
+  font-size:var(--t-petit);font-weight:600;letter-spacing:.01em;line-height:1.2;text-decoration:none;cursor:pointer;
+  transition:background-color .2s var(--courbe),color .2s var(--courbe),border-color .2s var(--courbe),transform .15s var(--courbe)}
+.bouton:active{transform:scale(.98)}
+.bouton--plein{background:var(--accent);color:#fff}
+@media (hover:hover){.bouton--plein:hover{background:var(--accent-2)}}
+.visuellement-cache{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* En-tête : une barre d'informations (ordinateur), la barre principale collante, le menu des pièces ; menu plein écran sous 1 120 px. */
+.entete{position:sticky;top:-35px;z-index:50}
+.entete-infos{background:var(--nuit);color:var(--sur-nuit-2);font-size:13px;line-height:1}
+.entete-infos-ligne{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:35px}
+.entete-infos a{color:var(--sur-nuit);text-decoration:none}
+.entete-infos p a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35)}
+.entete-infos ul{display:flex;gap:24px}
+@media (hover:hover){.entete-infos a:hover{color:var(--accent-sur-nuit)}}
+.entete-barre{position:relative;z-index:2;background:var(--fond);border-bottom:1px solid var(--trait)}
+.entete-ligne{display:flex;align-items:center;gap:32px;min-height:76px}
+.logo{position:relative;z-index:2;display:flex;align-items:center;text-decoration:none;flex:none}
+.logo img{height:40px;width:auto}
+.logo-signature{margin-left:16px;padding-left:16px;border-left:1px solid var(--trait-2);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--encre-2);line-height:1.2}
+.navigation{flex:1;display:flex;justify-content:center}
+.navigation-pieces{display:flex;gap:30px}
+.navigation-pieces a{position:relative;display:block;padding:8px 0;font-size:var(--t-petit);font-weight:500;color:var(--encre);text-decoration:none;white-space:nowrap}
+.navigation-pieces a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--courbe)}
+.navigation-pieces a[aria-current="page"]::after{transform:scaleX(1)}
+@media (hover:hover){.navigation-pieces a:hover::after{transform:scaleX(1)}}
+.navigation-plus{display:none}
+.entete-actions{position:relative;z-index:2;display:flex;align-items:center;gap:22px;flex:none}
+.entete-magasin{font-size:var(--t-petit);font-weight:500;color:var(--encre);text-decoration:none;white-space:nowrap}
+.entete-magasin[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
+@media (hover:hover){.entete-magasin:hover{color:var(--accent)}}
+.entete-actions .bouton{min-height:44px;padding:0 22px}
+.menu-bouton{display:none;align-items:center;gap:10px;min-height:44px;padding:0 4px;background:none;border:0;cursor:pointer;font-size:var(--t-petit);font-weight:600;color:var(--encre);transition:transform .16s var(--courbe)}
+.menu-bouton:active{transform:scale(.97)}
+.menu-bouton-traits{position:relative;width:20px;height:12px}
+.menu-bouton-traits::before,.menu-bouton-traits::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform .3s var(--courbe),top .3s var(--courbe)}
+.menu-bouton-traits::before{top:1px}.menu-bouton-traits::after{top:9px}
+.menu-ouvert .menu-bouton-traits::before{top:5px;transform:rotate(45deg)}
+.menu-ouvert .menu-bouton-traits::after{top:5px;transform:rotate(-45deg)}
+/* Sept entrées de menu (Literie et Chambre séparées) : entre 1 120 et 1 240 px, on resserre pour éviter le débordement. */
+@media (min-width:1120px) and (max-width:1239px){.logo-signature{display:none}.entete-ligne{gap:22px}.navigation-pieces{gap:20px}.entete-actions{gap:16px}}
+@media (max-width:1119px){
+  .entete-ligne{justify-content:space-between;gap:16px}
+  .menu-bouton{display:inline-flex}
+  .entete-magasin{display:none}
+  .navigation{position:fixed;inset:0;z-index:1;display:block;overflow-y:auto;background:var(--fond);padding:calc(76px + 35px + 24px) var(--marge) 120px;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .2s var(--courbe),transform .2s var(--courbe),visibility 0s linear .2s}
+  .menu-ouvert .navigation{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--courbe),transform .3s var(--courbe)}
+  .navigation-pieces{display:block;max-width:560px;margin:0 auto;border-top:1px solid var(--trait)}
+  .navigation-pieces a{padding:16px 0;border-bottom:1px solid var(--trait);font-family:var(--serif);font-variation-settings:var(--serif-reglages);font-weight:var(--serif-graisse);font-size:32px;line-height:1.15}
+  .navigation-pieces a::after{display:none}
+  .navigation-pieces a[aria-current="page"]{color:var(--accent)}
+  .navigation-plus{display:grid;gap:24px;max-width:560px;margin:32px auto 0}
+  .navigation-secondaire{display:flex;flex-wrap:wrap;gap:12px 28px}
+  .navigation-secondaire a{font-size:17px;color:var(--encre);text-underline-offset:4px}
+  .navigation-infos{color:var(--encre-2);font-size:var(--t-petit)}
+  .navigation-infos a{color:var(--encre)}
+}
+@media (max-width:960px){.entete{top:0}.entete-infos{display:none}.navigation{padding-top:0}.entete-ligne{min-height:68px}.logo img{height:34px}
+  /* (12/12/2026) menu que l'on fait défiler : la place de l'en-tête (68 px) est une bande du fond qui reste collée en haut, sous le
+     logo et les boutons ; les lignes du menu ne passent plus dessous à nu. Même mise en page qu'avant : 68 px + 24 px avant la première ligne. */
+  .navigation::before{content:"";display:block;position:sticky;top:0;z-index:1;height:var(--entete-h,68px);margin:0 calc(-1*var(--marge)) 24px;background:var(--fond)}}
+@media (max-width:600px){.logo-signature{display:none}.entete-actions .bouton{display:none}}
+.menu-ouvert-page{overflow:hidden}
+/* (26/11/2026) fond fixe : sur les pages à teinte sombre (Espace pro), --accent devient #D89976 et le texte blanc tombait à 2,4:1.
+   Blanc sur #8A4F33 : 6,6:1. */
+.promo{background:#8A4F33;color:#fff;font-size:14px}
+.promo .conteneur{display:flex;align-items:center;justify-content:center;gap:18px;min-height:40px;text-align:center}
+.promo a{color:#fff;font-weight:600;text-underline-offset:3px;white-space:nowrap}
+.promo .court{display:none}
+@media (max-width:600px){.promo .long{display:none}.promo .court{display:inline}}
+/* (18/11/2026, audit U5) cibles tactiles d’au moins 44 px : logo, liens secondaires et téléphone du menu. */
+@media (max-width:960px),(pointer:coarse){.logo{min-height:44px}.navigation-secondaire{gap:0 28px}.navigation-secondaire a,.navigation-infos a{display:inline-flex;align-items:center;min-height:44px}}
+
+/* Pied de page : les pièces, l'adresse et les horaires, les réseaux, le légal. */
+.pied{background:var(--nuit);color:var(--sur-nuit-2);font-size:var(--t-petit);line-height:1.7;padding:88px 0 0}
+.pied a{color:var(--sur-nuit);text-decoration:none}
+@media (hover:hover){.pied a:hover{color:var(--accent-sur-nuit)}}
+.pied-grille{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:48px}
+.pied-logo img{height:40px;width:auto;filter:invert(1) brightness(1.6) sepia(.08)}
+.pied-marque p{margin-top:20px;max-width:34ch}
+.pied-titre{margin:0 0 16px;font-size:var(--t-mini);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-sur-nuit)}
+.pied-liste li+li{margin-top:6px}
+.pied-horaires{margin:12px 0}
+.pied-horaires div{display:flex;justify-content:space-between;gap:16px;max-width:280px}
+.pied-horaires span:last-child{color:var(--sur-nuit);font-variant-numeric:tabular-nums}
+.pied-bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;margin-top:72px;padding:24px 0 28px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+.pied-bas ul{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media (max-width:960px){.pied{padding-top:64px}.pied-grille{grid-template-columns:1fr 1fr;gap:40px 24px}.pied-marque{grid-column:1/-1}.pied-bas{margin-top:48px;padding-bottom:calc(28px + env(safe-area-inset-bottom))}}
+@media (max-width:480px){.pied-grille{grid-template-columns:1fr}}
+/* (12/12/2026, étape 3) l'ancienne barre du bas à quatre entrées est remplacée par le bandeau de contact : design/12-bandeau.css. */
+/* Suivre le magasin : le pseudo en grand, les deux réseaux à côté (texte seul, sans logos de marque). */
+.pied-suivre{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) minmax(0,1fr);align-items:center;gap:16px 48px;margin-top:72px;padding:36px 0;border-top:1px solid rgba(255,255,255,.12)}
+.pied-suivre .pied-titre{margin:0}
+.pied-pseudo{margin:0;font-family:var(--serif);font-variation-settings:var(--serif-reglages);font-weight:var(--serif-graisse);letter-spacing:var(--serif-esp);font-size:clamp(34px,4vw,60px);line-height:1;color:var(--sur-nuit)}
+.pied-reseaux{display:flex;flex-direction:column;gap:10px;justify-self:end}
+.pied-reseaux a{display:inline-flex;align-items:center;gap:10px;min-height:32px;font-size:var(--t-corps)}
+.pied-fleche{display:inline-block;color:var(--accent-sur-nuit);transition:transform .35s var(--courbe)}
+@media (hover:hover){.pied-reseaux a:hover .pied-fleche{transform:translate(3px,-3px)}}
+.pied-suivre+.pied-bas{margin-top:0}
+.lecteur{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (max-width:960px){.pied-suivre{grid-template-columns:1fr;margin-top:48px;padding:28px 0}.pied-reseaux{flex-direction:row;gap:28px;justify-self:start}}
+/* (18/11/2026, audit U5) cibles tactiles d’au moins 44 px sur téléphone et tablette : la hauteur des liens espace les listes. */
+@media (max-width:960px),(pointer:coarse){.pied-liste li+li{margin-top:0}.pied-liste a,.pied-bas a{display:inline-flex;align-items:center;min-height:44px}.pied-bas ul{gap:0 24px}.pied-contact br{display:none}.pied-contact a{display:flex;align-items:center;width:max-content;max-width:100%;min-height:44px}.pied-reseaux a{min-height:44px}.pied-logo{display:inline-flex;align-items:center;min-height:44px}}
+/* (18/11/2026, audit S2) « Vous venez de… » : les pages villes, en ligne sous la grille. */
+.pied-villes{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+.pied-villes ul{display:flex;flex-wrap:wrap;gap:8px 28px}
+@media (max-width:960px),(pointer:coarse){.pied-villes ul{gap:0 24px}.pied-villes a{display:inline-flex;align-items:center;min-height:44px}}
+/* (19/11/2026, vérification adverse) contour de focus lisible sur fond sombre (le brun #8A4F33 n'y faisait que 2,4:1),
+   et visible autour du logo du pied sur ordinateur */
+.pied :focus-visible,.entete-infos :focus-visible{outline-color:var(--accent-sur-nuit)}
+.pied-logo{display:inline-block}
+
+/* En-tête (19/11/2026, nino : « un catalogue à part du menu ») : les 7 pièces restent dans le menu ; Catalogue est un bouton
+   à part ; Réalisations (si publiée) et Conseils en tête de la barre du haut et du menu du téléphone. */
+/* Réalisations et Conseils : en gras dans la barre du haut (ordinateur), en boutons en tête des liens du menu du téléphone. */
+.entete-infos li.fort a{font-weight:600}
+.navigation-fort{display:none}
+.navigation-acces{display:none}
+@media (max-width:1119px){
+  .navigation-plus{margin-top:24px}
+  /* (nino, 12/12/2026) en tête du menu : « Mon projet », le téléphone et l'itinéraire, à un geste */
+  .navigation-acces{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;max-width:560px;margin:0 auto 18px;padding-bottom:18px;border-bottom:1px solid var(--trait)}
+  .navigation-acces a:not(.bouton){display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;color:var(--encre);text-underline-offset:4px}
+  .navigation-acces .bouton{min-height:44px;padding:0 20px}
+  .navigation-fort{display:flex;flex-wrap:wrap;gap:10px;max-width:560px;margin:0 auto 20px}
+  .navigation-fort a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--trait-2);font-size:17px;font-weight:600;color:var(--encre);text-decoration:none}
+}
+/* Catalogue à part du menu (nino, 19/11/2026) : un bouton cerné, avec une petite grille, entre le menu et « Le magasin » ;
+   sur téléphone, à côté de « Menu », toujours visible. */
+.entete-catalogue{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border:1px solid var(--encre);color:var(--encre);font-size:var(--t-petit);font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .2s var(--courbe),color .2s var(--courbe)}
+.entete-catalogue-icone{position:relative;width:12px;height:12px;background:linear-gradient(currentColor,currentColor) 0 0/5px 5px no-repeat,linear-gradient(currentColor,currentColor) 100% 0/5px 5px no-repeat,linear-gradient(currentColor,currentColor) 0 100%/5px 5px no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/5px 5px no-repeat}
+.entete-catalogue[aria-current="page"]{background:var(--encre);color:var(--fond)}
+@media (hover:hover){.entete-catalogue:hover{background:var(--encre);color:var(--fond)}}
+/* (19/11/2026, vérification adverse : « Mon projet » sortait de la colonne à 1440) sur ordinateur, « Le magasin » passe dans la
+   barre du haut ; l'en-tête garde « Italian Living » au-dessus de 1280 px. */
+@media (min-width:1120px){.entete-magasin{display:none}.entete-ligne{gap:24px}.navigation-pieces{gap:22px}.entete-actions{gap:14px}}
+@media (min-width:1120px) and (max-width:1279px){.logo-signature{display:none}.navigation-pieces{gap:18px}.entete-catalogue{padding:0 12px}}
+@media (max-width:1119px){.entete-actions{gap:12px}}
+@media (max-width:600px){.entete-catalogue{padding:0 12px;font-size:15px}.menu-bouton-texte{font-size:15px}}
+/* 320 px (zoom 400 %, contrôle clavier) : logo, Catalogue et Menu tiennent sur la ligne */
+@media (max-width:359px){.entete-catalogue-icone{display:none}.entete-actions{gap:6px}.entete-catalogue{padding:0 10px;font-size:14px}.menu-bouton{gap:6px}.menu-bouton-texte{font-size:14px}.logo img{height:30px}}
+
+@media (min-width:1120px) and (max-width:1439px){.logo-signature{display:none}}
+@media (min-width:1120px) and (max-width:1199px){.entete-ligne{gap:16px}.navigation-pieces{gap:14px}.entete-actions .bouton{padding:0 14px}}
+/* Menu du téléphone : le libellé long passe sur deux lignes au lieu d'être coupé ; la taille des entrées ne change pas. */
+@media (max-width:1119px){.navigation-pieces a{white-space:normal;text-wrap:balance}}
+@media (max-width:960px){html{scroll-padding-bottom:0}.pied .pied-bas{padding-bottom:28px}}
+html.menu-ouvert-page .mast,html.menu-ouvert-page .skip{visibility:hidden}
+.entete-catalogue[aria-current]{background:var(--encre);color:var(--fond)}
+.pied{margin-top:2rem}
+/* le bouton plein de l'en-tête garde son texte blanc (une règle d'ambiance reprise par erreur le rendait foncé : contraste 2,6) */
+.entete .bouton--plein{color:#fff}
+/* à 320 px, les deux réseaux côte à côte dépassaient de l'écran sur les fiches : ils passent à la ligne */
+.pied-reseaux{flex-wrap:wrap;row-gap:0}
+/* Catalogue sur téléphone : sans son logo, la barre tient sur une ligne (recherche, puis « Mon devis »). */
+@media (max-width:760px){.mast .mast-inner{grid-template-columns:1fr auto}.mast .search{grid-column:1;grid-row:1}.mast .devis-btn{grid-column:2;grid-row:1}}

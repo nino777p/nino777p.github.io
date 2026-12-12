@@ -98,7 +98,7 @@ Les chaises
 
 Une chaise se choisit autant pour son assise que pour son allure : comparez les dossiers, les accoudoirs, les revêtements et les piètements. Notre sélection comprend notamment les chaises Modulax (ici le modèle Bari, en trois coloris) et la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
 
-Choisissez la table et les chaises ensemble, pour que les hauteurs s’accordent, et partez du nombre de convives plutôt que de la longueur.
+Choisissez la table et les chaises ensemble, pour que les hauteurs s’accordent, et partez du nombre de convives plutôt que de la longueur. [Voir la salle à manger au Catalogue](https://fony.be/catalogue#rayon=Salle+%C3%A0+manger)
 
 Chaises Modulax, modèle par modèle
 
@@ -332,6 +332,7 @@ Pour les nouvelles collections, nous vous prévenons dès leur arrivée.
 Apportez les dimensions de votre salle à manger et, si possible, une photo de la pièce. Sur place, vous pouvez essayer les chaises et manipuler le mécanisme des tables à rallonge exposées. Les autres modèles se commandent sur catalogue. Retrouvez-nous entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons), avec ou sans rendez-vous. Parking facile d’accès.
 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement%20sur%20votre%20rayon%20salle%20%C3%A0%20manger.)
 
 Partager cette page
 

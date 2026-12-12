@@ -1,6 +1,6 @@
 # Catalogue de meubles FONY
 
-La livraison est comprise dans nos prix.
+Livraison comprise.
 
 - [Maxfurn Dario](https://fony.be/catalogue-modele-dario)
 - [Akante Kheops](https://fony.be/tables-akante-kheops)

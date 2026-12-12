@@ -7,11 +7,11 @@ Adresse de la page : https://fony.be/living
 (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
 
 1. [Accueil](https://fony.be/)
-2. Séjour
+2. Meubles TV et bibliothèques
 
 Le living, à la mesure de votre mur
 
-# Séjour : meubles TV, bibliothèques et buffets.
+# Meubles TV et bibliothèques
 
 Des livres à portée de main depuis le canapé, l’écran en face et les câbles à cacher. Partons de ce que vous voulez garder près de vous pour dessiner le meuble.
 
@@ -70,7 +70,7 @@ Explorer le séjour
 
 ## Composez votre séjour autour de vos besoins.
 
-Que souhaitez-vous ranger, exposer ou dissimuler dans votre living ? Nous partons de votre mur pour choisir les modules et les finitions qui correspondent à votre pièce.
+Que souhaitez-vous ranger, exposer ou dissimuler dans votre living ? Nous partons de votre mur pour choisir les modules et les finitions qui correspondent à votre pièce. [Voir les meubles TV et bibliothèques au Catalogue](https://fony.be/catalogue#rayon=S%C3%A9jour)
 
 (Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
 
@@ -130,6 +130,7 @@ Apportez une photo du mur prise depuis votre canapé et, si vous les avez, sa la
 
 [Mon projet](https://fony.be/magasin-contact?projet=sejour#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/living%29%20%3A%20)
 
 Partager cette page
 

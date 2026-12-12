@@ -1,10 +1,10 @@
-/* Fony — cache des images, polices et logo. Version : 5c1d72a936fb
+/* Fony — cache des images, polices et logo. Version : 5813b315f360
    Ne met en cache que /assets/. Les pages et campagne.txt passent toujours par le réseau.
    (11/12/2026) Une publication ne vide plus tout : à l'activation, le service worker lit assets-empreintes.json
    (une empreinte par fichier) et ne retire du cache que les fichiers modifiés ou supprimés. Une photo remplacée sous
    le même nom change d'empreinte : elle est retéléchargée tout de suite, et un fichier n'est gardé que s'il porte
    l'empreinte du manifeste. Sans manifeste valide : cache vidé, puis nouvelle tentative espacée d'une minute. */
-const VERSION = '5c1d72a936fb';
+const VERSION = '5813b315f360';
 const V = 'fony-assets';
 const META = 'fony-empreintes';
 const CLE_MANIFESTE = '/assets-empreintes.json';
