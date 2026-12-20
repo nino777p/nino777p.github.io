@@ -14,13 +14,18 @@ Conseils · Salon
 
 Le bon canapé n’est pas le plus grand qui entre : c’est celui qui laisse vivre la pièce autour de lui.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-canape-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-canape-salon)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-canape-salon)
+- [Partager sur WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-canape-salon)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-canape-salon)
+- [Envoyer par E-mail](mailto:?subject=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-canape-salon)
+
+Dans ce guide
+
+1. [Faut-il centrer le canapé ?](https://fony.be/conseils-taille-canape-salon#reperes)
+2. [Une méridienne ou un angle avec des places en retour ?](https://fony.be/conseils-taille-canape-salon#une-meridienne-ou-un-angle-avec-des-places-en-re)
+3. [Et si vous gardiez votre fauteuil ?](https://fony.be/conseils-taille-canape-salon#et-si-vous-gardiez-votre-fauteuil)
+4. [À tracer chez vous](https://fony.be/conseils-taille-canape-salon#essai)
 
 (Photo : Séjour Tomasella : canapé d’angle clair, table basse et composition murale)
 
@@ -52,7 +57,22 @@ Quatre exemples dessinés à la même échelle, pour un mur fictif de 3,80 m.
 
 Ces dimensions sont des **exemples à tracer chez vous**. Un mètre de mur libre à côté du canapé peut déboucher sur un passage beaucoup plus étroit devant une chaise. Deux bandes de ruban au sol, l’une pour le canapé et l’autre pour le bout du retour, suffisent pour repérer cet endroit. Pour un relax, demandez la profondeur totale en position ouverte et l’espace nécessaire derrière le dossier. Avant de commander, vérifiez aussi [le trajet du plus grand élément](https://fony.be/conseils-mesurer-sa-piece#escalier), surtout si l’escalier tourne sur un palier.
 
-[Voir les salons](https://fony.be/salon)
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+- [Canapés d’angle : Avec chaise longue ou relax, selon le modèle.](https://fony.be/salon-canapes-angle) (Photo : Canapé d’angle Zebra en tissu gris sur pieds en métal noir.)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Mesurer sa pièce : Les mesures à prendre avant de venir.](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
+- [Choisir un canapé confortable : Ce qu’il faut vérifier, assis.](https://fony.be/conseils-choisir-canape-confortable) (Photo : Canapé Max Divani Zebra en tissu gris, têtière relevée, vu de face)
+- [Quelle table basse ? : Hauteur et taille, assis dans le canapé.](https://fony.be/conseils-table-basse-taille-hauteur) (Photo : Table basse carrée Mobliberica au plateau clair, posée sur un tapis devant un canapé)
 
 ## Venez avec votre croquis.
 
@@ -62,15 +82,8 @@ Les mesures du mur, de la pièce et du passage : nous regardons avec vous la co
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-taille-canape-salon%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-canape-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-canape-salon)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20canap%C3%A9%20pour%20mon%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-canape-salon)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

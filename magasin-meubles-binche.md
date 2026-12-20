@@ -1,10 +1,10 @@
 # Magasin de meubles à Binche — Fony Meubles
 
-> Fony Meubles, route de Charleroi à Leval-Trahegnies, à 4 minutes du centre de Binche : salons et relax à essayer, tables, literie, cuisines, sur mesure.
+> De la Grand-Place de Binche à FONY Meubles, comptez environ 4 min en voiture. Trouvez le magasin à Leval-Trahegnies et préparez votre projet sur mesure.
 
 Adresse de la page : https://fony.be/magasin-meubles-binche
 
-(Photo : Rendu du fabricant : salon en tissu beige aux formes souples, canapé, fauteuils et tables basses devant la baie vitrée)
+(Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
 
 (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
 
@@ -17,112 +17,59 @@ Binche et ses localités
 
 # Votre magasin de meubles à Binche.
 
-Fony Meubles est à Leval-Trahegnies, une des localités de Binche, sur la route de Charleroi. Un seul magasin, depuis 1991, où l’on vient s’asseoir, comparer et prendre le temps de choisir.
-
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
-
-- À 3 km de la Grand-Place de Binche
-- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Parking facile d’accès, avec ou sans rendez-vous
-
-Pour venir
-
-## Depuis Binche.
-
-- ### Le trajet
-
-  Depuis la Grand-Place de Binche, comptez environ 3 km et 4 min : vous suivez la N90, la route de Charleroi, en direction d’Anderlues. Le magasin est au bord de la route, au numéro 160/1.
-
-  [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-- ### Depuis votre localité
-
-  Comptez environ 5 min depuis Épinois ou Ressaix, 7 min depuis Péronnes-lez-Binche, 8 min depuis Waudrez, 10 min depuis Bray et 13 min depuis Buvrinnes. Depuis Estinnes, comptez environ 11 min. Ces temps s’entendent hors embouteillages.
-
-  [Tous les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous)
-- ### Préparer votre visite
-
-  Deux façons de préparer votre visite : repérez les références dans notre [catalogue](https://fony.be/catalogue) si vous cherchez un meuble, ou apportez les dimensions et quelques photos de votre pièce pour un [projet d’aménagement](https://fony.be/sur-mesure). Vous comparez ensuite les choix au magasin.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
-- ### La livraison
-
-  Nous livrons et installons nous-mêmes à Binche et dans toutes ses localités, comme à [La Louvière](https://fony.be/magasin-meubles-la-louviere), à [Morlanwelz](https://fony.be/magasin-meubles-morlanwelz) et à [Anderlues](https://fony.be/magasin-meubles-anderlues).
-
-Au magasin
+Les pièces
 
 ## Ce que vous venez voir.
 
-Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite.
+- [Salon](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Séjour](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [Literie](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Cuisine](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+- [Sur mesure](https://fony.be/sur-mesure) (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
 
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+## De la Grand-Place à Leval-Trahegnies
 
-  ### [Salons et relax](https://fony.be/salon)
+### Où se trouve le magasin à Binche ?
 
-  Canapés et fauteuils relax italiens et européens, à essayer.
+Notre seul magasin se trouve route de Charleroi 160/1 à Leval-Trahegnies, l’une des localités de Binche. Depuis la Grand-Place, suivez la N90 vers Anderlues. Comptez environ 3 km, soit 4 min en voiture hors embouteillages.
 
-  Voir les salons
-- (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+### Et si je pars de Ressaix, de Péronnes ou de Bray ?
 
-  ### [Tables et chaises](https://fony.be/tables-chaises)
+En voiture, prévoyez environ 5 min depuis Ressaix ou Épinois, 7 min depuis Péronnes-lez-Binche, 8 min depuis Waudrez et 10 min depuis Bray. Comptez 11 min depuis Estinnes et 13 min depuis Buvrinnes. Ces durées sont indicatives, hors embouteillages.
 
-  Tables en céramique, en bois, extensibles, et leurs chaises.
+### Qui installe les meubles dans les environs de Binche ?
 
-  Voir les tables
-- (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+Notre équipe assure la livraison et l’installation dans toutes les localités de Binche. Nous nous déplaçons également à [La Louvière](https://fony.be/magasin-meubles-la-louviere), à [Morlanwelz](https://fony.be/magasin-meubles-morlanwelz) et à [Anderlues](https://fony.be/magasin-meubles-anderlues), comme dans le reste du Hainaut et la province de Namur.
 
-  ### [Literie](https://fony.be/literie)
+## Un mur à aménager ou un meuble à remplacer
 
-  Matelas, sommiers et boxsprings à essayer.
+### De quelles mesures avez-vous besoin pour un placard sous pente ?
 
-  Voir la literie
+Une photo de face, la largeur du mur et les hauteurs aux deux extrémités nous aident à dessiner le rangement. Pour un [dressing sur mesure](https://fony.be/sur-mesure), nous pouvons prendre les mesures chez vous à Binche, préparer le plan en 3D et assurer l’installation.
 
-Vos projets à Binche
+### Peut-on commencer par la cuisine ?
 
-## Cuisine, dressing, chambre.
+Oui. Pour votre [cuisine Stosa](https://fony.be/cuisine), apportez le plan de la pièce. Comparez côte à côte les échantillons de façade et de plan de travail. Les autres meubles peuvent venir plus tard. Dans le [séjour Goliath](https://fony.be/realisation-sejour-goliath), la cuisine blanche a guidé le choix des teintes du salon et de la salle à manger.
 
-- ### Votre cuisine
+### Comment préparer l’essai d’un canapé ?
 
-  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à Binche. Les échantillons de façades et de plans de travail se comparent au magasin.
-- ### Un dressing ou un placard sur mesure
+Repérez un ou deux [salons](https://fony.be/salon) dans le [catalogue](https://fony.be/catalogue). Vérifiez de quel côté placer le retour d’un [canapé d’angle](https://fony.be/salon-canapes-angle). Pour un [relax électrique](https://fony.be/salon-canapes-relax-electriques), mesurez la place libre devant le canapé. Si un [canapé italien en cuir](https://fony.be/salon-canapes-cuir-italiens) vous plaît, comparez les échantillons à la lumière du jour.
 
-  Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou un placard sous pente, nous pouvons venir prendre les mesures chez vous, à Binche. Nous préparons le plan en 3D et nous assurons la pose.
+### Puis-je garder mes chaises avec une nouvelle table ?
 
-  [Demander une visite](https://fony.be/magasin-contact#visite)
-- ### La chambre et le canapé-lit
+Notez leur largeur et l’espace qu’elles occupent une fois rangées. Sur une [table extensible en céramique](https://fony.be/tables-extensibles-ceramique), vérifiez aussi la position des pieds à l’ouverture. Notre [comparatif bois et céramique](https://fony.be/conseils-table-ceramique-ou-bois) vous aide à choisir le plateau.
 
-  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Pour recevoir, voyez nos [canapés-lits](https://fony.be/canapes-lits) de fabrication italienne, pensés pour un usage régulier.
+### Comment garder un couchage pour les invités ?
 
-Vos questions
-
-## Avant de venir.
-
-### Où se trouve Fony Meubles à Binche ?
-
-Route de Charleroi 160/1, à Leval-Trahegnies, une des localités de Binche, à environ 4 min de la Grand-Place. C’est notre seul magasin.
-
-### Livrez-vous à Binche ?
-
-Oui. Nous livrons et installons nous-mêmes à Binche et dans ses localités, comme dans le reste du Hainaut et la province de Namur.
-
-### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Binche ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
-
-### Où voir une table en céramique ou une table extensible près de Binche ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
-
-### Où essayer un canapé ou un fauteuil relax à Binche ?
-
-Au magasin, sur la route de Charleroi : les [salons et les relax](https://fony.be/salon) s’essaient sur place, et vous comparez les assises et les revêtements avant de choisir.
-
-### Y a-t-il un magasin de literie à Binche ?
-
-Oui. Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, allongé, dans votre position habituelle.
+Si la pièce sert aussi de bureau, marquez au sol les contours de l’un de nos [canapés-lits](https://fony.be/canapes-lits) en position ouverte. Pour une [chambre](https://fony.be/chambre) complète, gardez assez de place pour ouvrir les portes de l’armoire et prenez le temps d’essayer la [literie](https://fony.be/literie).
 
 ## Venez nous voir à Leval-Trahegnies.
 
-Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.
+Venez avec ou sans rendez-vous. Un parking est à votre disposition.
+
+- À 3 km de la Grand-Place de Binche
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -130,13 +77,12 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-binche)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-binche)
-- [E-mail](mailto:?subject=Magasin%20de%20meubles%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-binche)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-binche)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-binche)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20meubles%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-binche)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

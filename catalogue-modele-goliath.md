@@ -6,4 +6,4 @@ Cette table de salon ovale associe un plateau en céramique finition Fiorentino 
 
 ## Configurations et dimensions
 
-- Fiorentino · 140 × 70 cm · 140 × 70 × H38 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=goliath&variante=CT810MR)
+- Fiorentino · 140 × 70 cm · 140 × 70 × H38 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=goliath&variante=fiorentino-140-70-cm-acier-noir)

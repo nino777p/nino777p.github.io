@@ -14,13 +14,19 @@ Conseils · Avant la visite
 
 Dix minutes avec un mètre et un téléphone évitent la plupart des mauvaises surprises.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-mesurer-sa-piece)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-mesurer-sa-piece)
-- [E-mail](mailto:?subject=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-mesurer-sa-piece)
+- [Partager sur WhatsApp](https://wa.me/?text=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-mesurer-sa-piece)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-mesurer-sa-piece)
+- [Envoyer par E-mail](mailto:?subject=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-mesurer-sa-piece)
+
+Dans ce guide
+
+1. [Ce qu’il faut noter](https://fony.be/conseils-mesurer-sa-piece#mesures)
+2. [Ce qu’il faut relever, ligne par ligne](https://fony.be/conseils-mesurer-sa-piece#fiche)
+3. [Trois photos qui aident vraiment](https://fony.be/conseils-mesurer-sa-piece#photos)
+4. [Le canapé passera-t-il dans l’escalier ?](https://fony.be/conseils-mesurer-sa-piece#escalier)
+5. [Avant de choisir](https://fony.be/conseils-mesurer-sa-piece#questions)
 
 (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
 
@@ -60,6 +66,8 @@ La fiche de mesures
 ## Ce qu’il faut relever, ligne par ligne.
 
 Avant de choisir un meuble, mesurez l’espace dans lequel il devra vivre et le chemin qu’il devra emprunter pour y arriver. Une largeur de mur ne suffit pas : une porte, une plinthe, un radiateur, un angle d’escalier ou le sens d’ouverture d’une fenêtre peuvent réduire l’espace utilisable. Gardez cette fiche à portée de main pendant vos mesures, puis apportez-la lors de votre projet.
+
+Exemple de croquis, sans échelle.
 
 Fiche de mesures à remplir avant de choisir un meuble
 
@@ -111,6 +119,23 @@ La livraison
 
   Au magasin, demandez les dimensions du plus grand élément tel qu’il sera livré. La largeur du canapé monté ne suffit pas à trancher : nous regardons le passage avec vous pour la composition choisie.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+- [Sur mesure : Un meuble dessiné pour votre mur.](https://fony.be/sur-mesure) (Photo : Mur de rangements Tomasella avec vitrines, derrière une table de repas)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Quelle taille de canapé pour mon salon ? : Le tracé au sol à faire avant de venir.](https://fony.be/conseils-taille-canape-salon) (Photo : Séjour Tomasella : canapé d’angle clair, table basse et composition murale)
+- [Quelle profondeur pour un dressing ? : Les mesures qui décident.](https://fony.be/conseils-profondeur-dressing) (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
+- [Par où commencer ? : Cinq situations, cinq points de départ.](https://fony.be/conseils-amenager-maison-selon-son-projet) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
+
 Vos questions
 
 ## Avant de choisir.
@@ -137,27 +162,7 @@ Non. Un croquis à main levée avec les mesures suffit pour commencer.
 
 ### Pouvez-vous venir prendre les mesures ?
 
-Oui. Nous venons chez vous : la première visite, les mesures et le devis sont offerts, sans engagement.
-
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Les salons
-
-  Canapés fixes, relax et à composer.
-
-  [Voir les salons](https://fony.be/salon)
-- ### Sur mesure
-
-  Un meuble dessiné pour votre mur.
-
-  [Voir le sur-mesure](https://fony.be/sur-mesure)
-- ### Tous nos conseils
-
-  Les autres guides.
-
-  [Voir les conseils](https://fony.be/conseils)
+Oui. Si votre projet le nécessite et si vous le souhaitez, nous pouvons convenir d’un rendez-vous chez vous.
 
 ## Venez avec votre croquis.
 
@@ -167,15 +172,8 @@ Vos mesures et vos photos sur le téléphone : nous regardons ensemble ce qui e
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-mesurer-sa-piece%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-mesurer-sa-piece)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-mesurer-sa-piece)
-- [E-mail](mailto:?subject=Mesurer%20sa%20pi%C3%A8ce%20avant%20d%E2%80%99acheter%20un%20meuble%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-mesurer-sa-piece)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

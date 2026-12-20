@@ -40,7 +40,7 @@ img { display: block; max-width: 100%; height: auto; }
 .loupe { position: relative; width: .94rem; height: .94rem; border: 1.65px solid currentColor; border-radius: 50%; flex: 0 0 .94rem; margin-right: .15rem; }
 .loupe::after { content: ""; position: absolute; width: .43rem; height: 1.6px; background: currentColor; transform: rotate(45deg); bottom: -.12rem; right: -.29rem; }
 .devis-btn { display: inline-flex; align-items: center; gap: .65rem; padding: .55rem .8rem; min-height: 44px; color: white; background: var(--ink); border-radius: .4rem; font-size: .95rem; font-weight: 720; }
-#compteur-devis { min-width: 1.4rem; padding-inline: .25rem; border-radius: 1rem; color: var(--ink); background: white; font-size: .875rem; line-height: 1.4rem; text-align: center; }
+#compteur-devis { inline-size: 10ch; flex: none; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; padding-inline: .25rem; border-radius: 1rem; color: var(--ink); background: white; font-size: .875rem; line-height: 1.4rem; text-align: center; }
 .sac { width: .94rem; height: .9rem; border: 1.5px solid currentColor; position: relative; margin-top: .15rem; }
 .sac::after { content: ""; position: absolute; width: .4rem; height: .3rem; border: 1.4px solid currentColor; border-bottom: 0; border-radius: .4rem .4rem 0 0; top: -.39rem; left: .13rem; }
 .shop-nav { border-block: 1px solid var(--line); }
@@ -49,7 +49,9 @@ img { display: block; max-width: 100%; height: auto; }
 #navigation-commerciale button[aria-pressed="true"] { border-bottom-color: var(--ink); }
 #navigation-commerciale button:is([data-vue="offres"],[data-vue="evenement"]) { color: var(--red); }
 #navigation-commerciale button:is([data-vue="offres"],[data-vue="evenement"])[aria-pressed="true"] { border-color: var(--red); }
-#navigation-commerciale button:hover { text-decoration: underline; text-underline-offset: .22em; }
+@media (hover:hover) and (pointer:fine) {
+  #navigation-commerciale button:hover { text-decoration: underline; text-underline-offset: .22em; }
+}
 .percent-mark { display: inline-grid; place-content: center; min-width: 1.45rem; min-height: 1.33rem; padding: 0 .15rem; border-radius: .2rem .4rem .2rem .4rem; background: var(--red); color: white; font-size: .95rem; font-weight: 820; line-height: 1; }
 .vitrine-catalogue { display: grid; grid-template-columns: minmax(0,2.65fr) minmax(0,1fr); gap: 1rem; margin-top: clamp(1rem, 2vw, 1.7rem); }
 .vitrine-catalogue:has(#dario-vedette[hidden]), body:not([data-vue="catalogue"])[data-vue] .vitrine-catalogue { display: none; }
@@ -63,7 +65,9 @@ img { display: block; max-width: 100%; height: auto; }
 #prix-dario { font-size: clamp(2rem, 3.25vw, 3.25rem); letter-spacing: -.055em; font-weight: 810; white-space: nowrap; }
 #unite-dario { font-size: .9rem; color: var(--muted); }
 .vitrine-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .58rem 1.05rem; margin-top: 1rem; background: var(--ink); border-radius: .32rem; color: white; font-weight: 710; }
-.vitrine-produit:hover .vitrine-action { background: #37474b; }
+@media (hover:hover) and (pointer:fine) {
+  .vitrine-produit:hover .vitrine-action { background: #37474b; }
+}
 .vitrine-photo { align-self: stretch; position: relative; min-width: 0; overflow: hidden; background: #fff; }
 .vitrine-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .vitrine-choix { display: grid; grid-template-rows: repeat(2,minmax(0,1fr)); gap: 1rem; }
@@ -72,9 +76,11 @@ img { display: block; max-width: 100%; height: auto; }
 .vitrine-vignette div { display: flex; flex-direction: column; align-self: center; padding: .8rem; }
 .vitrine-vignette span { color: var(--muted); font-size: .875rem; }
 .vitrine-vignette strong { font-weight: 760; font-size: clamp(1.1rem, 1.7vw, 1.65rem); letter-spacing: -.04em; line-height: 1.02; }
-.vitrine-vignette:hover strong { text-decoration: underline; }
+@media (hover:hover) and (pointer:fine) {
+  .vitrine-vignette:hover strong { text-decoration: underline; }
+}
 #collection { padding-block: clamp(1.75rem, 4vw, 3.5rem) 1rem; scroll-margin-top: .75rem; }
-.listing-head { display: flex; justify-content: space-between; gap: .6rem; align-items: flex-end; }
+.listing-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; align-items: flex-end; }
 .crumb { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem; color: var(--muted); font-size: .875rem; margin-bottom: .25rem; }
 #rayon-courant:empty { display: none; }
 #rayon-courant:not(:empty)::before { content: "/"; margin-right: .4rem; }
@@ -85,7 +91,9 @@ body:is([data-vue="offres"],[data-vue="evenement"]) #titre-rayon::before { conte
 #rayons { display: flex; flex-wrap: wrap; gap: .25rem .5rem; align-items: center; }
 #rayons button { position: relative; min-height: 44px; padding: .55rem .92rem; font-size: .94rem; font-weight: 640; isolation: isolate; }
 #rayons button::before { content: ""; position: absolute; inset: 3px 0; z-index: -1; background: var(--soft); border-radius: 1.3rem; }
-#rayons button:hover::before { background: #e3e8e5; }
+@media (hover:hover) and (pointer:fine) {
+  #rayons button:hover::before { background: #e3e8e5; }
+}
 #rayons button[aria-pressed="true"] { color: white; }
 #rayons button[aria-pressed="true"]::before { background: var(--ink); }
 .toolbar { margin-top: .65rem; border-block: 1px solid var(--line); padding-block: .45rem; display: flex; align-items: center; justify-content: flex-end; gap: .6rem; }
@@ -103,7 +111,6 @@ select { appearance: none; padding-inline-end: 1.85rem; background-image: url("d
 .effacer { text-decoration: underline; text-underline-offset: .22em; justify-self: start; font-size: .93rem; padding: .5rem 0; min-height: 44px; }
 .grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem clamp(.7rem, 1.35vw, 1.2rem); align-items: stretch; }
 .carte-produit { display: flex; flex-direction: column; width: 100%; min-width: 0; padding: 0; text-align: left; border-radius: .55rem; border: 1px solid #d8ddda; overflow: hidden; }
-.carte-produit:hover { border-color: #838e8c; }
 .carte-visuel { display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); position: relative; place-items: center; flex: none; width: 100%; min-height: 0; aspect-ratio: 1.4; overflow: hidden; background: var(--soft); color: var(--muted); font-size: .875rem; text-align: center; }
 .carte-visuel img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: cover; }
 .carte-produit:is([data-produit="dario"],[data-produit="galet"],[data-produit="venezia"],[data-produit="goliath"],[data-produit="tamara"]) .carte-visuel img {
@@ -112,15 +119,17 @@ select { appearance: none; padding-inline-end: 1.85rem; background-image: url("d
   background: white;
 }
 .carte-contenu { display: flex; flex: 1; width: 100%; flex-direction: column; align-items: flex-start; gap: .15rem; padding: .85rem clamp(.65rem, 1.3vw, 1.15rem); }
-.carte-marque { color: var(--muted); font-size: .78rem; }
+.carte-marque { color: var(--muted); font-size: .78rem; overflow-wrap: anywhere; }
 .carte-nom { font-weight: 780; font-size: clamp(1.35rem, 2vw, 2rem); line-height: 1.05; letter-spacing: -.04em; overflow-wrap: anywhere; }
-.carte-famille { color: var(--muted); font-size: .92rem; }
+.carte-famille { color: var(--muted); font-size: .92rem; overflow-wrap: anywhere; }
 .carte-prix { font-weight: 740; font-size: 1.05rem; margin-top: .2rem; line-height: 1.2; }
 .carte-statut { font-size: .87rem; font-weight: 680; margin-block: .2rem; padding: .12rem .5rem; color: #6b321f; background: #fce4d7; border-radius: .25rem; }
 .carte-explication { font-size: .9rem; line-height: 1.45; color: var(--muted); }
 .carte-prix-habituel { font-size: .88rem; color: var(--muted); }
 .carte-action { display: inline-block; margin-top: auto; padding-top: .65rem; font-weight: 670; text-decoration: underline; text-underline-offset: .2em; font-size: .9rem; }
-.carte-produit:hover .carte-action { text-decoration-thickness: 2px; }
+@media (hover:hover) and (pointer:fine) {
+  .carte-produit:hover .carte-action { text-decoration-thickness: 2px; }
+}
 #vide { padding: clamp(1.25rem, 4vw, 3rem); border: 1px solid var(--line); border-radius: .5rem; background: var(--soft); }
 .selection-vide :is(.departments, .toolbar, #panneau-filtres, #compte) { display: none; }
 .selection-vide .workspace { display: block; }
@@ -136,6 +145,12 @@ dialog { position: fixed; color: var(--ink); background: white; border: 0; borde
 dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .close { position: sticky; z-index: 2; top: 0; float: right; margin: -.5rem -.4rem .4rem .4rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: white; font-size: 1.65rem; }
 .fiche-produit { clear: both; display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr); gap: clamp(1.2rem, 3vw, 2.5rem); }
+/* La vue fabricant de la Vienna extensible mesure 516 × 331 px. */
+[data-photo-modele="perfecta-vienna"] img, .photos-techniques a[href$="/pf-vienna.png"] img {
+  max-width: min(100%, 516px);
+  object-fit: scale-down;
+  margin-inline: auto;
+}
 .fiche-visuel { align-self: start; margin: 0; }
 .fiche-visuel img { width: 100%; background: var(--soft); object-fit: contain; border-radius: .45rem; }
 .fiche-credit { display: block; color: var(--muted); font-size: .84rem; margin-top: .45rem; }
@@ -144,7 +159,7 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .fiche-collection h3 { margin: 0 0 .65rem; font-size: 1.15rem; }
 .suggestions-collection { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: .55rem; margin: 0; padding: 0; list-style: none; }
 .suggestion-collection { display: flex; align-items: center; gap: .7rem; min-height: 44px; padding: .45rem; border: 1px solid var(--line); border-radius: .4rem; text-decoration: none; }
-.suggestion-collection:is(:hover,:focus-visible) strong { text-decoration: underline; }
+.suggestion-collection:focus-visible strong { text-decoration: underline; }
 .suggestion-visuel { flex: none; width: 4.5rem; }
 .suggestion-visuel img { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--soft); border-radius: .2rem; }
 .suggestion-texte { display: grid; overflow-wrap: anywhere; }
@@ -153,6 +168,7 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .fiche-resume { margin-bottom: .9rem; }
 .fiche-champ { display: grid; gap: .3rem; margin: .7rem 0; font-weight: 660; }
 .fiche-champ input, .champ-quantite { min-height: 44px; min-width: 0; max-width: 100%; padding: .5rem .7rem; border: 1px solid #a4adaa; border-radius: .35rem; background: white; }
+.fiche-champ .choix-meuble { font-size: max(1rem, 16px); min-height: 44px; }
 .fiche-champ select { width: 100%; max-width: 100%; }
 .fiche-champ input[type="number"], .champ-quantite { width: 6rem; }
 .fiche-plan { display: grid; gap: .5rem; margin: 1rem 0; padding: .9rem; border: 1px solid var(--line); border-radius: .45rem; }
@@ -174,7 +190,9 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 .action-principale, .action-secondaire { border: 1px solid var(--ink); border-radius: .35rem; padding: .65rem 1rem; min-height: 44px; font-weight: 700; font-size: .98rem; }
 .action-principale { background: var(--ink); color: white; }
 .action-secondaire { background: white; }
-.action-principale:hover { background: #344548; }
+@media (hover:hover) and (pointer:fine) {
+  .action-principale:hover { background: #344548; }
+}
 .feedback, #etat-devis { font-weight: 640; }
 #devis { max-width: 45rem; }
 #lignes-devis { margin-block: 1.2rem; }
@@ -225,11 +243,17 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
   .departments { margin-top: .65rem; }
   #rayons { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding: .2rem; margin: -.2rem; }
   #rayons button { white-space: nowrap; flex: none; font-size: .9rem; padding: .5rem .8rem; }
-  .toolbar { justify-content: space-between; margin-top: .5rem; }
+  .toolbar { flex-wrap: wrap; justify-content: space-between; margin-top: .5rem; }
   .filter-btn { display: inline-block; padding-inline: .9rem; }
   .filter-btn[aria-expanded="true"] { background: var(--ink); color: white; }
-  .order { gap: .35rem; }
-  .order select { max-width: 10.5rem; }
+  .order { flex-wrap: wrap; gap: .35rem; min-inline-size: 0; max-inline-size: 100%; }
+  .order select {
+    flex: 1 1 auto;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    padding-inline: 4px 21px;
+    background-position: right 3px center;
+  }
   .workspace { display: block; padding-top: .85rem; }
   #panneau-filtres { margin-bottom: 1rem; padding: 1rem; background: var(--soft); border-radius: .45rem; }
   .grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
@@ -239,6 +263,8 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
   .carte-famille, .carte-action { font-size: .875rem; }
   .carte-prix { font-size: .99rem; overflow-wrap: anywhere; }
   dialog { width: min(100%, 38rem); padding: 1rem; max-height: 94dvh; }
+  #fiche[open] { max-width: calc(100% - 24px); padding: 12px; }
+  #fiche > .close { display: grid; place-content: center; padding: 0; line-height: 1; }
   .fiche-produit { grid-template-columns: 1fr; gap: 1rem; }
   .fiche-visuel img { max-height: 34dvh; }
   .close { margin: 0 0 .35rem; }
@@ -252,7 +278,8 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
 }
 
 .canal-whatsapp { margin-block: 1rem; }
-.canal-whatsapp > a { display: inline-flex; align-items: center; text-decoration: none; }
+.canal-whatsapp > a, #rendez-vous-selection { display: inline-flex; align-items: center; text-decoration: none; }
+#rendez-vous-selection { flex-wrap: wrap; column-gap: .25em; justify-content: center; text-align: center; }
 .canal-whatsapp p { margin-block: .5rem; font-size: .9rem; }
 .canal-whatsapp textarea { width: 100%; min-height: 10rem; margin-block: .5rem; }
 .canal-whatsapp [aria-disabled="true"] { opacity: .6; cursor: default; }
@@ -261,4 +288,328 @@ dialog::backdrop { background: rgb(17 29 31 / 64%); }
    sautait sous les cartes (CLS 0,109). Le contenu (main.wrap : présent dans l'aperçu autonome et dans la page publique) occupe au moins la hauteur de l'écran : le pied de page reste hors de la vue. */
 main.wrap { min-height: 100vh; min-height: 100svh; }
 
-.fiche-statique{padding-block:2rem}.fiche-statique h1{font-size:clamp(2rem,5vw,4rem)}.fiche-statique h2{margin-block:2rem 1rem}.photos-techniques{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;margin-block:2rem}.photos-techniques img{width:100%;max-height:32rem;object-fit:contain}.photos-techniques figcaption{font-size:.875rem}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%}th,td{padding:1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{min-width:12rem}.index-fiches{margin:2rem 0}.index-fiches summary{cursor:pointer;padding-block:.75rem}.index-fiches li{break-inside:avoid}.index-fiches ul{columns:3;list-style:none;padding:1rem 0}.index-fiches a{display:block;padding:.5rem}.galerie-technique{display:flex;gap:.5rem;overflow:auto;margin-block:1rem}.galerie-technique img{width:9rem;height:6rem;object-fit:contain}a.carte-produit{text-decoration:none}.voir-aussi ul{padding-left:1.2rem}.voir-aussi li{margin-block:.5rem}.voir-aussi a{display:inline-block;min-height:24px;padding-block:.25rem}@media(max-width:760px){.index-fiches ul{columns:1}}
+/* ───────── Habillage « showroom » (13/12/2026, refonte du site, lot 4) ─────────
+   Le Catalogue prend la charte du site : pierre, graphite, orange brûlé ; Bodoni Moda pour les titres et les noms, Manrope
+   pour le texte ; angles droits ; cartes sans cadre (la photo, puis le nom). Rien ne change dans le fonctionnement. */
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-var.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/fraunces-secours.woff") format("woff");font-weight:400 900;font-display:swap;unicode-range:U+005B,U+005D,U+00A0}
+@font-face { font-family: Manrope; src: url("assets/fonts/manrope.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+:root {
+  --ink: #221C17; --muted: #5E5249; --line: #D8CCBE; --soft: #EDE5D7; --red: #8A4F33;
+  --serif: "Bodoni Moda", Georgia, serif; --sans: Manrope, "Helvetica Neue", Arial, sans-serif;
+  --serif-reglages: "opsz" 28; --serif-graisse: 450; --serif-esp: -.01em;
+  background: #F2EDE5; font-family: Manrope, "Helvetica Neue", Arial, sans-serif;
+}
+body { background: #F2EDE5; }
+.mast, .skip:focus { background: #F2EDE5; }
+:where(a,button,input,select,summary,textarea):focus-visible { outline-color: #8A4F33; }
+.search { background: #fff; border-color: var(--line); border-radius: 2px; }
+.devis-btn { border-radius: 2px; background: var(--ink); font-weight: 600; }
+#compteur-devis { background: #F2EDE5; }
+#navigation-commerciale button { font-weight: 600; font-size: 1rem; }
+#titre-rayon, .fiche-titre, #titre-devis, #vide h2, .fiche-statique h1, .fiche-statique h2, #section-contact h3, .fiche-plan h3, .fiche-collection h3, #panneau-filtres h2,
+.carte-nom, .carte-exception strong, .index-fiches h2, .index-fiches h3 {
+  font-family: var(--serif); font-variation-settings: var(--serif-reglages);
+  font-weight: var(--serif-graisse); letter-spacing: var(--serif-esp);
+}
+#titre-rayon { font-size: clamp(2.1rem, 4vw, 3.5rem); line-height: 1.08; }
+.fiche-titre, #titre-devis { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.1; }
+#rayons button { font-weight: 500; }
+#rayons button::before { background: #E7DDCE; border-radius: 2px; }
+@media (hover:hover) and (pointer:fine) {
+  #rayons button:hover::before { background: #DED2C0; }
+}
+#rayons button[aria-pressed="true"]::before { background: var(--ink); }
+select, .filter-btn, .fiche-champ input, .champ-quantite { border-color: #8F8070; border-radius: 2px; background-color: #fff; }
+#panneau-filtres label { font-weight: 600; }
+.grid { gap: 2.5rem clamp(.75rem, 1.6vw, 1.5rem); }
+.carte-produit { border: 0; border-radius: 0; overflow: visible; }
+.carte-visuel { aspect-ratio: 3 / 2; background: #fff; }
+.carte-contenu { padding: .75rem 0 0; gap: .1rem; }
+.carte-marque { order: -1; font-size: .72rem; font-weight: 600; letter-spacing: .12em; color: var(--muted); }
+.carte-nom { font-size: clamp(1.2rem, 1.6vw, 1.5rem); line-height: 1.2; }
+.carte-famille { font-size: .9rem; }
+.carte-prix { font-weight: 600; }
+.carte-statut { border-radius: 2px; color: #723F28; background: #F1E3D3; }
+.carte-action { padding-top: .5rem; font-weight: 500; color: var(--red); text-decoration-thickness: 1px; }
+.carte-action::after { content: " →"; }
+#vide, #panneau-filtres, .ligne-devis, .fiche-plan, .suggestion-collection, dialog, .close { border-radius: 2px; }
+dialog { background: #F7F3EC; }
+.close { background: #F7F3EC; }
+.fiche-visuel img, .suggestion-visuel img { background: #fff; border-radius: 0; }
+.action-principale, .action-secondaire { border-radius: 2px; font-weight: 600; }
+.action-principale { background: #8A4F33; border-color: #8A4F33; color: #fff; }
+@media (hover:hover) and (pointer:fine) {
+  .action-principale:hover { background: #723F28; }
+}
+.action-secondaire { background: transparent; }
+.ligne-devis { background: #fff; }
+.pagination-catalogue button { border-radius: 2px; }
+.index-fiches { margin-block: 2.5rem; color: var(--muted); }
+.fiche-statique h1 { font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.1; }
+.fiche-statique table { background: transparent; }
+/* la carte « exception » : une grande photo hors grille, qui mène à la page de la Tyron */
+.carte-exception { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); align-items: stretch; margin-top: clamp(1rem, 2vw, 1.7rem); color: #F2EBE1; background: #2B241F; text-decoration: none; }
+.carte-exception img { width: 100%; height: 100%; min-height: 15rem; max-height: 30rem; object-fit: cover; }
+.carte-exception > span { display: flex; flex-direction: column; justify-content: center; gap: .5rem; padding: clamp(1.25rem, 3.5vw, 3rem); }
+.carte-exception small { font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #BDB2A4; }
+.carte-exception strong { font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.08; }
+.carte-exception em { font-style: normal; color: #D9CFC2; max-width: 34ch; }
+.carte-exception b { margin-top: .5rem; font-weight: 500; color: #D89976; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.carte-exception b::after { content: " →"; }
+body:not([data-vue="catalogue"])[data-vue] .carte-exception { display: none; }
+@media (max-width: 760px) {
+  .carte-exception { grid-template-columns: 1fr; }
+  .carte-exception img { min-height: 0; aspect-ratio: 3 / 2; }
+  .grid { gap: 1.75rem .75rem; }
+  .carte-contenu { padding: .6rem 0 0; }
+  .carte-nom { font-size: 1.15rem; }
+}
+/* fiches techniques par modèle : de l'air entre les blocs */
+.fiche-statique > nav { margin-bottom: 1.5rem; color: var(--muted); font-size: .9rem; }
+.fiche-statique > p { margin-block: .6rem; max-width: 68ch; }
+.fiche-statique h1 { margin-block: .4rem 1rem; overflow-wrap: anywhere; }
+.fiche-statique #configurations-modele { hyphens: auto; overflow-wrap: anywhere; }
+/* Laisse 32 px de réserve si la mise en page bouge après le saut de fragment. */
+[data-discussion-variante] { scroll-margin-block-start: calc(var(--hab-tete, 0px) + 1rem + 32px + env(safe-area-inset-top)); }
+[data-discussion-variante] > p { margin-block: 8px; }
+[data-discussion-variante] a { display: inline-flex; align-items: center; min-height: 44px; }
+[data-discussion-variante]:target a { outline: 2px solid var(--red); outline-offset: 3px; }
+.fiche-statique .fiche-contact { margin-top: 2rem; }
+
+/* La fermeture reste dans sa propre rangée pendant le défilement du contenu. */
+#fiche[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+#fiche > .close {
+  position: static;
+  align-self: flex-end;
+  flex: none;
+}
+#corps-fiche {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+@media (min-width: 761px) {
+  /* Au clavier, laisser la place des actions fixes, y compris si les deux boutons passent sur deux lignes. */
+  #corps-fiche { scroll-padding-bottom: 9rem; }
+  #fiche .fiche-actions:not([data-sous-mesures]) {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    padding-block: .6rem;
+    background: #F7F3EC;
+    border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 760px) {
+  .mast[role="region"] .mast-inner { grid-template-columns: minmax(0, 1fr); }
+  .mast[role="region"] .search { grid-column: 1; grid-row: 1; }
+  .mast[role="region"] .devis-btn {
+    grid-column: 1; grid-row: 2; justify-self: end;
+    max-inline-size: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* À largeur de téléphone, chaque format garde ses mesures sur une ligne de lecture propre. */
+@media (max-width: 34rem) {
+  .fiche-statique .table-scroll table,
+  .fiche-statique .table-scroll tbody { display: block; width: 100%; }
+  .fiche-statique .table-scroll thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .fiche-statique .table-scroll tr { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: .5rem; border-bottom: 1px solid var(--line); }
+  .fiche-statique .table-scroll td { min-width: 0; padding: .25rem .5rem; border: 0; overflow-wrap: anywhere; }
+  .fiche-statique .table-scroll td:first-child { font-weight: 700; }
+  .fiche-statique .table-scroll td:nth-child(2)::before { content: "Dimensions · "; }
+  .fiche-statique .table-scroll td:empty { display: none; }
+}
+.choix-sans-script { display: none; }
+.choix-sans-script:target, .choix-sans-script:has(:target) { display: block; }
+
+/* Les commandes du Catalogue et de ses deux fenêtres. */
+:root { --courbe-catalogue: cubic-bezier(.23,1,.32,1); }
+/* Garder la largeur de la grille quand une fenêtre bloque le défilement. */
+:root:has(.mast .devis-btn) { scrollbar-gutter: stable; }
+:where(.mast, .shop-nav, main.wrap, #fiche, #devis) :is(button, .action-principale, .action-secondaire):not(:where([data-consentement] *)) {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+:where(.mast, .shop-nav, main.wrap, #fiche, #devis, .footer) :is(button, a[href], select, summary):not(:where([data-consentement] *)) {
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 100ms var(--courbe-catalogue);
+}
+:where(.mast, .shop-nav, main.wrap, #fiche, #devis, .footer) :is(button, a[href], select, summary):not(:where([data-consentement] *)):active:not(:focus-visible, :disabled, [aria-disabled="true"]) {
+  opacity: var(--opacite-appui, .82);
+  transition-duration: 120ms;
+}
+.carte-produit, .carte-exception, .vitrine-produit, .vitrine-vignette, .galerie-technique a, .index-fiches a, .suggestion-collection {
+  --opacite-appui: .95;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :where(.mast, .shop-nav, main.wrap, #fiche, #devis, .footer) :is(button, a[href], select, summary):not(:where([data-consentement] *)) {
+    transition: transform 100ms var(--courbe-catalogue), opacity 100ms var(--courbe-catalogue);
+  }
+  :where(.mast, .shop-nav, main.wrap, #fiche, #devis, .footer) :is(button, a[href], select, summary):not(:where([data-consentement] *)):active:not(:focus-visible, :disabled, [aria-disabled="true"]) {
+    transform: scale(var(--echelle-appui, .97));
+    transition-duration: 120ms;
+  }
+  .carte-produit, .carte-exception, .vitrine-produit, .vitrine-vignette, .galerie-technique a, .index-fiches a, .suggestion-collection {
+    --echelle-appui: .98;
+  }
+  .carte-action { transition: transform 150ms var(--courbe-catalogue); }
+  @media (hover:hover) and (pointer:fine) {
+    .carte-produit:hover:not(:focus-visible) .carte-action {
+      transform: translateX(2px);
+      transition-duration: 180ms;
+    }
+  }
+
+  :is(#fiche, #devis)[open]:not(:has(:focus-visible)) {
+    transition: opacity 240ms var(--courbe-catalogue), transform 240ms var(--courbe-catalogue);
+  }
+  :is(#fiche, #devis)[open]:not(:has(:focus-visible))::backdrop {
+    transition: opacity 220ms cubic-bezier(.23,1,.32,1);
+  }
+  @starting-style {
+    :is(#fiche, #devis)[open]:not(:has(:focus-visible)) { opacity: 0; transform: translateY(6px); }
+    :is(#fiche, #devis)[open]:not(:has(:focus-visible))::backdrop { opacity: 0; }
+  }
+
+  @media (max-width: 760px) {
+    #collection:has(#filtre-mobile[aria-expanded="true"]:not(:focus-visible)) #panneau-filtres {
+      transition: opacity 220ms var(--courbe-catalogue), transform 220ms var(--courbe-catalogue);
+    }
+    @starting-style {
+      #collection:has(#filtre-mobile[aria-expanded="true"]:not(:focus-visible)) #panneau-filtres {
+        opacity: 0;
+        transform: translateY(-4px);
+      }
+    }
+  }
+}
+/* Les champs de saisie ne changent pas à l'appui (relecture de Claude, 14/12/2026) : un champ qui s'estompe ne dit rien de plus que le curseur. */
+@media (max-width: 760px), (pointer: coarse) {
+  :is(.mast, main.wrap, #fiche, #devis) :is(input, select, textarea) { font-size: max(16px, 1rem); }
+}
+@media (hover:hover) and (pointer:fine) {
+  .suggestion-collection:hover strong { text-decoration: underline; }
+}
+
+.fiche-statique{padding-block:2rem}.fiche-statique h1{font-size:clamp(2rem,5vw,4rem)}.fiche-statique h2{margin-block:2rem 1rem}.photos-techniques{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;margin-block:2rem}.photos-techniques img{width:100%;max-height:32rem;object-fit:contain}.photos-techniques figcaption{font-size:.875rem}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%}th,td{padding:1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.galerie-technique{display:flex;gap:.5rem;overflow:auto;margin-block:1rem}.galerie-technique img{width:9rem;height:6rem;object-fit:contain}a.carte-produit{text-decoration:none}.voir-aussi ul{padding-left:1.2rem}.voir-aussi li{margin-block:.5rem}.voir-aussi a{display:inline-block;min-height:24px;padding-block:.25rem}
+/* Le fond blanc commence à l'entrée du Catalogue. */
+:root, body, .mast, dialog, dialog .close { background-color: #fff; }
+.search { border-color: #8F8070; }
+:where(h1, h2, h3), .carte-nom, .carte-exception strong { font-variation-settings: "opsz" 28; }
+.carte-visuel img { object-fit: contain; }
+.carte-exception {
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0 0 2rem;
+  color: var(--ink);
+  background: white;
+}
+.carte-exception img { width: 100%; height: auto; min-height: 0; max-height: 24rem; object-fit: contain; }
+.carte-exception > span { padding: .8rem 0 0; gap: .25rem; }
+.carte-exception small, .carte-exception em { color: var(--muted); }
+.carte-exception b { color: var(--red); }
+@media (min-width: 761px) {
+  /* Même portrait que la fiche. La légende occupe le blanc à ses côtés. */
+  #carte-exception {
+    grid-template-columns: minmax(0, 18rem) minmax(0, 22rem);
+    justify-content: center;
+    column-gap: clamp(1.25rem, 4vw, 4rem);
+  }
+  #carte-exception > span { padding: 0; }
+}
+@media (max-width: 760px) {
+  .carte-exception img { aspect-ratio: auto; }
+}
+@media (max-width: 960px) {
+  html.bandeau-monte.avec-consentement { scroll-padding-bottom: calc(var(--consentement-h, 0px) + 102px + env(safe-area-inset-bottom)); }
+  html.bandeau-monte .consentement { max-height: calc(100dvh - 88px - env(safe-area-inset-bottom)); }
+  html.bandeau-monte .pied .pied-bas { padding-bottom: calc(102px + env(safe-area-inset-bottom)); }
+  html:has(dialog[open]) .s2-bandeau { display: none; }
+  html.bandeau-monte dialog .consentement { transform: none; }
+}
+
+.index-fiches { min-width: 0; margin: 3rem 0; color: var(--ink); }
+.index-fiches h2, .index-fiches h3 { font-family: var(--serif); font-weight: 450; }
+.index-fiches h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.index-fiches h3 { margin: 1.5rem 0 .4rem; font-size: 1.25rem; }
+.index-fiches ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: .75rem;
+  margin: 0;
+  padding: .3rem;
+  list-style: none;
+}
+.index-fiches li { min-width: 0; }
+.index-fiches a { display: block; min-height: 44px; font-size: .875rem; line-height: 1.35; text-decoration: none; }
+.index-fiches a:focus-visible span { text-decoration: underline; }
+@media (hover:hover) and (pointer:fine) {
+  .index-fiches a:hover span { text-decoration: underline; }
+}
+.index-fiches img { width: 100%; height: 5rem; object-fit: contain; margin-bottom: .35rem; }
+@media (max-width: 760px) {
+  .index-fiches ul {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: clamp(7rem, 32vw, 9rem);
+    justify-content: start;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: .3rem;
+    padding-bottom: .6rem;
+  }
+  .index-fiches ul.deux-rangees { grid-template-rows: repeat(2, auto); }
+  .index-fiches li { scroll-snap-align: start; }
+}
+
+/* Miniatures du Catalogue : une vraie piste tactile, sans écrasement des liens flex.
+   Le pan vertical de la fiche et le zoom natif restent autorisés. */
+#fiche .galerie-technique {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  touch-action: auto;
+}
+#fiche .galerie-technique > a {
+  flex: 0 0 9rem;
+  min-width: 0;
+  touch-action: auto;
+}
+
+/* Fiches à plusieurs variantes visibles. Conserver le bouton plein pour un choix unique. */
+.fiche-statique [data-discussions] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: .55rem .85rem;
+  max-width: 52rem;
+  margin: 1.65rem 0 1.75rem;
+}
+.fiche-statique [data-discussions] h2 { grid-column: 1 / -1; margin: 0 0 .35rem; }
+.fiche-statique [data-discussions] [data-discussion-variante] > p { margin: 0; }
+.fiche-statique [data-discussions] a {
+  justify-content: space-between;
+  gap: .8rem;
+  width: 100%;
+  background: #f6f2ec;
+  color: #4f3224;
+  border-color: #8a4f33;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.fiche-statique [data-discussions] a::after { content: "→"; font-weight: 500; }
+.fiche-statique [data-discussions] a:is(:hover, :focus-visible) {
+  background: #8a4f33;
+  color: #fff;
+}

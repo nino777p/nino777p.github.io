@@ -15,13 +15,9 @@ Le living, à la mesure de votre mur
 
 Des livres à portée de main depuis le canapé, l’écran en face et les câbles à cacher. Partons de ce que vous voulez garder près de vous pour dessiner le meuble.
 
-[Mon projet séjour](https://fony.be/magasin-contact?projet=sejour#visite) [Voir un séjour aménagé](https://fony.be/realisation-sejour-goliath)
+[Voir les meubles](https://fony.be/living#sejour)
 
-- Composé module par module
-- Projection 3D de votre projet
-- Première visite et conseil offerts
-
-(Photo : Séjour Tomasella : écran posé sur une boiserie sombre, étagères éclairées)
+[(Photo : Séjour Tomasella Atlante avec écran sur boiserie sombre et étagères éclairées.)](https://fony.be/tomasella#atlante)
 
 Le soir
 
@@ -31,7 +27,7 @@ Le soir
 
 Atlante AT150, photo Tomasella.
 
-(Photo : Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé)
+[(Photo : Bibliothèque Tomasella Andromeda à montants fins entre deux fenêtres, derrière le canapé.)](https://fony.be/tomasella#andromeda)
 
 Les livres
 
@@ -41,106 +37,115 @@ Les livres
 
 Bibliothèque Andromeda, photo Tomasella.
 
-(Photo : Mur en bois Tomasella qui intègre l’écran et cache un bureau)
+[(Photo : Mur en bois Tomasella qui intègre l’écran et cache un bureau)](https://fony.be/tomasella)
 
 Derrière les portes
 
 ## Un bureau.
 
+[Tout Tomasella](https://fony.be/tomasella)
+
 Photo Tomasella.
+
+Les meubles
+
+## Meubles TV, bibliothèques, buffets.
+
+- [(Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
+
+  ### Meuble TV
+
+  Cacher les câbles, montrer le reste.](https://fony.be/tomasella#atlante)
+- [(Photo : Bibliothèque murale Tomasella avec niches et éclairage intégré)
+
+  ### Bibliothèque](https://fony.be/tomasella#andromeda)
+- [(Photo : Séjour Tomasella Time avec composition murale en laque et bois.)
+
+  ### Rangements Time](https://fony.be/catalogue-modele-time)
+- [(Photo : Buffet Movis Radius vert sapin aux angles arrondis, plateau en noyer et poignée éclairée.)
+
+  ### Buffet
+
+  Des angles arrondis et un plateau en noyer.](https://fony.be/tables-chaises#buffets)
 
 Ambiances
 
 ## Chacun son séjour.
 
 - (Photo : Meuble TV Tomasella en bois sombre et laque claire)
-
-  Bois sombre, laque claire
 - (Photo : Grand séjour Tomasella : table, salon et boiseries dans la même pièce)
-
-  La pièce entière
 - (Photo : Bibliothèque Tomasella à vitrines derrière une table de repas)
-
-  Derrière la table
 - (Photo : Séjour Tomasella : armoires en angle autour de l’écran, canapé vert)
 
-  Dans l’angle
+## Du canapé au séjour complet.
 
-Explorer le séjour
+- (Photo : Échantillon Tomasella : chêne cannelé cognac)
 
-## Composez votre séjour autour de vos besoins.
+  ### Les matières côte à côte
+- (Photo : Appartement avec vue : séjour Tomasella, canapé et rangements sur mesure)
 
-Que souhaitez-vous ranger, exposer ou dissimuler dans votre living ? Nous partons de votre mur pour choisir les modules et les finitions qui correspondent à votre pièce. [Voir les meubles TV et bibliothèques au Catalogue](https://fony.be/catalogue#rayon=S%C3%A9jour)
+  ### Votre composition
 
-(Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
+## Chez nos clients
 
-Meuble TV
+- [Séjour · Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath) (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
 
-### Cacher les câbles, montrer le reste.
+Autour du séjour
 
-Écran, box et câbles trouvent leur place dans une composition de séjour Tomasella. Associez meubles bas ou suspendus, portes et niches ouvertes pour ranger ce qui doit disparaître et mettre le reste en valeur.
+## Pour compléter la pièce.
 
-- [Tout Tomasella](https://fony.be/tomasella)
+- [Le salon](https://fony.be/salon) (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+- [La table et les chaises](https://fony.be/tables-chaises) (Photo : Table Cattelan Italia Tyron Keramik à plateau marbré sur piètement croisé, dans un séjour clair.)
+- [Le sur mesure](https://fony.be/sur-mesure) (Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
+- [Les matières](https://fony.be/tendances) (Photo : Échantillon Tomasella : noyer ambré)
 
-(Photo : Bibliothèque murale Tomasella avec niches et éclairage intégré)
+Conseils
 
-Bibliothèque
+## Pour préparer votre visite.
 
-### Une bibliothèque adaptée à votre mur.
+- [À quelle hauteur placer la télévision ?](https://fony.be/conseils-hauteur-meuble-tv) (Photo : Meuble TV bas Tomasella vert-gris sous un écran, étagère murale et fauteuil)
+- [Comment mesurer sa pièce ?](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
 
-Sur toute la largeur du mur ou sur une seule travée, associez niches ouvertes, éclairage selon la composition et rangements fermés. Les modules s’ajustent à l’espace disponible.
+Vos questions
 
-(Photo : Séjour Tomasella Time : composition murale en laque et bois)
+## Composer votre séjour.
 
-Rangements
+### Où placer les câbles et la box ?
 
-### Time : des rangements pour une pièce qui vit.
+Repérez les prises avant de dessiner le meuble TV. Avec les modules [Tomasella](https://fony.be/tomasella), combinez une niche pour la box, des portes et des éléments bas ou suspendus.
 
-Le système Time associe laque et bois dans des compositions aux lignes simples. Choisissez les surfaces et les rangements en fonction de ce que vous utilisez chaque jour.
+### Une bibliothèque doit-elle occuper tout le mur ?
 
-- [Composition de séjour Tomasella Time](https://fony.be/catalogue-modele-time)
+Une seule travée peut suffire. Mesurez votre plus grand livre pour répartir les étagères. Comparez les [bibliothèques et meubles TV au Catalogue](https://fony.be/catalogue#rayon=S%C3%A9jour).
 
-(Photo : Table et buffet Tomasella dans un séjour urbain)
+### Comment accorder le buffet au meuble TV ?
 
-Buffet
+Reprenez une teinte de bois ou de laque du meuble TV. Comparez la [composition Time de Tomasella](https://fony.be/catalogue-modele-time) et le [buffet Radius de Movis](https://fony.be/catalogue-modele-radius) avec une photo de votre table.
 
-### Un buffet qui s’accorde au reste du séjour.
+### Quelles finitions choisir autour du canapé ?
 
-Retrouvez les bois et les laques du meuble TV dans votre buffet. Nous vous aidons à composer un ensemble cohérent avec votre table et votre canapé.
+Regardez les couleurs qui se répètent dans votre [espace de vie](https://fony.be/espace-de-vie). Un miroir ou une horloge de la collection [Capodarte](https://fony.be/capodarte) peut reprendre une de ces teintes.
 
-- [Voir les buffets et dressoirs](https://fony.be/tables-chaises#buffets)
-- [Dressoir Kayak de Cattelan Italia](https://fony.be/dressoir-cattelan-kayak)
-- [Buffet Radius de Movis](https://fony.be/catalogue-modele-radius)
+## Votre séjour en 3D.
 
-## Dans nos réalisations
+Photographiez le mur depuis le canapé. Notez sa largeur, sa hauteur et la position des prises.
 
-- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+- Composé module par module
+- Projection 3D de votre projet
+- Première visite et conseil offerts
 
-  Séjour
-
-  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
-
-  Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
-
-  Lire le récit →
-
-## Composons votre séjour.
-
-Apportez une photo du mur prise depuis votre canapé et, si vous les avez, sa largeur et sa hauteur. Nous pouvons y situer l’écran, les prises et les meubles que vous gardez, puis vous montrer la composition en 3D.
-
-[Mon projet](https://fony.be/magasin-contact?projet=sejour#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=sejour&besoin=living#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/living%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/living)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/living)
-- [E-mail](mailto:?subject=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/living)
+- [Partager sur WhatsApp](https://wa.me/?text=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/living)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/living)
+- [Envoyer par E-mail](mailto:?subject=S%C3%A9jour%2C%20meuble%20TV%20et%20biblioth%C3%A8que%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/living)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30
@@ -158,68 +163,3 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
-
-Du canapé au séjour complet : notre façon de faire
-
-## Du canapé au séjour complet.
-
-- (Photo : Échantillon Tomasella : chêne cannelé cognac)
-
-  ### Les matières côte à côte
-
-  Tissu, bois et laques, au magasin.
-- (Photo : Appartement avec vue : séjour Tomasella, canapé et rangements sur mesure)
-
-  ### Votre composition
-
-  Meuble TV, bibliothèque, buffet et table.
-
-Matières et finitions
-
-(Photo : Échantillon Tomasella : noyer ambré)
-
-Matières et finitions
-
-## Les finitions se choisissent au magasin, échantillons en main.
-
-Comparez les échantillons avec une photo de votre pièce. Les buffets existent dans les mêmes finitions que le meuble TV.
-
-[Voir les matières](https://fony.be/tendances)
-
-Autour du séjour
-
-## Pour compléter la pièce.
-
-Le séjour fait partie de l’[espace de vie](https://fony.be/espace-de-vie), avec le salon, la salle à manger et la cuisine. Les objets de décoration, miroirs et horloges compris, sont chez [Capodarte](https://fony.be/capodarte).
-
-- (Photo : Rendu du fabricant : salon en tissu beige aux formes souples, canapé, fauteuils et tables basses devant la baie vitrée)
-
-  ### [Le salon](https://fony.be/salon)
-
-  Trois façons de choisir votre canapé.
-
-  Voir les salons
-- (Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
-
-  ### [La table et les chaises](https://fony.be/tables-chaises)
-
-  Tables fixes italiennes ou à rallonge, et chaises assorties.
-
-  Voir la salle à manger
-- (Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
-
-  ### [Le sur mesure](https://fony.be/sur-mesure)
-
-  Pour un mur avec un recoin ou une pente, nous concevons le meuble au centimètre près.
-
-  Voir le sur mesure
-
-Conseils
-
-## Pour aller plus loin.
-
-- ### À quelle hauteur placer la télévision ?
-
-  Les repères à prendre chez vous, avant de venir.
-
-  [Lire le guide](https://fony.be/conseils-hauteur-meuble-tv)

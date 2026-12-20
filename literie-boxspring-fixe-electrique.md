@@ -14,8 +14,6 @@ Literie
 
 Un boxspring, c’est une base, un matelas et parfois un surmatelas. Reste à choisir : fixe, ou électrique pour relever la tête et les jambes.
 
-[Mon projet chambre](https://fony.be/magasin-contact?projet=chambre#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Le guide
 
 ## Cinq questions, cinq réponses.
@@ -100,6 +98,24 @@ Chez Axelsson, elle existe en plusieurs hauteurs, avec deux types de ressorts, f
 
 Six modèles en métal, de 12 à 20 cm : ils changent la hauteur du couchage et l’allure de la chambre.
 
+Voir aussi
+
+## Continuer votre choix.
+
+Matelas, sommier, chambre : l’[espace nuit](https://fony.be/espace-nuit) réunit toutes les rubriques.
+
+- [La chambre complète : Lits, chevets, armoires et dressings.](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+- [Le sommier à lattes : Une bonne base, fixe ou électrique.](https://fony.be/literie-sommiers) (Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Bien choisir son matelas : Matières, fermeté, taille : les questions à se poser.](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Quelle taille de lit pour ma chambre ? : 140, 160 ou 180 cm : ce que ça change.](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
+
 Vos questions
 
 ## Avant de choisir.
@@ -120,40 +136,22 @@ Les deux offrent des sensations différentes, selon le matelas et la base : ess
 
 Pas toujours : tous les matelas ne se plient pas. Relevez la référence sur l’étiquette de votre matelas et apportez-la : nous vérifions avec la documentation du fabricant s’il convient à la base articulée choisie.
 
-Voir aussi
-
-## Continuer votre choix.
-
-Matelas, sommier, chambre : l’[espace nuit](https://fony.be/espace-nuit) réunit toutes les rubriques.
-
-- ### Bien choisir son matelas
-
-  Matières, fermeté, taille : les questions à se poser.
-
-  [Voir comment choisir un matelas](https://fony.be/literie-choisir-matelas)
-- ### La chambre complète
-
-  Lits, chevets, armoires et dressings.
-
-  [Voir la chambre](https://fony.be/chambre)
-
 ## Venez essayer nos boxsprings.
 
 Allongez-vous dans votre position habituelle : c’est le test le plus fiable. Notre équipe vous accompagne, avec ou sans rendez-vous. Parking facile d’accès.
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=chambre&besoin=literie-boxspring-fixe-electrique#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/literie-boxspring-fixe-electrique%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Boxspring%20fixe%20ou%20%C3%A9lectrique%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-boxspring-fixe-electrique)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-boxspring-fixe-electrique)
-- [E-mail](mailto:?subject=Boxspring%20fixe%20ou%20%C3%A9lectrique%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-boxspring-fixe-electrique)
+- [Partager sur WhatsApp](https://wa.me/?text=Boxspring%20fixe%20ou%20%C3%A9lectrique%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-boxspring-fixe-electrique)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-boxspring-fixe-electrique)
+- [Envoyer par E-mail](mailto:?subject=Boxspring%20fixe%20ou%20%C3%A9lectrique%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-boxspring-fixe-electrique)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

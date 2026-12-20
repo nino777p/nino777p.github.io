@@ -6,9 +6,9 @@ Chaise de salle à manger en tissu. Roulettes pour parquet W9.
 
 ## Configurations et dimensions
 
-- Rhythm Liver 10 · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600001)
-- Rhythm Wood 108 · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600002)
-- Rhythm Brown 15 · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600003)
-- Zorro Taupe · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600004)
-- Zorro Sand · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600005)
-- Zorro Anthracite · H 85 × L 61 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-raf&variante=429600006)
+- Rhythm Liver 10 · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=rhythm-liver-10-roulettes-pour-parquet-w9)
+- Rhythm Wood 108 · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=rhythm-wood-108-roulettes-pour-parquet-w9)
+- Rhythm Brown 15 · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=rhythm-brown-15-roulettes-pour-parquet-w9)
+- Zorro Taupe · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=zorro-taupe-roulettes-pour-parquet-w9)
+- Zorro Sand · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=zorro-sand-roulettes-pour-parquet-w9)
+- Zorro Anthracite · H 85 × L 61 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-raf&variante=zorro-anthracite-roulettes-pour-parquet-w9)

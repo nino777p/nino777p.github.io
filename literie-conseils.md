@@ -18,27 +18,9 @@ Nos guides
 
 ## Par où commencer ?
 
-- (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
-
-  Le matelas
-
-  ### [Bien choisir son matelas](https://fony.be/literie-choisir-matelas)
-
-  Lire le conseil →
-- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
-
-  Le boxspring
-
-  ### [Fixe ou électrique ?](https://fony.be/literie-boxspring-fixe-electrique)
-
-  Lire le conseil →
-- (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
-
-  La largeur
-
-  ### [Quelle place pour un lit plus large ?](https://fony.be/conseils-taille-lit-chambre#tailles)
-
-  Lire le conseil →
+- [Le matelas · Bien choisir son matelas](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Le boxspring · Fixe ou électrique ?](https://fony.be/literie-boxspring-fixe-electrique) (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+- [La largeur · Quelle place pour un lit plus large ?](https://fony.be/conseils-taille-lit-chambre#tailles) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
 
 ## Venez essayer nos matelas et boxsprings.
 
@@ -50,13 +32,12 @@ Allongez-vous dans votre position habituelle : c’est le test le plus fiable. 
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-conseils)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-conseils)
-- [E-mail](mailto:?subject=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-conseils)
+- [Partager sur WhatsApp](https://wa.me/?text=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-conseils)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-conseils)
+- [Envoyer par E-mail](mailto:?subject=Conseils%20literie%20%3A%20matelas%20et%20boxsprings%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-conseils)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

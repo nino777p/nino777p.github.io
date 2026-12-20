@@ -6,6 +6,6 @@ Chaise de bar en tissu. Pieds noirs.
 
 ## Configurations et dimensions
 
-- Zorro Anthracite · H 106 × L 51 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-bar-jamaica&variante=418200001)
-- Zorro Clay · H 106 × L 51 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-bar-jamaica&variante=418200002)
-- Zorro Sand · H 106 × L 51 × P 63 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-bar-jamaica&variante=418200003)
+- Zorro Anthracite · H 106 × L 51 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-bar-jamaica&variante=zorro-anthracite-pieds-noirs)
+- Zorro Clay · H 106 × L 51 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-bar-jamaica&variante=zorro-clay-pieds-noirs)
+- Zorro Sand · H 106 × L 51 × P 63 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-bar-jamaica&variante=zorro-sand-pieds-noirs)

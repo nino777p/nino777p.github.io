@@ -1,10 +1,10 @@
 # Magasin de meubles près de Charleroi — Fony Meubles
 
-> Fony Meubles, à Leval-Trahegnies près de Binche, à 22 minutes de Charleroi par la N90 : salons, tables, literie. Livraison et installation par nos soins.
+> Du centre de Charleroi à FONY Meubles, comptez environ 22 min par la N90. Comparez bois et céramique pour votre table. Livraison à Charleroi et ses environs.
 
 Adresse de la page : https://fony.be/magasin-meubles-charleroi
 
-(Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
 (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
 
@@ -17,129 +17,65 @@ Charleroi et sa région
 
 # Votre magasin de meubles près de Charleroi.
 
-Fony Meubles est à 20 km du centre de Charleroi, environ 22 minutes par la N90, qui passe devant le magasin sous le nom de route de Charleroi. C’est notre seul magasin, à Leval-Trahegnies, dans l’entité de Binche.
-
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
-
-- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Parking facile d’accès
-- Livraison et installation par nos soins à Charleroi
-
-Pour venir
-
-## Venir depuis Charleroi.
-
-- ### Par la N90
-
-  Comptez environ 20 km et 22 minutes depuis le centre de Charleroi, selon la circulation : la N90 en direction de Binche, par Fontaine-l’Évêque et Anderlues. Le magasin est au bord de cette route, avant Binche.
-
-  [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-- ### Depuis les localités voisines
-
-  Depuis Anderlues, prévoyez environ 6 min ; depuis Fontaine-l’Évêque, environ 12 min ; depuis Marchienne-au-Pont ou Montigny-le-Tilleul, environ 17 min ; depuis Courcelles, environ 21 min ; depuis Gosselies, environ 27 min. Ces temps sont relevés hors embouteillages.
-- ### Sur place
-
-  Le parking est facile d’accès. Vous venez pendant les heures d’ouverture, avec ou sans rendez-vous.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
-
-Chez vous, à Charleroi
-
-## Nous livrons et nous installons.
-
-- ### La livraison
-
-  Nous livrons nous-mêmes à Charleroi et dans le Hainaut. Vous n’avez pas à transporter votre canapé ou votre table.
-- ### L’installation
-
-  Nous installons le meuble chez vous, à sa place.
-- ### Pourquoi faire la route une fois
-
-  Une table se choisit debout, devant elle : on regarde le plateau à la lumière, on l’ouvre, on s’assoit autour. Au magasin, vous comparez plusieurs plateaux et plusieurs assises dans la même visite.
-
-Au magasin
+Les pièces
 
 ## Ce que vous venez voir.
 
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+- [Salon](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Séjour](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [Literie](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Cuisine](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+- [Sur mesure](https://fony.be/sur-mesure) (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
 
-  ### [Salons et relax](https://fony.be/salon)
+## Du centre de Charleroi à la route de Charleroi
 
-  Canapés et fauteuils relax italiens et européens, à essayer.
+### Comment rejoindre FONY depuis le centre de Charleroi ?
 
-  Voir les salons
-- (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+Depuis le centre de Charleroi, prévoyez environ 20 km, soit 22 min en voiture hors embouteillages. Suivez la N90 vers Binche, par Fontaine-l’Évêque puis [Anderlues](https://fony.be/magasin-meubles-anderlues). Vous arriverez à notre seul magasin, route de Charleroi 160/1 à Leval-Trahegnies.
 
-  ### [Tables et chaises](https://fony.be/tables-chaises)
+### Combien de temps prévoir depuis Marchienne-au-Pont ou Montigny-le-Tilleul ?
 
-  Tables en céramique, en bois, extensibles, et leurs chaises.
+Comptez environ 17 min depuis l’une ou l’autre localité. Plus près de Binche, le trajet prend environ 12 min depuis Fontaine-l’Évêque et 6 min depuis Anderlues. Ces temps en voiture sont indicatifs, hors embouteillages.
 
-  Voir les tables
-- (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+### Et depuis le nord de Charleroi ?
 
-  ### [Literie](https://fony.be/literie)
+En partant du centre de Courcelles, prévoyez environ 21 min en voiture. Depuis Gosselies, comptez plutôt 27 min lorsque la circulation est fluide.
 
-  Matelas, sommiers et boxsprings à essayer.
+### Faut-il prévoir un véhicule pour repartir avec la table ?
 
-  Voir la literie
+Non. Nous livrons et installons votre table chez vous, à Charleroi et dans ses environs, comme dans le reste du Hainaut et la province de Namur. Si elle doit passer par un escalier ou un ascenseur, pensez à nous en donner les dimensions.
 
-Avant la visite
+- [Tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) (Photo : Table Akante Missouri à plateau marbré et pieds noirs, entourée de chaises vertes sur un tapis.)
 
-## Préparer le choix d’une table.
+## Le choix du plateau et des chaises
 
-- ### Céramique ou bois
+### Comment départager deux plateaux ?
 
-  Si vous hésitez entre un plateau en bois et un plateau en céramique, comparez le rendu, le toucher et les précautions d’entretien avant de commander. Lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois), puis examinez les échantillons au magasin.
+Regardez les échantillons de près, puis reculez de quelques pas pour juger de l’ensemble. Passez la main sur chaque surface et comparez les conseils d’entretien. Notre guide explique [les différences entre un plateau en céramique et un plateau en bois](https://fony.be/conseils-table-ceramique-ou-bois).
 
-  [Découvrir les tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique)
+### Que faut-il essayer autour d’une table extensible ?
 
-Vos projets à Charleroi
+Asseyez-vous en bout de table, puis sur le côté. Vérifiez que le piètement vous laisse assez de place pour les jambes. Sur une [table extensible en céramique](https://fony.be/tables-extensibles-ceramique), refaites l’essai avec les rallonges pour voir comment se répartissent les places.
 
-## Cuisine, séjour, chambre.
+### Comment accorder un meuble de séjour avec une cuisine ouverte ?
 
-- ### Votre cuisine
+Apportez une photo de la pièce prise depuis la table. Pour une cuisine ouverte sur le séjour, [Stosa](https://fony.be/cuisine) propose aussi des meubles TV et de salon, avec un choix de finitions bien plus large : de nombreuses teintes et matières sont identiques à celles de la cuisine, pour un ensemble harmonieux. Les meubles TV [Tomasella](https://fony.be/tomasella) existent aussi dans des teintes proches. Pour un exemple de plan de travail en compact, regardez la [cuisine Kaya en vidéo](https://fony.be/realisation-premiere-cuisine-stosa). Nos [collections italiennes](https://fony.be/meubles-italiens) donnent d’autres pistes pour le séjour.
 
-  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à Charleroi. Apportez une photo ou un plan de la pièce : les échantillons de façades et de plans de travail se comparent au magasin.
+### Le canapé laisse-t-il assez de place derrière les chaises ?
 
-  [Décrire mon projet](https://fony.be/magasin-contact#visite)
-- ### Un intérieur cohérent
+Sur un plan, dessinez une chaise reculée et le retour du [canapé d’angle](https://fony.be/salon-canapes-angle). Si vous choisissez un [salon relax](https://fony.be/salon-canapes-relax-electriques) ou un [fauteuil relax électrique](https://fony.be/salon-fauteuils-relax-releveurs), prévoyez la place du repose-jambes déployé. Pour un [canapé en cuir italien](https://fony.be/salon-canapes-cuir-italiens), comparez la teinte du cuir à celle de vos chaises.
 
-  Pour un intérieur cohérent, vous pouvez partir d’une cuisine, d’un salon ou d’un meuble TV conçu pour votre mur. Retrouvez nos [fabricants de meubles italiens](https://fony.be/meubles-italiens) et découvrez comment [Tomasella](https://fony.be/tomasella) permet de composer le séjour ou les rangements.
-- ### La chambre et le dressing
+### Et pour une pièce qui sert aussi de chambre ?
 
-  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Un [dressing sur mesure](https://fony.be/sur-mesure) se dessine autour de votre pièce, avec un plan en 3D.
-
-Vos questions
-
-## Avant de prendre la route.
-
-### Fony Meubles a-t-il un magasin à Charleroi ?
-
-Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ 22 minutes du centre de Charleroi.
-
-### Livrez-vous à Charleroi ?
-
-Oui. Nous livrons et installons nous-mêmes à Charleroi, comme dans le reste du Hainaut et la province de Namur.
-
-### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Charleroi ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
-
-### Où voir une table en céramique ou une table extensible près de Charleroi ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
-
-### Y a-t-il un magasin de literie près de Charleroi ?
-
-Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, à environ 22 minutes du centre de Charleroi par la N90.
-
-### Proposez-vous des canapés-lits ?
-
-Oui. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier. Nous les livrons et les installons à Charleroi.
+Indiquez sur le plan le couchage ouvert et la place à garder devant les placards. Comparez la place qu’occupe un [canapé-lit](https://fony.be/canapes-lits) déplié à celle d’un lit classique. Pour choisir le matelas, rendez-vous au rayon [literie](https://fony.be/literie). Selon la forme de la [chambre](https://fony.be/chambre), nous pouvons dessiner un [dressing sur mesure](https://fony.be/sur-mesure) en 3D.
 
 ## Venez nous voir à Leval-Trahegnies.
 
-Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.
+Venez avec ou sans rendez-vous. Un parking est à votre disposition.
+
+- Livraison et installation par nos soins à Charleroi et dans ses environs
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -147,13 +83,12 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Charleroi%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-charleroi)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-charleroi)
-- [E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Charleroi%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-charleroi)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Charleroi%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-charleroi)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-charleroi)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Charleroi%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-charleroi)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

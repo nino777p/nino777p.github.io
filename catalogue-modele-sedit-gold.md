@@ -11,4 +11,4 @@ Une base en métal aux lignes croisées accompagne le grand plateau de Gold. Le 
 
 ## Configurations et dimensions
 
-- Céramique marbrée · format et décor à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=sedit-gold&variante=ceramique+marbree+format+et+decor+a+preciser)
+- Céramique marbrée · format et décor à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=sedit-gold&variante=ceramique-marbree-format-et-decor-a-preciser)

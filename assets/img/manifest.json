@@ -64,7 +64,7 @@
    "living.html:time"
   ],
   "credit": "Tomasella Time",
-  "alt": "Séjour Tomasella Time : composition murale en laque et bois",
+  "alt": "Séjour Tomasella Time avec composition murale en laque et bois.",
   "source": "tom-time.png",
   "w": 1900,
   "h": 891,
@@ -124,7 +124,7 @@
    "living.html:chambre"
   ],
   "credit": "Tomasella Corinto",
-  "alt": "Chambre Tomasella Corinto : lit tapissé et chevets assortis",
+  "alt": "Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.",
   "source": "tom-chambre.png",
   "w": 1900,
   "h": 1153,
@@ -775,7 +775,7 @@
    "salon.html:hero"
   ],
   "credit": "Max Divani Coffee",
-  "alt": "Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre",
+  "alt": "Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.",
   "source": "md-coffee-ambiance.jpg",
   "w": 4800,
   "h": 3432,
@@ -807,7 +807,7 @@
   "id": "md-coffee-angle",
   "use": [],
   "credit": "Max Divani Coffee",
-  "alt": "Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf",
+  "alt": "Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.",
   "source": "md-coffee-angle.jpg",
   "w": 4800,
   "h": 2983,
@@ -837,7 +837,7 @@
    "index.html:living-card"
   ],
   "credit": "Max Divani Osaka",
-  "alt": "Rendu du fabricant : deux canapés relax en cuir brun foncé, disposés en angle autour d’une table basse",
+  "alt": "Deux canapés Max Divani Osaka en cuir brun disposés en angle autour d’une table basse.",
   "source": "md-osaka-relax.jpg",
   "w": 4800,
   "h": 3032,
@@ -891,7 +891,7 @@
   "id": "md-zebra-angle",
   "use": [],
   "credit": "Max Divani Zebra",
-  "alt": "Canapé d’angle en tissu gris, têtières réglables, piètement métal noir",
+  "alt": "Canapé d’angle Zebra en tissu gris sur pieds en métal noir.",
   "source": "md-zebra-angle.jpg",
   "w": 3200,
   "h": 2133,
@@ -946,7 +946,7 @@
   "id": "md-gala-ambiance",
   "use": [],
   "credit": "Max Divani Gala",
-  "alt": "Rendu du fabricant : salon en tissu beige aux formes souples, canapé, fauteuils et tables basses devant la baie vitrée",
+  "alt": "Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.",
   "source": "md-gala-ambiance.jpg",
   "w": 4800,
   "h": 2809,
@@ -978,7 +978,7 @@
   "id": "md-curry-relax",
   "use": [],
   "credit": "Max Divani Curry",
-  "alt": "Canapés trois places et deux places en tissu gris clair, une place relax ouverte",
+  "alt": "Deux canapés Max Divani Curry en tissu gris clair à têtières relevées, celui de gauche avec ses deux assises relax ouvertes.",
   "source": "md-curry-relax.jpg",
   "w": 3200,
   "h": 2133,
@@ -1204,7 +1204,7 @@
    "tables-cattelan"
   ],
   "credit": "Cattelan Italia Botero Keramik",
-  "alt": "Table ovale sur pied central arrondi, chaises écrues, sous des suspensions en verre",
+  "alt": "Table ovale Botero Keramik sur pied central arrondi, avec des chaises écrues.",
   "source": "ct-botero-ambiance.jpg",
   "w": 3543,
   "h": 2362,
@@ -1262,7 +1262,7 @@
    "tables-cattelan"
   ],
   "credit": "Cattelan Italia Tyron Keramik",
-  "alt": "Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair",
+  "alt": "Table Cattelan Italia Tyron Keramik à plateau marbré sur piètement croisé, dans un séjour clair.",
   "source": "ct-tyron-ambiance.jpg",
   "w": 3543,
   "h": 2657,
@@ -1350,7 +1350,7 @@
    "tables-sedit:hero"
   ],
   "credit": "Sedit Gold",
-  "alt": "Table au plateau céramique marbré sur piètement croisé doré, chaises en velours vert, près d’une cheminée",
+  "alt": "Table Gold à plateau marbré et piètement croisé doré, avec des chaises vertes.",
   "source": "sd-gold-ambiance.jpg",
   "w": 1440,
   "h": 840,
@@ -1432,7 +1432,7 @@
    "tables-sedit"
   ],
   "credit": "Sedit Arcus",
-  "alt": "Table au plateau céramique noir marbré sur pied en arc, chaises cognac, devant un jardin",
+  "alt": "Table Arcus à plateau noir marbré et pied en arc, avec des chaises cognac.",
   "source": "sd-arcus-ambiance.jpg",
   "w": 1613,
   "h": 1075,
@@ -1605,7 +1605,7 @@
    "tables-akante"
   ],
   "credit": "Akante Missouri",
-  "alt": "Grande table à rallonge au plateau céramique marbré, chaises vertes, parquet en bois",
+  "alt": "Table Akante Missouri à plateau marbré et pieds noirs, entourée de chaises vertes sur un tapis.",
   "source": "ak-missouri-ambiance.jpg",
   "w": 3200,
   "h": 2400,
@@ -1949,7 +1949,7 @@
    "salon"
   ],
   "credit": "Nicoletti",
-  "alt": "Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise",
+  "alt": "Le canapé Nicoletti Memphis, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise",
   "source": "ni-relax-ouvert.jpg",
   "w": 2400,
   "h": 1599,
@@ -2008,7 +2008,7 @@
    "salon"
   ],
   "credit": "Nicoletti",
-  "alt": "Canapé relax blanc, une place ouverte, à côté d’un canapé deux places en tissu gris",
+  "alt": "Canapé blanc Nicoletti Oakland, une place ouverte à côté d’un canapé gris.",
   "source": "ni-oakland-ouvert.jpg",
   "w": 2400,
   "h": 1600,
@@ -2038,7 +2038,7 @@
    "tables-chaises"
   ],
   "credit": "Movis",
-  "alt": "Salle à manger : table ovale au plateau clair sur pied central en bois, chaises grises, buffet arrondi",
+  "alt": "Table ovale Movis Egg à plateau clair sur pied central en bois, entourée de chaises grises.",
   "source": "mv-egg.jpg",
   "w": 2400,
   "h": 1350,
@@ -2096,7 +2096,7 @@
    "tables-chaises"
   ],
   "credit": "Movis",
-  "alt": "Table au plateau sombre sur pieds en bois clair, chaises grises, buffet vert d’eau",
+  "alt": "Table Movis Cahors à plateau sombre et pieds en bois clair devant un buffet vert d’eau.",
   "source": "mv-cahors.jpg",
   "w": 1439,
   "h": 1093,
@@ -2154,7 +2154,7 @@
    "tables-chaises"
   ],
   "credit": "Movis",
-  "alt": "Buffet aux angles arrondis, laque vert sapin et plateau en noyer, poignée lumineuse",
+  "alt": "Buffet Movis Radius vert sapin aux angles arrondis, plateau en noyer et poignée éclairée.",
   "source": "mv-radius-vert.jpg",
   "w": 2400,
   "h": 2400,
@@ -2183,7 +2183,7 @@
    "tables-chaises"
   ],
   "credit": "Movis",
-  "alt": "Buffet en chêne noueux, niche centrale et tiroirs gris",
+  "alt": "Buffet Movis Riga en chêne noueux avec niche centrale et tiroirs gris.",
   "source": "mv-riga-buffet.jpg",
   "w": 2400,
   "h": 1350,
@@ -2212,7 +2212,7 @@
    "tables-chaises"
   ],
   "credit": "Movis",
-  "alt": "Vaisselier en chêne noueux, vitrine centrale éclairée",
+  "alt": "Vaisselier Movis Riga en chêne noueux avec vitrine centrale éclairée.",
   "source": "mv-riga-vaisselier.jpg",
   "w": 2400,
   "h": 1350,
@@ -2357,7 +2357,7 @@
    "tables-chaises"
   ],
   "credit": "Modulax",
-  "alt": "Chaise en tissu clair, dossier haut, piétement métal en étoile, devant un bureau",
+  "alt": "Deux chaises Modulax Flavia en tissu clair, à dossier haut et pied en étoile, près d’une étagère blanche et d’un mur en bois.",
   "source": "mx-flavia.jpg",
   "w": 2400,
   "h": 1792,
@@ -2386,7 +2386,7 @@
    "tables-chaises"
   ],
   "credit": "Modulax",
-  "alt": "Chaise pivotante en tissu rayé crème, piétement noir en étoile",
+  "alt": "Chaise Modulax Lecce en tissu rayé crème sur pied noir en étoile.",
   "source": "mx-lecce.jpg",
   "w": 1792,
   "h": 2400,
@@ -2473,7 +2473,7 @@
    "tables-chaises"
   ],
   "credit": "Modulax",
-  "alt": "Salle à manger lumineuse : chaises à accoudoirs en tissu gris clair autour d’une table rectangulaire claire",
+  "alt": "Chaises Modulax Bari en tissu gris clair avec accoudoirs autour d’une table rectangulaire.",
   "source": "mx-bari-table.jpg",
   "w": 2400,
   "h": 1792,
@@ -2531,7 +2531,7 @@
    "tables-chaises"
   ],
   "credit": "Modulax",
-  "alt": "Chaises aux dossiers ronds en bois et tissu écru autour d’une table ovale en bois foncé",
+  "alt": "Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.",
   "source": "mx-harmony-table.jpg",
   "w": 2400,
   "h": 1920,
@@ -2552,7 +2552,8 @@
   "ratio": [
    2400,
    1920
-  ]
+  ],
+  "og": "mx-harmony-table-og.jpg"
  },
  "mx-julien-table": {
   "id": "mx-julien-table",
@@ -2589,7 +2590,7 @@
    "tables-chaises"
   ],
   "credit": "Modulax",
-  "alt": "Chaises en tissu moutarde sur pieds en bois autour d’une table ronde au pied central en bois",
+  "alt": "Chaises Modulax Gabrielle en tissu moutarde autour d’une table ronde.",
   "source": "mx-gabrielle-table.jpg",
   "w": 2400,
   "h": 1792,
@@ -2677,7 +2678,7 @@
    "tables-cattelan"
   ],
   "credit": "Cattelan Italia Napoleon Keramik",
-  "alt": "Table en céramique noire veinée sur pied central, chaises en cuir orange, lumière du soir",
+  "alt": "Table Napoleon Keramik à plateau noir veiné et pied central, avec des chaises orange.",
   "source": "ct-napoleon-nuit.jpg",
   "w": 3543,
   "h": 2362,
@@ -2706,7 +2707,7 @@
    "espace-pro"
   ],
   "credit": "Cattelan Italia Tyron Keramik",
-  "alt": "Longue table en céramique claire sur piètement croisé, dix chaises en cuir brun, vue en plongée",
+  "alt": "Table Tyron vue de dessus, plateau clair entouré de chaises",
   "source": "ct-tyron-reunion.jpg",
   "w": 2657,
   "h": 3543,
@@ -2938,7 +2939,7 @@
    "salon-max-divani-kuma"
   ],
   "credit": "Max Divani Kuma",
-  "alt": "Canapé relax deux places en cuir gris-bleu à passepoil clair, une place relax ouverte",
+  "alt": "Canapé Kuma deux places en cuir gris-bleu à passepoil clair, un repose-pieds déployé.",
   "source": "md-kuma.png",
   "w": 1897,
   "h": 1000,
@@ -2968,7 +2969,7 @@
    "salon-max-divani-nest"
   ],
   "credit": "Max Divani Nest",
-  "alt": "Canapé relax en tissu ocre sur pieds métal, deux places ouvertes, à côté d’un deux places assorti",
+  "alt": "Canapé Nest en tissu ocre, deux places ouvertes à côté d’un canapé assorti.",
   "source": "md-nest.png",
   "w": 1897,
   "h": 1000,
@@ -2998,7 +2999,7 @@
    "salon-max-divani-tata"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Grand canapé d’angle arrondi en tissu brun, appuie-têtes relevés",
+  "alt": "Grand canapé d’angle Max Divani Tata en tissu brun, appuie-têtes relevés",
   "source": "md-tata.png",
   "w": 1897,
   "h": 953,
@@ -3027,7 +3028,7 @@
    "salon-max-divani-willy"
   ],
   "credit": "Max Divani Willy",
-  "alt": "Canapé relax en cuir gris à accoudoirs soulignés de noir, une place ouverte, à côté d’un deux places assorti",
+  "alt": "Canapé Willy en cuir gris aux accoudoirs soulignés de noir, une place ouverte.",
   "source": "md-willy.png",
   "w": 1897,
   "h": 1000,
@@ -3115,7 +3116,7 @@
    "salon-max-divani-gala"
   ],
   "credit": "Max Divani Gala",
-  "alt": "Canapé en tissu écru aux formes souples, avec chaise longue, vu de face",
+  "alt": "Canapé Max Divani Gala en tissu écru avec chaise longue, vu de face.",
   "source": "md-gala-chaise-longue.jpg",
   "w": 4800,
   "h": 3200,
@@ -3145,7 +3146,7 @@
    "salon-max-divani-gala"
   ],
   "credit": "Max Divani Gala",
-  "alt": "Le même canapé écru vu de trois quarts : coussins généreux et accoudoirs en forme de pétale",
+  "alt": "Le canapé Gala écru vu de trois quarts : coussins généreux et accoudoirs en forme de pétale",
   "source": "md-gala-profil.jpg",
   "w": 4800,
   "h": 3200,
@@ -3174,7 +3175,7 @@
    "salon-max-divani-osaka"
   ],
   "credit": "Max Divani Osaka",
-  "alt": "Canapés deux places et trois places en cuir gris anthracite, sur fond blanc",
+  "alt": "Canapés Max Divani Osaka en cuir anthracite, deux et trois places sur fond blanc.",
   "source": "md-osaka-duo.jpg",
   "w": 3200,
   "h": 2133,
@@ -3350,7 +3351,7 @@
    "salon-max-divani-dana"
   ],
   "credit": "Max Divani Dana",
-  "alt": "Deux fauteuils ronds en cuir orange à bande claire, devant une baie vitrée",
+  "alt": "Deux fauteuils Dana en cuir orange à bande claire devant une baie vitrée.",
   "source": "md-dana-cuir.webp",
   "w": 1200,
   "h": 800,
@@ -3377,7 +3378,7 @@
    "salon-max-divani-dana"
   ],
   "credit": "Max Divani Dana",
-  "alt": "Fauteuil rond en tissu clair à bande de cuir sombre, avec ses poufs, dans une chambre",
+  "alt": "Fauteuil rond Dana en tissu clair et ses poufs dans une chambre.",
   "source": "md-dana-chambre.webp",
   "w": 1200,
   "h": 800,
@@ -3403,7 +3404,7 @@
    "salon-max-divani-emu"
   ],
   "credit": "Max Divani Emu",
-  "alt": "Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour",
+  "alt": "Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.",
   "source": "md-emu-angle.jpg",
   "w": 1127,
   "h": 573,
@@ -3806,7 +3807,7 @@
    "fiches-akante"
   ],
   "credit": "Akante Missouri",
-  "alt": "Table Akante Missouri au plateau marbré clair dans une salle à manger, chaises vertes, parquet en bois",
+  "alt": "Table Akante Missouri à plateau marbré et pieds noirs, entourée de chaises vertes sur un tapis.",
   "source": "ak-missouri-salle.jpg",
   "w": 3200,
   "h": 2400,
@@ -4501,7 +4502,7 @@
    "salon-max-divani-tata"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Grand canapé d’angle arrondi en tissu camel, appuie-têtes relevés, filet doré sur l’accoudoir",
+  "alt": "Canapé d’angle Max Divani Tata, appuie-têtes relevés",
   "source": "md-tata-angle.jpg",
   "w": 3200,
   "h": 2400,
@@ -4531,7 +4532,7 @@
    "salon-max-divani-tata"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Canapé d’angle arrondi en tissu camel, une place relax ouverte",
+  "alt": "Canapé d’angle Max Divani Tata en tissu camel, une place relax ouverte",
   "source": "md-tata-relax.jpg",
   "w": 3200,
   "h": 2400,
@@ -4560,7 +4561,7 @@
    "salon-max-divani-tata"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Canapé d’angle arrondi en tissu camel vu de face, trois appuie-têtes relevés",
+  "alt": "Canapé d’angle Max Divani Tata en tissu camel vu de face, trois appuie-têtes relevés",
   "source": "md-tata-face.jpg",
   "w": 3200,
   "h": 2400,
@@ -4589,7 +4590,7 @@
    "salon-max-divani-tata"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Canapé d’angle arrondi en tissu camel vu de dessus, assises capitonnées",
+  "alt": "Canapé d’angle Max Divani Tata en tissu camel vu de dessus, assises capitonnées",
   "source": "md-tata-dessus.jpg",
   "w": 3200,
   "h": 2400,
@@ -4909,7 +4910,7 @@
    "tables-chaises"
   ],
   "credit": "Cattelan Italia Kayak",
-  "alt": "Dressoir trois portes aux façades à facettes gris brossé, sous trois miroirs, contre un mur gris",
+  "alt": "Dressoir Kayak à trois portes et façades à facettes sous trois miroirs.",
   "source": "ct-kayak-ambiance.jpg",
   "w": 1920,
   "h": 937,
@@ -5804,7 +5805,7 @@
    "salon"
   ],
   "credit": "Max Divani Tata",
-  "alt": "Grand canapé d’angle arrondi Tata en tissu camel, avec chaise longue arrondie à droite",
+  "alt": "Canapé Max Divani Tata vu de face, retour à droite de l’image",
   "source": "md-tata-cadre.jpg",
   "w": 4200,
   "h": 2800,
@@ -5862,7 +5863,7 @@
    "salon"
   ],
   "credit": "Nicoletti",
-  "alt": "Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise",
+  "alt": "Le canapé Nicoletti Memphis, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise",
   "source": "ni-relax-ouvert-cadre.jpg",
   "w": 2064,
   "h": 1128,
@@ -7213,7 +7214,7 @@
    "living"
   ],
   "credit": "Tomasella Composition Atlante",
-  "alt": "Séjour Tomasella : écran posé sur une boiserie sombre, étagères éclairées",
+  "alt": "Séjour Tomasella Atlante avec écran sur boiserie sombre et étagères éclairées.",
   "source": "tom-at150-sejour.webp",
   "w": 1920,
   "h": 1306,
@@ -7242,7 +7243,7 @@
    "living"
   ],
   "credit": "Tomasella Bibliothèque Andromeda",
-  "alt": "Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé",
+  "alt": "Bibliothèque Tomasella Andromeda à montants fins entre deux fenêtres, derrière le canapé.",
   "source": "tom-andromeda-bibliotheque.webp",
   "w": 1920,
   "h": 1165,
@@ -9639,7 +9640,7 @@
    "chaise-cattelan-scarlett"
   ],
   "credit": "Cattelan Italia Scarlett ML",
-  "alt": "Chaises en cuir crème autour d’une table à plateau en céramique, sur un tapis",
+  "alt": "Chaises Scarlett ML en cuir crème autour d’une table en céramique.",
   "source": "ct-scarlett-ceramique.jpg",
   "w": 1200,
   "h": 735,
@@ -9811,6 +9812,338 @@
   "ratio": [
    720,
    900
+  ]
+ },
+ "md-tata-ivoire": {
+  "id": "md-tata-ivoire",
+  "use": [
+   "accueil"
+  ],
+  "credit": "Max Divani Tata",
+  "alt": "Canapé d’angle Max Divani Tata en tissu brun, vu de trois quarts",
+  "source": "md-tata-ivoire.png",
+  "w": 3200,
+  "h": 2400,
+  "files": {
+   "600": "md-tata-ivoire-600.webp",
+   "900": "md-tata-ivoire-900.webp",
+   "1400": "md-tata-ivoire-1400.webp",
+   "2000": "md-tata-ivoire-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "md-tata-ivoire-600.avif",
+   "900": "md-tata-ivoire-900.avif",
+   "1100": "md-tata-ivoire-1100.avif",
+   "1400": "md-tata-ivoire-1400.avif",
+   "2000": "md-tata-ivoire-2000.avif"
+  },
+  "ratio": [
+   3200,
+   2400
+  ]
+ },
+ "gbo-margot-valonia": {
+  "id": "gbo-margot-valonia",
+  "use": [
+   "gbo-by-bauwens"
+  ],
+  "credit": "GBO by Bauwens",
+  "alt": "Chambre Margot en finition Valonia, avec commode à gauche, lit et chevet au centre et armoire à miroirs à droite.",
+  "source": "gbo-margot-valonia.jpg",
+  "w": 800,
+  "h": 533,
+  "files": {
+   "600": "gbo-margot-valonia-600.webp",
+   "800": "gbo-margot-valonia-800.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "gbo-margot-valonia-600.avif",
+   "800": "gbo-margot-valonia-800.avif"
+  },
+  "ratio": [
+   800,
+   533
+  ]
+ },
+ "cerata-rbt-celia": {
+  "id": "cerata-rbt-celia",
+  "use": [
+   "cerata"
+  ],
+  "credit": "De Eiken Zetel · Cerata",
+  "alt": "Table Cerata sur un pied noir croisé, entourée de six chaises Celia près d’une cheminée.",
+  "source": "cerata-rbt-celia.jpg",
+  "w": 3500,
+  "h": 3890,
+  "files": {
+   "600": "cerata-rbt-celia-600.webp",
+   "900": "cerata-rbt-celia-900.webp",
+   "1400": "cerata-rbt-celia-1400.webp",
+   "2000": "cerata-rbt-celia-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "cerata-rbt-celia-600.avif",
+   "900": "cerata-rbt-celia-900.avif",
+   "1100": "cerata-rbt-celia-1100.avif",
+   "1400": "cerata-rbt-celia-1400.avif",
+   "2000": "cerata-rbt-celia-2000.avif"
+  },
+  "ratio": [
+   3500,
+   3890
+  ]
+ },
+ "dez-relax-rachel": {
+  "id": "dez-relax-rachel",
+  "use": [
+   "de-eiken-zetel"
+  ],
+  "credit": "De Eiken Zetel",
+  "alt": "Fauteuil relax Rachel beige à dossier haut, télécommande dans la poche latérale.",
+  "source": "dez-relax-rachel.jpg",
+  "w": 3500,
+  "h": 4459,
+  "files": {
+   "600": "dez-relax-rachel-600.webp",
+   "900": "dez-relax-rachel-900.webp",
+   "1400": "dez-relax-rachel-1400.webp",
+   "2000": "dez-relax-rachel-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "dez-relax-rachel-600.avif",
+   "900": "dez-relax-rachel-900.avif",
+   "1100": "dez-relax-rachel-1100.avif",
+   "1400": "dez-relax-rachel-1400.avif",
+   "2000": "dez-relax-rachel-2000.avif"
+  },
+  "ratio": [
+   3500,
+   4459
+  ]
+ },
+ "staud-sinfonie-plus": {
+  "id": "staud-sinfonie-plus",
+  "use": [
+   "staud"
+  ],
+  "credit": "Staud",
+  "alt": "Armoire Staud Sinfonie Plus à trois portes coulissantes, avec un miroir central entre deux façades aspect bois clair.",
+  "source": "staud-sinfonie-plus.jpg",
+  "w": 4744,
+  "h": 3471,
+  "files": {
+   "600": "staud-sinfonie-plus-600.webp",
+   "900": "staud-sinfonie-plus-900.webp",
+   "1400": "staud-sinfonie-plus-1400.webp",
+   "2000": "staud-sinfonie-plus-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "staud-sinfonie-plus-600.avif",
+   "900": "staud-sinfonie-plus-900.avif",
+   "1100": "staud-sinfonie-plus-1100.avif",
+   "1400": "staud-sinfonie-plus-1400.avif",
+   "2000": "staud-sinfonie-plus-2000.avif"
+  },
+  "ratio": [
+   4744,
+   3471
+  ]
+ },
+ "mf-jane": {
+  "id": "mf-jane",
+  "use": [
+   "maxfurn"
+  ],
+  "credit": "Maxfurn",
+  "alt": "Quatre chaises Maxfurn Jane en tissu, de l’anthracite au beige clair, sur piètement noir.",
+  "source": "mf-jane.webp",
+  "w": 1400,
+  "h": 990,
+  "files": {
+   "600": "mf-jane-600.webp",
+   "900": "mf-jane-900.webp",
+   "1400": "mf-jane-1400.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "mf-jane-600.avif",
+   "900": "mf-jane-900.avif",
+   "1100": "mf-jane-1100.avif",
+   "1400": "mf-jane-1400.avif"
+  },
+  "ratio": [
+   1400,
+   990
+  ]
+ },
+ "mf-argentina": {
+  "id": "mf-argentina",
+  "use": [
+   "maxfurn"
+  ],
+  "credit": "Maxfurn",
+  "alt": "Trois chaises Maxfurn Argentina sans accoudoirs, sur piètement noir.",
+  "source": "mf-argentina.webp",
+  "w": 1400,
+  "h": 990,
+  "files": {
+   "600": "mf-argentina-600.webp",
+   "900": "mf-argentina-900.webp",
+   "1400": "mf-argentina-1400.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "mf-argentina-600.avif",
+   "900": "mf-argentina-900.avif",
+   "1100": "mf-argentina-1100.avif",
+   "1400": "mf-argentina-1400.avif"
+  },
+  "ratio": [
+   1400,
+   990
+  ]
+ },
+ "mf-raf": {
+  "id": "mf-raf",
+  "use": [
+   "maxfurn"
+  ],
+  "credit": "Maxfurn",
+  "alt": "Trois chaises Maxfurn Raf avec accoudoirs et roulettes, en tissus beige et brun.",
+  "source": "mf-raf.webp",
+  "w": 1400,
+  "h": 990,
+  "files": {
+   "600": "mf-raf-600.webp",
+   "900": "mf-raf-900.webp",
+   "1400": "mf-raf-1400.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "mf-raf-600.avif",
+   "900": "mf-raf-900.avif",
+   "1100": "mf-raf-1100.avif",
+   "1400": "mf-raf-1400.avif"
+  },
+  "ratio": [
+   1400,
+   990
+  ]
+ },
+ "mb-julia": {
+  "id": "mb-julia",
+  "use": [
+   "mobliberica"
+  ],
+  "credit": "Mobliberica · Julia",
+  "alt": "Table Julia de Mobliberica au plateau foncé, entourée de quatre chaises de couleurs différentes.",
+  "source": "mb-julia.jpg",
+  "w": 1250,
+  "h": 1000,
+  "files": {
+   "600": "mb-julia-600.webp",
+   "900": "mb-julia-900.webp",
+   "1250": "mb-julia-1250.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "mb-julia-600.avif",
+   "900": "mb-julia-900.avif",
+   "1100": "mb-julia-1100.avif",
+   "1250": "mb-julia-1250.avif"
+  },
+  "ratio": [
+   1250,
+   1000
+  ],
+  "og": "mb-julia-og.jpg"
+ },
+ "pf-vienna": {
+  "id": "pf-vienna",
+  "use": [
+   "tables-perfecta",
+   "catalogue-modele-perfecta-vienna"
+  ],
+  "credit": "Perfecta · Vienna",
+  "alt": "Table extensible Vienna de Perfecta, plateau rectangulaire foncé sur quatre pieds droits.",
+  "source": "pf-vienna.png",
+  "w": 516,
+  "h": 331,
+  "files": {
+   "516": "pf-vienna-516.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "516": "pf-vienna-516.avif"
+  },
+  "ratio": [
+   516,
+   331
+  ]
+ },
+ "pf-sunny": {
+  "id": "pf-sunny",
+  "use": [
+   "tables-perfecta",
+   "catalogue-modele-perfecta-sunny"
+  ],
+  "credit": "Perfecta · Sunny",
+  "alt": "Chaise Sunny de Perfecta avec assise foncée, dossier ajouré en haut et pieds noirs.",
+  "source": "pf-sunny.jpg",
+  "w": 1600,
+  "h": 1600,
+  "files": {
+   "600": "pf-sunny-600.webp",
+   "900": "pf-sunny-900.webp",
+   "1400": "pf-sunny-1400.webp",
+   "1600": "pf-sunny-1600.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "pf-sunny-600.avif",
+   "900": "pf-sunny-900.avif",
+   "1100": "pf-sunny-1100.avif",
+   "1400": "pf-sunny-1400.avif",
+   "1600": "pf-sunny-1600.avif"
+  },
+  "ratio": [
+   1600,
+   1600
+  ]
+ },
+ "pf-bar-claudio": {
+  "id": "pf-bar-claudio",
+  "use": [
+   "tables-perfecta",
+   "catalogue-modele-perfecta-bar-claudio"
+  ],
+  "credit": "Perfecta · BarClaudio",
+  "alt": "Tabouret BarClaudio de Perfecta avec coque, pieds noirs et repose-pieds.",
+  "source": "pf-bar-claudio.jpg",
+  "w": 1600,
+  "h": 1600,
+  "files": {
+   "600": "pf-bar-claudio-600.webp",
+   "900": "pf-bar-claudio-900.webp",
+   "1400": "pf-bar-claudio-1400.webp",
+   "1600": "pf-bar-claudio-1600.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "pf-bar-claudio-600.avif",
+   "900": "pf-bar-claudio-900.avif",
+   "1100": "pf-bar-claudio-1100.avif",
+   "1400": "pf-bar-claudio-1400.avif",
+   "1600": "pf-bar-claudio-1600.avif"
+  },
+  "ratio": [
+   1600,
+   1600
   ]
  }
 }

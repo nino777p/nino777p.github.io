@@ -6,109 +6,91 @@ Adresse de la page : https://fony.be/literie
 
 (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
 
+1. [Accueil](https://fony.be/)
+2. Literie
+
 [Espace nuit](https://fony.be/espace-nuit) · Literie
 
 # Literie
 
-En Hainaut, près de Binche : boxsprings belges, fixes ou électriques, matelas et sommiers à essayer au magasin.
+Matelas, sommiers et boxsprings fixes ou électriques.
 
-- Des couchages à essayer allongé
-- Du lundi au samedi, avec ou sans rendez-vous
+[(Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)](https://fony.be/literie-boxspring-fixe-electrique)
+
+Velda
+
+## Quelques modèles Velda.
+
+[Boxspring fixe ou électrique](https://fony.be/literie-boxspring-fixe-electrique)
+
+Tissu chiné et tête de lit arrondie.
+
+[(Photo : Tête de lit Fly en tissu, avec sa poche latérale où glisser un magazine)](https://fony.be/literie-boxspring-fixe-electrique#a-deux)
+
+À deux
+
+## L’un lit, l’autre dort.
+
+[Voir comment chacun règle son côté](https://fony.be/literie-boxspring-fixe-electrique#a-deux)
+
+Le Fly : une poche dans la tête de lit, pour le livre du soir.
 
 Par où commencer
 
 ## Qu’est-ce qui vous amène ?
 
-- (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Je change de matelas](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Je veux tout le couchage](https://fony.be/literie-boxspring-fixe-electrique) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Je garde mon lit, je change le sommier](https://fony.be/literie-sommiers) (Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
 
-  Le matelas
+Les marques
 
-  ### [Je change de matelas](https://fony.be/literie-choisir-matelas)
+## Quatre fabricants de literie.
 
-  Bien choisir son matelas →
-- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+- ### Velda
 
-  Le boxspring
+  Fabriqués en Belgique.
+- ### Van Landschoot
 
-  ### [Je veux tout le couchage](https://fony.be/literie-boxspring-fixe-electrique)
+  Les boxsprings Axelsson, fabriqués en Belgique.
+- ### Polypreen
 
-  Fixe ou électrique →
-- (Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
+  Matelas, sommiers à lattes et boxsprings fabriqués à Lommel, en Belgique.
+- ### Stanford Bedding
 
-  Le sommier
+Au Catalogue
 
-  ### [Je garde mon lit, je change le sommier](https://fony.be/literie-sommiers)
+## Matelas et boxspring
 
-  Le sommier à lattes →
+- [(Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
 
-Au Catalogue : [matelas Van Landschoot Superqueen](https://fony.be/catalogue-modele-van-landschoot-superqueen) · [boxspring Velda Imagine](https://fony.be/catalogue-modele-imagine) · [Voir la literie au Catalogue](https://fony.be/catalogue#rayon=Literie)
+  ### Matelas Superqueen](https://fony.be/catalogue-modele-van-landschoot-superqueen)
+- [(Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
 
-À l’intérieur
+  ### Boxspring Imagine](https://fony.be/catalogue-modele-imagine)
+- [(Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
 
-## Ce que vous sentirez, couche après couche.
+  ### Toute la literie](https://fony.be/catalogue#rayon=Literie)
 
 (Photo : Coupe d’un matelas à ressorts ensachés, couche par couche)
 
 Modélisation 3D de principe, d’après les matelas à ressorts ensachés Eclipse et Superqueen de Van Landschoot. Ce n’est pas la photo d’un modèle.
 
-### Le matelas
+À l’intérieur · Le matelas
 
-1. ####
+## Ce que vous sentirez, couche après couche.
 
-   Matelassée, elle s’enlève et se lave.
-
-   En détail
-
-   Une bande d’aération court sur le côté.
-2. ####
-
-   C’est elle que vous sentez en vous allongeant.
-
-   En détail
-
-   Quelques centimètres posés sur les ressorts : mousse à froid, latex ou mousse à gel.
-3. ####
-
-   Chaque ressort réagit séparément : l’épaule n’est pas portée comme le bassin.
-
-   En détail
-
-   Des ressorts ensachés, chacun dans sa poche, répartis en sept zones.
-4. ####
-
-   Le même matelas ne donne pas la même sensation sur des lattes et sur une base à ressorts.
-
-[Bien choisir son matelas →](https://fony.be/literie-choisir-matelas)
+[Bien choisir son matelas](https://fony.be/literie-choisir-matelas)
 
 (Photo : Un boxspring : le matelas, la base et les pieds)
 
 Modélisation 3D de principe d’un boxspring. Ce n’est pas la photo d’un modèle.
 
-### Le boxspring
+À l’intérieur · Le boxspring
 
-1. ####
+## Le matelas, la base et les pieds.
 
-   Il se choisit allongé : c’est lui qui fait la sensation du lit.
-
-   En détail
-
-   À ressorts ensachés ou en mousse, avec plusieurs accueils.
-2. ####
-
-   Elle n’est pas qu’un support : fixe ou électrique, c’est la première question que nous vous poserons.
-
-   En détail
-
-   Chez Axelsson, elle existe en plusieurs hauteurs, avec deux types de ressorts.
-3. ####
-
-   Ils règlent la hauteur du couchage et l’allure de la chambre.
-
-   En détail
-
-   Six modèles en métal, de 12 à 20 cm.
-
-[Boxspring fixe ou électrique →](https://fony.be/literie-boxspring-fixe-electrique)
+[Boxspring fixe ou électrique ?](https://fony.be/literie-boxspring-fixe-electrique)
 
 Avant de venir
 
@@ -126,126 +108,84 @@ Vos réponses forment un résumé à montrer au magasin. Rien n’est envoyé ni
 
 Votre résumé
 
-[Venir l’essayer →](https://fony.be/literie#visite)
-
-(Photo : Tête de lit Fly en tissu, avec sa poche latérale où glisser un magazine)
-
-Conseils
-
-## L’un lit, *l’autre dort.*
-
-Avec deux éléments réglables séparément, vous pouvez lire le dos relevé pendant que l’autre dort à plat.
-
-[Voir comment chacun règle son côté →](https://fony.be/literie-boxspring-fixe-electrique#a-deux)
-
-Au magasin
-
-## Quatre fabricants de literie.
-
-Les modèles exposés se déclinent en d’autres tailles, tissus, coloris, têtes de lit et pieds.
-
-- ### Velda
-
-  Fabriqués en Belgique. Au magasin, découvrez notamment le Fly et l’Imagine, en version fixe ou électrique, dans les configurations proposées par le fabricant.
-- ### Van Landschoot
-
-  Les boxsprings Axelsson, fabriqués en Belgique.
-- ### Polypreen
-
-  Matelas, sommiers à lattes et boxsprings fabriqués à Lommel, en Belgique.
-- ### Stanford Bedding
-
-  Boxsprings, lits et matelas au design belge, aux lignes simples et intemporelles. Les lits et les boxsprings sont fabriqués à la main.
-
-Velda
-
-## Quelques modèles Velda.
-
-Tissus, têtes de lit, pieds et fonctions : composez votre couchage selon les options disponibles. Les modèles exposés se voient et s’essaient au magasin.
-
-- (Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
-
-  Un boxspring aux lignes nettes, pieds métal.
-- (Photo : Tête de lit Fly en tissu, avec sa poche latérale où glisser un magazine)
-
-  Le Fly : une poche dans la tête de lit, pour le livre du soir.
-- (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
-
-  Tissu chiné et tête de lit arrondie.
+[Venir l’essayer](https://fony.be/literie#visite)
 
 Canapés-lits
 
 ## Un vrai canapé le jour, un vrai lit la nuit.
 
-Trois fabricants, pour la chambre d’amis ou le séjour qui accueille un invité. Les modèles ont [leur page](https://fony.be/canapes-lits).
+- [Les canapés-lits](https://fony.be/canapes-lits) (Photo : Canapé-lit Diva Divani Long Beach en tissu beige, fermé, aux accoudoirs arrondis, mis en ambiance dans un salon clair)
 
 - ### Confortplus
-
-  Trois collections de canapés-lits et quatre hauteurs de matelas : 14, 16, 18 et 19 cm. Le revêtement et les détails se personnalisent.
 
   [Le site de Confortplus](https://confortplus.it/fre/canapes-lit)
 - ### Vitarelax
 
-  Des canapés-lits fabriqués en Italie, plus de 300 tissus au choix. Le modèle, la couleur et les dimensions se choisissent.
-
   [Le site de Vitarelax](https://www.vitarelax.it/fr/catalogue-produits/canapes/canapes-lits/)
 - ### Diva Divani
 
-  Un spécialiste du canapé et du fauteuil rembourrés, qui réalise toutes les étapes de fabrication dans sa propre usine. Confort, moelleux et soin des détails guident chaque modèle, avec une attention particulière au choix des matériaux. Revêtements en tissu, microfibre ou cuir véritable.
-
   [Le site de Diva Divani](https://www.divadivani.com/fr/)
-
-(Photo : Chambre Tomasella Corinto : lit tapissé et chevets assortis)
 
 Autour du lit
 
 ## Cadre de lit, chevets, armoires.
 
-Le cadre et la tête de lit se choisissent avec les chevets et les rangements, dans des finitions qui s’accordent : ils ont leur page.
-
-Le lit, puis la chambre : les deux sont réunis dans l’[espace nuit](https://fony.be/espace-nuit).
-
-[Voir la chambre](https://fony.be/chambre)
-
-Vos questions
-
-## Avant de choisir.
-
-### Peut-on essayer un matelas ou un boxspring avant de l’acheter ?
-
-Oui. Plusieurs couchages sont installés au magasin : allongez-vous, sans rendez-vous, et comparez.
-
-### Livrez-vous et installez-vous la literie ?
-
-Oui, la livraison et l’installation sont assurées par nos soins, à [Binche](https://fony.be/magasin-meubles-binche), à [La Louvière](https://fony.be/magasin-meubles-la-louviere), à [Thuin](https://fony.be/magasin-meubles-thuin-beaumont) et dans [les localités voisines](https://fony.be/magasin-meubles-pres-de-chez-vous).
+- [La chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [L’espace nuit](https://fony.be/espace-nuit) (Photo : Chambre Tomasella ouverte sur le jardin, lit bas et chevets)
 
 Conseils
 
 ## Pour préparer votre visite.
 
-- ### Quelle taille de lit pour ma chambre ?
+- [Tous nos conseils literie](https://fony.be/literie-conseils) (Photo : Chambre Tomasella : lit en bois et dressing ouvert derrière)
+- [Quelle taille de lit pour ma chambre ?](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
 
-  140, 160 ou 180 cm : ce que ça change.
+Vos questions
 
-  [Lire le guide](https://fony.be/conseils-taille-lit-chambre)
+## Bien choisir sa literie.
 
-## Venez essayer nos matelas et boxsprings.
+### Que montre la coupe du matelas ?
 
-Allongez-vous dans votre position habituelle : c’est le test le plus fiable. Notre magasin de literie, à Leval-Trahegnies (Binche), vous accueille sans rendez-vous, à quelques minutes d’[Anderlues](https://fony.be/magasin-meubles-anderlues), à un quart d’heure de [La Louvière](https://fony.be/magasin-meubles-la-louviere) et moins de trente minutes de [Mons](https://fony.be/magasin-meubles-mons). Parking facile d’accès.
+Sur cet exemple inspiré des modèles Eclipse et Superqueen, la couche d’accueil recouvre des ressorts ensachés répartis en sept zones. La sensation dépend aussi du sommier. Consultez notre [guide pour choisir votre matelas](https://fony.be/literie-choisir-matelas).
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+### Comment choisir entre un boxspring fixe et un modèle électrique ?
+
+Sur les versions électriques, vous pouvez relever la tête ou les jambes. Selon la configuration, Velda propose Fly et Imagine en version fixe ou électrique. Consultez notre [guide du boxspring](https://fony.be/literie-boxspring-fixe-electrique).
+
+### Comment régler la hauteur d’un boxspring Axelsson ?
+
+Additionnez la hauteur de la base, celle du matelas et celle des pieds. Chez Axelsson, la base existe en plusieurs hauteurs, avec deux types de ressorts. Les pieds, six modèles en métal de 12 à 20 cm, changent aussi la hauteur du couchage.
+
+### Que signifie « design belge » chez Stanford Bedding ?
+
+La mention concerne le dessin des matelas, des lits et des boxsprings. Les lits et les boxsprings sont fabriqués à la main.
+
+### Comment comparer les canapés-lits ?
+
+Confortplus propose quatre hauteurs de matelas : 14, 16, 18 et 19 cm. Vitarelax fabrique en Italie et propose plus de 300 tissus. Diva Divani réalise toutes les étapes de fabrication dans sa propre usine : comparez tissu, microfibre et cuir. Retrouvez les [canapés-lits](https://fony.be/canapes-lits).
+
+### Où livrez-vous la literie ?
+
+Notre équipe livre et installe la literie à [Binche](https://fony.be/magasin-meubles-binche), à La Louvière, à [Thuin](https://fony.be/magasin-meubles-thuin-beaumont) et dans [les localités voisines](https://fony.be/magasin-meubles-pres-de-chez-vous).
+
+## Préparez votre visite à Leval-Trahegnies.
+
+Consultez le trajet depuis [Anderlues](https://fony.be/magasin-meubles-anderlues), [La Louvière](https://fony.be/magasin-meubles-la-louviere) ou [Mons](https://fony.be/magasin-meubles-mons).
+
+- Du lundi au samedi, avec ou sans rendez-vous
+
+[Mon projet](https://fony.be/magasin-contact?projet=chambre&besoin=literie#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/literie%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie)
-- [E-mail](mailto:?subject=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20literie%20pr%C3%A8s%20de%20Binche%20et%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

@@ -14,8 +14,6 @@ Espace literie
 
 Il reste une bonne base. Au magasin, nous en proposons en version fixe ou électrique.
 
-[Venir les essayer](https://fony.be/literie-sommiers#visite)
-
 Le sommier
 
 ## Une base qui a fait ses preuves.
@@ -30,7 +28,7 @@ Le sommier
 
   Mesurez la largeur et la longueur intérieures du cadre. Prenez aussi une photo des appuis qui portent le sommier et notez la référence de votre matelas. Avec ces éléments, nous pourrons vérifier quel sommier convient.
 
-(Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
+[(Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)](https://fony.be/literie-boxspring-fixe-electrique)
 
 Notre conseil
 
@@ -40,23 +38,38 @@ Sa base à ressorts fait partie du couchage et travaille avec le matelas. Et il 
 
 [Boxspring fixe ou électrique](https://fony.be/literie-boxspring-fixe-electrique)
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [La literie : Matelas, sommiers et boxsprings.](https://fony.be/literie) (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
+- [La chambre : Lits, chevets, armoires et dressings.](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Bien choisir son matelas : Matières, fermeté, taille : les questions à se poser.](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Quelle taille de lit pour ma chambre ? : 140, 160 ou 180 cm : ce que ça change.](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
+
 ## Venez comparer sommier et boxspring.
 
 Allongez-vous sur les deux, dans votre position habituelle : la différence se sent mieux qu’elle ne se lit. Notre magasin vous accueille avec ou sans rendez-vous, à Leval-Trahegnies (Binche). Parking facile d’accès.
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=chambre&besoin=literie-sommiers#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/literie-sommiers%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Sommier%20%C3%A0%20lattes%20fixe%20ou%20%C3%A9lectrique%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-sommiers)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-sommiers)
-- [E-mail](mailto:?subject=Sommier%20%C3%A0%20lattes%20fixe%20ou%20%C3%A9lectrique%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-sommiers)
+- [Partager sur WhatsApp](https://wa.me/?text=Sommier%20%C3%A0%20lattes%20fixe%20ou%20%C3%A9lectrique%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-sommiers)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-sommiers)
+- [Envoyer par E-mail](mailto:?subject=Sommier%20%C3%A0%20lattes%20fixe%20ou%20%C3%A9lectrique%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-sommiers)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

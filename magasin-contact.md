@@ -1,6 +1,6 @@
 # Horaires, adresse et itinéraire — Fony Meubles à Binche
 
-> Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies, entre Binche et La Louvière. Ouvert du lundi au samedi, parking. Préparez votre visite.
+> Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies, entre Binche et La Louvière. Horaires, parking et itinéraire pour préparer votre visite.
 
 Adresse de la page : https://fony.be/magasin-contact
 
@@ -11,15 +11,26 @@ Depuis 1991
 
 # Votre magasin à Leval-Trahegnies.
 
-FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez notre showroom sur la route de Charleroi, entre Binche et La Louvière, du lundi au samedi.
+Route de Charleroi 160/1
+7134 Leval-Trahegnies [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+
+Lun.
+:   13h30 – 18h30
+
+Mar.–sam.
+:   10h30 – 18h30
+
+Dim.
+:   Fermé
+
+FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez-nous à Leval-Trahegnies, entre Binche et La Louvière.
 
 [Mon projet](https://fony.be/magasin-contact#visite) [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.) [Appeler](tel:+3264460772)
 
 ## Infos pratiques
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30
@@ -52,11 +63,11 @@ Notre équipe vous renseigne au magasin sur les modalités de paiement.
 
 ### Pour venir
 
-Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous), ou directement depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), [Mons](https://fony.be/magasin-meubles-mons), [Thuin et Beaumont](https://fony.be/magasin-meubles-thuin-beaumont).
+Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous), ou directement depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), [Mons](https://fony.be/magasin-meubles-mons), Thuin et Beaumont.
 
 ### Sur place
 
-Essayez nos salons, fauteuils relax et couchages, comparez les matières et manipulez les tables à rallonge exposées. Notre équipe vous présente aussi les collections disponibles sur commande. Une partie vient de nos [fabricants italiens](https://fony.be/meubles-italiens).
+Essayez nos salons, fauteuils relax et couchages, comparez les matières et découvrez le fonctionnement des tables à rallonge. Notre équipe vous présente aussi les collections disponibles sur commande. Une partie vient de nos [fabricants italiens](https://fony.be/meubles-italiens).
 
 [Ouvrir dans Google Maps](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
@@ -64,7 +75,7 @@ Avis clients
 
 ## Ce que nos clients en disent.
 
-[4,6/5 ★★★★★ 85 avis Google ↗](https://maps.google.com/?cid=16578439565149159556)
+[4,6 ★ · avis Google ↗  (note sur 5, nouvel onglet)](https://maps.google.com/?cid=16578439565149159556)
 
 - > « Parfait de A à Z, accueil, service, gentillesse, choix des produits, qualité des meubles et livraison parfaite, allez y les yeux fermés ! »
 
@@ -86,15 +97,21 @@ Non, venez librement pendant les heures d’ouverture. Pour une cuisine ou un pr
 
 ### Jusqu’où livrez-vous ?
 
-Nous livrons et installons nous-mêmes à Binche, La Louvière, Charleroi et Mons, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Livraison comprise. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
+Nous livrons et installons nous-mêmes à Binche, La Louvière, Mons, Charleroi et ses environs, ainsi qu’ailleurs dans le Hainaut, en province de Namur et à Nivelles, en Brabant wallon. Livraison comprise. Nous livrons aussi dans le nord de la France, près de la frontière ; ailleurs en Belgique, dont Bruxelles : sur demande. Voir [les trajets et la livraison près de chez vous](https://fony.be/magasin-meubles-pres-de-chez-vous).
+
+### Quels délais de livraison ?
+
+Comptez 8 à 10 semaines pour un modèle commandé. Certains canapés en stock sont livrés en deux semaines.
+
+### Un souci après la livraison ?
+
+Écrivez-nous à [info@fony.be](mailto:info@fony.be), avec une photo si possible. La garantie légale de deux ans s’applique.
 
 Mon projet
 
 ## Préparons votre visite.
 
-Un modèle en tête ? Indiquez son nom, votre besoin et vos dimensions : nous vous répondons ou nous convenons d’un rendez-vous pour préparer votre visite.
-
-- Si vous les avez : les dimensions utiles (largeur, hauteur, profondeur).
+Parlez-nous de votre projet pour un conseil ou un rendez-vous.
 
 Vous pouvez aussi nous écrire à [info@fony.be](mailto:info@fony.be) ou sur [WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.).
 

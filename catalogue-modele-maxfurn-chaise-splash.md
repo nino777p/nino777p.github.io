@@ -6,4 +6,4 @@ Chaise de salle à manger en tissu. Pieds noirs.
 
 ## Configurations et dimensions
 
-- Luxor Cognac · H 87 × L 54 × P 62 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-splash&variante=348400001)
+- Luxor Cognac · H 87 × L 54 × P 62 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-splash&variante=luxor-cognac-pieds-noirs)

@@ -15,61 +15,29 @@ Rangements et aménagement
 
 Où poser les manteaux en rentrant ? Comment ranger jusqu’au fond de la chambre ? Commençons par l’endroit où la place vous manque.
 
-[Voir les rangements](https://fony.be/rangements#pieces) [Parler de mon projet](https://fony.be/magasin-contact?projet=sur-mesure#visite)
+[Explorer les pièces](https://fony.be/rangements#pieces)
 
-- Mesures chez vous si vous le souhaitez
-- Projection 3D pour un aménagement
-- Première visite et conseil offerts
-
-## Quelle place voulez-vous aménager ?
-
-- (Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
-
-  ### [Un dressing dans la chambre](https://fony.be/sur-mesure#explorer-dressing)
-
-  Laisser la place de s’habiller, même lorsque les tiroirs sont ouverts.
-
-  Organiser mon dressing →
-- (Photo : Vestiaire d’entrée Tomasella avec miroir rond et penderie ouverte)
-
-  ### [Un placard d’entrée](https://fony.be/rangements#entree)
-
-  Déposer son sac et suspendre sa veste dès qu’on rentre.
-
-  Voir le placard d’entrée →
-- (Photo : Portes et tiroirs Tomasella logés sous les marches d’un escalier)
-
-  ### [Un placard sous escalier](https://fony.be/rangements#escalier)
-
-  Récupérer la place sous les premières marches.
-
-  Explorer le dessous de l’escalier →
-
-(Photo : Rangements Tomasella intégrés sous un escalier, dans un séjour clair)
+[(Photo : Rangements Tomasella intégrés sous un escalier, dans un séjour clair)](https://fony.be/tomasella#logica-plus)
 
 Placard sous escalier
 
 ## Même les premières marches servent.
 
-Côté séjour, les portes suivent la montée de l’escalier. Avant de choisir un tiroir, regardez jusqu’où il pourra sortir dans le passage.
-
 [Découvrir les rangements Logica Plus+](https://fony.be/tomasella#logica-plus)
 
-Logica Plus+ 06.A de Tomasella. Cet exemple mesure 422 cm de large et 62 cm de profondeur. Sa hauteur passe de 270 à 48 cm.
+Logica Plus+ de Tomasella.
 
-(Photo : Entrée Tomasella : armoires vertes, niche éclairée et portemanteau)
+[(Photo : Entrée Tomasella : armoires vertes, niche éclairée et portemanteau)](https://fony.be/tomasella#logica-plus)
 
 Placard d’entrée
 
 ## Une place pour les manteaux et les clés.
 
-Entre les armoires, un banc permet de s’asseoir pour enlever ses chaussures. À côté, le petit meuble sous le miroir laisse les clés à portée de main.
-
 [Voir le système de rangement de cette entrée](https://fony.be/tomasella#logica-plus)
 
 Composition d’entrée Logica Plus+ 05.A avec miroir Bolle. Photo Tomasella.
 
-(Photo : Mur d’armoires Tomasella qui cache une buanderie)
+[(Photo : Mur d’armoires Tomasella qui cache une buanderie)](https://fony.be/rangements#interieurs)
 
 Derrière les portes
 
@@ -79,101 +47,109 @@ Derrière les portes
 
 Buanderie Logica Plus+ 11.A. Photo Tomasella.
 
+Dans cet univers
+
+## Quelle place voulez-vous aménager ?
+
+- [(Photo : Dressing ouvert Tomasella : penderies et tiroirs en bois chaud)
+
+  ### Dressing
+
+  Penderies et tiroirs à portée de main.](https://fony.be/sur-mesure#explorer-dressing)
+- [(Photo : Mur de rangements Tomasella avec vitrines, derrière une table de repas)
+
+  ### Sur mesure](https://fony.be/sur-mesure)
+- [(Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+
+  ### Meubles TV et bibliothèques](https://fony.be/living)
+- [(Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
+
+  ### Chambre](https://fony.be/chambre)
+
 À l’intérieur
 
 ## Chaque chose a sa place.
 
 - (Photo : Portes et tiroirs Tomasella logés sous les marches d’un escalier)
-
-  Sous les marches
 - (Photo : Vestiaire d’entrée Tomasella avec miroir rond et penderie ouverte)
-
-  Le vestiaire
 - (Photo : Armoire Tomasella ouverte sur une machine à laver et des étagères)
-
-  Le linge
-
-  La porte ouverte laisse apparaître le lave-linge et les étagères de la composition 11.A.
 - (Photo : Armoire Tomasella ouverte : penderie, miroir et étagères)
 
-  La penderie
+## Chez nos clients
 
-Données pratiques · Modules ou sur mesure
+- [Séjour · Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath) (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
 
-Par où commencer
+Autour
 
-## Des modules ou une fabrication à vos mesures ?
+## Pour le reste de la maison.
 
-La forme du mur, la profondeur disponible et ce que vous voulez ranger orientent le choix.
-
-- ### Un mur à composer
-
-  Les systèmes modulables [Tomasella](https://fony.be/tomasella), fabriqués en Italie, se combinent pour s’ajuster à votre mur : armoires, dressings, compositions de séjour. Découvrez aussi nos autres [marques italiennes](https://fony.be/meubles-italiens). Portes battantes ou coulissantes, dressing ouvert, compartiments : vous choisissez la façade et l’organisation intérieure selon ce que vous souhaitez ranger.
-- ### Une pente, un recoin
-
-  Quand les modules ne couvrent pas une pente ou un recoin, notre atelier partenaire en Belgique fabrique la pièce unique : formes atypiques, matériaux choisis avec vous. Notre page [Sur mesure](https://fony.be/sur-mesure) montre ce que nous réalisons : sous-pente, entrée et hall, dessous d’escalier.
-- ### Dans le séjour
-
-  Meuble TV, bibliothèque et buffet se composent module par module : l’écran, la box et les câbles trouvent leur place, les niches ouvertes mettent le reste en valeur. Ces compositions sont détaillées dans la rubrique [Séjour](https://fony.be/living) ; [le récit d’un séjour](https://fony.be/realisation-sejour-goliath), dans nos réalisations, en montre une terminée.
-- ### Dans la chambre
-
-  Armoires et garde-robes s’accordent au lit et aux chevets, dans des finitions coordonnées selon les collections. Côté [chambre](https://fony.be/chambre), vous trouverez aussi les armoires à portes coulissantes Sinfonie, de Staud, dont la largeur, la hauteur et la profondeur se choisissent.
-
-De la première visite à l’installation
-
-Votre projet
-
-## De la première visite à l’installation.
-
-- ### Ce qu’il faut apporter
-
-  Les cotes du mur (largeur, hauteur et profondeur), une photo et une idée de ce que vous voulez ranger. Sans mesures, nous pouvons venir les relever chez vous, si vous le souhaitez.
-- ### Voir avant de commander
-
-  Nous préparons une projection 3D de votre aménagement : vous voyez les volumes, les façades et les teintes avant de décider. Les matières (bois, laques mates et décors) se comparent au magasin.
-- ### La livraison et l’installation
-
-  La livraison est assurée par nos soins, finitions comprises. Et vous pouvez assortir le sur mesure à vos meubles existants : nous partons de ce que vous avez déjà.
-
-Vous êtes professionnel ? Nous aménageons aussi vos espaces : voyez l’[espace pro](https://fony.be/espace-pro). Pour le reste de la maison : l’[espace de vie](https://fony.be/espace-de-vie) et l’[espace nuit](https://fony.be/espace-nuit).
+- [Espace jour](https://fony.be/espace-de-vie) (Photo : Grande pièce de vie Tomasella : table de repas, salon et boiseries)
+- [Espace nuit](https://fony.be/espace-nuit) (Photo : Chambre Tomasella ouverte sur le jardin, lit bas et chevets)
 
 Conseils
 
 ## Pour préparer votre visite.
 
-- ### Quelle profondeur pour un dressing ?
+- [Quelle profondeur pour un dressing ?](https://fony.be/conseils-profondeur-dressing) (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
+- [Que ranger sous un escalier ?](https://fony.be/conseils-placard-sous-escalier) (Photo : Rangements Tomasella intégrés sous un escalier, dans un séjour clair)
+- [Comment mesurer sa pièce ?](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
 
-  Les repères avant de dessiner le rangement.
+Vos questions
 
-  [Lire le guide](https://fony.be/conseils-profondeur-dressing)
-- ### Que ranger sous un escalier ?
+## Choisir un rangement.
 
-  Un aspirateur, des chaussures ou une penderie occupent la pente différemment.
+### Quelles sont les dimensions du placard sous l’escalier en photo ?
 
-  [Essayer chez moi](https://fony.be/conseils-placard-sous-escalier)
-- ### Comment mesurer sa pièce ?
+Cet exemple [Logica Plus+ de Tomasella](https://fony.be/tomasella#logica-plus) mesure 422 cm de large et 62 cm de profondeur. Sa hauteur passe de 270 à 48 cm. Les mesures de votre escalier détermineront votre projet.
 
-  Les mesures et les photos à apporter.
+### Quelle solution choisir pour une entrée en angle ?
 
-  [Lire le guide](https://fony.be/conseils-mesurer-sa-piece)
+Sur un mur droit, comparez les modules [Tomasella](https://fony.be/tomasella) et nos [autres marques italiennes](https://fony.be/meubles-italiens). Si la pente ou le recoin l’exige, notre atelier partenaire en Belgique réalise une pièce [sur mesure](https://fony.be/sur-mesure).
+
+### Que peut-on ranger autour du téléviseur ?
+
+Prévoyez une niche pour la box et un passage pour les câbles. Notre rubrique [Séjour](https://fony.be/living) et [ce projet terminé](https://fony.be/realisation-sejour-goliath) montrent comment intégrer bibliothèque et buffet.
+
+### Peut-on assortir l’armoire au lit ?
+
+Selon la collection, l’armoire reprend les finitions du lit et des chevets. Dans la rubrique [Chambre](https://fony.be/chambre), les armoires coulissantes Sinfonie Plus de Staud se déclinent en plusieurs largeurs, hauteurs et profondeurs.
+
+Vos questions
+
+## Mesures et installation.
+
+### Quelles mesures prendre dans l’entrée ?
+
+Relevez la largeur et la hauteur du mur. Mesurez la profondeur disponible une fois la porte ouverte. Nous pouvons aussi prendre les mesures chez vous.
+
+### Comment vérifier les volumes avant de commander ?
+
+Notre projection 3D permet de voir les façades et les volumes. Comparez ensuite le bois, les laques mates et les décors avec une photo des meubles à conserver.
+
+### Qui assure la livraison et les finitions ?
+
+Notre équipe livre et installe votre aménagement, finitions comprises. Pour un local professionnel, consultez l’[Espace pro](https://fony.be/espace-pro).
 
 ## Et chez vous, que faut-il ranger ?
 
-Une photo prise depuis la porte aide à voir le mur et le passage. Apportez-la au magasin avec quelques mesures et dites-nous ce qui prend le plus de place chez vous.
+Apportez une photo prise depuis la porte et les dimensions de l’objet le plus encombrant.
 
-[Mon projet](https://fony.be/magasin-contact?projet=sur-mesure#visite)
+- Mesures chez vous si vous le souhaitez
+- Projection 3D pour un aménagement
+- Première visite et conseil offerts
+
+[Mon projet](https://fony.be/magasin-contact?projet=sur-mesure&besoin=rangements#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/rangements%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/rangements)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/rangements)
-- [E-mail](mailto:?subject=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/rangements)
+- [Partager sur WhatsApp](https://wa.me/?text=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/rangements)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/rangements)
+- [Envoyer par E-mail](mailto:?subject=Placards%20d%E2%80%99entr%C3%A9e%20et%20rangements%20sous%20escalier%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/rangements)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

@@ -14,13 +14,17 @@ Conseils · Salon
 
 Pour poser une tasse, vous tendez la main. Pour jouer aux cartes, vous vous penchez vers le milieu. Lequel de ces gestes revient le plus souvent chez vous ?
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-basse-taille-hauteur)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-basse-taille-hauteur)
-- [E-mail](mailto:?subject=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [Partager sur WhatsApp](https://wa.me/?text=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+- [Envoyer par E-mail](mailto:?subject=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-basse-taille-hauteur)
+
+Dans ce guide
+
+1. [La bonne hauteur se mesure depuis votre place](https://fony.be/conseils-table-basse-taille-hauteur#reperes)
+2. [Quelle longueur devant un canapé droit ?](https://fony.be/conseils-table-basse-taille-hauteur#essai)
+3. [Une grande table, ou deux petites ?](https://fony.be/conseils-table-basse-taille-hauteur#formes)
 
 (Photo : Table basse carrée Mobliberica au plateau clair, posée sur un tapis devant un canapé)
 
@@ -44,7 +48,22 @@ Si la table sert aux jeux de société, sortez votre jeu préféré et dépliez 
 
 Un dernier détail pour un canapé relax. Relevez le repose-pieds jusqu’à votre position de lecture et regardez où pourrait rester la table. Si vous deviez la pousser chaque soir, essayez une petite table en bout de canapé, du côté de l’accoudoir. Votre livre reste à portée de main, même quand vous allongez les jambes.
 
-[Voir les salons](https://fony.be/salon)
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+- [Canapés relax électriques : Max Divani et Nicoletti, à comparer.](https://fony.be/salon-canapes-relax-electriques) (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Créer un coin lecture dans le salon : Le fauteuil, la lampe et la place autour.](https://fony.be/conseils-coin-lecture-salon) (Photo : Fauteuil bleu et lampe de lecture près d’une baie vitrée, à côté d’un meuble TV Tomasella)
+- [Quelle taille de canapé pour mon salon ? : Le tracé au sol à faire avant de venir.](https://fony.be/conseils-taille-canape-salon) (Photo : Séjour Tomasella : canapé d’angle clair, table basse et composition murale)
+- [Choisir un canapé confortable : Ce qu’il faut vérifier, assis.](https://fony.be/conseils-choisir-canape-confortable) (Photo : Canapé Max Divani Zebra en tissu gris, têtière relevée, vu de face)
 
 ## Venez avec une photo de votre salon.
 
@@ -54,15 +73,8 @@ Avec la photo et la hauteur d’assise de votre canapé, nous comparons les tabl
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-table-basse-taille-hauteur%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-basse-taille-hauteur)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-basse-taille-hauteur)
-- [E-mail](mailto:?subject=Table%20basse%20%3A%20quelle%20taille%2C%20quelle%20hauteur%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-basse-taille-hauteur)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

@@ -14,30 +14,25 @@ Salons fabriqués en Italie
 
 Découvrez Memphis et Oakland, deux canapés relax fabriqués en Italie. Selon la version, les réglages électriques incluent la têtière et le soutien lombaire.
 
-[Mon projet salon](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Les modèles
 
 ## Memphis et Oakland.
 
-1. (Photo : Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise)
+- [(Photo : Le canapé Nicoletti Memphis, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise)
 
-   01
+  ### Nicoletti Memphis](https://fony.be/salon-nicoletti-memphis)
+- [(Photo : Canapé blanc Nicoletti Oakland, une place ouverte à côté d’un canapé gris.)
 
-   ### Nicoletti Memphis
+  ### Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
 
-   Un canapé relax aux lignes droites, avec têtières réglables et commande intégrée à l’accoudoir. Il se compose à la carte, du fauteuil à l’angle, en cuir fin, en tissu ou en microfibre.
+Voir aussi
 
-   [Dimensions et versions de Nicoletti Memphis](https://fony.be/salon-nicoletti-memphis)
-2. (Photo : Canapé relax blanc, une place ouverte, à côté d’un canapé deux places en tissu gris)
+## D’autres façons de chercher.
 
-   02
-
-   ### Nicoletti Oakland
-
-   Un canapé relax en fauteuil, deux ou trois places, ou composé d’éléments. Trois versions électriques au choix, en cuir fin, en tissu ou en microfibre.
-
-   [Dimensions et versions de Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
+- [Canapés relax électriques : 10 modèles](https://fony.be/salon-canapes-relax-electriques) (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
+- [Canapés d’angle : 8 modèles](https://fony.be/salon-canapes-angle) (Photo : Canapé d’angle Zebra en tissu gris vu de trois quarts, appuie-têtes relevés, chaise longue à droite)
+- [Canapés en cuir italiens : 12 modèles](https://fony.be/salon-canapes-cuir-italiens) (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
+- [Tous nos salons](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
 
 Vos questions
 
@@ -51,31 +46,22 @@ Memphis et Oakland. La composition exposée change au fil des arrivages : les m
 
 Memphis atteint 160 cm de profondeur au maximum, Oakland 157 cm. Chez vous, marquez cette profondeur au sol dans le sens du canapé, puis regardez où commence la table basse. Lors de l’essai, pensez aussi à votre façon de lire ou de regarder la télévision. Sur Oakland, la version avec têtière électrique permet de régler l’appui de la tête. La version Comfort ajoute le réglage du soutien lombaire.
 
-Voir aussi
-
-## D’autres façons de chercher.
-
-- [Canapés relax électriques : 10 modèles Voir](https://fony.be/salon-canapes-relax-electriques)
-- [Canapés d’angle : 8 modèles Voir](https://fony.be/salon-canapes-angle)
-- [Canapés en cuir italiens : 12 modèles Voir](https://fony.be/salon-canapes-cuir-italiens)
-
 ## Venez essayer nos salons.
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=salon&besoin=salon-nicoletti#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/salon-nicoletti%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Nicoletti%2C%20canap%C3%A9s%20relax%20italiens%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/salon-nicoletti)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-nicoletti)
-- [E-mail](mailto:?subject=Nicoletti%2C%20canap%C3%A9s%20relax%20italiens%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/salon-nicoletti)
+- [Partager sur WhatsApp](https://wa.me/?text=Nicoletti%2C%20canap%C3%A9s%20relax%20italiens%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/salon-nicoletti)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-nicoletti)
+- [Envoyer par E-mail](mailto:?subject=Nicoletti%2C%20canap%C3%A9s%20relax%20italiens%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/salon-nicoletti)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

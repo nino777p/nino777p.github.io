@@ -6,4 +6,4 @@ Un plateau rond en céramique finition marbre mat sur une structure en inox poli
 
 ## Configurations et dimensions
 
-- Marbre mat · Ø90 cm · Ø90 × H40 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tamara&variante=CT033MA)
+- Marbre mat · Ø90 cm · Ø90 × H40 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tamara&variante=marbre-mat-90-cm-inox-poli)

@@ -16,103 +16,119 @@ Tables fabriquées en Italie
 
 Une industrie à l’âme artisanale.
 
-[Mon projet table](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Voir les modèles](https://fony.be/tables-sedit#modeles)
 
-- Fabriquées en Italie
-- Céramique ou bois
-- Tables fixes ou à rallonge
-- Chaises et tabourets
-
-(Photo : Atelier Sedit : le métal d’un piètement travaillé à la main, gerbe d’étincelles)
+[(Photo : Atelier Sedit : le métal d’un piètement travaillé à la main, gerbe d’étincelles)](https://fony.be/tables-sedit#modeles)
 
 À l’atelier
 
 ## La matière prend forme.
 
+[Voir les tables Sedit](https://fony.be/tables-sedit#modeles)
+
 Photo Sedit.
 
-(Photo : Table Sedit au plateau en céramique claire veinée, vue de dessus, devant une baie vitrée)
+[(Photo : Table Sedit au plateau en céramique claire veinée, vue de dessus, devant une baie vitrée)](https://fony.be/conseils-table-ceramique-ou-bois)
 
 Le plateau
 
 ## Céramique ou bois.
 
-Photo Sedit.
-
-(Photo : Table Sedit au plateau en bois sombre posé sur un pied en arc, dans une pièce en béton clair)
-
-Le pied
-
-## Il dessine la table.
+[Table en céramique ou en bois ?](https://fony.be/conseils-table-ceramique-ou-bois)
 
 Photo Sedit.
 
-(Photo : Rallonge d’une table Sedit en train de s’ouvrir, vue de près)
+[(Photo : Rallonge d’une table Sedit en train de s’ouvrir, vue de près)](https://fony.be/tomasella#pieces)
 
 Quand on est nombreux
 
 ## Quelle longueur les jours de fête ?
 
-Prenez une table rectangulaire de 180 × 100 cm. Sur une version Sedit, deux rallonges de 45 cm portent sa longueur à 270 cm. Tracez les deux extrémités au sol avant de choisir. La porte du buffet s’ouvre-t-elle encore quand une chaise est occupée en bout de table ?
-
-[Comparer les rallonges Akante](https://fony.be/tables-extensibles-ceramique)
+[Associer ma table à des meubles Tomasella](https://fony.be/tomasella#pieces)
 
 Photo Sedit.
 
-(Photo : Petit fauteuil de table Sedit en tissu beige, pieds fins en métal sombre)
+La collection
 
-Autour de la table
+## Les tables Sedit.
 
-## Et les chaises.
+- [(Photo : Table Gold à plateau marbré et piètement croisé doré, avec des chaises vertes.)
 
-Photo Sedit.
+  ### Gold
+
+  Un piètement croisé doré sous la céramique marbrée.](https://fony.be/catalogue-modele-sedit-gold)
+- [(Photo : Table Arcus à plateau noir marbré et pied en arc, avec des chaises cognac.)
+
+  ### Arcus
+
+  Un pied en arc sous un plateau en bois ou en céramique.](https://fony.be/catalogue-modele-sedit-arcus)
 
 Ambiances
 
 ## Chacune son caractère.
 
 - (Photo : Table Sedit au plateau marbré sur pieds croisés fins, chaises beiges, tapis rayé)
-
-  Plateau marbré et lignes fines
 - (Photo : Table Sedit au plateau clair sur piètement en fils dorés, chaises ocre)
-
-  Une touche d’ocre
+- (Photo : Table Sedit au plateau en bois sombre posé sur un pied en arc, dans une pièce en béton clair)
 - (Photo : Table Sedit au plateau en verre sur piètement sculpté, face au jardin)
-
-  Le verre, face au jardin
 - (Photo : Table ronde Sedit devant une cheminée, grande baie sur la forêt)
+- (Photo : Petit fauteuil de table Sedit en tissu beige, pieds fins en métal sombre)
 
-  Ronde, près du feu
+Voir aussi
+
+## Les autres tables.
+
+- [Akante](https://fony.be/tables-akante) (Photo : Table Akante Phoenix au plateau clair dans une salle à manger, entourée de chaises grises)
+- [Perfecta](https://fony.be/tables-perfecta) (Photo : Table haute Perfecta Onyx au plateau effet marbre sur pied croisé clair, avec quatre tabourets orange)
+- [Cattelan Italia](https://fony.be/tables-cattelan) (Photo : Table ovale Botero Keramik sur pied central arrondi, avec des chaises écrues.)
+- [Capodarte](https://fony.be/capodarte) (Photo : Table au plateau allongé et arrondi, posée sur deux pieds sombres aux formes ovales)
+- [Toutes nos tables](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Pour préparer votre visite.
+
+- [Quelle taille de table pour 4, 6 ou 8 personnes ?](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+- [Table en céramique ou en bois ?](https://fony.be/conseils-table-ceramique-ou-bois) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
+- [Quelles chaises avec une table en bois ?](https://fony.be/conseils-chaises-table-en-bois) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
 
 Vos questions
 
 ## Avant de choisir.
 
+### Quelle longueur atteint l’Arcus rectangulaire de 180 cm avec ses rallonges ?
+
+Sur la version Evo System de 180 × 100 cm, les deux rallonges de 45 cm portent la table à 270 × 100 cm.
+
+### Comment commander une table Sedit ?
+
+Nous choisissons avec vous les dimensions, le plateau et la couleur du pied. FONY livre et installe la table. Pour les autres pièces, retrouvez nos [maisons italiennes](https://fony.be/meubles-italiens).
+
 ### Quel est le prix d’une table Sedit ?
 
 Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
 
-### Comment se passe la commande ?
+## Parlons de votre table.
 
-Dimensions, plateau et couleur du pied se choisissent avec nous, au magasin ou sur catalogue. Nous livrons et installons nous-mêmes.
+Apportez une photo de votre salle à manger et les dimensions de la pièce.
 
-## Venez voir nos tables au magasin.
+- Fabriquées en Italie
+- Céramique ou bois
+- Tables fixes ou à rallonge
+- Chaises et tabourets
 
-Dimensions, plateaux et couleurs du pied se choisissent avec nous, au magasin ou sur catalogue. Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
-
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger&besoin=tables-sedit#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/tables-sedit%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Sedit%2C%20tables%20italiennes%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-sedit)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-sedit)
-- [E-mail](mailto:?subject=Sedit%2C%20tables%20italiennes%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-sedit)
+- [Partager sur WhatsApp](https://wa.me/?text=Sedit%2C%20tables%20italiennes%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-sedit)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-sedit)
+- [Envoyer par E-mail](mailto:?subject=Sedit%2C%20tables%20italiennes%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-sedit)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30
@@ -130,76 +146,3 @@ Livraison
 :   Par nos soins, dans le Hainaut (Binche, La Louvière, Mons, Charleroi…) et la province de Namur
 
 Nous livrons aussi dans le nord de la France. Ailleurs, dont Bruxelles : sur demande.
-
-Données techniques · Les modèles Sedit
-
-Au magasin et sur catalogue
-
-## Les tables Sedit.
-
-1. (Photo : Table au plateau céramique marbré sur piètement croisé doré, chaises en velours vert, près d’une cheminée)
-
-   (Photo : Table en céramique marbrée sur piètement croisé, chaises vertes, lumière du soir)
-
-   (Photo : Coin du plateau en céramique marbrée, vu de dessus, avec une chaise en velours vert)
-
-   01
-
-   Plateau en céramique marbrée, piètement croisé doré. Voir la fiche de la [table Sedit Gold](https://fony.be/catalogue-modele-sedit-gold).
-2. (Photo : Table au plateau céramique noir marbré sur pied en arc, chaises cognac, devant un jardin)
-
-   (Photo : Table au plateau en bois foncé sur pied en arc, dans une pièce en béton clair)
-
-   02
-
-   Un pied en arc, plateau en céramique ou en bois.
-
-Voir aussi
-
-## Les autres tables.
-
-- ### Cattelan Italia
-
-  Des tables en céramique au design affirmé.
-
-  [Voir les tables Cattelan](https://fony.be/tables-cattelan)
-- ### Akante
-
-  Des rallonges qui s’ouvrent en un geste.
-
-  [Voir les tables Akante](https://fony.be/tables-akante)
-- ### Perfecta
-
-  Des tables à composer, avec leurs chaises.
-
-  [Voir les tables Perfecta](https://fony.be/tables-perfecta)
-- ### Capodarte
-
-  Tables, chaises et décoration, d’une marque italienne.
-
-  [Voir Capodarte](https://fony.be/capodarte)
-- ### Toutes nos tables
-
-  Et les chaises qui vont avec.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
-
-Conseils
-
-## Pour aller plus loin.
-
-- ### Quelle taille de table pour 4, 6 ou 8 personnes ?
-
-  Les repères à prendre chez vous, avant de venir.
-
-  [Lire le guide](https://fony.be/conseils-taille-table-salle-a-manger)
-- ### Table en céramique ou en bois ?
-
-  Ce qui change à l’usage et à l’entretien.
-
-  [Lire le guide](https://fony.be/conseils-table-ceramique-ou-bois)
-- ### Quelles chaises avec une table en bois ?
-
-  Accorder les chaises à la table.
-
-  [Lire le guide](https://fony.be/conseils-chaises-table-en-bois)

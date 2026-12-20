@@ -17,70 +17,50 @@ Meubles italiens à composer
 
 Un mur pour les livres, une place pour les manteaux ou un lit autour duquel composer la chambre. Quel meuble vous manque chez vous ?
 
-[Voir les meubles](https://fony.be/tomasella#pieces) [Parler de ma pièce](https://fony.be/magasin-contact#visite)
-
-- Séjour, rangements, chambre
-- Projection 3D de votre projet
-- Première visite et conseil offerts
+[Voir les meubles](https://fony.be/tomasella#pieces)
 
 ## Quel meuble pour votre pièce ?
 
-Allez directement au [mur TV](https://fony.be/tomasella#atlante), à la [bibliothèque](https://fony.be/tomasella#andromeda), au [placard d’entrée](https://fony.be/tomasella#logica-plus), au [dressing](https://fony.be/tomasella#doxa) ou au [lit](https://fony.be/tomasella#corinto).
-
-1. (Photo : Séjour Tomasella : écran posé sur une boiserie sombre, étagères éclairées)
+1. [(Photo : Séjour Tomasella Atlante avec écran sur boiserie sombre et étagères éclairées.)](https://fony.be/conseils-hauteur-meuble-tv)
 
    Meuble TV · Atlante AT150
 
    ### Que voit-on depuis le canapé ?
 
-   Sur cette composition Atlante, la télévision se détache sur un panneau sombre. Les livres et les objets occupent les étagères éclairées à côté. Pour dessiner le vôtre, prenez une photo depuis votre place habituelle. On verra où tombe le regard et de quel côté arrivent les prises.
-
    [Choisir la hauteur de mon écran](https://fony.be/conseils-hauteur-meuble-tv)
-2. (Photo : Séjour ouvert Tomasella : bibliothèque Andromeda adossée au mur, derrière le canapé)
+2. [(Photo : Bibliothèque Tomasella Andromeda à montants fins entre deux fenêtres, derrière le canapé.)](https://fony.be/espace-de-vie)
 
    Bibliothèque · Andromeda
 
    ### Des livres derrière le canapé.
 
-   Dans ce séjour ouvert, la bibliothèque Andromeda s’adosse au mur, entre deux fenêtres, derrière le canapé. Ses montants fins laissent voir le mur. Avant de choisir sa largeur, mesurez la place entre les fenêtres et gardez un passage derrière le canapé.
-
    [Aménager mon séjour](https://fony.be/espace-de-vie)
-3. (Photo : Entrée Tomasella : armoires vertes, niche éclairée et portemanteau)
+3. [(Photo : Entrée Tomasella : armoires vertes, niche éclairée et portemanteau)](https://fony.be/rangements#entree)
 
    Placard d’entrée · Logica Plus+ 05.A
 
    ### Pouvoir s’asseoir pour enlever ses chaussures.
 
-   La composition 05.A réserve une assise dans le mur d’armoires. On pose son sac en rentrant et on retrouve son manteau près de la sortie. Votre place libre est sous les marches ? La [composition 06.A sous escalier](https://fony.be/rangements#escalier) descend avec la pente.
-
    [Regarder le vestiaire de plus près](https://fony.be/rangements#entree)
-4. (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
+4. [(Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)](https://fony.be/conseils-profondeur-dressing)
 
    Dressing · Doxa DO210
 
    ### Voir ses vêtements d’un seul regard.
 
-   Sur le dressing Doxa DO210, penderies et étagères se côtoient. Pour préparer le vôtre, prenez votre manteau le plus long et une pile de pulls. L’un donne la hauteur à réserver sous la tringle, l’autre la place utile entre deux étagères.
-
    [Mesurer la profondeur de mon dressing](https://fony.be/conseils-profondeur-dressing)
-5. (Photo : Chambre Tomasella Corinto : lit tapissé et chevets assortis)
+5. [(Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)](https://fony.be/conseils-taille-lit-chambre)
 
    Lit tapissé · Corinto
 
    ### Le lit reste au centre de la chambre.
-
-   Le Corinto se reconnaît à la double surpiqûre de sa tête de lit. Si vous gardez vos chevets, mesurez leur hauteur et l’espace de chaque côté du couchage. Au magasin, on regardera comment la nouvelle tête de lit se place entre eux.
 
    [Vérifier la place autour du lit](https://fony.be/conseils-taille-lit-chambre)
 
 ## Quel espace faut-il devant le meuble ?
 
 - ### Liscia, une armoire à portes battantes.
-
-  Tomasella illustre Liscia par une composition de 62 cm de profondeur extérieure. Tracez d’abord sa façade au sol, puis imaginez la porte ouverte face au lit ou au chevet.
 - ### Primafila, des portes qui coulissent.
-
-  La composition illustrée par Tomasella mesure 68,6 cm de profondeur extérieure. Les portes glissent devant l’armoire. Mesurez encore la place pour vous tenir devant et sortir le linge.
 
 Ces deux mesures se rapportent aux compositions du fabricant. Le [guide de profondeur du dressing](https://fony.be/conseils-profondeur-dressing) aide à relever les mesures de votre propre chambre.
 
@@ -89,25 +69,35 @@ Ces deux mesures se rapportent aux compositions du fabricant. Le [guide de profo
 - (Photo : Détail de finition Tomasella : façade laquée et poignée intégrée)
 
   ### Les matières en main
-
-  Bois, laques mates et décors, au magasin.
 - (Photo : Séjour Tomasella Time : meuble TV TI130 en chêne moka sur piétement en métal)
 
   ### Chêne moka et piétement en métal
 
-  Meuble TV Time TI130, ambiance Tomasella.
-
-(Photo : Séjour Tomasella Time : composition murale en laque et bois)
+[(Photo : Séjour Tomasella Time avec composition murale en laque et bois.)](https://fony.be/realisation-sejour-goliath)
 
 Composition de séjour · Time
 
 ## Et si le meuble se prolongeait le long du mur ?
 
-Dans cette ambiance Time, la laque et le bois rythment la composition murale. Si votre table ou votre canapé reste en place, apportez-en une photo pour comparer les teintes au magasin. Voir la fiche de la [composition de séjour Tomasella Time](https://fony.be/catalogue-modele-time).
-
 Ambiance de la collection Time, photo Tomasella.
 
 [Voir un séjour aménagé par FONY](https://fony.be/realisation-sejour-goliath)
+
+Voir aussi
+
+## Du séjour à la chambre.
+
+- [Meubles TV et bibliothèques](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Rangements et aménagement](https://fony.be/rangements) (Photo : Mur d’armoires Tomasella clair avec une niche ouverte pour les manteaux)
+- [La chambre](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+
+Conseils
+
+## Pour préparer votre visite.
+
+- [À quelle hauteur placer la télévision ?](https://fony.be/conseils-hauteur-meuble-tv) (Photo : Meuble TV bas Tomasella vert-gris sous un écran, étagère murale et fauteuil)
+- [Quelle profondeur pour un dressing ?](https://fony.be/conseils-profondeur-dressing) (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
+- [Quelle taille de lit pour ma chambre ?](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
 
 Vos questions
 
@@ -121,17 +111,37 @@ Ce sont des systèmes modulables : les modules se combinent pour s’ajuster à
 
 Oui. Nous préparons une projection 3D de votre composition.
 
-### Quel est le prix d’un meuble Tomasella ?
+### Quelles profondeurs comparer pour une armoire de chambre ?
 
-Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
+Les compositions illustrées mesurent 62 cm de profondeur extérieure pour Liscia à portes battantes et 68,6 cm pour Primafila à portes coulissantes. Ces cotes valent pour ces deux exemples. Prévoyez le débattement des portes et la [place devant l’armoire](https://fony.be/conseils-profondeur-dressing).
+
+### Comment répartir penderie et étagères ?
+
+Sur le [dressing Doxa DO210](https://fony.be/catalogue-modele-doxa), penderies et étagères se côtoient. Mesurez votre manteau le plus long pour positionner la tringle et une pile de pulls pour espacer les tablettes.
+
+### Comment aménager une entrée sous un escalier ?
+
+Le [placard sous escalier Logica Plus+ 06.A](https://fony.be/rangements#escalier) suit la pente. Mesurez la hauteur aux deux extrémités du mur avant de choisir la répartition des rangements.
+
+### Comment accorder le séjour avec les meubles que je garde ?
+
+La [composition Time](https://fony.be/catalogue-modele-time) associe laque et bois. Une photo de votre table ou de votre canapé vous aidera à comparer les finitions.
 
 ### Faut-il prendre les mesures soi-même ?
 
 Vos mesures et une photo suffisent pour commencer. Si vous le souhaitez, nous venons les relever chez vous.
 
+### Quel est le prix d’un meuble Tomasella ?
+
+Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
+
 ## Parlons de votre projet.
 
-Apportez une photo de la pièce et les dimensions du mur. Parking facile d’accès, avec ou sans rendez-vous. Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
+Apportez une photo de la pièce et les dimensions du mur. Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
+
+- Séjour, rangements, chambre
+- Projection 3D de votre projet
+- Première visite et conseil offerts
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -139,13 +149,12 @@ Apportez une photo de la pièce et les dimensions du mur. Parking facile d’acc
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tomasella%20%3A%20s%C3%A9jour%2C%20dressing%20et%20chambre%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tomasella)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tomasella)
-- [E-mail](mailto:?subject=Tomasella%20%3A%20s%C3%A9jour%2C%20dressing%20et%20chambre%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tomasella)
+- [Partager sur WhatsApp](https://wa.me/?text=Tomasella%20%3A%20s%C3%A9jour%2C%20dressing%20et%20chambre%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tomasella)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tomasella)
+- [Envoyer par E-mail](mailto:?subject=Tomasella%20%3A%20s%C3%A9jour%2C%20dressing%20et%20chambre%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tomasella)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

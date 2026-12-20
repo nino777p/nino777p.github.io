@@ -6,4 +6,4 @@ Des pieds en bois accompagnent une assise en tissu, présentée ici en jaune mou
 
 ## Configurations et dimensions
 
-- Revêtement et finition à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=modulax-gabrielle&variante=revetement+et+finition+a+preciser)
+- Revêtement et finition à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=modulax-gabrielle&variante=revetement-et-finition-a-preciser)

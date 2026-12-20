@@ -14,8 +14,6 @@ Literie
 
 Un bon matelas est celui qui vous convient, à vous. Cinq questions pour y voir clair, avant de venir l’essayer.
 
-[Mon projet chambre](https://fony.be/magasin-contact?projet=chambre#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Le guide
 
 ## Cinq questions, cinq réponses.
@@ -136,8 +134,6 @@ Eclipse et Superqueen partagent la même housse, traitée Purest par le fabrican
 
   Purest est un traitement du tissu. Le fabricant indique qu’il régule l’humidité. Son catalogue mentionne aussi le label Oeko-Tex.
 
-Au magasin
-
 ## Comment bien essayer.
 
 - 01
@@ -160,6 +156,23 @@ Au magasin
   ### Comparez, et venez à deux
 
   Passer d’un matelas à l’autre fait sentir la différence bien mieux qu’une fiche technique. À deux, on voit tout de suite si l’un sent l’autre bouger.
+
+Voir aussi
+
+## Continuer votre choix.
+
+- [La literie : Matelas, sommiers et boxsprings.](https://fony.be/literie) (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
+- [Le sommier à lattes : Une bonne base, fixe ou électrique.](https://fony.be/literie-sommiers) (Photo : Boxspring en tissu beige aux pieds noirs, coussins orangés et plaid crème, lampe sur un chevet en bois)
+- [La chambre complète : Lits, chevets, armoires et dressings.](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Boxspring fixe ou électrique : Ce qui change, et les tailles possibles.](https://fony.be/literie-boxspring-fixe-electrique) (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+- [Quelle taille de lit pour ma chambre ? : 140, 160 ou 180 cm : ce que ça change.](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
 
 Vos questions
 
@@ -193,38 +206,22 @@ Oui, par la garantie d’usine de Van Landschoot. Nous vous en donnons le détai
 
 Ce guide détaille les matelas Eclipse et Superqueen de Van Landschoot. Notre [page Literie](https://fony.be/literie#marques) présente les quatre marques de literie de FONY : Velda, Van Landschoot, Polypreen et Stanford Bedding.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Boxspring fixe ou électrique
-
-  Ce qui change, et les tailles possibles.
-
-  [Voir les boxsprings](https://fony.be/literie-boxspring-fixe-electrique)
-- ### La chambre complète
-
-  Lits, chevets, armoires et dressings.
-
-  [Voir la chambre](https://fony.be/chambre)
-
 ## Venez essayer nos matelas.
 
 Allongez-vous dans votre position habituelle : c’est le test le plus fiable. Notre équipe vous accompagne, avec ou sans rendez-vous. Parking facile d’accès.
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=chambre&besoin=literie-choisir-matelas#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/literie-choisir-matelas%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Bien%20choisir%20son%20matelas%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-choisir-matelas)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-choisir-matelas)
-- [E-mail](mailto:?subject=Bien%20choisir%20son%20matelas%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-choisir-matelas)
+- [Partager sur WhatsApp](https://wa.me/?text=Bien%20choisir%20son%20matelas%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/literie-choisir-matelas)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/literie-choisir-matelas)
+- [Envoyer par E-mail](mailto:?subject=Bien%20choisir%20son%20matelas%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/literie-choisir-matelas)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

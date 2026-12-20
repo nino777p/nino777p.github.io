@@ -6,4 +6,4 @@ Une chaise pivotante, présentée en cuir noir autour d’un plateau blanc.
 
 ## Configurations et dimensions
 
-- Revêtement et finition à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=modulax-julien&variante=revetement+et+finition+a+preciser)
+- Revêtement et finition à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=modulax-julien&variante=revetement-et-finition-a-preciser)

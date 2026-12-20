@@ -14,13 +14,18 @@ Conseils · Cuisine
 
 Dans une cuisine ouverte, on dessine d’abord les trajets : du frigo à l’évier, de l’évier aux plaques, des plaques à la table.
 
-[Mon projet](https://fony.be/magasin-contact?projet=cuisine#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
-- [E-mail](mailto:?subject=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
+- [Partager sur WhatsApp](https://wa.me/?text=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
+- [Envoyer par E-mail](mailto:?subject=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
+
+Dans ce guide
+
+1. [Quatre repères pour le plan](https://fony.be/conseils-cuisine-ouverte-sur-salon#trajets)
+2. [Relier la cuisine au séjour](https://fony.be/conseils-cuisine-ouverte-sur-salon#ouverture)
+3. [Aurons-nous assez de place autour de l’îlot ?](https://fony.be/conseils-cuisine-ouverte-sur-salon#ilot)
+4. [Avant de choisir](https://fony.be/conseils-cuisine-ouverte-sur-salon#questions)
 
 (Photo : Cuisine Stosa Beverly : îlot prolongé d’une table ovale en bois, deux tabourets, baie sur le jardin)
 
@@ -81,6 +86,26 @@ L’essai à la maison
 - ### Jouez la scène
 
   Pendant que quelqu’un fait semblant d’ouvrir le lave-vaisselle, essayez le trajet de l’évier à la table. Si l’on se gêne, l’îlot est trop grand ou mal placé. Le plan final tient compte de vos appareils réels.
+- ### Les sièges de l’îlot
+
+  Mesurez la hauteur libre sous le plan et le passage derrière le siège. Deux exemples à comparer aux façades : la [chaise de bar Maxfurn Dex](https://fony.be/catalogue-modele-maxfurn-bar-dex), en tissu Zorro anthracite, vert ou cognac, et la [chaise de bar Maxfurn Jamaica](https://fony.be/catalogue-modele-maxfurn-bar-jamaica), dans les tons sable et argile.
+
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les cuisines : Les cuisines italiennes Stosa.](https://fony.be/cuisine) (Photo : Cuisine Stosa Metropolis en L ouverte sur le séjour, façades grises à effet pierre, péninsule en bois clair, hotte suspendue cuivrée)
+- [L’espace de vie : Cuisine, table et salon dans la même pièce.](https://fony.be/espace-de-vie) (Photo : Grande pièce de vie Tomasella : table de repas, salon et boiseries)
+- [La salle à manger : La table au bout du plan de travail.](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Mesurer sa pièce : Les mesures à prendre avant de venir.](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
+- [Quelle taille de table ? : Les repères pour 4, 6 ou 8 personnes.](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
 
 Vos questions
 
@@ -104,27 +129,7 @@ Oui. Tous les échantillons sont au magasin : façades, coloris et plans de tra
 
 ### Qui prend les mesures ?
 
-Nous venons chez vous : la première visite, les mesures et le devis sont offerts, sans engagement.
-
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Les cuisines
-
-  Les cuisines italiennes Stosa.
-
-  [Voir les cuisines](https://fony.be/cuisine)
-- ### L’espace de vie
-
-  Cuisine, table et salon dans la même pièce.
-
-  [Voir l’espace de vie](https://fony.be/espace-de-vie)
-- ### La salle à manger
-
-  La table au bout du plan de travail.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
+Si votre projet le nécessite et si vous le souhaitez, nous pouvons convenir d’un rendez-vous chez vous.
 
 ## Apportez le plan de votre pièce.
 
@@ -134,15 +139,8 @@ Un croquis avec les mesures, les fenêtres et les arrivées d’eau suffit pour 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-cuisine-ouverte-sur-salon%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
-- [E-mail](mailto:?subject=Am%C3%A9nager%20une%20petite%20cuisine%20ouverte%20sur%20salon%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-cuisine-ouverte-sur-salon)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

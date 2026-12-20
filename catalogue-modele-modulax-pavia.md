@@ -6,4 +6,4 @@ Une chaise enveloppante, présentée ici en tissu écru autour d’une table ron
 
 ## Configurations et dimensions
 
-- Revêtement et finition à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=modulax-pavia&variante=revetement+et+finition+a+preciser)
+- Revêtement et finition à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=modulax-pavia&variante=revetement-et-finition-a-preciser)

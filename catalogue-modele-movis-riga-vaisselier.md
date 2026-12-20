@@ -6,4 +6,4 @@ Une vitrine éclairée au centre de ce vaisselier en chêne noueux met en valeur
 
 ## Configurations et dimensions
 
-- Chêne noueux · vitrine centrale éclairée · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=movis-riga-vaisselier&variante=chene+noueux+vitrine+centrale+eclairee)
+- Chêne noueux · vitrine centrale éclairée · [Choisir pour ma sélection](https://fony.be/catalogue#produit=movis-riga-vaisselier&variante=chene-noueux-vitrine-centrale-eclairee)

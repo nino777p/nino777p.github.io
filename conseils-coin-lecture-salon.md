@@ -14,13 +14,17 @@ Conseils · Séjour
 
 Un coin lecture peut commencer avec le fauteuil que vous avez déjà.
 
-[Mon projet](https://fony.be/magasin-contact?projet=sejour#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-coin-lecture-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-coin-lecture-salon)
-- [E-mail](mailto:?subject=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-coin-lecture-salon)
+- [Partager sur WhatsApp](https://wa.me/?text=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-coin-lecture-salon)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-coin-lecture-salon)
+- [Envoyer par E-mail](mailto:?subject=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-coin-lecture-salon)
+
+Dans ce guide
+
+1. [Ce soir, puis demain](https://fony.be/conseils-coin-lecture-salon#essai)
+2. [Si vous en changez](https://fony.be/conseils-coin-lecture-salon#fauteuil)
+3. [Avant de choisir](https://fony.be/conseils-coin-lecture-salon#questions)
 
 (Photo : Fauteuil bleu et lampe de lecture près d’une baie vitrée, à côté d’un meuble TV Tomasella)
 
@@ -64,6 +68,25 @@ Le fauteuil
 
 La lumière vient de côté, par-dessus l’épaule : c’est le repère le plus simple pour placer la lampe.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [(Photo : Deux fauteuils Dana en cuir orange à bande claire devant une baie vitrée.)
+
+  ### Le fauteuil Dana](https://fony.be/salon-max-divani-dana)
+- [Fauteuils relax et releveurs : Allonger les jambes, se relever facilement.](https://fony.be/salon-fauteuils-relax-releveurs) (Photo : Canapé Willy en cuir gris aux accoudoirs soulignés de noir, une place ouverte.)
+- [Le séjour : Bibliothèques et meubles TV.](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Quelle table basse ? : Hauteur et taille, assis dans le canapé.](https://fony.be/conseils-table-basse-taille-hauteur) (Photo : Table basse carrée Mobliberica au plateau clair, posée sur un tapis devant un canapé)
+- [Choisir un canapé confortable : Ce qu’il faut vérifier, assis.](https://fony.be/conseils-choisir-canape-confortable) (Photo : Canapé Max Divani Zebra en tissu gris, têtière relevée, vu de face)
+
 Vos questions
 
 ## Avant de choisir.
@@ -84,26 +107,6 @@ Le fauteuil soutient le dos pour une lecture attentive ; la méridienne invite
 
 Oui. Les salons et les relax s’essaient au magasin, sans rendez-vous. Apportez votre livre.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Fauteuils relax et releveurs
-
-  Allonger les jambes, se relever facilement.
-
-  [Voir les fauteuils](https://fony.be/salon-fauteuils-relax-releveurs)
-- ### Le séjour
-
-  Bibliothèques et meubles TV.
-
-  [Voir le séjour](https://fony.be/living)
-- ### Quelle table basse ?
-
-  Hauteur et taille, assis dans le canapé.
-
-  [Lire le guide](https://fony.be/conseils-table-basse-taille-hauteur)
-
 ## Venez lire quelques pages.
 
 Un fauteuil se juge livre en main. Avec ou sans rendez-vous.
@@ -112,15 +115,8 @@ Un fauteuil se juge livre en main. Avec ou sans rendez-vous.
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-coin-lecture-salon%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-coin-lecture-salon)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-coin-lecture-salon)
-- [E-mail](mailto:?subject=Comment%20am%C3%A9nager%20un%20coin%20lecture%20dans%20le%20salon%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-coin-lecture-salon)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

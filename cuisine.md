@@ -1,33 +1,52 @@
 # Cuisines équipées italiennes Stosa à Binche — Fony Meubles
 
-> Cuisines italiennes Stosa sur mesure à Leval-Trahegnies, entre Binche et La Louvière, à environ 22 min de Charleroi : comparez les échantillons en magasin.
+> Votre cuisine italienne Stosa sur mesure près de Charleroi. Découvrez le projet Kaya à La Louvière et comparez les finitions à Leval-Trahegnies (Binche).
 
 Adresse de la page : https://fony.be/cuisine
-
-(Photo : Cuisine Stosa Metropolis : façades sombres et plan de travail clair)
-
-(Photo : Cuisine moderne Stosa Metropolis avec îlot central)
 
 1. [Accueil](https://fony.be/)
 2. Cuisine
 
-Stosa chez FONY
+# Cuisine
 
-# Votre cuisine équipée italienne
+Stosa
 
-Un îlot pour cuisiner face à la pièce ou une table où s’attarder ? Dessinons votre cuisine à partir de vos habitudes et de la place disponible.
+## Modèles
 
-[Mon projet cuisine](https://fony.be/magasin-contact?projet=cuisine#visite) [Voir une cuisine réalisée](https://fony.be/cuisine#premiere-cuisine-stosa)
+- [(Photo : Cuisine Stosa Metropolis en L ouverte sur le séjour, façades grises à effet pierre, péninsule en bois clair, hotte suspendue cuivrée)
 
-- Première visite, mesures et devis offerts
-- Cuisines sur commande, façades et plans de travail sur échantillons au magasin
-- Garantie cinq ans
+  ### Evolution
+
+  Une péninsule pour cuisiner face au séjour.](https://fony.be/cuisine#gamme-1-titre)
+- [(Photo : Cuisine Stosa Young en L, meubles bas clairs à longues poignées noires, meubles hauts gris, étagères éclairées)
+
+  ### Modern
+
+  Des étagères éclairées entre les meubles hauts.](https://fony.be/cuisine#gamme-2-titre)
+- [(Photo : Cuisine Stosa Dolcevita aux façades à cadre beige, fenêtre à petits carreaux, meubles hauts vitrés)
+
+  ### Classic Glam
+
+  Des façades à cadre et des portes vitrées.](https://fony.be/cuisine#gamme-3-titre)
+- [(Photo : Cuisine Stosa Lumia aux façades blanches brillantes, colonnes du sol au plafond, péninsule et tabourets noirs)
+
+  ### ART
+
+  Des colonnes toute hauteur et un coin repas.](https://fony.be/cuisine#gamme-4-titre)
+
+[(Photo : Cuisine Stosa Infinity et séjour dans la même pièce)](https://fony.be/living)
+
+Cuisine et pièce de vie
+
+## Et de l’autre côté de la table ?
+
+[Voir le séjour](https://fony.be/living)
+
+Ambiance Stosa.
 
 La gamme Stosa
 
 ## Quatre familles, 1 000 finitions.
-
-Ambiances et détails, modèle par modèle : faites glisser chaque rangée. Au magasin, comparez les façades et les plans de travail pour votre projet.
 
 ### Evolution
 
@@ -79,7 +98,7 @@ Photo  1 / 13
 
 Infinity, Karma, Young : lignes droites, poignée intégrée ou façades stratifiées.
 
-Photo  1 / 6
+Photo  1 / 5
 
 - (Photo : Cuisine Stosa Infinity : deux îlots taupe à poignée intégrée, bar et séjour en arrière-plan)
 
@@ -93,9 +112,6 @@ Photo  1 / 6
 - (Photo : Cuisine Stosa Karma : élément haut au décor bois foncé, niche ouverte bordeaux et étagère noire sur le plan, à côté d’une table de cuisson au gaz)
 
   Karma Niche bordeaux et étagère de plan
-- (Photo : Cuisine Stosa Young en L, meubles bas clairs à longues poignées noires, meubles hauts gris, étagères éclairées)
-
-  Young Cuisine en L
 - (Photo : Cuisine Stosa Young : colonnes au décor chêne clair et péninsule avec plan de snack bois)
 
   Young Colonnes et péninsule, décor chêne clair
@@ -155,15 +171,11 @@ Photo  1 / 6
 
 Photos Stosa. Toutes les collections sur commande.
 
-[Voir les échantillons au magasin](https://fony.be/magasin-contact)
-
 Réalisations
 
 ## La première cuisine Stosa réalisée par FONY
 
-Pour cette cuisine, livrée à La Louvière, le choix s’est porté sur le modèle Kaya et un plan de travail en compact. La vidéo vous emmène dans la pièce après la livraison.
-
-[Voir la cuisine Kaya et son plan de travail en compact](https://fony.be/realisation-premiere-cuisine-stosa)
+[La cuisine Kaya à La Louvière et son plan de travail en compact](https://fony.be/realisation-premiere-cuisine-stosa)
 
 (Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
 
@@ -175,60 +187,41 @@ La première cuisine Stosa réalisée par FONY. Image tirée de la vidéo du cha
 
 Vidéo hébergée par Instagram (Meta) : son lecteur ne se charge qu’après votre clic. [En savoir plus](https://fony.be/confidentialite#cookies)
 
-Sous les façades
+Vos questions
 
-## Stosa, en chiffres.
+## Les caractéristiques Stosa.
 
-- 18  mm
+### Comment sont faits les caissons Stosa ?
 
-  ### Les caissons
+Stosa indique des panneaux de 18 mm mélaminés sur les deux faces, classés E1 et certifiés CARB P2.
 
-  Des meubles à très faible teneur en formaldéhyde, dans la pièce où l’on vit.
+### Quelle est l’épaisseur des façades ?
 
-  Panneaux mélaminés sur les deux faces, classés E1 et certifiés CARB P2.
-- 18 à 25  mm
+Selon le modèle, elle varie de 18 à 25 mm. Stosa indique 22 mm pour la plupart des modèles modernes et 24 à 25 mm pour Bolgheri, Beverly et Palio.
 
-  ### Les façades
+### Comment les portes et les tiroirs se ferment-ils ?
 
-  Une épaisseur qui suit le style : fine en moderne, plus marquée pour les façades à cadre.
+La fermeture est amortie. Stosa indique 200 000 cycles pour les charnières et 60 000 pour les coulisses de tiroirs.
 
-  22 mm pour la plupart des modèles modernes ; 24 à 25 mm pour Bolgheri, Beverly et Palio.
-- 200 000
+### À quoi correspondent les 70 kg indiqués par Stosa ?
 
-  ### Cycles d’ouverture garantis
+Il s’agit de la charge nominale maximale des supports de meubles hauts. La charge utile du meuble installé doit être vérifiée pour votre configuration.
 
-  Une garantie chiffrée sur les charnières, et des portes qui se ferment sans claquer.
+### Quels plans de travail peut-on choisir ?
 
-  Charnières garanties 200 000 cycles, coulisses de tiroirs 60 000 ; fermeture amortie de série.
-- 70  kg
+Selon la matière, l’épaisseur va de 1,2 à 6 cm. La gamme comprend le stratifié, le HPL, le Fenix®, le Neolith®, le quartz, le Dekton et le marbre.
 
-  ### Les éléments hauts
+### Que précise Stosa sur la fabrication en Italie ?
 
-  La vaisselle lourde peut aussi se ranger en hauteur.
+Stosa indique une origine italienne attestée selon la norme UNI 11674 et une production certifiée ISO 9001. Certains modèles utilisent du bois FSC®.
 
-  Charge nominale maximale des supports d’éléments hauts.
-- 1,2 à 6  cm
+### D’où viennent ces caractéristiques ?
 
-  ### Les plans de travail
-
-  Du plan fin au plan épais, dans la matière qui convient à votre usage.
-
-  Stratifié, HPL, Fenix®, Neolith®, quartz, Dekton ou marbre.
-- ISO 9001
-
-  ### La qualité et l’origine
-
-  « Fabriqué en Italie » est certifié : les étapes clés de la fabrication y ont lieu.
-
-  Production certifiée ISO 9001 ; origine attestée selon la norme UNI 11674 ; bois FSC® sur certains modèles.
-
-Données du fabricant : manuel « Utilisation et entretien » 2025, fiches produit 2024, catalogue des plans de travail 2024, brochure Pocket 2026 (stosacucine.com).
+Elles proviennent des documents Stosa, dont le manuel « Utilisation et entretien » de 2025, les fiches produit et le catalogue des plans de travail de 2024, et la brochure Pocket de 2026.
 
 Teintes et matières
 
 ## Moderne ou classique.
-
-Toutes les collections Stosa, sur commande. Du vert sauge au terracotta, du bois clair à l’anthracite : les façades se choisissent au magasin, échantillons en main.
 
 - (Photo : Îlot effet marbre clair et murs en bois, cuisine lumineuse)
 
@@ -249,64 +242,58 @@ Toutes les collections Stosa, sur commande. Du vert sauge au terracotta, du bois
 
   Crème, façades à cadre
 
-[Mon projet cuisine](https://fony.be/magasin-contact?projet=cuisine#visite)
+Autour de la cuisine
 
-(Photo : Cuisine Stosa Infinity et séjour dans la même pièce)
+## La pièce de vie, tout autour.
 
-Cuisine et pièce de vie
-
-## Et de l’autre côté de la table ?
-
-Depuis la cuisine, que voyez-vous du salon ? Apportez une photo prise dans cette direction. Elle nous aidera à comparer une façade avec la couleur du buffet ou le bois de la table que vous gardez.
-
-Ambiance Stosa. Pour choisir le mobilier autour de votre cuisine, explorez l’[espace de vie](https://fony.be/espace-de-vie).
-
-[Voir le séjour](https://fony.be/living)
-
-Vos questions
-
-## Avant de commencer.
-
-### Combien de temps faut-il prévoir ?
-
-Une fois la commande signée et l’acompte versé, comptez environ huit semaines jusqu’à la pose. Ce délai peut varier selon la saison.
-
-### Puis-je voir une cuisine en vrai ?
-
-Pas encore de cuisine exposée, mais tous les échantillons sont au magasin : façades, coloris, plans de travail.
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+- [Meubles TV et bibliothèques](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Salon](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+- [Nos marques italiennes](https://fony.be/meubles-italiens) (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
 
 Conseils
 
 ## Pour préparer votre visite.
 
-- ### Une cuisine ouverte sur le salon ?
+- [Une cuisine ouverte sur le salon ?](https://fony.be/conseils-cuisine-ouverte-sur-salon) (Photo : Cuisine Stosa Beverly : îlot prolongé d’une table ovale en bois, deux tabourets, baie sur le jardin)
+- [Comment mesurer sa pièce ?](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
 
-  Les passages à garder et les questions à se poser.
+Vos questions
 
-  [Lire le guide](https://fony.be/conseils-cuisine-ouverte-sur-salon)
-- ### Comment mesurer sa pièce ?
+## Préparer votre cuisine.
 
-  Les mesures et les photos à apporter.
+### Comment choisir les façades et le plan de travail ?
 
-  [Lire le guide](https://fony.be/conseils-mesurer-sa-piece)
+Posez les deux échantillons côte à côte, à la lumière du jour. Pour voir un plan en compact, découvrez [la cuisine Kaya réalisée à La Louvière](https://fony.be/realisation-premiere-cuisine-stosa) en vidéo. Les cuisines Stosa sont sur commande.
+
+### Comment accorder une cuisine ouverte au séjour ?
+
+Photographiez les meubles que vous gardez et le sol à la lumière du jour. Parcourez les autres pièces de l’[espace de vie](https://fony.be/espace-de-vie) et nos [conseils pour une cuisine ouverte](https://fony.be/conseils-cuisine-ouverte-sur-salon).
+
+### Quel délai prévoir pour la pose ?
+
+Comptez environ huit semaines après la signature de la commande et le versement de l’acompte. Le délai varie selon la saison.
 
 ## Parlons de votre cuisine.
 
-Au magasin, vous trouverez les échantillons de façades et de plans de travail. Si vous avez une photo ou un plan de la pièce, apportez-le. Nous pouvons aussi convenir d’une visite pour prendre les mesures chez vous. Le magasin est à Leval-Trahegnies, entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 22 min de [Charleroi](https://fony.be/magasin-meubles-charleroi) : [voir les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous). Retrouvez nos [marques italiennes pour les autres pièces](https://fony.be/meubles-italiens).
+Depuis [Charleroi](https://fony.be/magasin-meubles-charleroi) ou [La Louvière](https://fony.be/magasin-meubles-la-louviere), rejoignez-nous à Leval-Trahegnies ([Binche](https://fony.be/magasin-meubles-binche)). Apportez un croquis avec les portes et les fenêtres.
 
-[Mon projet](https://fony.be/magasin-contact?projet=cuisine#visite)
+- Première visite et mesures offertes
+- Cuisines sur commande, façades et plans de travail sur échantillons au magasin
+- Garantie cinq ans
+
+[Mon projet](https://fony.be/magasin-contact?projet=cuisine&besoin=cuisine#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/cuisine%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/cuisine)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/cuisine)
-- [E-mail](mailto:?subject=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/cuisine)
+- [Partager sur WhatsApp](https://wa.me/?text=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/cuisine)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/cuisine)
+- [Envoyer par E-mail](mailto:?subject=Cuisines%20%C3%A9quip%C3%A9es%20italiennes%20Stosa%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/cuisine)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

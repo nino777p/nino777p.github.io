@@ -6,4 +6,4 @@ Chaise de salle à manger en tissu. Pieds noirs.
 
 ## Configurations et dimensions
 
-- Luxor Anthracit · H 90 × L 53 × P 61 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-torro&variante=366600004)
+- Luxor Anthracit · H 90 × L 53 × P 61 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-torro&variante=luxor-anthracit-pieds-noirs)

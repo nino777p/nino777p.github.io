@@ -14,19 +14,23 @@ Conseils · Salle à manger
 
 Votre table a déjà sa place dans la famille. La question est : qu’aimeriez-vous changer autour d’elle ?
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-chaises-table-en-bois)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-chaises-table-en-bois)
-- [E-mail](mailto:?subject=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-chaises-table-en-bois)
+- [Partager sur WhatsApp](https://wa.me/?text=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-chaises-table-en-bois)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-chaises-table-en-bois)
+- [Envoyer par E-mail](mailto:?subject=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-chaises-table-en-bois)
 
-(Photo : Chaises Mobliberica en tissu clair et en tissu vert autour d’une table, devant un mur végétal)
+Dans ce guide
+
+1. [Deux directions, un essai](https://fony.be/conseils-chaises-table-en-bois#accord)
+2. [Ce qu’il faut mesurer avant](https://fony.be/conseils-chaises-table-en-bois#mesures)
+3. [Avant de choisir](https://fony.be/conseils-chaises-table-en-bois#questions)
+
+(Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
 
 ## On garde la table, on change l’ambiance.
 
-Photo Mobliberica.
+Photo Modulax.
 
 L’accord
 
@@ -34,10 +38,10 @@ L’accord
 
 - ### Pour un coin repas plus doux
 
-  Essayez une chaise en tissu, dans un ton que vous avez déjà chez vous : les rideaux, un tapis, le canapé voisin.
+  Essayez une chaise en tissu, dans un ton que vous avez déjà chez vous : les rideaux, un tapis, le canapé voisin. Par exemple la [chaise Maxfurn Reverse](https://fony.be/catalogue-modele-maxfurn-chaise-reverse), en tissu Art, du beige à l’anthracite, ou la [chaise Maxfurn Dario](https://fony.be/catalogue-modele-dario), tissu Venga et piètement Anodic Brown.
 - ### Pour faire ressortir le bois
 
-  Essayez une chaise plus sombre que la table. Le plateau devient la pièce claire de l’ensemble.
+  Essayez une chaise plus sombre que la table. Le plateau devient la pièce claire de l’ensemble. Par exemple la [chaise Maxfurn Niels](https://fony.be/catalogue-modele-maxfurn-chaise-niels), en tissu Chicago sur des pieds noirs.
 - ### Si vous hésitez
 
   Drapez deux tissus sur une de vos chaises et reculez jusqu’à l’entrée de la pièce. Vous verrez vite vers lequel votre regard revient.
@@ -62,6 +66,21 @@ Les mesures
 
   Mesurez l’espace entre deux pieds de la table : il fixe le nombre de chaises par côté. Comptez environ 60 cm par personne.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [La salle à manger : Tables, chaises et buffets.](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Quelle taille de table ? : Les repères pour 4, 6 ou 8 personnes.](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+- [Table en céramique ou en bois ? : Ce qui change au toucher et à l’usage.](https://fony.be/conseils-table-ceramique-ou-bois) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
+
 Vos questions
 
 ## Avant de choisir.
@@ -82,21 +101,6 @@ Chaque revêtement a son entretien. Comparez les échantillons au magasin et dem
 
 Essayez la chaise sous la traverse la plus basse de la table : vos jambes doivent passer à l’aise. Mesurez la hauteur sous cette traverse avant de venir.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### La salle à manger
-
-  Tables, chaises et buffets.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
-- ### Quelle taille de table ?
-
-  Les repères pour 4, 6 ou 8 personnes.
-
-  [Lire le guide](https://fony.be/conseils-taille-table-salle-a-manger)
-
 ## Apportez une photo de votre table.
 
 Avec la photo et la hauteur sous le plateau, nous comparons les chaises avec vous. Avec ou sans rendez-vous.
@@ -105,15 +109,8 @@ Avec la photo et la hauteur sous le plateau, nous comparons les chaises avec vou
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-chaises-table-en-bois%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-chaises-table-en-bois)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-chaises-table-en-bois)
-- [E-mail](mailto:?subject=Quelles%20chaises%20avec%20une%20table%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-chaises-table-en-bois)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

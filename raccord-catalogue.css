@@ -1,7 +1,6 @@
 .raccord-configurations .table-scroll { overflow-x: auto; margin-block: 1rem; }
 .raccord-configurations table { border-collapse: collapse; width: 100%; }
 .raccord-configurations th, .raccord-configurations td { padding: .8rem; border-bottom: 1px solid currentColor; text-align: start; vertical-align: top; }
-.raccord-configurations td:first-child { min-width: 12rem; }
 .raccord-configurations a { text-decoration: underline; text-underline-offset: .15rem; }
 .raccord-configurations a.action-principale {
   display: inline-block;
@@ -15,3 +14,29 @@
 /* (08/12/2026) Salons à composer : liste « selon le modèle, vous choisissez » du bloc d'introduction */
 .sc-intro .sc-conseil-choix { max-width: 65ch; margin-top: .5rem; padding-left: 1.3rem; list-style: disc; color: var(--encre-2); }
 .sc-intro .sc-conseil-choix li + li { margin-top: .2rem; }
+
+#configurations-catalogue thead th { font-size: max(14px, var(--s2-note, 1em)); }
+#configurations-catalogue tbody td { font-size: max(14px, 1em); }
+#configurations-catalogue .table-scroll { overflow-x: auto; }
+
+.raccord-configurations a {
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 100ms cubic-bezier(.23,1,.32,1);
+}
+.raccord-configurations a:active:not(:focus-visible) {
+  opacity: .82;
+  transition-duration: 120ms;
+}
+.raccord-configurations a.action-principale {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .raccord-configurations a.action-principale { transition: transform 100ms cubic-bezier(.23,1,.32,1); }
+  .raccord-configurations a.action-principale:active:not(:focus-visible) {
+    opacity: 1;
+    transform: scale(.97);
+    transition-duration: 120ms;
+  }
+}

@@ -1,10 +1,10 @@
 # Magasin de meubles près d’Anderlues — Fony Meubles
 
-> Fony Meubles, à Leval-Trahegnies, à 6 minutes d’Anderlues par la N90 : salons et relax à essayer, tables, literie. Livraison et installation par nos soins.
+> FONY Meubles se trouve sur la N90, à environ 5 km d’Anderlues vers Binche. Préparez l’essai d’un fauteuil relax et vérifiez la place disponible chez vous.
 
 Adresse de la page : https://fony.be/magasin-meubles-anderlues
 
-(Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+(Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
 
 (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
 
@@ -17,112 +17,63 @@ Anderlues et Fontaine-l’Évêque
 
 # Votre magasin de meubles, à six minutes d’Anderlues.
 
-Fony Meubles se trouve à Leval-Trahegnies, sur la N90, la route qui relie Anderlues à Binche. Un seul magasin, depuis 1991, où l’on vient s’asseoir, comparer et prendre le temps de choisir.
-
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
-
-- À 5 km du centre d’Anderlues
-- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Parking facile d’accès, avec ou sans rendez-vous
-
-Pour venir
-
-## Depuis Anderlues.
-
-- ### Le trajet
-
-  Depuis le centre d’Anderlues, comptez environ 5 km et 6 min : vous suivez la N90 en direction de Binche, sans la quitter. Le magasin est au bord de la route, avant Binche.
-
-  [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-- ### Depuis les localités voisines
-
-  Comptez environ 11 min depuis Mont-Sainte-Geneviève et 12 min depuis Fontaine-l’Évêque ou Piéton, hors embouteillages. Depuis [Charleroi](https://fony.be/magasin-meubles-charleroi), la même N90 vous amène au magasin en 22 min environ.
-
-  [Tous les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous)
-- ### Sur place
-
-  Le parking est facile d’accès. Vous venez pendant les heures d’ouverture, avec ou sans rendez-vous : le magasin est assez près pour revenir une seconde fois, avec vos mesures ou en famille.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
-- ### La livraison
-
-  Nous livrons et installons nous-mêmes à Anderlues et à Fontaine-l’Évêque. Vous n’avez pas à transporter votre canapé ou votre table.
-
-Au magasin
+Les pièces
 
 ## Ce que vous venez voir.
 
-Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite.
+- [Salon](https://fony.be/salon) (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Séjour](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [Literie](https://fony.be/literie) (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+- [Cuisine](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+- [Sur mesure](https://fony.be/sur-mesure) (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
 
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+## Sur la N90 en direction de Binche
 
-  ### [Salons et relax](https://fony.be/salon)
+### Faut-il aller jusqu’au centre de Binche ?
 
-  Canapés et fauteuils relax italiens et européens, à essayer.
+Depuis Anderlues, restez sur la N90 en direction de Binche. Vous trouverez notre seul magasin avant le centre de Binche, au 160/1 de la route de Charleroi, à Leval-Trahegnies.
 
-  Voir les salons
-- (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+### Combien de temps prévoir depuis Anderlues ou Fontaine-l’Évêque ?
 
-  ### [Literie](https://fony.be/literie)
+Hors embouteillages, comptez environ 6 min en voiture pour parcourir les 5 km depuis le centre d’Anderlues. Par la même route, prévoyez 12 min au départ de Fontaine-l’Évêque et 22 min depuis [Charleroi](https://fony.be/magasin-meubles-charleroi).
 
-  Matelas, sommiers et boxsprings à essayer.
+### Quelle route emprunter depuis Piéton ?
 
-  Voir la literie
-- (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+Rejoignez la N90 par la N59 et poursuivez vers Binche. Hors embouteillages, le trajet prend environ 12 min depuis Piéton. Depuis Mont-Sainte-Geneviève, comptez environ 11 min en voiture.
 
-  ### [Tables et chaises](https://fony.be/tables-chaises)
+### Puis-je revenir avec mes mesures ?
 
-  Tables en céramique, en bois, extensibles, et leurs chaises.
+Oui. Vous pouvez d’abord comparer les assises à Leval-Trahegnies, puis vérifier l’encombrement chez vous. Nous livrons et installons vos meubles à Anderlues et à Fontaine-l’Évêque, comme dans le reste du Hainaut et la province de Namur.
 
-  Voir les tables
+## Essayer le fauteuil puis vérifier sa place
 
-Vos projets à Anderlues
+### Quelle est la différence entre un relax et un releveur ?
 
-## Table, chambre, cuisine.
+Un relax permet de s’incliner. Un releveur aide aussi à se remettre debout. Pour comparer les assises, vérifiez que vos pieds reposent au sol, puis essayez de vous relever. Notre guide compare les [fauteuils relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
 
-- ### La salle à manger
+### Quelle place faut-il garder pour circuler dans le salon ?
 
-  Pour une [table extensible](https://fony.be/tables-extensibles-ceramique), comparez ses dimensions, fermée puis ouverte. Apportez les dimensions de votre pièce : nous choisissons avec vous la forme de la table et les chaises qui s’accordent.
-- ### La chambre et le canapé-lit
+Chez vous, marquez au sol la longueur du [relax électrique](https://fony.be/salon-canapes-relax-electriques) une fois déployé ou le retour du [canapé d’angle](https://fony.be/salon-canapes-angle). Vérifiez ensuite si vous pouvez encore passer entre le canapé et la table basse. Pour le revêtement, comparez le tissu aux finitions des [salons italiens en cuir](https://fony.be/salon-canapes-cuir-italiens).
 
-  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Pour une chambre d’amis, voyez nos [canapés-lits](https://fony.be/canapes-lits) de fabrication italienne, pensés pour un usage régulier.
-- ### La cuisine et le sur-mesure
+### Comment savoir si la table ouverte gênera le passage ?
 
-  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine) et des [dressings sur mesure](https://fony.be/sur-mesure). Nous pouvons venir prendre les mesures chez vous, à Anderlues, puis nous livrons et nous posons.
+Mesurez la distance jusqu’au meuble qui lui fait face. Reportez les dimensions de la [table extensible](https://fony.be/tables-extensibles-ceramique) ouverte, tirez une chaise et essayez de passer derrière. Vous pouvez ensuite [comparer le bois et la céramique](https://fony.be/conseils-table-ceramique-ou-bois).
 
-  [Demander une visite](https://fony.be/magasin-contact#visite)
+### Et pour aménager une chambre d’amis ?
 
-Vos questions
+Mesurez d’abord la largeur libre entre le mur et la porte. Comparez la place nécessaire pour un [canapé-lit](https://fony.be/canapes-lits) déplié à celle d’un lit avec chevets. Vous pourrez ensuite choisir les meubles de [chambre](https://fony.be/chambre) et la [literie](https://fony.be/literie).
 
-## Avant de prendre la route.
+### Vous déplacez-vous à Anderlues pour un projet sur mesure ?
 
-### Fony Meubles a-t-il un magasin à Anderlues ?
-
-Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ 6 min du centre d’Anderlues par la N90.
-
-### Livrez-vous à Anderlues ?
-
-Oui. Nous livrons et installons nous-mêmes à Anderlues et à Fontaine-l’Évêque, comme dans le reste du Hainaut et la province de Namur.
-
-### Où voir un salon en cuir, un canapé d’angle ou un salon relax près d’Anderlues ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
-
-### Où voir une table en céramique ou une table extensible près d’Anderlues ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
-
-### Où essayer un fauteuil relax près d’Anderlues ?
-
-Au magasin, à 6 min d’Anderlues. Vous hésitez entre fauteuil relax et releveur ? Essayez la hauteur d’assise et vérifiez que les pieds reposent au sol ; un modèle releveur aide au passage vers la position debout. Notre [comparatif relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs) vous aide à préparer l’essai.
-
-### Y a-t-il un magasin de literie près d’Anderlues ?
-
-Oui. Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin, à quelques minutes d’Anderlues.
+Oui, nous pouvons relever les dimensions de votre pièce pour un [dressing](https://fony.be/sur-mesure) ou une [cuisine italienne Stosa](https://fony.be/cuisine). Une photo des portes et des fenêtres nous aide à préparer la visite.
 
 ## Venez nous voir à Leval-Trahegnies.
 
-Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.
+Venez avec ou sans rendez-vous. Un parking est à votre disposition.
+
+- À 5 km du centre d’Anderlues
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -130,13 +81,12 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20d%E2%80%99Anderlues%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-anderlues)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-anderlues)
-- [E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20d%E2%80%99Anderlues%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-anderlues)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20d%E2%80%99Anderlues%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-anderlues)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-anderlues)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20d%E2%80%99Anderlues%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-anderlues)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

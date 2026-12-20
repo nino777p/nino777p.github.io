@@ -1,6 +1,6 @@
 # Salon en cuir près de Binche | Canapés italiens | FONY
 
-> Canapés en cuir fabriqués en Italie par Max Divani et Nicoletti : modèles, dimensions et versions, cuir et tissu à voir au magasin de Leval-Trahegnies.
+> Un salon en cuir fabriqué en Italie ? Découvrez les canapés Max Divani et Nicoletti et comparez les finitions à Leval-Trahegnies (Binche).
 
 Adresse de la page : https://fony.be/salon-canapes-cuir-italiens
 
@@ -12,10 +12,6 @@ Salon
 
 # Canapés en cuir, fabriqués en Italie.
 
-Pour composer votre salon en cuir, partez de la façon dont vous vous asseyez. Préférez-vous deux canapés qui se font face, un angle pour vous allonger ou une place relax ? Retrouvez les versions en cuir et les dimensions sur les fiches Max Divani et Nicoletti.
-
-[Mon projet salon](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 La sélection
 
 ## Le cuir italien, du relax au grand canapé d’angle.
@@ -26,87 +22,104 @@ La sélection
 
    ### Un canapé relax en cuir, à vivre au quotidien.
 
-   Le cuir apporte son toucher et son caractère aux salons relax. Comparez le toucher et les coloris au magasin, selon vos habitudes et la lumière de votre pièce.
+   - [(Photo : Le canapé Nicoletti Memphis, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise)
 
-   - [(Photo : Le même canapé, une place ouverte : repose-jambes sorti et appui-tête relevé, l’autre place assise)  Nicoletti Memphis](https://fony.be/salon-nicoletti-memphis)
-   - [(Photo : Canapé relax blanc, une place ouverte, à côté d’un canapé deux places en tissu gris)  Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
-   - [(Photo : Canapés trois places et deux places en tissu gris clair, une place relax ouverte)  Max Divani Curry](https://fony.be/salon-max-divani-curry)
-   - [(Photo : Canapés deux places et trois places en cuir gris anthracite, sur fond blanc)  Max Divani Osaka](https://fony.be/salon-max-divani-osaka)
-2. (Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+     ### Nicoletti Memphis](https://fony.be/salon-nicoletti-memphis)
+   - [(Photo : Canapé blanc Nicoletti Oakland, une place ouverte à côté d’un canapé gris.)
+
+     ### Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
+   - [(Photo : Deux canapés Max Divani Curry en tissu gris clair à têtières relevées, celui de gauche avec ses deux assises relax ouvertes.)
+
+     ### Max Divani Curry](https://fony.be/salon-max-divani-curry)
+   - [(Photo : Canapés Max Divani Osaka en cuir anthracite, deux et trois places sur fond blanc.)
+
+     ### Max Divani Osaka](https://fony.be/salon-max-divani-osaka)
+2. (Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
    Le cuir en grand
 
    ### Le cuir souligne les lignes d’un canapé d’angle.
 
-   Sur une grande composition, les coutures, les accoudoirs et les appuie-têtes prennent toute leur place. Comparez cuir et tissu au magasin, selon les versions proposées.
+   - [(Photo : Canapé d’angle Zebra en tissu gris sur pieds en métal noir.)
 
-   - [(Photo : Canapé d’angle en tissu gris, têtières réglables, piètement métal noir)  Max Divani Zebra](https://fony.be/salon-max-divani-zebra)
-   - [(Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)  Max Divani Emu](https://fony.be/salon-max-divani-emu)
-   - [(Photo : Canapé en tissu écru aux formes souples, avec chaise longue, vu de face)  Max Divani Gala](https://fony.be/salon-max-divani-gala)
-   - [(Photo : Rendu du fabricant : canapé d’angle en cuir gris taupe sur piètement métal, avec son pouf)  Max Divani Coffee](https://fony.be/salon-max-divani-coffee)
-   - [(Photo : Canapé relax deux places en cuir gris-bleu à passepoil clair, une place relax ouverte)  Max Divani Kuma : À venir](https://fony.be/salon-max-divani-kuma)
-   - [(Photo : Canapé relax en tissu ocre sur pieds métal, deux places ouvertes, à côté d’un deux places assorti)  Max Divani Nest : À venir](https://fony.be/salon-max-divani-nest)
-   - [(Photo : Grand canapé d’angle arrondi en tissu camel, appuie-têtes relevés, filet doré sur l’accoudoir)  Max Divani Tata : Un exemplaire au magasin de Leval](https://fony.be/salon-max-divani-tata)
-   - [(Photo : Canapé relax en cuir gris à accoudoirs soulignés de noir, une place ouverte, à côté d’un deux places assorti)  Max Divani Willy : À venir](https://fony.be/salon-max-divani-willy)
+     ### Max Divani Zebra](https://fony.be/salon-max-divani-zebra)
+   - [(Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
 
-Comprendre le cuir
+     ### Max Divani Emu](https://fony.be/salon-max-divani-emu)
+   - [(Photo : Canapé Max Divani Gala en tissu écru avec chaise longue, vu de face.)
 
-## Un cuir pigmenté, fait pour la vie de tous les jours.
+     ### Max Divani Gala](https://fony.be/salon-max-divani-gala)
+   - [(Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
 
-Tous les cuirs ne vivent pas de la même façon : tout dépend de la finition. Et chaque fabricant a les siens.
+     ### Max Divani Coffee](https://fony.be/salon-max-divani-coffee)
+   - [(Photo : Canapé Kuma deux places en cuir gris-bleu à passepoil clair, un repose-pieds déployé.)
 
-- ### Un cuir pigmenté
+     ### Max Divani Kuma](https://fony.be/salon-max-divani-kuma)
+   - [(Photo : Canapé Nest en tissu ocre, deux places ouvertes à côté d’un canapé assorti.)
 
-  Sa finition pigmentée le rend d’usage facile : il supporte bien la vie de tous les jours, avec des enfants ou des animaux.
-- ### Max Divani, le cuir Texas
+     ### Max Divani Nest](https://fony.be/salon-max-divani-nest)
+   - [(Photo : Canapé d’angle Max Divani Tata, appuie-têtes relevés)
 
-  Pour les salons Max Divani, nous proposons le cuir Texas : 1,2 à 1,5 mm d’épaisseur, 24 coloris.
-- ### Nicoletti, ses propres cuirs
+     ### Max Divani Tata](https://fony.be/salon-max-divani-tata)
+   - [(Photo : Canapé Willy en cuir gris aux accoudoirs soulignés de noir, une place ouverte.)
 
-  Memphis et Oakland se choisissent dans les cuirs de Nicoletti, différents du Texas. Nous vous les montrons au magasin.
-- ### À choisir en main
+     ### Max Divani Willy](https://fony.be/salon-max-divani-willy)
 
-  Les couleurs changent d’un écran à l’autre : les échantillons se comparent au magasin, à la lumière du jour.
+## Les cuirs et leurs finitions
 
-  [Venir toucher les cuirs](https://fony.be/salon-canapes-cuir-italiens#visite)
+### Quel cuir choisir avec des enfants ou des animaux ?
 
-Vos questions
+La finition d’un cuir pigmenté facilite son usage au quotidien. Comparez aussi le toucher et la couleur des échantillons, à la lumière du jour, car la teinte varie d’un écran à l’autre.
 
-## Avant de choisir.
+### Quel cuir proposez-vous pour un canapé Max Divani ?
 
-### Ces canapés existent-ils aussi en tissu ?
+Le cuir Texas mesure de 1,2 à 1,5 mm d’épaisseur et se décline en 24 coloris.
 
-Oui. Les modèles de cette sélection peuvent être proposés en cuir ou en tissu selon les versions. Les revêtements possibles sont indiqués sur chaque fiche.
+### Les canapés Memphis et Oakland ont-ils les mêmes cuirs ?
 
-### Peut-on voir les cuirs avant de commander ?
-
-Oui, les cuirs et les tissus se voient au magasin.
+Nicoletti propose ses propres cuirs pour Memphis et Oakland. Vous pouvez [comparer ces cuirs au magasin](https://fony.be/salon-canapes-cuir-italiens#visite) avec le cuir Texas de Max Divani.
 
 Voir aussi
 
 ## D’autres façons de chercher.
 
-- [Canapés relax électriques : 10 modèles Voir](https://fony.be/salon-canapes-relax-electriques)
-- [Canapés d’angle : 8 modèles Voir](https://fony.be/salon-canapes-angle)
-- [Nicoletti : 2 modèles Voir](https://fony.be/salon-nicoletti)
+- [Canapés relax électriques : 10 modèles](https://fony.be/salon-canapes-relax-electriques) (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
+- [Canapés d’angle : 8 modèles](https://fony.be/salon-canapes-angle) (Photo : Canapé d’angle Zebra en tissu gris vu de trois quarts, appuie-têtes relevés, chaise longue à droite)
+- [Nicoletti : 2 modèles](https://fony.be/salon-nicoletti) (Photo : Canapé relax deux places en tissu grège, une place ouverte et sa têtière relevée)
+- [Tous nos salons](https://fony.be/salon) (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+
+Vos questions
+
+## Avant de choisir.
+
+### Deux canapés face à face, un angle ou une place relax ?
+
+Deux canapés face à face invitent à discuter. Pour vous allonger, regardez les [canapés d’angle](https://fony.be/salon-canapes-angle). Pour relever les jambes, comparez les [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques).
+
+### Que regarder sur un grand canapé d’angle en cuir ?
+
+Regardez les coutures le long des accoudoirs et des appuie-têtes. Sur une grande composition, elles dessinent les lignes du canapé. Comparez aussi les coloris en tenant compte de la lumière de votre pièce.
+
+### Peut-on choisir le même canapé en tissu ?
+
+Selon la version, oui. La fiche du canapé indique les revêtements proposés. Notre guide compare [le cuir, la microfibre et le tissu](https://fony.be/conseils-canape-cuir-microfibre-tissu) au toucher et à l’entretien.
 
 ## Venez essayer nos salons.
 
 Notre équipe vous aide à choisir la composition, le revêtement et la version qui vous conviennent. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=salon&besoin=salon-canapes-cuir-italiens#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/salon-canapes-cuir-italiens%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY%20https%3A//fony.be/salon-canapes-cuir-italiens)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-canapes-cuir-italiens)
-- [E-mail](mailto:?subject=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY&body=https%3A//fony.be/salon-canapes-cuir-italiens)
+- [Partager sur WhatsApp](https://wa.me/?text=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY%20https%3A//fony.be/salon-canapes-cuir-italiens)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-canapes-cuir-italiens)
+- [Envoyer par E-mail](mailto:?subject=Salon%20en%20cuir%20pr%C3%A8s%20de%20Binche%20%7C%20Canap%C3%A9s%20italiens%20%7C%20FONY&body=https%3A//fony.be/salon-canapes-cuir-italiens)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

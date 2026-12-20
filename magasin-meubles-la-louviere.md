@@ -1,10 +1,10 @@
 # Magasin de meubles près de La Louvière — Fony Meubles
 
-> Fony Meubles, à Leval-Trahegnies, à un quart d’heure de La Louvière : salons et relax à essayer, tables, literie, sur mesure. Parking, livraison par nos soins.
+> FONY Meubles est à environ 16 min du centre de La Louvière. Consultez les trajets par quartier et découvrez notre première cuisine Stosa en vidéo.
 
 Adresse de la page : https://fony.be/magasin-meubles-la-louviere
 
-(Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
 (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
 
@@ -17,87 +17,39 @@ La Louvière et la région du Centre
 
 # Votre magasin de meubles, à un quart d’heure de La Louvière.
 
-Fony Meubles se trouve à Leval-Trahegnies, sur la route de Charleroi, entre Binche et La Louvière. Un seul magasin, depuis 1991, où l’on vient s’asseoir, comparer et prendre le temps de choisir.
-
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
-
-- À 12 km du centre de La Louvière
-- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Parking facile d’accès, avec ou sans rendez-vous
-
-Pour venir
-
-## Depuis La Louvière.
-
-- ### Le trajet
-
-  Comptez environ 12 km et un quart d’heure depuis le centre de La Louvière, selon la circulation : par la N27, puis la N55 en direction de Binche. Le magasin est sur la N90, la route de Charleroi, à deux kilomètres de la N55. Depuis Saint-Vaast, comptez environ 8 min ; depuis Strépy-Bracquegnies, environ 11 min ; depuis Morlanwelz, environ 12 min ; depuis Chapelle-lez-Herlaimont, environ 17 min. Ces temps s’entendent hors embouteillages.
-
-  [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-- ### Depuis votre quartier
-
-  Comptez environ 10 min depuis Trivières, 11 min depuis Haine-Saint-Pierre ou Houdeng-Aimeries, 12 min depuis Haine-Saint-Paul et 15 min depuis Maurage ou Houdeng-Goegnies, hors embouteillages.
-
-  [Tous les trajets](https://fony.be/magasin-meubles-pres-de-chez-vous)
-- ### Sur place
-
-  Le parking est facile d’accès. Vous venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
-- ### La livraison
-
-  Nous livrons et installons nous-mêmes à La Louvière et dans les communes voisines : Manage, Morlanwelz, Chapelle-lez-Herlaimont, Seneffe, Soignies.
-- ### Chez vous
-
-  Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou une pièce difficile à meubler, nous venons prendre les mesures chez vous. Demandez-le avec le formulaire.
-
-  [Demander une visite](https://fony.be/magasin-contact#visite)
-
-Au magasin
+Les pièces
 
 ## Ce que vous venez voir.
 
-Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite.
+- [Salon](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Séjour](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [Literie](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Cuisine](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+- [Sur mesure](https://fony.be/sur-mesure) (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
 
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+## Venir depuis La Louvière et ses quartiers
 
-  ### [Salons et relax](https://fony.be/salon)
+### Quel trajet depuis le centre de La Louvière ?
 
-  Canapés et fauteuils relax italiens et européens, à essayer.
+Empruntez la N27 puis la N55 vers Binche. Notre magasin se trouve sur la N90, route de Charleroi 160/1 à Leval-Trahegnies. Depuis le centre, prévoyez environ 12 km et 16 min en voiture hors embouteillages.
 
-  Voir les salons
-- (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+### Combien de temps faut-il depuis Saint-Vaast ou Trivières ?
 
-  ### [Tables et chaises](https://fony.be/tables-chaises)
+En voiture, comptez environ 8 min depuis Saint-Vaast et 10 min depuis Trivières. Depuis Strépy-Bracquegnies ou Haine-Saint-Pierre, le trajet prend environ 11 min. Depuis Haine-Saint-Paul, prévoyez 12 min. Ces estimations supposent une circulation fluide.
 
-  Tables en céramique, en bois, extensibles, et leurs chaises.
+### Et depuis Houdeng ou Maurage ?
 
-  Voir les tables
-- (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+Hors embouteillages, comptez environ 11 min depuis Houdeng-Aimeries et 15 min depuis Houdeng-Goegnies ou Maurage. Pour les localités voisines, consultez [les autres trajets vers Leval-Trahegnies](https://fony.be/magasin-meubles-pres-de-chez-vous).
 
-  ### [Literie](https://fony.be/literie)
+### Dans quelles communes livrez-vous autour de La Louvière ?
 
-  Matelas, sommiers et boxsprings à essayer.
-
-  Voir la literie
-
-Avant la visite
-
-## Comparer un relax et un releveur.
-
-- ### Ce qui compte à l’essai
-
-  Vous venez essayer un fauteuil ? Repérez ce qui compte pour vous : la hauteur de l’assise, le réglage du dossier ou l’aide pour vous relever.
-
-  [Comparer les fauteuils relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs)
+Nous livrons et installons à La Louvière et dans les environs, notamment à Manage, Morlanwelz, Chapelle-lez-Herlaimont, Seneffe et Soignies, comme dans le reste du Hainaut et la province de Namur.
 
 Chez nos clients
 
 ## Une cuisine livrée à La Louvière
-
-C’est la première cuisine Stosa que nous avons livrée. Un modèle Kaya, avec un plan de travail en compact. La vidéo vous emmène dans la pièce après la livraison.
-
-[Voir cette réalisation](https://fony.be/realisation-premiere-cuisine-stosa)
 
 (Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
 
@@ -109,49 +61,33 @@ Ambiance du fabricant Stosa, modèle Kaya. La vidéo montre la cuisine réalisé
 
 Vidéo hébergée par Instagram (Meta) : son lecteur ne se charge qu’après votre clic. [En savoir plus](https://fony.be/confidentialite#cookies)
 
-Vos questions
+## De la cuisine au séjour
 
-## Avant de prendre la route.
+### Quelle cuisine avez-vous installée à La Louvière ?
 
-### Fony Meubles a-t-il un magasin à La Louvière ?
+La [vidéo de la réalisation](https://fony.be/realisation-premiere-cuisine-stosa) montre notre première cuisine Stosa, une Kaya avec un plan de travail en compact. Si vous préparez votre [cuisine](https://fony.be/cuisine), apportez une photo de la pièce pour comparer les façades et les plans de travail.
 
-Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ un quart d’heure du centre de La Louvière.
+### Comment associer la table au plan de travail ?
 
-### Livrez-vous à La Louvière ?
+Comparez les deux matières sous le même éclairage. Un plateau qui paraît uni en photo peut révéler des nuances de près. Retrouvez nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et les points à vérifier pour [choisir entre bois et céramique](https://fony.be/conseils-table-ceramique-ou-bois).
 
-Oui. Nous livrons et installons nous-mêmes à La Louvière et dans les communes voisines, comme dans le reste du Hainaut et la province de Namur.
+### Comment séparer le salon du coin repas ?
 
-### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de La Louvière ?
+Sur votre plan, marquez le trajet entre la cuisine et la table. Le retour d’un [canapé d’angle](https://fony.be/salon-canapes-angle) peut délimiter le [salon](https://fony.be/salon) en laissant ce passage libre. Si vous préférez un [relax électrique](https://fony.be/salon-canapes-relax-electriques), vérifiez aussi sa profondeur une fois ouvert. Pour un [canapé en cuir italien](https://fony.be/salon-canapes-cuir-italiens), comparez les échantillons avec une photo des meubles du séjour.
 
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
+### Que vérifier pour un fauteuil ?
 
-### Où voir une table en céramique ou une table extensible près de La Louvière ?
+Asseyez-vous au fond du fauteuil. Vos pieds reposent-ils à plat au sol ? Essayez ensuite de régler le dossier et de vous relever. Notre guide compare [fauteuils relax et releveurs](https://fony.be/salon-fauteuils-relax-releveurs).
 
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
+### Puis-je vous confier la chambre dans un second temps ?
 
-### Où essayer un canapé ou un fauteuil relax près de La Louvière ?
-
-Au magasin, à Leval-Trahegnies, à un quart d’heure du centre de La Louvière : les [salons et les relax](https://fony.be/salon) s’essaient sur place, et vous comparez les assises et les revêtements avant de choisir.
-
-### Y a-t-il un magasin de literie près de La Louvière ?
-
-Oui. Les matelas, les sommiers et les boxsprings de notre [rayon literie](https://fony.be/literie) s’essaient au magasin. Nous livrons et installons nous-mêmes à La Louvière.
-
-### Faites-vous des cuisines équipées pour La Louvière ?
-
-Oui. Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine), que nous livrons et installons à La Louvière et dans les communes voisines. Notre première cuisine Stosa y a été livrée : [voyez-la en vidéo](https://fony.be/realisation-premiere-cuisine-stosa). Les échantillons se voient au magasin.
-
-### Faites-vous des dressings sur mesure pour La Louvière ?
-
-Oui. Pour un [dressing sur mesure](https://fony.be/sur-mesure) ou un placard sous pente, nous pouvons venir prendre les mesures chez vous, à La Louvière. Nous préparons le plan en 3D et nous assurons la pose.
-
-### Proposez-vous des chambres et des canapés-lits ?
-
-Oui. Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Nos [canapés-lits](https://fony.be/canapes-lits) sont de fabrication italienne et pensés pour un usage régulier.
+Oui. On peut d’abord choisir la [literie](https://fony.be/literie) ou un [canapé-lit](https://fony.be/canapes-lits), puis composer le reste de la [chambre](https://fony.be/chambre). Pour un [placard sous pente](https://fony.be/sur-mesure), nous pouvons prendre les mesures chez vous à La Louvière et préparer un plan en 3D.
 
 ## Venez nous voir à Leval-Trahegnies.
 
-Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.
+Venez avec ou sans rendez-vous. Un parking est à votre disposition.
+
+- À 12 km du centre de La Louvière
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -159,13 +95,12 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-la-louviere)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-la-louviere)
-- [E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-la-louviere)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-la-louviere)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-la-louviere)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20La%20Louvi%C3%A8re%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-la-louviere)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

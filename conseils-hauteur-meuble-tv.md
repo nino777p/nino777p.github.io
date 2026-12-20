@@ -14,13 +14,18 @@ Conseils · Séjour
 
 La bonne hauteur se décide assis dans le canapé, pas debout devant le mur.
 
-[Mon projet](https://fony.be/magasin-contact?projet=sejour#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-hauteur-meuble-tv)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-hauteur-meuble-tv)
-- [E-mail](mailto:?subject=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-hauteur-meuble-tv)
+- [Partager sur WhatsApp](https://wa.me/?text=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-hauteur-meuble-tv)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-hauteur-meuble-tv)
+- [Envoyer par E-mail](mailto:?subject=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-hauteur-meuble-tv)
+
+Dans ce guide
+
+1. [Trois gestes avant de fixer quoi que ce soit](https://fony.be/conseils-hauteur-meuble-tv#reperes)
+2. [À quelle distance essayer l’écran ?](https://fony.be/conseils-hauteur-meuble-tv#recul)
+3. [Posé ou suspendu : ce que ça change](https://fony.be/conseils-hauteur-meuble-tv#meuble)
+4. [Avant de choisir](https://fony.be/conseils-hauteur-meuble-tv#questions)
 
 (Photo : Meuble TV bas Tomasella vert-gris sous un écran, étagère murale et fauteuil)
 
@@ -82,6 +87,23 @@ Le meuble
 
 Un relax change tout : dossier incliné, le regard monte. Faites la marque sur le mur dans la position où vous regardez vraiment la télévision.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [Le séjour : Meubles TV, bibliothèques et compositions murales.](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Sur mesure : Un meuble dessiné à la largeur de votre mur.](https://fony.be/sur-mesure) (Photo : Mur de rangements Tomasella avec vitrines, derrière une table de repas)
+- [Les salons : Le canapé d’où l’on regarde l’écran.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Mesurer sa pièce : Les mesures à prendre avant de venir.](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
+- [Créer un coin lecture dans le salon : Le fauteuil, la lampe et la place autour.](https://fony.be/conseils-coin-lecture-salon) (Photo : Fauteuil bleu et lampe de lecture près d’une baie vitrée, à côté d’un meuble TV Tomasella)
+
 Vos questions
 
 ## Avant de choisir.
@@ -102,26 +124,6 @@ Un meuble plus large que l’écran équilibre le mur. Prenez la largeur réelle
 
 Oui. Une composition murale réunit l’écran, des niches ouvertes et des rangements fermés. Elle se dessine à la largeur de votre mur, en laissant autour de l’écran les dégagements prévus par sa notice.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Le séjour
-
-  Meubles TV, bibliothèques et compositions murales.
-
-  [Voir le séjour](https://fony.be/living)
-- ### Sur mesure
-
-  Un meuble dessiné à la largeur de votre mur.
-
-  [Voir le sur-mesure](https://fony.be/sur-mesure)
-- ### Les salons
-
-  Le canapé d’où l’on regarde l’écran.
-
-  [Voir les salons](https://fony.be/salon)
-
 ## Apportez une photo de votre mur.
 
 La largeur du mur, la place des prises et la taille de votre écran : avec cela, nous dessinons la composition avec vous. Avec ou sans rendez-vous.
@@ -130,15 +132,8 @@ La largeur du mur, la place des prises et la taille de votre écran : avec cela
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-hauteur-meuble-tv%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-hauteur-meuble-tv)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-hauteur-meuble-tv)
-- [E-mail](mailto:?subject=%C3%80%20quelle%20hauteur%20placer%20la%20t%C3%A9l%C3%A9vision%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-hauteur-meuble-tv)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

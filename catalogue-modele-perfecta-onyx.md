@@ -2,7 +2,15 @@
 
 > Découvrez la table Perfecta Onyx à pied central, formats 150 × 90 et 180 × 100 cm. Choisissez le décor et les finitions chez FONY à Leval-Trahegnies.
 
-Le piètement central croisé de la table Onyx laisse les angles dégagés. Les deux formats ovales danois référencés ici, 150 × 90 cm (159C) et 180 × 100 cm (181C), permettent de comparer l’encombrement dans une cuisine ou une salle à manger. Le décor du plateau et la couleur du pied se précisent lors du devis. Avant de choisir, mesurez aussi l’espace dont vous disposez pour reculer les chaises.
+Le piètement central croisé de la table Onyx laisse les angles dégagés. Les deux formats ovales danois, 150 × 90 cm et 180 × 100 cm, permettent de comparer l’encombrement dans une cuisine ou une salle à manger. Le décor du plateau et la couleur du pied sont à préciser avec le magasin. Avant de choisir, mesurez aussi l’espace dont vous disposez pour reculer les chaises.
+
+## Quelles autres dimensions sont proposées ?
+
+La table ronde existe en 100, 110, 120 et 140 cm de diamètre. La gamme comprend aussi des formats de 180 × 90 et 200 × 100 cm et un ovale danois de 220 × 120 cm.
+
+## Existe-t-elle en table haute ?
+
+Oui, certaines versions d’Onyx sont proposées en table haute. Précisez le format souhaité pour vérifier la hauteur du plateau et choisir vos tabourets.
 
 ## Voir aussi
 
@@ -11,5 +19,5 @@ Le piètement central croisé de la table Onyx laisse les angles dégagés. Les 
 
 ## Configurations et dimensions
 
-- 159C · plateau et pied à préciser · 150 × 90 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=159c+plateau+et+pied+a+preciser)
-- 181C · plateau et pied à préciser · 180 × 100 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=perfecta-onyx&variante=181c+plateau+et+pied+a+preciser)
+- Plateau et pied à préciser · 150 × 90 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-onyx&variante=plateau-et-pied-a-preciser-150-90-cm)
+- Plateau et pied à préciser · 180 × 100 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-onyx&variante=plateau-et-pied-a-preciser-180-100-cm)

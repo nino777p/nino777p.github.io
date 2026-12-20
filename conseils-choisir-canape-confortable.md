@@ -14,13 +14,17 @@ Conseils · Salon
 
 Un canapé confortable est celui qui convient à votre façon de vous asseoir. Cela se vérifie assis, pas sur une photo.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-choisir-canape-confortable)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-choisir-canape-confortable)
-- [E-mail](mailto:?subject=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-choisir-canape-confortable)
+- [Partager sur WhatsApp](https://wa.me/?text=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-choisir-canape-confortable)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-choisir-canape-confortable)
+- [Envoyer par E-mail](mailto:?subject=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-choisir-canape-confortable)
+
+Dans ce guide
+
+1. [Commencez par votre place habituelle](https://fony.be/conseils-choisir-canape-confortable#essai)
+2. [Trop profond ou trop souple ?](https://fony.be/conseils-choisir-canape-confortable#usage)
+3. [Et si vous n’aimez pas vous asseoir de la même façon ?](https://fony.be/conseils-choisir-canape-confortable#angle)
 
 (Photo : Canapé Max Divani Zebra en tissu gris, têtière relevée, vu de face)
 
@@ -44,7 +48,22 @@ Une mesure peut vous aider à retrouver ce que vous aimez déjà. Sur votre cana
 
 Faites l’essai à deux, chacun à sa place. L’un aime peut-être discuter, les pieds au sol, tandis que l’autre se cale au fond avec un livre. Essayez un dossier réglable ou un fauteuil à côté du canapé. Dans le premier cas, vérifiez si chaque place se règle séparément. Dans le second, voyez si vous pouvez encore vous parler sans tourner les épaules. Si vous hésitez entre deux salons après l’essai, demandez-vous dans lequel chacun de vous a fini par s’installer naturellement.
 
-[Voir les salons](https://fony.be/salon)
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+- [Canapés relax électriques : Max Divani et Nicoletti, à comparer.](https://fony.be/salon-canapes-relax-electriques) (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Cuir, microfibre ou tissu ? : Ce qui change au toucher et à l’entretien.](https://fony.be/conseils-canape-cuir-microfibre-tissu) (Photo : Canapé Max Divani Tata en tissu brun doré, vu de près)
+- [Quelle taille de canapé pour mon salon ? : Le tracé au sol à faire avant de venir.](https://fony.be/conseils-taille-canape-salon) (Photo : Séjour Tomasella : canapé d’angle clair, table basse et composition murale)
+- [Créer un coin lecture dans le salon : Le fauteuil, la lampe et la place autour.](https://fony.be/conseils-coin-lecture-salon) (Photo : Fauteuil bleu et lampe de lecture près d’une baie vitrée, à côté d’un meuble TV Tomasella)
 
 ## Venez vous asseoir.
 
@@ -54,15 +73,8 @@ Prenez le temps de comparer plusieurs assises : c’est le test le plus fiable.
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-choisir-canape-confortable%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-choisir-canape-confortable)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-choisir-canape-confortable)
-- [E-mail](mailto:?subject=Comment%20choisir%20un%20canap%C3%A9%20confortable%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-choisir-canape-confortable)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

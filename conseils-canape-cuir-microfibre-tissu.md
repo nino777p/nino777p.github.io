@@ -14,13 +14,18 @@ Conseils · Salon
 
 Le revêtement se choisit avec la main, avec la lumière de votre pièce, et avec la vie de la maison.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
-- [E-mail](mailto:?subject=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
+- [Partager sur WhatsApp](https://wa.me/?text=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
+- [Envoyer par E-mail](mailto:?subject=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
+
+Dans ce guide
+
+1. [Trois gestes avec les échantillons](https://fony.be/conseils-canape-cuir-microfibre-tissu#essai)
+2. [Ce qui les distingue](https://fony.be/conseils-canape-cuir-microfibre-tissu#matieres)
+3. [Qu’est-ce qui vous gêne le plus aujourd’hui ?](https://fony.be/conseils-canape-cuir-microfibre-tissu#animaux)
+4. [Avant de choisir](https://fony.be/conseils-canape-cuir-microfibre-tissu#questions)
 
 (Photo : Canapé Max Divani Tata en tissu brun doré, vu de près)
 
@@ -84,6 +89,23 @@ Votre chat a déjà choisi son accoudoir. Ou votre chien rentre de promenade et 
 
 La question à poser : « Si ça m’arrive demain sur ce tissu, qu’est-ce que je peux faire ? » Gardez le nom de la finition et sa notice avec votre commande.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [Canapés en cuir italiens : Les modèles et leurs cuirs.](https://fony.be/salon-canapes-cuir-italiens) (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Choisir un canapé confortable : Ce qu’il faut vérifier, assis.](https://fony.be/conseils-choisir-canape-confortable) (Photo : Canapé Max Divani Zebra en tissu gris, têtière relevée, vu de face)
+- [Teintes et matières : Accorder le canapé au sol et aux murs.](https://fony.be/tendances) (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+- [Quelle taille de canapé pour mon salon ? : Le tracé au sol à faire avant de venir.](https://fony.be/conseils-taille-canape-salon) (Photo : Séjour Tomasella : canapé d’angle clair, table basse et composition murale)
+
 Vos questions
 
 ## Avant de choisir.
@@ -108,26 +130,6 @@ Il prend la température de la pièce, puis celle du corps. Asseyez-vous quelque
 
 Apportez une photo de votre pièce et, si possible, un coussin ou un morceau de rideau : nous comparons les teintes avec vous au magasin.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Canapés en cuir italiens
-
-  Les modèles et leurs cuirs.
-
-  [Voir les canapés en cuir](https://fony.be/salon-canapes-cuir-italiens)
-- ### Choisir un canapé confortable
-
-  Ce qu’il faut vérifier, assis.
-
-  [Lire le guide](https://fony.be/conseils-choisir-canape-confortable)
-- ### Teintes et matières
-
-  Accorder le canapé au sol et aux murs.
-
-  [Voir les tendances](https://fony.be/tendances)
-
 ## Venez comparer les échantillons.
 
 Cuir, microfibre et tissu se comparent au magasin, à la lumière du jour. Avec ou sans rendez-vous.
@@ -136,15 +138,8 @@ Cuir, microfibre et tissu se comparent au magasin, à la lumière du jour. Avec 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-canape-cuir-microfibre-tissu%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
-- [E-mail](mailto:?subject=Canap%C3%A9%20en%20cuir%2C%20en%20microfibre%20ou%20en%20tissu%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-cuir-microfibre-tissu)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

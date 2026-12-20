@@ -17,7 +17,6 @@ Un seul interlocuteur, du plan à la pose. Indépendant, entreprise, établissem
 
 [Mon projet pro](https://fony.be/espace-pro#projet-pro) [Voir les secteurs](https://fony.be/espace-pro#secteurs)
 
-- Visite du lieu et devis offerts
 - Sans engagement
 - Du plan à la pose
 
@@ -27,7 +26,7 @@ Chaque espace a son usage
 
 Un bureau occupé huit heures par jour, une chambre d’hôtel qui change d’occupant chaque nuit : le mobilier ne se choisit pas pareil.
 
-(Photo : Longue table en céramique claire sur piètement croisé, dix chaises en cuir brun, vue en plongée)
+(Photo : Table Tyron vue de dessus, plateau clair entouré de chaises)
 
 Bureaux
 
@@ -37,7 +36,7 @@ Le poste de travail intégré à la pièce, les rangements, la salle de réunion
 
 [Parler d’un projet de bureau](https://fony.be/espace-pro#projet-pro)
 
-(Photo : Table ovale sur pied central arrondi, chaises écrues, sous des suspensions en verre)
+(Photo : Table ovale Botero Keramik sur pied central arrondi, avec des chaises écrues.)
 
 Hôtels et restaurants
 
@@ -69,22 +68,22 @@ Literie, fauteuils relax, rangements et placards.
 
 ## Du plan à la pose.
 
-- (Photo : Grande table ovale en céramique claire sur pied central, chaises grises, dans une salle sombre ouverte sur une baie vitrée)
+- (Photo : Table ovale en céramique claire sur pied central, fauteuils écrus, devant de grandes fenêtres)
 
   ### La visite du lieu
 
   Comprendre votre activité et vos contraintes.
-- (Photo : Appartement avec vue : séjour Tomasella, canapé et rangements sur mesure)
+- (Photo : Séjour Tomasella : canapé en tissu clair, bibliothèque basse et table, lumière de fin de journée)
 
-  ### Plan et devis
+  ### Plan du projet
 
-  Implantation, matériaux et devis détaillé.
-- (Photo : Longue table en céramique claire sur piètement croisé, dix chaises en cuir brun, vue en plongée)
+  Implantation et choix des matériaux.
+- (Photo : Dressoir clair à facettes dans une salle à manger, près d’une table au plateau en céramique)
 
   ### La fabrication
 
   Selon le calendrier convenu.
-- (Photo : Rendu du fabricant : deux canapés relax en cuir brun foncé, disposés en angle autour d’une table basse)
+- (Photo : Deux canapés Max Divani Osaka en cuir brun disposés en angle autour d’une table basse.)
 
   ### Livraison et pose
 

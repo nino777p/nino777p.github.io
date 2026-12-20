@@ -72,11 +72,11 @@
 .sc-corps {
   padding: clamp(16px, 2.5vw, 30px);
 }
+/* (13/12/2026, refonte « showroom ») l'exposition n'est plus une étiquette au-dessus du nom : une note sous la description */
 .sc-etat {
   font-size: .87rem;
-  font-weight: 600;
   color: var(--encre-2);
-  margin-bottom: .15rem;
+  margin-top: .5rem;
 }
 .sc-carte h2 a { text-decoration: none; }
 .sc-carte h2 a:hover, .sc-carte h2 a:focus-visible { text-decoration: underline; }
@@ -184,3 +184,4 @@
   .sc-raccourci { flex-basis: 100%; }
   .sc-article { flex-basis: 100%; }
 }
+.sc-etat:empty { display: none; }

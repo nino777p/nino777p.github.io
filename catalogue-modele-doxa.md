@@ -4,4 +4,4 @@ Une armoire-dressing à portes coulissantes. Sa composition se prépare à parti
 
 ## Configurations et dimensions
 
-- Composition modulaire · dimensions et aménagement à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=doxa&variante=composition+modulaire+dimensions+et+amenagement+a+preciser)
+- Composition modulaire · dimensions et aménagement à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=doxa&variante=composition-modulaire-dimensions-et-amenagement-a-preciser)

@@ -16,13 +16,11 @@ C’est la première cuisine Stosa que nous avons livrée, à La Louvière. Un m
 
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles%20https%3A//fony.be/realisation-premiere-cuisine-stosa)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisation-premiere-cuisine-stosa)
-- [E-mail](mailto:?subject=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles&body=https%3A//fony.be/realisation-premiere-cuisine-stosa)
+- [Partager sur WhatsApp](https://wa.me/?text=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles%20https%3A//fony.be/realisation-premiere-cuisine-stosa)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisation-premiere-cuisine-stosa)
+- [Envoyer par E-mail](mailto:?subject=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles&body=https%3A//fony.be/realisation-premiere-cuisine-stosa)
 
 ## Le projet en images
-
-[Découvrir les cuisines Stosa](https://fony.be/cuisine)
 
 (Photo : Cuisine Stosa Kaya : péninsule au décor bois avec tabourets, sous des vitrines suspendues à cadre noir éclairées)
 
@@ -48,7 +46,20 @@ Oui. Les échantillons de façades et de plans de travail se comparent au magasi
 
 ### Par quoi commence un projet de cuisine ?
 
-Par vos habitudes et la place disponible. La première visite, les mesures et le devis sont offerts. Voyez [comment nous concevons une cuisine](https://fony.be/cuisine).
+Par vos habitudes et la place disponible. Si votre projet le nécessite et si vous le souhaitez, nous pouvons convenir d’un rendez-vous chez vous. Voyez [comment nous concevons une cuisine](https://fony.be/cuisine).
+
+Pour aller plus loin
+
+## Découvrir les cuisines Stosa.
+
+- [Cuisine : Des cuisines italiennes Stosa, conçues avec vous.](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+
+## D’autres réalisations
+
+- [Séjour · Goliath · Le fil d’un séjour lumineux : Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.](https://fony.be/realisation-sejour-goliath) (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+- [Salle à manger · Cattelan Italia · Une table prend place : Une table Tyron de Cattelan Italia, plateau en céramique, à découvrir dans la salle à manger qui l’accueille. Photo d’illustration Cattelan Italia.](https://fony.be/realisation-table-cattelan-italia) (Photo : Table sur piètement croisé, chaises cognac, devant une baie vitrée)
+
+[Toutes les réalisations](https://fony.be/realisations)
 
 ## Parlons de votre cuisine.
 
@@ -58,15 +69,8 @@ Apportez une photo de la pièce et ses dimensions pour préparer votre projet.
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/realisation-premiere-cuisine-stosa%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles%20https%3A//fony.be/realisation-premiere-cuisine-stosa)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisation-premiere-cuisine-stosa)
-- [E-mail](mailto:?subject=Premi%C3%A8re%20cuisine%20Stosa%20%C2%B7%20R%C3%A9alisations%20Fony%20Meubles&body=https%3A//fony.be/realisation-premiere-cuisine-stosa)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

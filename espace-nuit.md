@@ -15,50 +15,29 @@ Espace nuit
 
 Le plaisir d’un bon lit, et une chambre où chaque meuble trouve sa place.
 
-[Mon projet](https://fony.be/magasin-contact#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Explorer les pièces](https://fony.be/espace-nuit#pieces)
 
-- Matelas et boxsprings à essayer
-- Première visite et conseil offerts
-- Du lundi au samedi, avec ou sans rendez-vous
-
-Dans cet univers
-
-## Deux façons de commencer votre chambre.
-
-- (Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
-
-  ### [Aménager sa chambre](https://fony.be/chambre)
-
-  Lits, chevets, armoires et dressings aux finitions assorties.
-
-  Voir la chambre →
-- (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
-
-  ### [Choisir son confort](https://fony.be/literie)
-
-  Boxsprings belges, fixes ou électriques, matelas et sommiers à essayer.
-
-  Voir la literie →
-
-(Photo : Chambre Tomasella aux murs boisés, lit clair et commode)
+[(Photo : Chambre Tomasella aux murs boisés, lit clair et commode)](https://fony.be/chambre)
 
 Au calme
 
 ## Le bois réchauffe la chambre.
 
+[Voir la chambre](https://fony.be/chambre)
+
 Photo Tomasella.
 
-(Photo : Chambre Tomasella : lit en bois et dressing ouvert derrière)
+[(Photo : Chambre Tomasella : lit en bois et dressing ouvert derrière)](https://fony.be/sur-mesure#explorer-dressing)
 
 Derrière le lit
 
 ## Tout est rangé.
 
-[Voir la chambre](https://fony.be/chambre)
+[Voir le dressing](https://fony.be/sur-mesure#explorer-dressing)
 
 Photo Tomasella.
 
-(Photo : Chambre Tomasella : armoire à portes coulissantes et fenêtre en arche)
+[(Photo : Chambre Tomasella : armoire à portes coulissantes et fenêtre en arche)](https://fony.be/rangements)
 
 Le soir
 
@@ -68,83 +47,80 @@ Le soir
 
 Photo Tomasella.
 
+Dans cet univers
+
+## Deux façons de commencer votre chambre.
+
+- [Aménager sa chambre](https://fony.be/chambre) (Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
+- [Choisir son confort](https://fony.be/literie) (Photo : Boxspring Velda Imagine électrique, tête de lit en tissu clair, dans une chambre lumineuse)
+
 Autour du lit
 
 ## Ce qui fait la chambre.
 
 - (Photo : Tête de lit Tomasella en bois et cuir, chevet assorti)
-
-  La tête de lit
 - (Photo : Deux commodes Tomasella sous un miroir rond)
-
-  Les commodes
 - (Photo : Dressing Tomasella ouvert, vêtements suspendus et tiroirs)
-
-  Le dressing
 - (Photo : Chambre Tomasella : lit et dressing vitré en bois)
 
-  Derrière la vitre
+Autour
 
-D’abord le couchage, ensuite les meubles
+## Pour le reste de la maison.
 
-Par où commencer
-
-## D’abord le couchage, ensuite les meubles.
-
-Vous changez de matelas, de lit ou de chambre entière ? Le matelas et le boxspring se choisissent allongé ; le lit, les chevets et l’armoire se composent ensuite autour, dans des finitions qui s’accordent.
-
-- ### Vous changez de matelas
-
-  Le soutien porte le corps et garde le dos aligné ; l’accueil est la première sensation quand on s’allonge. Les deux se jugent dans votre position habituelle, et le même matelas ne donne pas la même sensation sur des lattes et sur une base à ressorts. Notre guide [Bien choisir son matelas](https://fony.be/literie-choisir-matelas) reprend ces questions une à une.
-- ### Vous changez tout le couchage
-
-  Dans un boxspring, la base à ressorts fait partie du couchage et travaille avec le matelas ; la tête de lit, le tissu et les pieds se choisissent ensemble. Première question : base fixe ou électrique ? En électrique, une commande relève la tête ou les jambes, et deux éléments indépendants laissent à chacun sa position. Notre guide : [boxspring fixe ou électrique](https://fony.be/literie-boxspring-fixe-electrique).
-- ### Vous gardez votre lit
-
-  Le [sommier à lattes](https://fony.be/literie-sommiers), fixe ou électrique, se pose dans votre cadre de lit : vous gardez celui que vous aimez. Si vous hésitez entre sommier et boxspring, allongez-vous sur l’un puis sur l’autre : la différence se sent mieux qu’elle ne se lit.
-- ### Vous meublez la chambre
-
-  Lits, chevets, armoires et dressings existent dans des finitions coordonnées, selon les collections. Notre rubrique [Chambre](https://fony.be/chambre) présente ses trois fabricants, dont [Tomasella](https://fony.be/tomasella), et les armoires à portes battantes ou coulissantes. Quand la pièce a une sous-pente ou un recoin, le [sur mesure](https://fony.be/sur-mesure) prend le relais.
-
-La literie et la chambre, au même endroit
-
-Ce que vous trouverez
-
-## La literie et la chambre, au même endroit.
-
-- ### Quatre fabricants de literie
-
-  Velda, Van Landschoot, avec ses boxsprings Axelsson, et Polypreen fabriquent en Belgique ; Stanford Bedding signe des boxsprings, des lits et des matelas au design belge. Notre rubrique [Literie](https://fony.be/literie) les présente un par un, avec ce que l’on sent couche après couche dans un matelas et dans un boxspring.
-- ### Un canapé-lit pour les invités
-
-  Pour la chambre d’amis ou le séjour qui accueille un invité, trois fabricants de [canapés-lits](https://fony.be/literie#canapes-lits) : un vrai canapé le jour, un vrai lit la nuit.
-- ### De quoi préparer votre essai
-
-  Sur la page Literie, [quatre questions](https://fony.be/literie#preparer) sur votre position et votre lit actuel forment un résumé à montrer au magasin ; rien n’est envoyé ni enregistré. Nos [conseils literie](https://fony.be/literie-conseils) aident à choisir, seul ou à deux.
-- ### La livraison et les mesures
-
-  La livraison et l’installation de la literie sont assurées par nos soins. Pour la chambre, vos mesures et une photo suffisent pour commencer ; si vous le souhaitez, nous venons les relever chez vous.
-
-Pour le reste de la maison : le salon, la table, le séjour et la cuisine sont dans l’[espace de vie](https://fony.be/espace-de-vie) ; les dressings et le sur mesure dans [rangements et aménagement](https://fony.be/rangements).
+- [Espace jour](https://fony.be/espace-de-vie) (Photo : Grande pièce de vie Tomasella : table de repas, salon et boiseries)
+- [Rangements et aménagement](https://fony.be/rangements) (Photo : Mur d’armoires Tomasella clair avec une niche ouverte pour les manteaux)
 
 Conseils
 
 ## Pour préparer votre visite.
 
-- ### Quelle taille de lit pour ma chambre ?
+- [Bien choisir son matelas](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+- [Boxspring fixe ou électrique](https://fony.be/literie-boxspring-fixe-electrique) (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
+- [Quelle taille de lit pour ma chambre ?](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
+- [Quelle profondeur pour un dressing ?](https://fony.be/conseils-profondeur-dressing) (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
 
-  140, 160 ou 180 cm : ce que ça change.
+Vos questions
 
-  [Lire le guide](https://fony.be/conseils-taille-lit-chambre)
-- ### Quelle profondeur pour un dressing ?
+## Le lit et la chambre.
 
-  Les repères avant de dessiner le rangement.
+### Comment comparer deux matelas ?
 
-  [Lire le guide](https://fony.be/conseils-profondeur-dressing)
+Allongez-vous dans votre position habituelle. L’accueil est la première sensation au contact du matelas. Le soutien dépend aussi de la base. Notre guide vous aide à [choisir votre matelas](https://fony.be/literie-choisir-matelas).
 
-## Venez essayer votre literie.
+### Puis-je garder mon cadre de lit ?
 
-Prenez le temps de vous allonger : un matelas se choisit couché, pas debout. Nous composons ensuite la chambre autour du lit.
+Un [sommier à lattes](https://fony.be/literie-sommiers) compatible se glisse dans votre cadre. Un [boxspring fixe ou électrique](https://fony.be/literie-boxspring-fixe-electrique) possède sa propre base à ressorts. Avec deux bases électriques indépendantes, chacun ajuste sa position.
+
+### Comment assortir les meubles de la chambre ?
+
+Dans certaines collections, le lit, les chevets et l’armoire partagent les mêmes finitions. Comparez les [meubles de chambre](https://fony.be/chambre), notamment ceux de [Tomasella](https://fony.be/tomasella). Sous une pente, envisagez le [sur mesure](https://fony.be/sur-mesure).
+
+Vos questions
+
+## Préparer votre projet.
+
+### Où la literie est-elle fabriquée ?
+
+Velda, Van Landschoot et Polypreen fabriquent en Belgique. Stanford Bedding propose un design belge. Retrouvez les quatre marques dans la rubrique [Literie](https://fony.be/literie).
+
+### Comment aménager une chambre d’amis qui sert aussi de bureau ?
+
+Mesurez la place disponible une fois le couchage ouvert, du mur au bureau. Comparez ensuite les [canapés-lits de nos trois fabricants](https://fony.be/literie#canapes-lits).
+
+### Comment préparer ma visite ?
+
+Répondez aux [quatre questions sur votre couchage](https://fony.be/literie#preparer). Vous pourrez montrer le résumé au magasin. Vos réponses restent sur votre écran. Consultez aussi nos [conseils literie](https://fony.be/literie-conseils).
+
+### Pouvez-vous prendre les mesures et installer la literie ?
+
+Oui. La première visite à domicile, les mesures et le conseil sont offerts. Notre équipe livre et installe votre literie.
+
+## Parlons de vos nuits.
+
+Dites-nous ce qui vous convient dans votre lit actuel et ce que vous aimeriez changer.
+
+- Première visite et conseil offerts
+- Du lundi au samedi, avec ou sans rendez-vous
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -152,13 +128,12 @@ Prenez le temps de vous allonger : un matelas se choisit couché, pas debout. N
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Espace%20nuit%20%3A%20literie%20et%20chambre%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/espace-nuit)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/espace-nuit)
-- [E-mail](mailto:?subject=Espace%20nuit%20%3A%20literie%20et%20chambre%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/espace-nuit)
+- [Partager sur WhatsApp](https://wa.me/?text=Espace%20nuit%20%3A%20literie%20et%20chambre%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/espace-nuit)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/espace-nuit)
+- [Envoyer par E-mail](mailto:?subject=Espace%20nuit%20%3A%20literie%20et%20chambre%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/espace-nuit)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

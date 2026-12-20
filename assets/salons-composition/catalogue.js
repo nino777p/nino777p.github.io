@@ -11,6 +11,7 @@
   const cartes = Array.from(catalogue.querySelectorAll('.sc-carte'));
   const catalogueVersions = new Map();
   const lignes = new Map();
+  const anciennes = {"coffee-112-112": "coffee-pouf-carre", "coffee-216-112": "coffee-deux-places", "coffee-236-112": "coffee-trois-places", "coffee-316-316": "coffee-angle", "coffee-322": "coffee-trois-places-avec-chaise-longue", "curry-109-98": "curry-fauteuil", "curry-172-98": "curry-deux-places", "curry-202-98": "curry-trois-places-deux-grandes-assises-relax-en-option", "dana-104-93-fixe": "dana-fauteuil-fixe-revetement-a-choisir", "dana-104-93-pivotant": "dana-fauteuil-pivotant-a-360-revetement-a-choisir", "dana-90-58": "dana-petit-pouf", "dana-90-70": "dana-pouf", "emu-196-109": "emu-deux-places", "emu-204-109": "emu-deux-places-avec-deux-relax", "emu-216-109": "emu-trois-places", "emu-234-109": "emu-trois-places-avec-deux-relax", "emu-285-238": "emu-angle", "emu-291-171": "emu-trois-places-avec-chaise-longue", "emu-295-238": "emu-angle-avec-un-relax", "emu-80-80": "emu-pouf-carre", "gala-100-100": "gala-pouf-carre", "gala-125-105": "gala-fauteuil", "gala-252-105": "gala-canape-deux-places", "gala-292-160": "gala-canape-avec-chaise-longue", "gala-299-160": "gala-trois-places-avec-chaise-longue", "gala-378-277": "gala-angle", "gala-418-291": "gala-grand-angle", "osaka-102-159-243": "osaka-chaise-longue-accoudoir-a-droite-sur-le-plan", "osaka-102-159-244": "osaka-chaise-longue-accoudoir-a-gauche-sur-le-plan", "osaka-172-95": "osaka-deux-places-largeur-172-cm", "osaka-204-95": "osaka-trois-places-largeur-204-cm", "tata-305": "tata-trois-places-avec-relax-et-chaise-longue", "tata-370-230": "tata-composition-d-angle-l-370-p-230-cm", "tata-370-260": "tata-composition-d-angle-l-370-p-260-cm", "tata-439-224": "tata-composition-d-angle-l-439-p-224-cm", "zebra-186-110": "zebra-deux-places-fixe", "zebra-194-110": "zebra-deux-places-avec-deux-relax", "zebra-206-110": "zebra-trois-places-fixe", "zebra-214-110": "zebra-trois-places-avec-deux-relax", "zebra-287-238": "zebra-angle-fixe-avec-chaise-longue", "zebra-291-238": "zebra-angle-avec-un-relax-electrique", "kuma-206": "kuma-deux-places-avec-deux-relax", "kuma-227": "kuma-deux-places-et-chaise-longue", "kuma-231": "kuma-trois-places-avec-deux-relax", "kuma-277": "kuma-trois-places-avec-relax-et-chaise-longue", "kuma-362-289": "kuma-angle-avec-deux-relax", "nest-242": "nest-trois-places-avec-un-relax", "nest-287": "nest-trois-places-avec-relax-et-chaise-longue", "nest-297-249": "nest-angle-avec-un-relax", "willy-172": "willy-deux-places", "willy-196": "willy-deux-places-avec-deux-relax", "willy-232": "willy-trois-places-avec-deux-relax", "willy-268": "willy-trois-places-avec-relax-et-chaise-longue", "willy-358-286": "willy-angle-avec-relax"};
   const cleSession = 'fony.salons.compositions.v1';
 
   function montrerPlan(carte) {
@@ -133,7 +134,8 @@
     if (Array.isArray(stock)) {
       stock.forEach(entree => {
         if (!Array.isArray(entree)) return;
-        const [id, quantite] = entree;
+        const [cle, quantite] = entree;
+        const id = Object.hasOwn(anciennes, cle) ? anciennes[cle] : cle;
         if (catalogueVersions.has(id) && Number.isSafeInteger(quantite) && quantite > 0) lignes.set(id, quantite);
       });
     }

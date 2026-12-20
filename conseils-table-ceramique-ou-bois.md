@@ -14,13 +14,19 @@ Conseils · Salle à manger
 
 Les deux durent. Ce qui change, c’est ce que vous sentez sous la main et ce que vous acceptez de voir vieillir.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-ceramique-ou-bois)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-ceramique-ou-bois)
-- [E-mail](mailto:?subject=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-ceramique-ou-bois)
+- [Partager sur WhatsApp](https://wa.me/?text=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-ceramique-ou-bois)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-ceramique-ou-bois)
+- [Envoyer par E-mail](mailto:?subject=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-ceramique-ou-bois)
+
+Dans ce guide
+
+1. [Trois façons de les départager](https://fony.be/conseils-table-ceramique-ou-bois#comparer)
+2. [Ce que chacun demande](https://fony.be/conseils-table-ceramique-ou-bois#usage)
+3. [Deux façons d’avoir une table en céramique](https://fony.be/conseils-table-ceramique-ou-bois#fixe-ou-rallonge)
+4. [Céramique et bois, côte à côte](https://fony.be/conseils-table-ceramique-ou-bois#tableau)
+5. [Avant de choisir](https://fony.be/conseils-table-ceramique-ou-bois#questions)
 
 (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
 
@@ -73,13 +79,9 @@ Fixe ou à rallonge ?
 - ### Une table en huit formats
 
   La [Tyron Keramik de Cattelan Italia](https://fony.be/table-cattelan-tyron) se choisit en huit formats, de 200 à 300 cm de long, avec un plateau en céramique posé sur une base en acier. Vous choisissez la longueur qui convient à votre pièce.
-
-  [Voir la Tyron Keramik](https://fony.be/table-cattelan-tyron)
 - ### Une table à rallonge
 
   Les [tables Akante en céramique](https://fony.be/tables-extensibles-ceramique) ont une rallonge centrale ou des rallonges latérales, rangées sous le plateau ou au centre : de 120 à 200 cm fermées, elles s’ouvrent pour les repas à plusieurs.
-
-  [Comparer les tables à rallonge](https://fony.be/tables-extensibles-ceramique)
 
 Un grand repas de temps en temps, une pièce plutôt étroite : la rallonge y répond. Une table qui reste en place toute l’année se choisit à sa longueur exacte.
 
@@ -97,6 +99,25 @@ Comparaison d’un plateau de table en céramique et d’un plateau en bois
 | À demander au magasin | La notice du plateau choisi, par exemple pour un plat chaud | La finition du plateau et son entretien |
 
 Ce tableau résume des repères généraux. Les propriétés exactes dépendent du plateau choisi et de la notice de son fabricant.
+
+Voir aussi
+
+## Continuer votre choix.
+
+- [(Photo : Table Cattelan Italia Tyron Keramik à plateau marbré sur piètement croisé, dans un séjour clair.)
+
+  ### La Tyron Keramik](https://fony.be/table-cattelan-tyron)
+- [Tables à rallonge : Comment la table s’ouvre, modèle par modèle.](https://fony.be/tables-extensibles-ceramique) (Photo : Table Akante Phoenix au plateau clair dans une salle à manger, entourée de chaises grises)
+- [La salle à manger : Tables, chaises et buffets.](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Quelle taille de table ? : Les repères pour 4, 6 ou 8 personnes.](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+- [Quelles chaises avec une table en bois ? : Deux directions, un essai.](https://fony.be/conseils-chaises-table-en-bois) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
 
 Vos questions
 
@@ -118,26 +139,6 @@ Un bois se marque avec le temps ; c’est aussi ce qui fait sa patine. La fini
 
 Pensez à vos repas réels : devoirs, bricolage, plats posés vite. Dites-nous ce que la table va vivre, nous vous montrons les finitions qui conviennent.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Quelle taille de table ?
-
-  Les repères pour 4, 6 ou 8 personnes.
-
-  [Lire le guide](https://fony.be/conseils-taille-table-salle-a-manger)
-- ### Tables à rallonge
-
-  Comment la table s’ouvre, modèle par modèle.
-
-  [Voir les tables à rallonge](https://fony.be/tables-extensibles-ceramique)
-- ### La salle à manger
-
-  Tables, chaises et buffets.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
-
 ## Venez toucher les deux.
 
 Les plateaux et les échantillons se comparent au magasin, côte à côte. Avec ou sans rendez-vous.
@@ -146,15 +147,8 @@ Les plateaux et les échantillons se comparent au magasin, côte à côte. Avec 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-table-ceramique-ou-bois%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-table-ceramique-ou-bois)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-table-ceramique-ou-bois)
-- [E-mail](mailto:?subject=Table%20en%20c%C3%A9ramique%20ou%20en%20bois%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-table-ceramique-ou-bois)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

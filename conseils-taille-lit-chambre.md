@@ -14,13 +14,18 @@ Conseils · Chambre
 
 On choisit la largeur du lit pour bien dormir, puis on vérifie que la chambre reste facile à vivre autour.
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-lit-chambre)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-lit-chambre)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-lit-chambre)
+- [Partager sur WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-lit-chambre)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-lit-chambre)
+- [Envoyer par E-mail](mailto:?subject=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-lit-chambre)
+
+Dans ce guide
+
+1. [140, 160 ou 180 cm : ce que ça change](https://fony.be/conseils-taille-lit-chambre#tailles)
+2. [Trois vérifications](https://fony.be/conseils-taille-lit-chambre#essai)
+3. [Comment choisir](https://fony.be/conseils-taille-lit-chambre#largeurs)
+4. [Avant de choisir](https://fony.be/conseils-taille-lit-chambre#questions)
 
 (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
 
@@ -82,6 +87,22 @@ Les largeurs
 
 D’autres tailles existent selon les fabricants, en largeur comme en longueur : demandez-les pour le lit qui vous plaît.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [La chambre : Lits, chevets, armoires et dressings.](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+- [La literie : Matelas, sommiers et boxsprings.](https://fony.be/literie) (Photo : Boxspring en tissu gris chiné, coussins vieux rose et gris bleu, chevet rond en bois clair)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Quelle profondeur pour un dressing ? : Les mesures qui décident.](https://fony.be/conseils-profondeur-dressing) (Photo : Dressing Tomasella ouvert sur la chambre, penderies et étagères visibles)
+- [Bien choisir son matelas : Matières, fermeté, taille : les questions à se poser.](https://fony.be/literie-choisir-matelas) (Photo : Matelas Van Landschoot Superqueen, housse matelassée blanche)
+
 Vos questions
 
 ## Avant de choisir.
@@ -102,26 +123,6 @@ Tête contre un mur plein, si possible avec un passage de chaque côté. Évitez
 
 Oui. Plusieurs couchages sont installés au magasin : allongez-vous, sans rendez-vous, et comparez.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### La chambre
-
-  Lits, chevets, armoires et dressings.
-
-  [Voir la chambre](https://fony.be/chambre)
-- ### La literie
-
-  Matelas, sommiers et boxsprings.
-
-  [Voir la literie](https://fony.be/literie)
-- ### Quelle profondeur pour un dressing ?
-
-  Les mesures qui décident.
-
-  [Lire le guide](https://fony.be/conseils-profondeur-dressing)
-
 ## Venez vous allonger.
 
 C’est à deux, allongés, que la bonne largeur se décide. Avec ou sans rendez-vous.
@@ -130,15 +131,8 @@ C’est à deux, allongés, que la bonne largeur se décide. Avec ou sans rendez
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-taille-lit-chambre%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-taille-lit-chambre)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-lit-chambre)
-- [E-mail](mailto:?subject=Quelle%20taille%20de%20lit%20pour%20ma%20chambre%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-taille-lit-chambre)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

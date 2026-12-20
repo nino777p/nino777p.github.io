@@ -6,7 +6,7 @@ Adresse de la page : https://fony.be/tendances
 
 (Photo : Îlot effet marbre clair et murs en bois, cuisine lumineuse)
 
-(Photo : Table au plateau céramique marbré sur piètement croisé doré, chaises en velours vert, près d’une cheminée)
+(Photo : Table Gold à plateau marbré et piètement croisé doré, avec des chaises vertes.)
 
 1. [Accueil](https://fony.be/)
 2. Tendances
@@ -17,23 +17,19 @@ Tendances
 
 Chaque saison apporte ses teintes ; nous retenons celles qui durent.
 
-[Mon projet](https://fony.be/magasin-contact#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-- Les grandes surfaces dans des tons qui ne se démodent pas
-- La tendance sur ce qui se remplace vite
-- Les échantillons au magasin
+[Voir les teintes](https://fony.be/tendances#saison-titre)
 
 Ce qui revient cette saison
 
 ## Trois familles de teintes.
 
-1. (Photo : Échantillon Tomasella : laque mate Arena)
+1. (Photo : Canapé relax deux places en tissu grège, une place ouverte et sa têtière relevée)
 
    Les beiges
 
    ### Sable, lin, écru, grège
 
-   Ici, une laque mate Arena. Le beige offre une base facile à associer ; sa nuance change avec le sol et la lumière.
+   Ici, un canapé relax Nicoletti Memphis en tissu grège. Le beige offre une base facile à associer ; sa nuance change avec le sol et la lumière.
 2. (Photo : Plateau en céramique claire vu de dessus, avec un bouquet et une coupe en bois)
 
    Les pierres veinées
@@ -53,7 +49,7 @@ Pièce par pièce
 
 ## Où placer la tendance, pièce par pièce.
 
-1. (Photo : Rendu du fabricant : salon en tissu beige aux formes souples, canapé, fauteuils et tables basses devant la baie vitrée)
+1. [(Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)](https://fony.be/salon)
 
    Le salon
 
@@ -62,7 +58,7 @@ Pièce par pièce
    **La base, pour longtemps.** Le canapé dans un ton neutre, un tissu qui se nettoie : il ne doit rien à la saison. **La tendance, en petit.** Un fauteuil dans un ton chaud, un tapis, une table basse en pierre.
 
    [Voir les salons](https://fony.be/salon)
-2. (Photo : Chaises aux dossiers ronds en bois et tissu écru autour d’une table ovale en bois foncé)
+2. [(Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)](https://fony.be/tables-chaises)
 
    La salle à manger
 
@@ -71,7 +67,7 @@ Pièce par pièce
    **La base, pour longtemps.** La table, en bois massif ou plaqué, dans une essence de bois naturelle. **La tendance, en petit.** Les chaises et la lumière, qui donnent son époque à une salle à manger.
 
    [Voir la salle à manger](https://fony.be/tables-chaises)
-3. (Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)
+3. [(Photo : Chambre Tomasella : lit tapissé, chevet, commodes et armoire à portes coulissantes à miroir)](https://fony.be/chambre)
 
    Le dressing et la chambre
 
@@ -103,24 +99,30 @@ Matières et finitions
 
 Une teinte change selon votre sol et votre lumière. Apportez une photo de la pièce : les échantillons sont au magasin.
 
-[Mon projet](https://fony.be/magasin-contact#visite)
+1. (Photo : Échantillon Tomasella : chêne cannelé cognac)
 
-1. (Photo : Échantillon Tomasella : noyer ambré)
+   01 Chêne cannelé
+2. (Photo : Échantillon Tomasella : laque mate Arena)
 
-   01 Noyer ambré
-2. (Photo : Échantillon Tomasella : chêne cannelé cognac)
+   02 Laque mate
+3. (Photo : Échantillon Tomasella : lin texturé)
 
-   02 Chêne cannelé
-3. (Photo : Échantillon Tomasella : laque mate Arena)
+   03 Lin texturé
 
-   03 Laque mate
-4. (Photo : Échantillon Tomasella : lin texturé)
+Conseils
 
-   04 Lin texturé
+## Pour préparer votre visite.
+
+- [Cuir, microfibre ou tissu ? : Ce qui change au toucher et à l’entretien.](https://fony.be/conseils-canape-cuir-microfibre-tissu) (Photo : Canapé Max Divani Tata en tissu brun doré, vu de près)
+- [Céramique ou bois ? : Ce qui change à l’usage et à l’entretien.](https://fony.be/conseils-table-ceramique-ou-bois#tableau) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
 
 ## Venez composer votre palette.
 
 Au magasin, à Leval-Trahegnies, du lundi au samedi. Sans rendez-vous.
+
+- Les grandes surfaces dans des tons qui ne se démodent pas
+- La tendance sur ce qui se remplace vite
+- Les échantillons au magasin
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -128,13 +130,12 @@ Au magasin, à Leval-Trahegnies, du lundi au samedi. Sans rendez-vous.
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tendances%2C%20beige%2C%20pierre%20vein%C3%A9e%20et%20bois%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tendances)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tendances)
-- [E-mail](mailto:?subject=Tendances%2C%20beige%2C%20pierre%20vein%C3%A9e%20et%20bois%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tendances)
+- [Partager sur WhatsApp](https://wa.me/?text=Tendances%2C%20beige%2C%20pierre%20vein%C3%A9e%20et%20bois%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tendances)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tendances)
+- [Envoyer par E-mail](mailto:?subject=Tendances%2C%20beige%2C%20pierre%20vein%C3%A9e%20et%20bois%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tendances)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

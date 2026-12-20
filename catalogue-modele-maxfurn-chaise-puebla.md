@@ -6,4 +6,4 @@ Chaise de salle à manger en tissu. Piètement pivotant noir.
 
 ## Configurations et dimensions
 
-- Miami Ash · H 92 × L 56 × P 64 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-chaise-puebla&variante=391000001)
+- Miami Ash · H 92 × L 56 × P 64 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-chaise-puebla&variante=miami-ash-pietement-pivotant-noir)

@@ -4,4 +4,4 @@ Atlante réunit autour de l’écran des meubles bas ou suspendus, des rangement
 
 ## Configurations et dimensions
 
-- Composition TV · modules et finitions à préciser · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=tomasella-atlante&variante=composition+tv+modules+et+finitions+a+preciser)
+- Composition TV · modules et finitions à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tomasella-atlante&variante=composition-tv-modules-et-finitions-a-preciser)

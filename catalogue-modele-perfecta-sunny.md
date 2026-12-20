@@ -1,0 +1,23 @@
+# Chaise Sunny de Perfecta
+
+> La chaise Sunny de Perfecta mesure 44 cm de large et son assise est à 47 cm du sol. Comparez les revêtements avec FONY Meubles à Leval-Trahegnies.
+
+La Sunny mesure 44 cm de large. Avant de choisir le nombre de chaises, vérifiez la place disponible entre les pieds de votre table.
+
+## Combien de chaises Sunny peut-on placer côte à côte ?
+
+Mesurez la distance entre les pieds de votre table. Comptez 44 cm par chaise et gardez un peu d’espace entre les assises pour que chacun puisse s’installer facilement.
+
+## Peut-on choisir le revêtement ?
+
+Oui, Perfecta propose plusieurs revêtements pour la Sunny. Le piètement est en acier avec une finition époxy. Nous pouvons vous aider à choisir une combinaison qui s’accorde avec votre table.
+
+## Voir aussi
+
+- [Les chaises Perfecta](https://fony.be/tables-perfecta#sieges)
+- [Voir la chaise Claudio](https://fony.be/catalogue-modele-perfecta-claudio)
+- [Voir la table Vienna](https://fony.be/catalogue-modele-perfecta-vienna)
+
+## Configurations et dimensions
+
+- Revêtement et piètement à préciser · L 44 × P 54 × H 89 cm · assise H 47 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-sunny&variante=revetement-et-pietement-a-preciser)

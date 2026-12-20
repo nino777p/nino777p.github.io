@@ -14,6 +14,14 @@ Conseils · Salle à manger
 
 La bonne taille dépend du nombre de personnes à table, mais aussi de l’espace pour reculer les chaises et circuler.
 
+Dans ce guide
+
+1. [Tableau des dimensions selon le nombre de personnes](https://fony.be/conseils-taille-table-salle-a-manger#dimensions)
+2. [Trois mesures à prendre chez vous](https://fony.be/conseils-taille-table-salle-a-manger#reperes)
+3. [Les dimensions pour 4, 6 ou 8 personnes](https://fony.be/conseils-taille-table-salle-a-manger#formes)
+4. [Peut-on encore passer derrière ma chaise ?](https://fony.be/conseils-taille-table-salle-a-manger#passage)
+5. [Avant de choisir](https://fony.be/conseils-taille-table-salle-a-manger#questions)
+
 ## Tableau des dimensions selon le nombre de personnes
 
 Dimensions indicatives d’une table ronde ou rectangulaire
@@ -30,13 +38,11 @@ Ces mesures sont des repères indicatifs. Pour une table rectangulaire, comptez 
 
 Une table de 180 × 90 cm, avec 90 cm de dégagement de chaque côté, demande une zone dégagée d’environ 360 × 270 cm. Si le passage derrière les chaises occupées mène à la cuisine ou à une porte, essayez 120 à 140 cm du côté concerné. Mesurez aussi la longueur de la table ouverte.
 
-[Comparer les dimensions fermées et ouvertes](https://fony.be/tables-extensibles-ceramique#modeles)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [E-mail](mailto:?subject=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [Partager sur WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
+- [Envoyer par E-mail](mailto:?subject=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
 
 (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
 
@@ -78,7 +84,7 @@ Ronde ou rectangulaire
   Pour quatre, à partir de 120 cm de long : deux personnes par côté, 60 cm chacune. Pour six, de 160 à 180 cm de long. Pour huit, de 200 à 220 cm. La largeur tourne autour de 90 à 100 cm, pour laisser la place des plats au milieu.
 - ### Avec une rallonge
 
-  On choisit la table pour tous les jours, et la rallonge pour les jours où l’on reçoit. Un exemple : la table Akante [New Austin 135](https://fony.be/tables-akante-austin) mesure 135 × 95 cm fermée ; ouverte, elle devient ronde, 135 cm de diamètre, jusqu’à six places.
+  On choisit la table pour tous les jours, et la rallonge pour les jours où l’on reçoit. Un exemple : la table Akante [New Austin 135](https://fony.be/tables-akante-austin) est oblongue fermée ; ouverte, elle devient ronde, 135 cm de diamètre, jusqu’à six places.
 
 Le pied compte aussi : un pied central libère les genoux, quatre pieds en angle fixent le nombre de places.
 
@@ -92,6 +98,23 @@ L’essai à la maison
 - ### Refaites-le table ouverte
 
   Dessinez au sol le contour de la table fermée, puis ouverte. Le passage qui reste, rallonge sortie, est celui des jours où l’on reçoit.
+
+Voir aussi
+
+## Continuer votre choix.
+
+- [Tables à rallonge : Comparer les dimensions fermées et ouvertes.](https://fony.be/tables-extensibles-ceramique#modeles) (Photo : Table Akante Phoenix au plateau clair dans une salle à manger, entourée de chaises grises)
+- [Tables Akante : Des rallonges qui s’ouvrent en un geste.](https://fony.be/tables-akante) (Photo : Table à rallonge au plateau céramique clair sur pied central en étoile, chaises grises)
+- [Toute la salle à manger : Tables, chaises et buffets.](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Table en céramique ou en bois ? : Ce qui change au toucher et à l’usage.](https://fony.be/conseils-table-ceramique-ou-bois) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
+- [Quelles chaises avec une table en bois ? : Deux directions, un essai.](https://fony.be/conseils-chaises-table-en-bois) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
 
 Vos questions
 
@@ -121,26 +144,6 @@ Oui si vous recevez de temps en temps sans vouloir une grande table toute l’an
 
 La céramique est appréciée pour sa facilité d’entretien ; le bois offre des nuances et un toucher naturels. Les deux se comparent au magasin, échantillons en main.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Tables à rallonge
-
-  Comment la table s’ouvre, modèle par modèle.
-
-  [Voir les tables à rallonge](https://fony.be/tables-extensibles-ceramique)
-- ### Tables Akante
-
-  Des rallonges qui s’ouvrent en un geste.
-
-  [Voir les tables Akante](https://fony.be/tables-akante)
-- ### Toute la salle à manger
-
-  Tables, chaises et buffets.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
-
 ## Venez avec les mesures de votre pièce.
 
 Longueur, largeur, emplacement des portes et des fenêtres : avec ces mesures, nous comparons les tailles avec vous. Avec ou sans rendez-vous.
@@ -149,15 +152,8 @@ Longueur, largeur, emplacement des portes et des fenêtres : avec ces mesures, 
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-taille-table-salle-a-manger%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY%20https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-taille-table-salle-a-manger)
-- [E-mail](mailto:?subject=Table%20%C3%A0%20manger%20%3A%20dimensions%20pour%204%2C%206%20ou%208%20personnes%20%7C%20FONY&body=https%3A//fony.be/conseils-taille-table-salle-a-manger)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

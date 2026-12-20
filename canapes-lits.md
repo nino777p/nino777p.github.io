@@ -12,9 +12,7 @@ Salon · Literie
 
 # Canapés-lits.
 
-Des canapés-lits de fabrication italienne. Une fois fermé, le canapé-lit ressemble à un canapé classique. Ouvert, c’est un lit pour dormir régulièrement.
-
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Voir les modèles](https://fony.be/canapes-lits#modeles)
 
 Les modèles
 
@@ -23,117 +21,78 @@ Les modèles
 - (Photo : Canapé-lit Diva Divani Long Beach en tissu beige, fermé, aux accoudoirs arrondis, mis en ambiance dans un salon clair)
 
   Diva Divani Long Beach
-
-  En tissu, aux accoudoirs arrondis.
 - (Photo : Canapé-lit Diva Divani Rocky en cuir vert d’eau, fermé, têtières relevées, mis en ambiance dans un salon)
 
   Diva Divani Rocky
-
-  En cuir, avec têtières réglables.
 - (Photo : Canapé-lit Vitarelax Mirage en tissu gris, fermé, avec méridienne et têtière relevée, mis en ambiance devant une baie vitrée)
 
   Vitarelax Mirage
-
-  Avec méridienne à coffre et têtière réglable.
 - (Photo : Canapé-lit Confortplus Jazz en tissu écru, fermé, sur pieds en bois, mis en ambiance dans un séjour)
 
   Confortplus Jazz
 
-  Il s’ouvre par le coussin de dossier.
-
 Mises en ambiance des fabricants.
 
-À l’intérieur
-
-## Ce qui fait un bon canapé-lit.
-
-- ### Le mécanisme
-
-  Un mécanisme d’ouverture italien, de qualité.
-- ### Le matelas
-
-  Un matelas à haute densité, prévu pour un usage régulier. L’épaisseur du matelas et les options de densité dépendent du modèle.
-- ### Sur commande
-
-  Le modèle, le matelas et le revêtement se décident avec vous.
-
-Trois fabricants
-
-## Ce qui distingue chaque modèle.
-
-- ### Diva Divani : Long Beach et Rocky
-
-  Des pieds fins et la ligne d’un canapé. Ils peuvent s’accorder avec un canapé fixe ou un fauteuil, pour un salon harmonisé. Revêtement en tissu, en microfibre ou en cuir.
-- ### Vitarelax : Mirage
-
-  Une méridienne avec coffre et une têtière réglable. Matelas de 140 ou 160 cm de large, épais de 17 cm. En option, un matelas d’une densité de 50 kg/m³, que le fabricant destine à une utilisation quotidienne. Ces largeurs sont celles du matelas : avant de choisir, demandez la largeur totale du canapé et sa profondeur une fois ouvert.
-- ### Confortplus : Jazz
-
-  Il s’ouvre par le coussin de dossier. Matelas de 16 cm. Le revêtement en tissu est entièrement déhoussable. Le Jazz existe aussi en version avec méridienne à coffre.
-
-Caractéristiques relevées sur les fiches des fabricants. Dimensions et options se vérifient au magasin, catalogues en main.
-
-Vos questions
-
-## Avant de choisir.
+## Le choix du couchage
 
 ### Peut-on dormir tous les jours sur un canapé-lit ?
 
-Cela dépend de la version : demandez si elle est prévue pour un couchage quotidien. Notre guide [Quel canapé-lit pour dormir tous les jours ?](https://fony.be/conseils-canape-lit-tous-les-jours) liste ce qu’il faut vérifier.
+Ces canapés-lits de fabrication italienne ont un matelas à haute densité pour un usage régulier. L’épaisseur et les options de densité varient. Pour un couchage quotidien, vérifiez la version avec notre guide [Quel canapé-lit pour dormir tous les jours ?](https://fony.be/conseils-canape-lit-tous-les-jours).
 
-### Quelle place faut-il devant le canapé ?
+### Faut-il retirer les coussins pour ouvrir le lit ?
 
-Reportez sur votre plan la profondeur du canapé ouvert, et voyez si vous pouvez encore rejoindre la porte.
+Cela dépend du mécanisme d’ouverture italien choisi. La notice du modèle précise les gestes à faire. Sur le Jazz, par exemple, on ouvre le lit par le coussin du dossier.
 
-### Faut-il enlever les coussins pour ouvrir ?
+### Quel canapé-lit choisir pour l’assortir à mon salon ?
 
-Cela dépend du mécanisme. La notice du modèle le précise.
+Fermés, Long Beach et Rocky de Diva Divani ont l’allure de canapés classiques aux pieds fins et peuvent s’assortir à un canapé fixe ou à un fauteuil. La galerie montre Long Beach en tissu avec ses accoudoirs arrondis et Rocky en cuir avec ses têtières réglables. Vous pouvez choisir entre tissu, microfibre et cuir.
 
-### Quel est le prix d’un canapé-lit ?
+### Quelle largeur de couchage propose le Mirage ?
 
-Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
+Le Vitarelax Mirage offre un matelas de 140 ou 160 cm de large et de 17 cm d’épaisseur. Pour un usage quotidien, le fabricant propose en option un matelas de 50 kg/m³. Le Mirage dispose aussi d’une méridienne avec coffre et d’une têtière réglable.
 
-### Quels fabricants de canapés-lits proposez-vous ?
+### Quel modèle a une housse amovible ?
 
-Nous proposons Diva Divani, Vitarelax et Confortplus. Notre [page Literie](https://fony.be/literie#canapes-lits) les présente.
+Le Jazz de Confortplus est entièrement déhoussable en version tissu. Son matelas fait 16 cm d’épaisseur. Il existe aussi avec une méridienne à coffre.
 
 Voir aussi
 
 ## Continuer votre choix.
 
-- ### Un canapé-lit pour tous les jours ?
+- [Un canapé-lit pour tous les jours ?](https://fony.be/conseils-canape-lit-tous-les-jours) (Photo : Canapé-lit Diva Divani Rocky en cuir blanc, fermé, vu de face : deux places, têtières relevées, pieds fins en métal noir)
+- [Les canapés en cuir](https://fony.be/salon-canapes-cuir-italiens) (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
+- [Tous les salons](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
 
-  Les gestes à essayer, les questions à poser.
+## Avant de commander
 
-  [Lire le guide](https://fony.be/conseils-canape-lit-tous-les-jours)
-- ### Les canapés en cuir
+### Quelle place faut-il prévoir devant le canapé ?
 
-  Les modèles et les coloris.
+Demandez la largeur totale du canapé et sa profondeur une fois ouvert. La largeur du matelas seule ne suffit pas. Reportez les deux mesures sur le plan de la pièce pour vérifier que vous pouvez encore rejoindre la porte.
 
-  [Voir les cuirs](https://fony.be/salon-canapes-cuir-italiens)
-- ### Tous les salons
+### Comment choisir la version à commander ?
 
-  Les fabricants et les fonctions de confort.
+Retrouvez Diva Divani, Vitarelax et Confortplus sur la [page Literie](https://fony.be/literie#canapes-lits). Au magasin, nous vérifions avec vous les dimensions, le matelas et les revêtements dans les catalogues des fabricants. Pour un modèle précis, vous pouvez aussi nous appeler au 064 46 07 72.
 
-  [Voir la page Salon](https://fony.be/salon)
+### Quel est le prix d’un canapé-lit ?
+
+Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
 
 ## Venez en parler au magasin.
 
 Apportez les mesures de votre pièce : nous regardons avec vous le modèle, le matelas et le revêtement. Avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salon#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=salon&besoin=canapes-lits#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/canapes-lits%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Canap%C3%A9s-lits%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/canapes-lits)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/canapes-lits)
-- [E-mail](mailto:?subject=Canap%C3%A9s-lits%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/canapes-lits)
+- [Partager sur WhatsApp](https://wa.me/?text=Canap%C3%A9s-lits%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/canapes-lits)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/canapes-lits)
+- [Envoyer par E-mail](mailto:?subject=Canap%C3%A9s-lits%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/canapes-lits)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

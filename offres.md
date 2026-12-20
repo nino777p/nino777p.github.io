@@ -4,7 +4,7 @@
 
 Adresse de la page : https://fony.be/offres
 
-(Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
 1. [Accueil](https://fony.be/)
 2. Offres
@@ -15,10 +15,6 @@ Offres
 
 Le déstockage de l’exposition continue. Les prix sont affichés en magasin et dans nos publications Facebook et Instagram.
 
-[Voir les pièces sur Facebook](https://www.facebook.com/fonymeubles/) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
-- Pièces d’exposition à prix réduit
-
 Le calendrier
 
 ## En ce moment au magasin.
@@ -28,6 +24,14 @@ Le calendrier
   ### Déstockage de l’exposition
 
   Nous renouvelons l’exposition : salons, relax, tables et rangements présentés au magasin sont proposés à prix réduit. Les pièces disponibles sont publiées sur Facebook et Instagram. Contactez-nous pour vérifier la disponibilité de celle qui vous intéresse.
+
+Voir aussi
+
+## Salon, salle à manger, literie.
+
+- [Salon : Canapés d’angle, salons en cuir ou en tissu, canapés et fauteuils relax électriques.](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Salle à manger : Tables fixes ou extensibles, en céramique ou en bois, chaises et buffets.](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Literie : Boxsprings, matelas et sommiers.](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
 
 Conditions
 
@@ -53,19 +57,20 @@ Appelez le magasin au [064 46 07 72](tel:+3264460772) ou écrivez-nous en messag
 
 Les pièces de l’exposition se voient et s’essaient sur place, du lundi au samedi, sans rendez-vous.
 
+- Pièces d’exposition à prix réduit
+
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/offres%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Offres%20et%20d%C3%A9stockage%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/offres)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/offres)
-- [E-mail](mailto:?subject=Offres%20et%20d%C3%A9stockage%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/offres)
+- [Partager sur WhatsApp](https://wa.me/?text=Offres%20et%20d%C3%A9stockage%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/offres)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/offres)
+- [Envoyer par E-mail](mailto:?subject=Offres%20et%20d%C3%A9stockage%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/offres)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

@@ -22,6 +22,55 @@ globalThis.moteurCatalogue = (() => {
     return String(texte ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   }
+  // FNV-1a sur les unités UTF-16, identique lors de la fabrication et de la relecture.
+  function empreinteAlias(cle) {
+    let valeur = 0x811c9dc5;
+    for (let i = 0; i < cle.length; i++) valeur = Math.imul(valeur ^ cle.charCodeAt(i), 0x01000193);
+    return "~" + (valeur >>> 0).toString(36);
+  }
+  // La clé historique sert à relire un enregistrement. Seule la clé publique sort dans un lien.
+  function versionsPubliques(variantes, modele) {
+    const registre = globalThis.identifiantsCatalogue || {};
+    const connues = Object.hasOwn(registre, modele) ? registre[modele] : {};
+    const versions = variantes.map(v => {
+      const ancienne = String(v.idVariante || v.reference || v.id || normaliser(v.finition) || "modele");
+      const base = [v.finition || "Modèle", v.pietement].filter(Boolean).join(" · ");
+      const historique = [ancienne, v.codeVersion].find(cle => cle && Object.hasOwn(connues, cle));
+      return {...v, ancienne, base, clePublique: v.clePublique || (historique && connues[historique])};
+    });
+    const slug = texte => normaliser(texte.replaceAll("œ", "oe").replaceAll("Œ", "OE")).replaceAll(" ", "-");
+    const groupes = new Map();
+    for (const v of versions) {
+      const memes = versions.filter(w => slug(w.base) === slug(v.base));
+      v.libelleChoix = v.finition || "À préciser en magasin";
+      if (memes.some(w => w.dimensions !== v.dimensions) && v.dimensions && !v.libelleChoix.includes(v.dimensions)) {
+        v.libelleChoix += " · " + v.dimensions;
+      }
+      const racine = slug([v.libelleChoix, v.pietement].filter(Boolean).join(" ")) || "modele";
+      if (!groupes.has(racine)) groupes.set(racine, []);
+      groupes.get(racine).push(v);
+    }
+    const reserves = new Set([...Object.values(connues), ...versions.map(v => v.clePublique).filter(Boolean)]);
+    for (const [racine, groupe] of groupes) {
+      groupe.sort((a, b) => a.ancienne < b.ancienne ? -1 : a.ancienne > b.ancienne ? 1 : 0);
+      let suffixe = 2;
+      for (const v of groupe) {
+        if (!v.clePublique) {
+          let cle = racine;
+          while (reserves.has(cle) || (cle !== racine && groupes.has(cle))) cle = racine + "-" + suffixe++;
+          v.clePublique = cle;
+          reserves.add(cle);
+        }
+        const numero = v.clePublique.startsWith(racine + "-") && v.clePublique.slice(racine.length + 1);
+        if (groupe.length > 1 && numero && /^\d+$/.test(numero)) {
+          v.libelleChoix += " · Version " + numero;
+        }
+        delete v.base;
+      }
+    }
+    return versions;
+  }
+
   function indexerRecherche(produits, attributs, index = new WeakMap()) {
     for (const p of produits) {
       const commun = [p.rayon, p.famille, p.marque, p.modele, p.resume].join(" ");
@@ -74,7 +123,7 @@ globalThis.moteurCatalogue = (() => {
     img.srcset = [...sources].map(([largeur, chemin]) => chemin + " " + largeur + "w").join(", ");
     img.src = chemin(petite ? 480 : 1400);
   }
-  return {normaliser, indexerRecherche, paginer, panacher, adapterImage};
+  return {empreinteAlias, versionsPubliques, normaliser, indexerRecherche, paginer, panacher, adapterImage};
 })();
 
 "use strict";
@@ -149,52 +198,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
 
 "use strict";
 
-function lienMessageWhatsApp(numero, message) {
-  if (!/^https:\/\/wa\.me\/[1-9]\d{6,14}$/.test(numero)) throw new Error("Numéro WhatsApp international invalide.");
-  const lien = numero + "?text=" + encodeURIComponent(message);
-  // Pour un lien très long, le client copie le message complet dans la conversation.
-  const aCopier = lien.length > 6000;
-  return {message, aCopier, url: aCopier ? numero : lien};
-}
-
-globalThis.whatsappCatalogue = Object.freeze({
-  preparerDiscussion(numero, modele, variante) {
-    const reference = variante.reference ? "Réf. " + variante.reference
-      : variante.codeVersion ? "Code FONY " + variante.codeVersion : "";
-    const description = [modele.marque, modele.modele, modele.famille, variante.finition, reference].filter(Boolean).join(" · ");
-    return lienMessageWhatsApp(numero, "Bonjour FONY, je souhaite discuter de ce modèle : " + description);
-  },
-  preparerDevis(numero, lignes) {
-    if (!numero || !lignes.length) return null;
-    return lienMessageWhatsApp(numero, ["Bonjour FONY, je souhaite un devis pour ma sélection.", ...lignes].join("\n"));
-  },
-  preparerDemande(numero, lignes, {question = false} = {}) {
-    if (!numero || !lignes.length) return null;
-    const articles = lignes.map((ligne, i) => {
-      if (!ligne.nom || !/^https:\/\/fony\.be\//.test(ligne.url)) throw new Error("Modèle ou lien FONY manquant.");
-      if (ligne.quantite != null && (!Number.isSafeInteger(ligne.quantite) || ligne.quantite < 1)) {
-        throw new Error("Quantité à vérifier avant de préparer le message WhatsApp.");
-      }
-      return [
-        (i + 1) + ". " + ligne.nom,
-        ligne.configuration && "Configuration : " + ligne.configuration,
-        ligne.reference,
-        ligne.dimensions && "Dimensions : " + ligne.dimensions,
-        ligne.quantite != null && "Quantité : " + ligne.quantite,
-        ligne.url
-      ].filter(Boolean).join("\n");
-    });
-    const message = (question
-      ? "Bonjour FONY, je souhaite des renseignements sur ce modèle :"
-      : "Bonjour FONY, voici ma sélection pour préparer une visite au magasin :")
-      + "\n\n" + articles.join("\n\n");
-    return lienMessageWhatsApp(numero, message);
-  }
-});
-
-"use strict";
-
 (() => {
+  const {lienVersion, adresseFiche, questionPerfecta} = globalThis.whatsappCatalogue;
   const parId = id => document.getElementById(id);
   const recherche = parId("recherche"), famille = parId("famille"), marque = parId("marque");
   const budget = parId("budget"), tri = parId("tri"), grille = parId("grille");
@@ -205,6 +210,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   const collections = { prix: "Sélection prix", "en-vue": "Modèles en vue", "meilleures-ventes": "Meilleures ventes FONY", promotions: "Promotions FONY" };
   const fiche = parId("fiche"), devis = parId("devis");
   const lienWhatsApp = parId("envoyer-whatsapp");
+  const rendezVous = parId("rendez-vous-selection");
   const lignes = parId("lignes-devis"), etat = parId("etat-devis");
   const boutonsRayons = [...parId("rayons").querySelectorAll("[data-rayon]")];
   const boutonsVues = [...document.querySelectorAll("#navigation-commerciale [data-vue]")];
@@ -224,13 +230,12 @@ globalThis.whatsappCatalogue = Object.freeze({
   const prixDuJour = v => v.offre?.prix ?? v.prix;
   const estChaise = p => /^Chaises?(?: |$)/i.test(p.famille);
   const unite = p => estChaise(p) ? "TVAC par chaise" : "TVAC par pièce";
-  const prixUnitaire = (p, montant) => montant == null ? "Sur devis" : euro.format(montant) + " " + unite(p);
+  const prixUnitaire = (p, montant) => montant == null ? "" : euro.format(montant) + " " + unite(p);
   function explicationDevis(p) {
     const debut = p.rayon === "Salon" ? "Le prix dépend de la composition et du revêtement." : "Le prix dépend des dimensions et de la finition.";
-    return [debut, "Choisissez votre version et demandez un devis gratuit.", window.contactFony?.livraison].filter(Boolean).join(" ");
+    return [debut, "Choisissez votre version et ajoutez-la à votre sélection pour en parler avec nous.", window.contactFony?.livraison].filter(Boolean).join(" ");
   }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
-  const tarifDevis = (p, v) => prixDuJour(v) == null ? "À chiffrer" : tarif(p, v);
   function dateISO(texte) {
     if (typeof texte !== "string" || !/^\d{4}-\d\d-\d\d$/.test(texte)) return false;
     const date = new Date(texte + "T00:00:00Z");
@@ -239,20 +244,13 @@ globalThis.whatsappCatalogue = Object.freeze({
   const entierPositif = (valeur, repli) => Number.isSafeInteger(Number(valeur)) && Number(valeur) > 0 ? Number(valeur) : repli;
   function donneesVariante(p, v) {
     const prix = v.prix == null || v.prix === "" || !Number.isFinite(Number(v.prix)) ? null : Number(v.prix);
-    const autres = (p.variantes || []).filter(autre => autre !== v && autre.finition === v.finition);
-    let libelleChoix = v.finition || "À préciser en magasin";
-    if (autres.length) {
-      const precision = v.details && autres.every(autre => autre.details !== v.details)
-        ? v.details : v.reference;
-      if (precision) libelleChoix += " · " + precision;
-    }
     const correspond = ligne => v.reference && ligne.produit === p.id && ligne.reference === v.reference;
     const stock = commerce.destockage?.find(correspond);
     // L’assembleur conserve les offres embarquées uniquement pour les anciens lots hors registre.
     const centralisees = commerce.offres?.filter(correspond);
     const offres = centralisees?.length ? centralisees : v.offres || [];
     return {
-      ...v, cle: String(v.idVariante || v.reference || v.id || normaliser(v.finition) || "modele"), prix, libelleChoix,
+      ...v, cle: v.clePublique, prix,
       destockage: stock && Object.hasOwn(motifs, stock.motif) ? motifs[stock.motif] : "",
       offres: offres.filter(o => dateISO(o.debut) && dateISO(o.fin) && o.debut <= o.fin
         && Number.isFinite(o.prix) && o.prix > 0 && o.prix < prix),
@@ -265,10 +263,10 @@ globalThis.whatsappCatalogue = Object.freeze({
       p.variantes = p.variantes.map(v => {const copie = {...v}; delete copie.planTechnique; return copie;});
     }
     const options = p.variantes?.length ? p.variantes : [{ finition: "À préciser en magasin", prix: null }];
-    const variantes = options.map(v => donneesVariante(p, v));
+    const variantes = globalThis.moteurCatalogue.versionsPubliques(options, p.id).map(v => donneesVariante(p, v));
     if (p.ficheSalon?.conseilComposition) {
       variantes.push(donneesVariante(p, {
-        id: "composition-magasin", finition: "Composition à définir ensemble en magasin", prix: null
+        id: "composition-magasin", clePublique: "composition-magasin", libelleChoix: "Composition à définir ensemble en magasin", finition: "Composition à définir ensemble en magasin", prix: null
       }));
     }
     return { ...p, variantes };
@@ -276,8 +274,9 @@ globalThis.whatsappCatalogue = Object.freeze({
   const produits = (window.produitsFony || []).map(preparerModele);
   const modeles = new Map(produits.map(p => [p.id, p]));
   const textesRecherche = indexerRecherche(produits, attributs);
+  const collectionsAPreciser = {"marnix":{"nom":"Marnix","marque":"Bauwens","url":"/collections-salle-a-manger/marnix","minimum":1,"pas":1,"attente":"Meuble et largeur à préciser","choix":[{"cle":"dressoir-189","libelle":"Dressoir · 189 cm","url":"/collections-salle-a-manger/marnix#dressoir-189-cm"},{"cle":"dressoir-248","libelle":"Dressoir · 248 cm","url":"/collections-salle-a-manger/marnix#dressoir-248-cm"},{"cle":"vitrine-130","libelle":"Vitrine · 130 cm","url":"/collections-salle-a-manger/marnix#vitrine-130-cm"},{"cle":"meuble-tv-130","libelle":"Meuble TV · 130 cm","url":"/collections-salle-a-manger/marnix#meuble-tv-130-cm"},{"cle":"meuble-tv-175","libelle":"Meuble TV · 175 cm","url":"/collections-salle-a-manger/marnix#meuble-tv-175-cm"}]},"valerio":{"nom":"Valerio","marque":"Bauwens","url":"/collections-salle-a-manger/valerio","minimum":1,"pas":1,"attente":"Meuble à préciser","choix":[{"cle":"dressoir-3-portes-3-tiroirs","libelle":"Dressoir · 237 cm · 3 portes et 3 tiroirs","url":"/collections-salle-a-manger/valerio#dressoir-3-portes-3-tiroirs"},{"cle":"dressoir-4-portes","libelle":"Dressoir · 237 cm · 4 portes","url":"/collections-salle-a-manger/valerio#dressoir-4-portes"},{"cle":"bar-haut","libelle":"Bar haut · 134 cm","url":"/collections-salle-a-manger/valerio#bar-haut"}]}};
   const panier = new Map();
-  let rayon = "", produitOuvert, choixOuvert, optionsFiche = [];
+  let rayon = "", produitOuvert, choixOuvert, choixAdresse, optionsFiche = [];
   let retourFiche, retourDevis, rafraichirFiche, jour = "";
   let vue = "catalogue", evenementVisible = false;
   let pageCourante = 1, resultatsCourants = [], rechercheEnAttente;
@@ -341,7 +340,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     Object.assign(window.imagesCatalogue, d.images);
     // Les prix et offres restent ceux de l’index courant ; les plans ne sont
     // téléchargés qu’avec la fiche. Le gros document n’est pas gardé dans l’index.
-    const variantes = d.produit.variantes.map(v=>donneesVariante(d.produit,v));
+    const variantes = globalThis.moteurCatalogue.versionsPubliques(d.produit.variantes, p.id).map(v=>donneesVariante(d.produit,v));
     return {...p,...d.produit,variantes:p.variantes.map(v => {
       const vue = {...v,planTechnique:variantes.find(f=>f.cle===v.cle)?.planTechnique};
       Object.defineProperties(vue, {prix:{enumerable:true,get:()=>v.prix},offre:{enumerable:true,get:()=>v.offre}});
@@ -394,6 +393,7 @@ globalThis.whatsappCatalogue = Object.freeze({
 
   function image(p, classe, petite, variante) {
     const cadre = element("span", classe);
+    cadre.dataset.photoModele = p.id;
     const vueModele = variante?.vueModele || (p.vueModele && variante && !variante.image);
     const autreFinition = !petite && variante && !variante.image && !vueModele && p.marque === "Maxfurn" && estChaise(p)
       ? p.variantes.find(v => v.image && v.finition) : null;
@@ -451,7 +451,11 @@ globalThis.whatsappCatalogue = Object.freeze({
     return variantes.reduce((choix, v) => obtenirPrix(v) != null && (obtenirPrix(choix) == null || obtenirPrix(v) < obtenirPrix(choix)) ? v : choix);
   }
 
+  let varianteDeRetour;
   function carte({ p, variantes, choix }, position) {
+    if (varianteDeRetour?.modele === p.id) {
+      choix = versionDemandee(variantes, varianteDeRetour.variante) || choix;
+    }
     const n = p.pageCatalogue ? element("a", "carte-produit") : element("button", "carte-produit");
     if (p.pageCatalogue) n.href = p.pageCatalogue;
     else n.type = "button";
@@ -468,11 +472,13 @@ globalThis.whatsappCatalogue = Object.freeze({
     const corps = element("span", "carte-contenu");
     const plusieursPrix = prixGrille(choix) != null && variantes.some(v => prixGrille(v) !== prixGrille(choix));
     corps.append(element("span", "carte-marque", p.marque), element("strong", "carte-nom", p.modele),
-      element("span", "carte-famille", p.famille), element("span", "carte-prix", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, prixGrille(choix))));
-    if (prixGrille(choix) == null) corps.append(element("span", "carte-explication", explicationDevis(p)));
+      element("span", "carte-famille", p.famille));
+    // (13/12/2026, refonte « showroom ») sans prix à afficher, la carte montre le meuble, sa marque et sa famille : ni
+    // « Sur devis » ni phrase sur le devis dans la grille ; la fiche garde l'explication.
+    if (prixGrille(choix) != null) corps.append(element("span", "carte-prix", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, prixGrille(choix))));
     if (vue === "catalogue" && choix.offre) corps.append(element("span", "carte-prix-habituel", tarif(p, choix)));
     if (vue === "destockage") corps.append(element("span", "carte-statut", choix.destockage));
-    corps.append(element("span", "carte-action", "Voir la fiche"));
+    corps.append(element("span", "carte-action", "Découvrir"));
     const finitionCiblee = variantes.length < p.variantes.length || p.variantes.length === 1;
     const visuel = image(p, "carte-visuel", true, finitionCiblee || choix.image ? choix : undefined);
     const photo = visuel.querySelector("img");
@@ -490,7 +496,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     const page = paginer(resultatsCourants, pageCourante);
     const totalInitial = bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value &&
       !famille.value && !marque.value && !budget.value && vue === "catalogue" && tri.value === "selection";
-    const total = totalInitial ? catalogueProgressif.total : resultatsCourants.length;
+    const total = totalInitial ? (catalogueProgressif.totalGrille ?? catalogueProgressif.total) : resultatsCourants.length;
     const pages = Math.max(1, Math.ceil(total / 24));
     pageCourante = page.page;
     grille.replaceChildren(...page.entrees.map(carte));
@@ -536,7 +542,17 @@ globalThis.whatsappCatalogue = Object.freeze({
       ? [nomRayon(rayon), style?.value].filter(Boolean).join(" · ") || titreInitial : titresVues[vue];
   }
 
+  function auRepos() {
+    return vue === "catalogue" && !rayon && !recherche.value.trim() && !famille.value && !marque.value
+      && !budget.value && !commercial?.value && !motifDestockage?.value && !facettes.some(f => f.value)
+      && tri.value === "selection";
+  }
+  function actualiserTyron() {
+    const carte = parId("carte-exception");
+    if (carte) carte.hidden = !auRepos();
+  }
   async function afficherGrille() {
+    actualiserTyron();
     const demande = ++revisionAffichage;
     try {
       if (bibliotheque && !bibliotheque.indexCharge(rayon)) {
@@ -564,7 +580,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     clearTimeout(rechercheEnAttente);
     if (grille.closest("[hidden]")) return;
     const mots = normaliser(recherche.value).split(" ").filter(Boolean);
-    const dansSection = produits.map(p => ({ p, variantes: p.variantes.filter(dansVue) })).filter(item => item.variantes.length);
+    const dansSection = produits.filter(p => p.id !== "tyron").map(p => ({ p, variantes: p.variantes.filter(dansVue) })).filter(item => item.variantes.length);
     let duRayon = dansSection.filter(({ p }) => !rayon || p.rayon === rayon);
     if (rayon && famille.value && !duRayon.some(({p}) => p.famille === famille.value)) famille.value = "";
     if (motifDestockage) {
@@ -643,10 +659,13 @@ globalThis.whatsappCatalogue = Object.freeze({
         return (x == null) - (y == null) || sens * (x - y) || ordre.compare(a.p.modele, b.p.modele);
       });
     }
-    resultatsCourants = visibles; pageCourante = 1;
+    pageCourante = 1;
+    actualiserTyron();
+    resultatsCourants = visibles;
     afficherPage();
     const vide = parId("vide");
-    vide.hidden = visibles.length > 0;
+    const exception = parId("carte-exception");
+    vide.hidden = visibles.length > 0 || Boolean(exception && !exception.hidden);
     const sansSelection = !dansSection.length && vue !== "catalogue";
     document.body.classList.toggle("selection-vide", sansSelection);
     parId("lien-canapes-angle").hidden = vue !== "catalogue" || rayon !== "Salon";
@@ -668,7 +687,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       retour.dataset.retourCatalogue = String(sansSelection);
     }
     const total = bibliotheque && !bibliotheque.indexCharge() && !rayon && !recherche.value && vue === "catalogue"
-      ? catalogueProgressif.total : visibles.length;
+      ? (catalogueProgressif.totalGrille ?? catalogueProgressif.total) : visibles.length;
     parId("compte").textContent = total + (total > 1 ? " modèles" : " modèle");
     actualiserTitreRayon();
     parId("rayon-courant").textContent = [titresVues[vue], nomRayon(rayon)].filter(Boolean).join(" / ") || rayonInitial;
@@ -683,7 +702,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     for (const b of boutonsRayons) b.setAttribute("aria-pressed", String(b.dataset.rayon === rayon));
     const vedette = parId("dario-vedette");
     if (vedette) {
-      const dario = modeles.get("dario"), variante = dario?.variantes.find(v => v.reference === "434400003");
+      const dario = modeles.get("dario"), variante = dario?.variantes.find(v => v.cle === "venga-wood-108-anodic-brown");
       const filtresActifs = [rayon, recherche.value.trim(), famille.value, marque.value, budget.value,
         commercial?.value, ...facettes.map(f => f.value), tri.value !== "selection"].some(Boolean);
       vedette.hidden = vue !== "catalogue" || !variante || variante.prix == null || filtresActifs;
@@ -761,15 +780,93 @@ globalThis.whatsappCatalogue = Object.freeze({
     afficherPage();
     cibler(carteVisible(id));
   }
+  const champsRetour = [recherche, marque, budget, commercial, motifDestockage, ...facettes].filter(Boolean);
   function memoriserRetour(e) {
     const lien = e.target.closest("[data-fiche-technique]");
-    if (!lien || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (!lien || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || lien.target === "_blank") return;
+    const retour = {
+      modele: lien.dataset.ficheTechnique, depuisIndex: Boolean(lien.closest("#fiches-techniques")),
+      filtres: filtresAdresse(), vue: vue === "catalogue" ? "" : vue, page: pageCourante,
+      champs: Object.fromEntries(champsRetour.map(champ => [champ.id, champ.value])),
+      variante: fiche.open ? choixOuvert?.cle : "", x: window.scrollX, y: window.scrollY,
+      premiereGrille: Boolean(bibliotheque && !bibliotheque.indexCharge() && auRepos() && pageCourante === 1),
+      defilement: history.scrollRestoration, origine: location.pathname, date: Date.now()
+    };
     try {
-      sessionStorage.setItem("fony.catalogue.retour", JSON.stringify({
-        modele: lien.dataset.ficheTechnique, depuisIndex: Boolean(lien.closest("#fiches-techniques")),
-        filtres: filtresAdresse(), vue: vue === "catalogue" ? "" : vue
-      }));
-    } catch { /* Le lien de la fiche fonctionne aussi sans stockage. */ }
+      history.replaceState({...history.state, departCatalogue: retour}, "", location.href);
+      if (retour.defilement) history.scrollRestoration = "manual";
+    }
+    catch { /* Le lien de retour reste disponible. */ }
+    try { sessionStorage.setItem("fony.catalogue.retour", JSON.stringify(retour)); }
+    catch { /* Précédent garde son état même si le stockage est bloqué. */ }
+  }
+
+  function retourALire() {
+    if (history.state?.departCatalogue) return history.state.departCatalogue;
+    try {
+      const retour = JSON.parse(sessionStorage.getItem("fony.catalogue.revenir"));
+      sessionStorage.removeItem("fony.catalogue.revenir");
+      const params = new URLSearchParams(location.hash.slice(1));
+      if (retour?.champs && Date.now() - retour.date < 30 * 60 * 1000
+          && retour.modele === (params.get("carte") || params.get("lien-fiche"))) return retour;
+    } catch { /* Le fragment contient aussi la cible de repli. */ }
+  }
+
+  let adresseEnRestauration;
+  async function restaurerRetour(retour, depuisCache = false) {
+    const adresse = location.href;
+    adresseEnRestauration = adresse;
+    try { await restaurerListe(retour, adresse, depuisCache); }
+    finally {
+      if (retour.defilement) history.scrollRestoration = retour.defilement;
+      if (adresseEnRestauration === adresse) adresseEnRestauration = undefined;
+    }
+  }
+
+  async function restaurerListe(retour, adresse, depuisCache) {
+    if (fiche.open) fiche.close();
+    // La page gardée par le navigateur a encore sa liste, sa pagination et ses filtres.
+    // Une version choisie dans le dialogue doit en revanche être reportée sur la carte.
+    if (!depuisCache || retour.variante) {
+      lireVue();
+      lireFiltres(new URLSearchParams(retour.filtres));
+      for (const champ of champsRetour) {
+        const valeur = retour.champs[champ.id] || "";
+        if (valeur && champ.tagName === "SELECT" && ![...champ.options].some(o => o.value === valeur)) {
+          champ.add(new Option(valeur, valeur));
+        }
+        champ.value = valeur;
+      }
+      varianteDeRetour = retour;
+      // Une entrée depuis les 24 premières cartes garde la même disposition au retour à froid.
+      if (retour.premiereGrille && (retour.modele === "tyron" || retour.depuisIndex || carteVisible(retour.modele))) rendreGrille();
+      else if (!await afficherGrille() || location.href !== adresse) return;
+      const rang = resultatsCourants.findIndex(({p}) => p.id === retour.modele);
+      pageCourante = rang >= 0 && !retour.depuisIndex ? 1 + Math.floor(rang / 24) : retour.page;
+      afficherPage();
+    }
+    const index = parId("fiches-techniques");
+    let cible = carteVisible(retour.modele);
+    if (retour.modele === "tyron") {
+      cible = parId("carte-exception");
+      if (cible?.hidden) cible = recherche;
+    } else if (retour.depuisIndex && index) {
+      if (index.tagName === "DETAILS") index.open = true;
+      cible = [...index.querySelectorAll("[data-fiche-technique]")].find(n => n.dataset.ficheTechnique === retour.modele);
+    }
+    // À froid, attendre la mise en page avant de rendre la position et le focus.
+    if (!depuisCache && ["loading", "interactive"].includes(document.readyState)) {
+      await new Promise(resolve => window.addEventListener("load", resolve, {once:true}));
+    }
+    if (!depuisCache && document.fonts) await document.fonts.ready;
+    if (window.requestAnimationFrame) await new Promise(resolve => window.requestAnimationFrame(resolve));
+    if (location.href !== adresse) return;
+    ecrireFiltres();
+    const {departCatalogue, ...autres} = history.state || {};
+    history.replaceState(autres, "", location.href);
+    cible?.focus({preventScroll:true});
+    if (Number.isFinite(retour.y)) window.scrollTo({left:retour.x, top:retour.y, behavior:"instant"});
+    else cible?.scrollIntoView({block:"center"});
   }
   document.addEventListener("click", memoriserRetour);
   function reinitialiserFiltres() {
@@ -820,6 +917,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     changerFiltres();
   });
   recherche.addEventListener("input", () => {
+    actualiserTyron();
     clearTimeout(rechercheEnAttente);
     rechercheEnAttente = setTimeout(afficherGrille, 120);
   });
@@ -832,7 +930,7 @@ globalThis.whatsappCatalogue = Object.freeze({
   }
   parId("reessayer-chargement").addEventListener("click", () => {
     const params = new URLSearchParams(location.hash.slice(1));
-    if (location.hash === "#devis" || params.has("produit") || params.has("modele") || params.has("carte")) lireAncre();
+    if (ancreSelection() || params.has("produit") || params.has("modele") || params.has("carte")) lireAncre();
     else changerFiltres();
   });
   parId("aller-aux-meubles")?.addEventListener("click", e => {
@@ -881,35 +979,144 @@ globalThis.whatsappCatalogue = Object.freeze({
   }
 
   const cleLigne = (p, v) => JSON.stringify([p.id, v.cle]);
-  const instantanePanier = () => JSON.stringify([...panier.values()].map(({ p, v, q }) => [p.id, v.cle, q]));
-  function garder() {
-    parId("compteur-devis").textContent = String(panier.size);
-    try { localStorage.setItem(stockage, instantanePanier()); }
-    catch { /* Le panier reste utilisable pendant la visite. */ }
+  const horsPanier = id => id === "tyron";
+  const marqueRappel = {rappel: "tyron"};
+  const estRappel = entree => entree?.rappel === "tyron" && Object.keys(entree).length === 1;
+  let rappelTyron = false, lectureValide, lignesNonResolues = [];
+  let revisionPanier = 0, lectureEnCours = false, erreurLecture = "", erreurRetrait = "";
+  function sansVersion(p) {
+    const [premiere] = p.variantes;
+    const regleCommune = p.variantes.every(v => v.minimum === premiere.minimum && v.pas === premiere.pas);
+    return {cle: null, libelleChoix: "Version à préciser avec le magasin",
+      minimum: Math.min(...p.variantes.map(v => v.minimum)), pas: regleCommune ? premiere.pas : 1, prix: null};
   }
-  async function restaurerPanier() {
-    let garde, retires = 0;
-    try { garde = JSON.parse(localStorage.getItem(stockage) || "[]"); } catch { return; }
+  function lignesAEnregistrer(selection) {
+    const entrees = [...selection.values()].map(({p, v, q}) => [p.id, v.cle, q]);
+    entrees.push(...lignesNonResolues.map(l => l.entree));
+    if (rappelTyron) entrees.push(marqueRappel);
+    return entrees;
+  }
+  function enregistrer(entrees) {
+    // Une lecture refusée, un format inconnu ou une modification dans un autre onglet interdit d'écraser la clé.
+    if (lectureValide === undefined) return;
     try {
-    if (Array.isArray(garde)) for (const entree of garde) {
-      if (!Array.isArray(entree)) continue;
-      const [id, cle, q] = entree;
-      if (typeof id !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) continue;
-      let p;
-      try { p = await trouverModele(id); }
-      catch (erreur) { if (erreur.code === "MODELE_RETIRE") { retires++; continue; } throw erreur; }
-      const v = p?.variantes.find(v => v.cle === cle);
-      if (v && compteValide(q, v)) panier.set(cleLigne(p, v), { p, v, q: Number(q) });
-      else retires++;
+      if (localStorage.getItem(stockage) !== lectureValide) return;
+      const valeur = JSON.stringify(entrees);
+      if (valeur === lectureValide) return true;
+      localStorage.setItem(stockage, valeur);
+      lectureValide = valeur;
+      document.dispatchEvent(new Event("fony:selection"));
+      return true;
+    } catch { /* La sélection reste utilisable en mémoire. */ }
+  }
+  function actualiserCompteur(invalides = new Set()) {
+    let total = 0;
+    for (const [cle, {q, v}] of panier) {
+      if (!invalides.has(cle) && compteValide(q, v)) total += q;
     }
-  } catch { messageChargement("Votre sélection n’a pas pu être restaurée. Rechargez cette page avant de la modifier.", true); throw new Error("Sélection en attente"); }
-  parId("compteur-devis").textContent = String(panier.size);
-  if (retires) messageChargement("Certains choix enregistrés ne figurent plus au catalogue. Contactez le magasin pour les retrouver.");
+    parId("compteur-devis").textContent = total + (total > 1 ? " pièces" : " pièce");
+  }
+  function garder(clic) {
+    const compteur = parId("compteur-devis");
+    const avant = compteur.textContent;
+    actualiserCompteur();
+    // Seul un clic tactile ou souris signale le nouveau total, jamais une restauration.
+    if (clic?.detail > 0 && compteur.textContent !== avant && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      compteur.animate?.([{ opacity: .55 }, { opacity: 1 }], {
+        duration: 160, easing: "cubic-bezier(.23,1,.32,1)"
+      });
+    }
+    if (enregistrer(lignesAEnregistrer(panier))) return true;
+    lectureValide = undefined;
+    actualiserSelectionEnregistree();
+    return false;
+  }
+  function lectureImpossible() {
+    lectureValide = undefined;
+    lectureEnCours = false;
+    erreurLecture = "Impossible de lire votre sélection.";
+    panier.clear(); lignesNonResolues = []; rappelTyron = false;
+    actualiserCompteur();
   }
 
+  async function restaurerPanier() {
+    const revision = ++revisionPanier;
+    let source, garde;
+    try {
+      source = localStorage.getItem(stockage);
+      if (source === lectureValide && !erreurLecture && !lectureEnCours) return;
+      garde = source === null ? [] : JSON.parse(source);
+      if (!Array.isArray(garde) || !garde.every(e => estRappel(e) || (Array.isArray(e) && e.length === 3
+          && typeof e[0] === "string" && (e[1] === null || typeof e[1] === "string")
+          && (typeof e[2] === "number" || typeof e[2] === "string")))) throw new Error();
+    } catch {
+      lectureImpossible();
+      return;
+    }
+    lectureEnCours = true;
+    lectureValide = undefined;
+    erreurLecture = "";
+    const restaure = new Map(), sansTyron = [], nonResolues = [], identites = new Map();
+    let ancienneTyron = false, indisponible = false;
+    for (const [index, entree] of garde.entries()) {
+      if (estRappel(entree)) continue;
+      const [id, cle, q] = entree;
+      if (horsPanier(id)) { ancienneTyron = true; continue; }
+      sansTyron.push(entree);
+      let p, v, erreur;
+      if (Object.hasOwn(collectionsAPreciser, id)) {
+        const collection = collectionsAPreciser[id];
+        const choix = collection.choix.find(c => c.cle === cle);
+        p = {id, modele: collection.nom, marque: collection.marque};
+        if (cle === null || choix) {
+          v = {cle, libelleChoix: choix?.libelle || collection.attente, minimum: collection.minimum,
+            pas: collection.pas, prix: null, urlCollection: new URL(choix?.url || collection.url, "https://fony.be").href};
+        }
+      } else if (/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) {
+        try { p = await trouverModele(id); }
+        catch (e) { if (e.code !== "MODELE_RETIRE") { indisponible = true; erreur = "Fiche temporairement indisponible."; } }
+        if (revision !== revisionPanier) return;
+        v = p && (cle === null ? sansVersion(p) : versionEnregistree(p.variantes, cle));
+      }
+      const identite = JSON.stringify([id, v ? v.cle : cle]);
+      const ligne = {entree, nom: p?.modele || "Choix n° " + (index + 1),
+        erreur: erreur || (!p ? "Ce modèle ne figure plus dans le Catalogue." : !v ? "Cette version n’est plus disponible dans le Catalogue."
+          : !compteValide(q, v) ? "Quantité à vérifier." : "")};
+      if (identites.has(identite)) {
+        const autre = identites.get(identite);
+        autre.ambigu = ligne.ambigu = true;
+        autre.erreur = ligne.erreur = "Plusieurs lignes correspondent à ce choix.";
+        if (!nonResolues.includes(autre)) nonResolues.push(autre);
+        restaure.delete(identite);
+      } else identites.set(identite, ligne);
+      if (ligne.erreur) nonResolues.push(ligne);
+      else restaure.set(identite, {p, v, q: Number(q)});
+    }
+    if (revision !== revisionPanier) return;
+    try { if (localStorage.getItem(stockage) !== source) return restaurerPanier(); }
+    catch { lectureImpossible(); return; }
+    lectureValide = source;
+    lectureEnCours = false;
+    erreurLecture = indisponible ? "Impossible de charger votre sélection. Vos choix sont conservés." : "";
+    lignesNonResolues = nonResolues;
+    panier.clear();
+    for (const [cle, ligne] of restaure) panier.set(cle, ligne);
+    rappelTyron = ancienneTyron || garde.some(estRappel);
+    if (ancienneTyron && !indisponible) enregistrer([...sansTyron, marqueRappel]);
+    actualiserCompteur();
+  }
+
+  function versionEnregistree(variantes, cle) {
+    const empreinte = globalThis.moteurCatalogue.empreinteAlias(cle);
+    return variantes.find(v => v.cle === cle) || variantes.find(v => v.empreintes?.includes(empreinte))
+      || variantes.find(v => !v.empreintes && (v.ancienne === cle || v.codeVersion === cle));
+  }
+  function versionDemandee(variantes, cle) {
+    return variantes.find(v => v.cle === cle) || variantes.find(v => v.ancienne === cle || (v.codeVersion && v.codeVersion === cle));
+  }
   function ancre(p, v) {
     const params = new URLSearchParams({ produit: p.id });
-    if (p.variantes.length > 1) params.set("variante", v.cle);
+    if (v) params.set("variante", v.cle);
     return "#" + params;
   }
   function naviguer(hash, remplacer = false) {
@@ -918,16 +1125,6 @@ globalThis.whatsappCatalogue = Object.freeze({
       if (remplacer) history.replaceState(history.state, "", url);
       else history.pushState({ boutique: session }, "", url);
     } catch { location.hash = hash; }
-  }
-
-  const modulesDuPlan = v => v.modules?.length ? "Modules du plan " + v.modules.join(" + ") : "";
-  const referenceDevis = v => v.reference ? "Réf. " + v.reference : v.codeVersion ? "Code FONY " + v.codeVersion : "";
-
-  function ligneQuestionWhatsApp(p, v, quantite) {
-    return {nom: p.marque + " · " + p.modele,
-      configuration: [v.libelleChoix, modulesDuPlan(v), v.pietement].filter(Boolean).join(" · "),
-      reference: referenceDevis(v), dimensions: v.dimensions, quantite,
-      url: "https://fony.be/catalogue" + ancre(p, v)};
   }
 
   function creerQuestionWhatsApp(numero, discussion) {
@@ -949,22 +1146,24 @@ globalThis.whatsappCatalogue = Object.freeze({
       }
     });
     copie.append(texte, copier, retour);
+    lien.dataset.goatcounterClick = "whatsapp-panneau";
     lien.addEventListener("click", e => {
-      if (lien.getAttribute("aria-disabled") === "true") e.preventDefault();
-      // L'ouverture ne prouve pas l'envoi : aucun effacement du devis ni marque de réception.
+      if (lien.getAttribute("aria-disabled") === "true" || !lien.hasAttribute("href")) { e.preventDefault(); return; }
     });
-    return {element: bloc, actualiser(p, v, quantite) {
+    return {element: bloc, actualiser(p, v, quantite, choixExplicite, quantiteExplicite, saisieIncorrecte) {
       bloc.hidden = !numero;
       retour.textContent = ""; copie.hidden = true;
       if (bloc.hidden) return;
-      if (!discussion && !compteValide(quantite, v)) {
+      const sansQuantite = p.id === "perfecta-claudio" && quantite === "" && !saisieIncorrecte;
+      if (!sansQuantite && !compteValide(quantite, v)) {
         bloc.replaceChildren(lien, note, copie);
         lien.removeAttribute("href"); lien.setAttribute("aria-disabled", "true");
         note.textContent = "Vérifiez les quantités avant d’ouvrir WhatsApp.";
         return;
       }
-      const demande = discussion ? globalThis.whatsappCatalogue.preparerDiscussion(numero, p, v)
-        : globalThis.whatsappCatalogue.preparerDemande(numero, [ligneQuestionWhatsApp(p, v, Number(quantite))], {question: true});
+      const version = questionPerfecta(p.id) && !choixExplicite ? null : v;
+      const nombre = p.id === "perfecta-claudio" && (!quantiteExplicite || sansQuantite) ? null : Number(quantite);
+      const demande = globalThis.whatsappCatalogue.preparerDiscussion(numero, p, version, adresseFiche(p, version), nombre);
       if (discussion && !demande.aCopier) bloc.replaceChildren(lien);
       else bloc.replaceChildren(lien, note, copie);
       lien.href = demande.url; lien.removeAttribute("aria-disabled");
@@ -1046,8 +1245,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       }
       const texte = element("span", "suggestion-texte");
       texte.append(element("strong", "", p.modele),
-        element("span", "", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, choix.prix)));
-      if (choix.prix == null) texte.append(element("span", "carte-explication", explicationDevis(p)));
+        element("span", "", choix.prix == null ? p.famille : (plusieursPrix ? "Dès " : "") + prixUnitaire(p, choix.prix)));
       lien.append(texte);
       const item = element("li");
       item.append(lien); liste.append(item);
@@ -1055,7 +1253,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     contenu.append(section);
   }
 
-  function afficherFiche(p, variantes, choix, origine) {
+  function afficherFiche(p, variantes, choix, origine, choixExplicite) {
     const nouvelle = !fiche.open;
     const changementModele = produitOuvert !== p;
     if (nouvelle) retourFiche = origine;
@@ -1066,7 +1264,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     titre.id = "titre-fiche"; titre.tabIndex = -1; fiche.setAttribute("aria-labelledby", titre.id);
     corps.append(element("p", "fiche-marque", [p.marque, p.famille].filter(Boolean).join(" · ")), titre);
     if (p.resume) corps.append(element("p", "fiche-resume", p.resume));
-    if (p.ficheSalon?.mentionArrivee) corps.append(element("p", "", p.ficheSalon.mentionArrivee));
+    if (p.ficheSalon?.conseilVisite) corps.append(element("p", "", p.ficheSalon.conseilVisite));
     if (p.ficheSalon?.aVenir) corps.append(element("p", "", "Prochainement dans notre collection."));
     if (p.ficheSalon?.conseilComposition) corps.append(element("p", "fiche-resume", p.ficheSalon.conseilComposition));
     if (p.ficheSalon?.noteRevetement) corps.append(element("p", "fiche-matieres", p.ficheSalon.noteRevetement));
@@ -1082,11 +1280,14 @@ globalThis.whatsappCatalogue = Object.freeze({
     const sansPrix = p.variantes.every(v => prixDuJour(v) == null);
     const numero = window.contactFony?.whatsapp ?? (sansPrix ? lienWhatsApp.dataset.whatsapp : "");
     const discussion = sansPrix && Boolean(numero);
-    if (!discussion) {
-      const contact = element("a", "action-secondaire", "Demander plus d’informations");
-      contact.href = window.contactFony?.url || "https://fony.be/magasin-contact#visite";
-      renseignements.append(contact);
-    }
+    // Seul le raccord au cadre connaît le nom public. Ne jamais reprendre le fragment ou la sélection.
+    const contact = element("a", "action-secondaire", "Demander plus d’informations");
+    const fiches = /^[a-z0-9-]+$/.test(p.id)
+      ? document.querySelectorAll('#fiches-techniques a[data-fiche-technique="' + p.id + '"]') : [];
+    const projet = fiches.length === 1 && fiches[0].getAttribute("href") === p.pageCatalogue
+      && fiches[0].dataset.projetFiche;
+    contact.href = projet || (location.protocol === "file:" ? "https://fony.be" : "") + "/magasin-contact#visite";
+    renseignements.append(contact);
     const telephone = window.contactFony?.telephone;
     const telExistant = document.querySelector('a[href^="tel:"]');
     if (telephone || telExistant) {
@@ -1102,49 +1303,69 @@ globalThis.whatsappCatalogue = Object.freeze({
     q.id = "quantite-fiche"; qLabel.append(q);
     const canalWhatsApp = creerQuestionWhatsApp(numero, discussion);
     renseignements.append(canalWhatsApp.element);
-    const actualiserWhatsApp = () => canalWhatsApp.actualiser(p, choixOuvert, q.value);
-    if (!discussion) q.addEventListener("input", actualiserWhatsApp);
+    let quantiteExplicite = false;
+    const actualiserWhatsApp = () => canalWhatsApp.actualiser(p, choixOuvert, q.value, choixExplicite, quantiteExplicite, q.validity?.badInput);
+    q.addEventListener("input", () => { quantiteExplicite = true; actualiserWhatsApp(); });
     const retour = element("p", "feedback"); retour.setAttribute("role", "status");
     const actions = element("div", "fiche-actions");
     let lienTechnique;
     function actualiserPrix() {
       prix.textContent = tarif(p, choixOuvert);
+      prix.hidden = !prix.textContent;
       explication.hidden = prixDuJour(choixOuvert) != null;
     }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
-      if (lienTechnique) lienTechnique.href = p.pageCatalogue + "?" + new URLSearchParams({variante: choixOuvert.cle});
+      const sansFormat = p.id === "perfecta-vienna" && choixOuvert.dimensions === "Format extensible à préciser";
+      choixAdresse = questionPerfecta(p.id) && (!choixExplicite || sansFormat) ? null : choixOuvert;
+      if (lienTechnique) lienTechnique.href = lienVersion(p, choixAdresse);
       actualiserPrix();
       statut.hidden = !choixOuvert.destockage;
       statut.textContent = choixOuvert.destockage;
       contenu.firstElementChild.replaceWith(image(p, "fiche-visuel", false, choixOuvert));
-      ref.textContent = [choixOuvert.pietement && "Piètement " + choixOuvert.pietement, referenceDevis(choixOuvert)].filter(Boolean).join(" · ");
+      ref.textContent = choixOuvert.pietement || "";
       ref.hidden = !ref.textContent;
       afficherPlan(plan, p, choixOuvert);
       dimensions.hidden = !choixOuvert.dimensions;
       dimensions.textContent = choixOuvert.dimensions ? "Dimensions · " + choixOuvert.dimensions : "";
-      details.textContent = [choixOuvert.details, modulesDuPlan(choixOuvert)].filter(Boolean).join(" · ");
+      details.textContent = choixOuvert.details || "";
       details.hidden = !details.textContent;
       q.min = String(choixOuvert.minimum); q.step = String(choixOuvert.pas); q.setCustomValidity("");
       if (!compteValide(q.value, choixOuvert)) q.value = String(choixOuvert.minimum);
       actualiserWhatsApp();
       retour.textContent = "";
     }
-    select.addEventListener("change", () => { actualiser(); naviguer(ancre(p, choixOuvert), true); });
-    actions.append(bouton(discussion ? "action-secondaire" : "action-principale", "Ajouter au devis", async () => {
+    select.addEventListener("change", () => {
+      choixExplicite = true;
+      actualiser();
+      naviguer(ancre(p, choixAdresse), true);
+    });
+    actions.append(bouton(discussion ? "action-secondaire" : "action-principale", "Ajouter à ma sélection", async e => {
       try { await restauration; } catch { retour.textContent = "Rechargez la page pour retrouver votre sélection."; return; }
       if (!verifierQuantite(q, choixOuvert)) return;
+      if (panier.has(cleLigne(p, {cle: null}))) {
+        retour.textContent = preciserVersion(p, choixOuvert, Number(q.value)) || "Version précisée dans votre sélection.";
+        return;
+      }
       const cle = cleLigne(p, choixOuvert), total = (panier.get(cle)?.q || 0) + Number(q.value);
       if (!compteValide(total, choixOuvert)) { retour.textContent = "Vérifiez la quantité totale demandée."; return; }
-      panier.set(cle, { p, v: choixOuvert, q: total }); garder();
-      retour.textContent = p.modele + " ajouté au devis · " + total + " au total pour ce choix.";
-    }), bouton("action-secondaire", "Voir mon devis", e => ouvrirDevis(e.currentTarget)));
-    corps.append(label, plan, ref, dimensions, details, statut, prix, explication, renseignements, qLabel, actions, retour);
+      panier.set(cle, { p, v: choixOuvert, q: total });
+      if (!garder(e)) { retour.textContent = "Ajout impossible. Revoyez votre sélection."; return; }
+      retour.textContent = p.modele + " ajouté à votre sélection · " + total + " au total pour ce choix.";
+    }), bouton("action-secondaire", "Voir ma sélection", e => ouvrirDevis(e.currentTarget)));
+    corps.append(label, plan, ref, dimensions, details, statut, prix);
+    if (p.id === "dario" && sansPrix) {
+      // La quantité suit les mesures, puis les actions. Même ordre à la lecture et au clavier.
+      actions.dataset.sousMesures = "";
+      corps.append(qLabel, actions, retour, explication, renseignements);
+    } else {
+      corps.append(explication, renseignements, qLabel, actions, retour);
+    }
     if (p.pageCatalogue || p.lien) {
       const lien = element("a", "fiche-lien", p.pageCatalogue ? "Toutes les informations techniques" : "Découvrir " + p.modele + " sur fony.be");
       lien.dataset.ficheTechnique = p.id;
       lien.href = p.pageCatalogue || p.lien; corps.append(lien);
-      if (discussion && p.pageCatalogue && !p.pageEditoriale) lienTechnique = lien;
+      if (p.pageCatalogue) lienTechnique = lien;
     }
     if (p.caracteristiques?.length) {
       const technique = element("details", "fiche-technique");
@@ -1180,9 +1401,13 @@ globalThis.whatsappCatalogue = Object.freeze({
     rafraichirFiche = actualiserPrix;
     actualiser();
     if (nouvelle) fiche.showModal();
-    if (nouvelle || changementModele) { fiche.scrollTop = 0; titre.focus({ preventScroll: true }); }
+    if (nouvelle || changementModele) { parId("corps-fiche").scrollTop = 0; titre.focus({ preventScroll: true }); }
   }
-  async function chargerEtAfficher(p, variantes, choix, origine) {
+  function signalerVersionInconnue() {
+    fermer(fiche);
+    messageChargement("Cette version est à vérifier. Choisissez une finition ou posez votre question au magasin.");
+  }
+  async function chargerEtAfficher(p, variantes, choix, origine, choixExplicite = false) {
     const demande = ++revisionFiche, adresse = location.hash;
     try {
       if (bibliotheque) messageChargement("Ouverture de la fiche…");
@@ -1192,7 +1417,9 @@ globalThis.whatsappCatalogue = Object.freeze({
       messageChargement("");
       const cles = new Set(variantes.map(v=>v.cle));
       const options = complet.variantes.filter(v=>cles.has(v.cle));
-      afficherFiche(complet, options, options.find(v=>v.cle===choix.cle) || options[0], origine);
+      const version = options.find(v => v.cle === choix.cle);
+      if (!version) { signalerVersionInconnue(); return; }
+      afficherFiche(complet, options, version, origine, choixExplicite);
     } catch {
       if (demande !== revisionFiche) return;
       if (location.hash === adresse) messageChargement("Cette fiche n’a pas pu être chargée. Réessayez ou contactez le magasin.", true);
@@ -1200,14 +1427,14 @@ globalThis.whatsappCatalogue = Object.freeze({
     }
   }
   function ouvrirFiche(p, variantes, choix, origine) {
-    naviguer(ancre(p, choix)); chargerEtAfficher(p, variantes, choix, origine);
+    naviguer(ancre(p, questionPerfecta(p.id) ? null : choix)); chargerEtAfficher(p, variantes, choix, origine);
   }
 
   document.addEventListener("click", e => {
     const entree = e.target.closest("[data-fiche-article]");
     if (entree) {
       const p = modeles.get(entree.dataset.ficheArticle);
-      if (p) {
+      if (p && !horsPanier(p.id)) {
         e.preventDefault();
         ouvrirFiche(p, p.variantes, premierPrix(p.variantes), entree);
       }
@@ -1223,8 +1450,8 @@ globalThis.whatsappCatalogue = Object.freeze({
     for (const [i, ligne] of groupe.entries()) {
       const p = modeles.get(ligne.produit);
       const cle = form.elements.namedItem("choix-" + i)?.value || ligne.variantes[0];
-      const v = p?.variantes.find(option => option.cle === cle);
-      if (!v || !ligne.variantes.includes(cle) || !compteValide(ligne.quantite, v)) {
+      const v = p && versionDemandee(p.variantes, cle);
+      if (!v || horsPanier(p.id) || !ligne.variantes.includes(cle) || !compteValide(ligne.quantite, v)) {
         etatEnsemble.textContent = "Vérifiez les éléments de cette composition.";
         return;
       }
@@ -1234,8 +1461,8 @@ globalThis.whatsappCatalogue = Object.freeze({
       const cle = cleLigne(p, v);
       panier.set(cle, { p, v, q: Math.max(q, panier.get(cle)?.q || 0) });
     }
-    garder();
-    etatEnsemble.textContent = "Les meubles de cet ensemble sont dans votre devis.";
+    if (!garder(e)) { etatEnsemble.textContent = "Ajout impossible. Revoyez votre sélection."; return; }
+    etatEnsemble.textContent = "Les meubles de cet ensemble sont dans votre sélection.";
   });
 
   function totalSelection() {
@@ -1245,34 +1472,71 @@ globalThis.whatsappCatalogue = Object.freeze({
     const bilan = totalSelection();
     if (bilan?.montant == null) return "";
     return (bilan.complet ? "Total des articles tarifés · " : "Sous-total des articles tarifés · ")
-      + euro.format(bilan.montant) + (bilan.aChiffrer ? " · " + bilan.aChiffrer + " configuration(s) à chiffrer" : "");
+      + euro.format(bilan.montant);
   }
-  function ligneDevis({p, v, q}) {
-    const reference = referenceDevis(v);
-    return [q + " × " + p.marque + " " + p.modele, !reference && p.famille, v.libelleChoix, v.dimensions,
-      v.pietement && "Piètement " + v.pietement, modulesDuPlan(v), reference,
-      tarifDevis(p, v)].filter(Boolean).join(" · ")
-      + "\nhttps://fony.be/catalogue" + ancre(p, v);
+  function ligneSelection({p, v, q}) {
+    if (v.urlCollection) {
+      return {nom: p.marque + " " + p.modele, quantite: q, url: v.urlCollection,
+        configuration: v.cle === null ? v.libelleChoix.toLowerCase() : v.libelleChoix};
+    }
+    return globalThis.whatsappCatalogue.articleWhatsApp(p, v.cle === null ? {} : v, q, adresseFiche(p, v));
   }
 
+  function selectionARecharger() {
+    if (lectureValide === undefined) return false;
+    try { return localStorage.getItem(stockage) !== lectureValide; }
+    catch { return true; }
+  }
+  function suspendreDemande() {
+    if (rendezVous) {
+      rendezVous.hidden = true;
+      rendezVous.removeAttribute("href");
+    }
+    lienWhatsApp.removeAttribute("href");
+    lienWhatsApp.setAttribute("aria-disabled", "true");
+    delete lienWhatsApp.dataset.goatcounterClick;
+    parId("copie-devis").hidden = true;
+    parId("message-devis").value = "";
+  }
   function actualiserLienDevis() {
+    suspendreDemande();
+    if (selectionARecharger()) { actualiserSelectionEnregistree(); return; }
     const whatsapp = lienWhatsApp.dataset.whatsapp;
     parId("contact-whatsapp").hidden = !whatsapp;
-    const invalide = [...lignes.querySelectorAll(".champ-quantite")].find(champ =>
-      !compteValide(champ.value, panier.get(champ.dataset.ligne).v));
-    const demande = invalide ? null : globalThis.whatsappCatalogue.preparerDevis(whatsapp, Array.from(panier.values(), ligneDevis));
-    if (demande) {
+    const invalides = [...lignes.querySelectorAll(".champ-quantite")].filter(champ => {
+      const entree = panier.get(champ.dataset.ligne);
+      return !entree || !compteValide(champ.value, entree.v) || Number(champ.value) !== entree.q;
+    });
+    actualiserCompteur(new Set(invalides.map(champ => champ.dataset.ligne)));
+    const [invalide] = invalides;
+    let probleme = erreurRetrait || erreurLecture || (lignesNonResolues.length ? "Vérifiez les choix signalés dans votre sélection."
+      : invalide ? "Vérifiez la quantité pour " + (panier.get(invalide.dataset.ligne)?.p.modele || "ce meuble") + "." : "");
+    const prete = !probleme && !lectureEnCours && panier.size && lectureValide !== undefined;
+    let demande;
+    if (prete && whatsapp) {
+      try {
+        demande = globalThis.whatsappCatalogue.preparerDemande(whatsapp, Array.from(panier.values(), ligneSelection));
+        if (!demande?.message?.trim()) throw new Error();
+      } catch { probleme = "Impossible de préparer votre demande."; }
+    }
+    if (rendezVous && window.selectionFony && prete && !probleme) {
+      rendezVous.href = "/magasin-contact?selection=1#visite";
+      rendezVous.hidden = false;
+    }
+    if (demande?.message?.trim() && !probleme) {
       lienWhatsApp.href = demande.url;
       lienWhatsApp.removeAttribute("aria-disabled");
-    } else {
-      lienWhatsApp.removeAttribute("href");
-      lienWhatsApp.setAttribute("aria-disabled", "true");
+      lienWhatsApp.dataset.goatcounterClick = "whatsapp-ma-selection";
     }
-    lienWhatsApp.textContent = demande?.aCopier ? "Ouvrir WhatsApp après copie" : "Ouvrir mon devis dans WhatsApp";
-    parId("copie-devis").hidden = !demande?.aCopier;
-    parId("message-devis").value = demande?.aCopier ? demande.message : "";
-    etat.textContent = invalide ? "Vérifiez la quantité pour " + panier.get(invalide.dataset.ligne).p.modele + "."
-      : !panier.size ? "Votre devis est vide. Choisissez un modèle pour préparer votre visite." : "";
+    lienWhatsApp.textContent = demande?.aCopier ? "Ouvrir WhatsApp après copie" : "Envoyer ma sélection sur WhatsApp";
+    if (demande?.aCopier && !probleme) {
+      parId("copie-devis").hidden = false;
+      parId("message-devis").value = demande.message;
+    }
+    parId("reprise-devis").hidden = !probleme;
+    parId("section-contact").hidden = !probleme && !panier.size;
+    etat.textContent = lectureEnCours ? "Chargement de votre sélection…" : probleme
+      || (!panier.size ? "Votre sélection est vide. Choisissez un modèle pour préparer votre visite." : "");
   }
 
   function actualiserTotal() {
@@ -1286,19 +1550,116 @@ globalThis.whatsappCatalogue = Object.freeze({
     total.textContent = libelleTotal();
   }
 
+  function afficherRappels() {
+    let note = parId("rappel-selection");
+    if (!rappelTyron) { if (note) note.hidden = true; return; }
+    if (!note) {
+      note = element("p", "rappel-selection"); note.id = "rappel-selection";
+      lignes.before?.(note);
+    }
+    const carte = parId("carte-exception");
+    const lien = element("a", "", "Voir la table Tyron Keramik");
+    lien.href = carte.getAttribute("href");
+    const fermerRappel = bouton("fermer-rappel", "Fermer le rappel", () => {
+      rappelTyron = false;
+      if (lectureValide) {
+        const gardes = JSON.parse(lectureValide).filter(e => !estRappel(e) && !horsPanier(e[0]));
+        enregistrer(gardes);
+      }
+      note.hidden = true;
+      devis.querySelector("[data-fermer]").focus();
+    });
+    note.replaceChildren("Vous aviez aussi retenu la table Tyron Keramik. Elle ne fait plus partie de la sélection : ", lien, ". ", fermerRappel);
+    note.hidden = false;
+  }
+
+  function preciserVersion(p, version, quantiteSouhaitee) {
+    const cleAttente = cleLigne(p, {cle: null}), attente = panier.get(cleAttente);
+    const cle = cleLigne(p, version);
+    const total = (panier.get(cle)?.q || 0) + Math.max(attente.q, quantiteSouhaitee);
+    if (!compteValide(total, version)) return "Vérifiez la quantité pour cette version.";
+    const suivant = new Map(panier);
+    suivant.delete(cleAttente);
+    const ligne = {p, v: version, q: total};
+    suivant.set(cle, ligne);
+    if (!enregistrer(lignesAEnregistrer(suivant))) {
+      if (selectionARecharger()) actualiserSelectionEnregistree();
+      return "Votre sélection n’a pas pu être enregistrée. Vérifiez-la avant de réessayer.";
+    }
+    panier.delete(cleAttente);
+    panier.set(cle, ligne);
+    actualiserCompteur();
+    return "";
+  }
+
+  function signalerRetrait() {
+    erreurRetrait = "Retrait impossible. Vérifiez la ligne avant de réessayer.";
+    actualiserSelectionEnregistree();
+  }
+
   function afficherPanier() {
     const drafts = new Map([...lignes.querySelectorAll("input")].filter(n => !compteValide(n.value, {minimum: Number(n.min), pas: Number(n.step)}))
       .map(n => [n.dataset.ligne, n.value]));
     lignes.replaceChildren();
     const vide = !panier.size;
     parId("section-contact").hidden = vide;
+    afficherRappels();
     actualiserTotal();
     for (const [cle, entree] of panier) {
       const { p, v, q } = entree;
       const ligne = element(lignes.matches("ol,ul") ? "li" : "div", "ligne-devis");
       const info = element("div", "ligne-info"), actions = element("div", "ligne-actions");
-      info.append(element("strong", "", p.modele), element("span", "", [p.marque, v.libelleChoix, v.pietement, referenceDevis(v), v.dimensions, modulesDuPlan(v)].filter(Boolean).join(" · ")),
-        element("span", "", tarifDevis(p, v)));
+      const dimensions = v.dimensions && !v.libelleChoix.includes(v.dimensions) ? v.dimensions : "";   // une seule fois
+      info.append(element("strong", "", p.modele), element("span", "", [p.marque, v.libelleChoix, v.pietement, dimensions].filter(Boolean).join(" · ")));
+      if (v.urlCollection) {
+        const lien = element("a", "", "Voir " + p.modele);
+        lien.href = v.urlCollection;
+        info.append(lien);
+        const collection = collectionsAPreciser[p.id];
+        const labelMeuble = element("label", "fiche-champ", "Choisir le meuble");
+        const select = element("select", "choix-meuble");
+        select.add(new Option(collection.attente, ""));
+        for (const choix of collection.choix) select.add(new Option(choix.libelle, choix.cle));
+        select.value = v.cle || "";
+        select.addEventListener("change", () => {
+          const cible = select.value || null;
+          if (!verifierQuantite(champ, v)) { select.value = v.cle || ""; return; }
+          if (selectionARecharger()) { actualiserSelectionEnregistree(); return; }
+          if (!window.selectionFony.preciser(p.id, cible, v.cle)) {
+            select.value = v.cle || "";
+            etat.textContent = cible === null && panier.has(cleLigne(p, {cle: null}))
+              ? "Un meuble de cette collection est déjà à préciser."
+              : "Votre choix n’a pas pu être enregistré.";
+            return;
+          }
+          restauration.then(() => {
+            const cleCible = cleLigne(p, {cle: cible});
+            const champCible = [...lignes.querySelectorAll(".choix-meuble")].find(n => n.dataset.ligne === cleCible);
+            champCible?.focus();
+          }).catch(() => {});
+        });
+        select.dataset.ligne = cle;
+        labelMeuble.append(select);
+        actions.append(labelMeuble);
+      } else if (v.cle === null) {
+        const labelVersion = element("label", "fiche-champ", "Choisir la version");
+        const select = element("select");
+        select.add(new Option("Version à préciser", ""));
+        for (const choix of p.variantes) select.add(new Option(choix.libelleChoix, choix.cle));
+        select.addEventListener("change", () => {
+          const version = p.variantes.find(choix => choix.cle === select.value);
+          if (!version) return;
+          if (!verifierQuantite(champ, v)) { select.value = ""; return; }
+          const erreur = preciserVersion(p, version, entree.q);
+          if (erreur) { select.value = ""; etat.textContent = erreur; return; }
+          afficherPanier();
+          const boutons = lignes.querySelectorAll(".retirer-ligne");
+          boutons[[...panier.keys()].indexOf(cleLigne(p, version))]?.focus();
+        });
+        labelVersion.append(select);
+        actions.append(labelVersion);
+      }
+      if (prixDuJour(v) != null) info.append(element("span", "", tarif(p, v)));
       const label = element("label", "fiche-champ", "Quantité"), champ = quantite(v, q, "Quantité pour " + p.modele + ", " + v.libelleChoix);
       champ.dataset.ligne = cle;
       if (drafts.has(cle)) champ.value = drafts.get(cle);
@@ -1309,30 +1670,61 @@ globalThis.whatsappCatalogue = Object.freeze({
         actualiserLienDevis();
       });
       label.append(champ);
-      const retirer = bouton("retirer-ligne", "Retirer", () => {
+      const retirer = bouton("retirer-ligne", "Retirer", e => {
         const i = [...panier.keys()].indexOf(cle);
-        panier.delete(cle); garder(); afficherPanier();
+        if (lectureValide === undefined || selectionARecharger() || panier.get(cle) !== entree) { signalerRetrait(); return; }
+        const suivant = new Map(panier);
+        suivant.delete(cle);
+        if (!enregistrer(lignesAEnregistrer(suivant))) { signalerRetrait(); return; }
+        panier.delete(cle); afficherPanier();
         const boutons = lignes.querySelectorAll(".retirer-ligne");
         (boutons[Math.min(i, boutons.length - 1)] || devis.querySelector("[data-fermer]")).focus();
       });
       retirer.setAttribute("aria-label", "Retirer " + p.modele + ", " + v.libelleChoix);
       actions.append(label, retirer); ligne.append(info, actions); lignes.append(ligne);
     }
+    for (const probleme of lignesNonResolues) {
+      const ligne = element(lignes.matches("ol,ul") ? "li" : "div", "ligne-devis");
+      ligne.append(element("strong", "", probleme.nom), element("span", "", probleme.erreur));
+      if (!probleme.ambigu && !erreurLecture) {
+        const retirer = bouton("retirer-ligne", "Retirer", () => {
+          if (lectureValide === undefined || selectionARecharger() || !lignesNonResolues.includes(probleme)) {
+            signalerRetrait();
+            return;
+          }
+          const original = JSON.stringify(probleme.entree);
+          const actuel = JSON.parse(lectureValide);
+          const suivant = actuel.filter(entree => JSON.stringify(entree) !== original);
+          if (actuel.length - suivant.length !== 1 || !enregistrer(suivant)) { signalerRetrait(); return; }
+          lectureValide = undefined;
+          actualiserSelectionEnregistree();
+          restauration.then(() => { if (devis.open) devis.querySelector("[data-fermer]").focus(); });
+        });
+        retirer.setAttribute("aria-label", "Retirer " + probleme.nom + " · " + probleme.erreur);
+        ligne.append(retirer);
+      }
+      lignes.append(ligne);
+    }
     actualiserLienDevis();
   }
 
-  async function montrerDevis(origine) {
-    try { await restauration; } catch { messageChargement("Rechargez la page pour retrouver votre sélection.", true); return; }
-    if (devis.open) return;
-    retourDevis = origine; afficherPanier(); devis.showModal(); devis.scrollTop = 0;
-    const titre = devis.querySelector("h2") || devis.querySelector("[data-fermer]");
-    titre.tabIndex = -1; titre.focus({ preventScroll: true });
+  function montrerDevis(origine) {
+    if (!devis.open) {
+      erreurRetrait = "";
+      retourDevis = origine;
+      devis.showModal(); devis.scrollTop = 0;
+      const titre = devis.querySelector("h2") || devis.querySelector("[data-fermer]");
+      titre.tabIndex = -1; titre.focus({ preventScroll: true });
+    }
+    actualiserSelectionEnregistree();
   }
-  function ouvrirDevis(origine) { naviguer("#devis"); montrerDevis(origine); }
+  function ancreSelection() { return location.hash === "#ma-selection" || location.hash === "#devis"; }
+  function ouvrirDevis(origine) { naviguer("#ma-selection"); montrerDevis(origine); }
 
   function fermer(d) {
     if (!d.open) return;
     d.close();
+    if (d === devis) { suspendreDemande(); actualiserCompteur(); }
     const cible = d === fiche ? retourFiche : retourDevis;
     const secours = d === fiche ? [...grille.children].find(n => n.dataset.produit === produitOuvert?.id) || recherche
       : document.querySelector("[data-devis]");
@@ -1340,9 +1732,21 @@ globalThis.whatsappCatalogue = Object.freeze({
   }
   async function lireAncre() {
     lireVue();
-    if (location.hash === "#devis") { montrerDevis(document.activeElement); return; }
+    if (ancreSelection()) { montrerDevis(document.activeElement); return; }
     fermer(devis);
     const adresse = location.hash, params = new URLSearchParams(adresse.slice(1));
+    const exception = parId("carte-exception");
+    if (exception && ["produit", "carte", "lien-fiche"].some(cle => params.get(cle) === "tyron")) {
+      // (13/12/2026) les anciennes adresses de la Tyron (#produit=tyron, #carte=tyron) mènent à sa carte : ni fiche, ni
+      // version, ni ajout ; l'ancre est remplacée par les seuls filtres, sans nouvelle entrée d'historique (pas de boucle).
+      fermer(fiche);
+      if (lireFiltres(params) && !await afficherGrille()) return;
+      if (location.hash !== adresse) return;
+      ecrireFiltres();
+      actualiserTyron();
+      if (!exception.hidden) cibler(exception);
+      return;
+    }
     let p;
     try { p = params.get("produit") ? await trouverModele(params.get("produit")) : null; }
     catch { messageChargement("Ce modèle n’a pas pu être chargé. Réessayez ou contactez le magasin.", true); return; }
@@ -1357,7 +1761,7 @@ globalThis.whatsappCatalogue = Object.freeze({
       if (modeleIndex && index) {
         const lien = [...index.querySelectorAll("[data-fiche-technique]")].find(n => n.dataset.ficheTechnique === modeleIndex);
         if (lien) {
-          index.open = true;
+          if (index.tagName === "DETAILS") index.open = true;
           cibler(lien);
         }
       }
@@ -1374,15 +1778,29 @@ globalThis.whatsappCatalogue = Object.freeze({
       return;
     }
     const section = p.variantes.filter(dansVue);
-    const cible = params.get("variante");
+    const demandee = params.get("variante");
+    const cible = demandee ? versionEnregistree(p.variantes, demandee)?.cle || null : null;
+    if (cible && cible !== demandee) {
+      params.set("variante", cible);
+      naviguer("#" + params, true);
+    } else if (demandee !== null && !cible) {
+      // Un ancien lien vise encore le bon modèle, même si sa version a disparu.
+      if (p.pageCatalogue) { location.replace(p.pageCatalogue); return; }
+      naviguer("#" + new URLSearchParams({produit: p.id}), true);
+    }
     const depuisGrille = fiche.open && produitOuvert?.id === p.id && optionsFiche.some(v => v.cle === cible);
     const options = depuisGrille ? optionsFiche : section.length && (!cible || section.some(v => v.cle === cible)) ? section : p.variantes;
-    const choix = options.find(v => v.cle === params.get("variante")) || premierPrix(options);
-    if (!fiche.open || p.id !== produitOuvert?.id || choix.cle !== choixOuvert?.cle) chargerEtAfficher(p, options, choix, document.activeElement);
+    const choix = cible === null ? premierPrix(options) : options.find(v => v.cle === cible);
+    if (!choix) {
+      ++revisionFiche;
+      signalerVersionInconnue();
+      return;
+    }
+    if (!fiche.open || p.id !== produitOuvert?.id || choix.cle !== choixOuvert?.cle) chargerEtAfficher(p, options, choix, document.activeElement, Boolean(cible));
   }
   function demanderFermeture(d) {
     if (history.state?.boutique === session) { history.back(); return; }
-    if (d === devis && fiche.open) naviguer(ancre(produitOuvert, choixOuvert), true);
+    if (d === devis && fiche.open) naviguer(ancre(produitOuvert, choixAdresse), true);
     else ecrireFiltres();
     lireAncre();
   }
@@ -1396,12 +1814,38 @@ globalThis.whatsappCatalogue = Object.freeze({
     });
   }
   for (const b of document.querySelectorAll("[data-devis]")) b.addEventListener("click", () => ouvrirDevis(b));
-  window.addEventListener("hashchange", lireAncre);
-  window.addEventListener("popstate", lireAncre);
+  function lireNavigation() {
+    if (adresseEnRestauration !== location.href) lireAncre();
+  }
+  window.addEventListener("hashchange", lireNavigation);
+  window.addEventListener("popstate", lireNavigation);
 
-  lienWhatsApp.addEventListener("click", e => {
-    if (verifierJour() || !lienWhatsApp.hasAttribute("href")) e.preventDefault();
+  parId("reessayer-devis").addEventListener("click", () => {
+    erreurRetrait = "";
+    actualiserSelectionEnregistree();
+    restauration.then(() => {
+      if (devis.open && document.activeElement === parId("reessayer-devis") && parId("reprise-devis").hidden) {
+        (lignes.querySelector(".retirer-ligne") || devis.querySelector("[data-fermer]")).focus();
+      }
+    });
   });
+  function verifierActivation(e) {
+    const lien = e.currentTarget;
+    if (selectionARecharger()) {
+      e.preventDefault();
+      actualiserSelectionEnregistree();
+    } else if (verifierJour() || !devis.open || lien.hidden || !lien.hasAttribute("href")) e.preventDefault();
+    else {
+      const adresse = lien.href, copie = parId("message-devis").value;
+      actualiserLienDevis();
+      if (lien.hidden || adresse !== lien.href || copie !== parId("message-devis").value) e.preventDefault();
+    }
+  }
+  for (const lien of [lienWhatsApp, rendezVous]) {
+    if (!lien) continue;
+    lien.addEventListener("click", verifierActivation);
+    lien.addEventListener("auxclick", verifierActivation);
+  }
 
   function verifierJour() {
     if (!offresDuJour()) return false;
@@ -1410,7 +1854,7 @@ globalThis.whatsappCatalogue = Object.freeze({
     if (fiche.open) rafraichirFiche();
     if (devis.open) {
       afficherPanier();
-      etat.textContent = "Les prix du devis ont été actualisés. Vérifiez votre sélection avant l’envoi.";
+      etat.textContent = "Les prix ont été actualisés. Vérifiez votre sélection avant l’envoi.";
     }
     return true;
   }
@@ -1421,7 +1865,38 @@ globalThis.whatsappCatalogue = Object.freeze({
     window.setInterval(verifierJour, 60000);
   }
   rendreGrille();
+  window.addEventListener("pageshow", e => {
+    if (e.persisted) actualiserSelectionEnregistree();
+  });
+  document.addEventListener("fony:ouvrir-selection", e => {
+    e.preventDefault();
+    ouvrirDevis(document.activeElement);
+  });
+  document.addEventListener("fony:selection", () => {
+    if (lectureValide === undefined || selectionARecharger()) actualiserSelectionEnregistree();
+  });
+  window.addEventListener("storage", e => {
+    // Sur le site, le module commun relaie déjà cet événement sur document.
+    if (!window.selectionFony && (e.key === stockage || e.key === null)) actualiserSelectionEnregistree();
+  });
+  function actualiserSelectionEnregistree() {
+    suspendreDemande();
+    restauration = restaurerPanier();
+    const demande = restauration;
+    if (lectureEnCours) {
+      lignes.replaceChildren();
+      etat.textContent = "Chargement de votre sélection…";
+      parId("section-contact").hidden = false;
+      parId("reprise-devis").hidden = false;
+    }
+    restauration.then(() => { if (demande === restauration && devis.open) afficherPanier(); });
+  }
   restauration = restaurerPanier();
   restauration.catch(() => {});
-  lireAncre();
+  const retourInitial = retourALire();
+  if (retourInitial) restaurerRetour(retourInitial);
+  else lireAncre();
+  window.addEventListener("pageshow", e => {
+    if (e.persisted && history.state?.departCatalogue) restaurerRetour(history.state.departCatalogue, true);
+  });
 })();

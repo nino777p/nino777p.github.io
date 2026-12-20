@@ -13,39 +13,11 @@ Réalisations
 
 Un meuble donne parfois le premier élan. D’autres choix suivent. Dans ce journal, nous racontons les intérieurs accompagnés par FONY, au rythme de ceux qui y vivent.
 
-[Mon projet](https://fony.be/magasin-contact#visite)
-
 ## Dans le journal
 
-- (Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
-
-  Cuisine
-
-  ### [Stosa · La première cuisine](https://fony.be/realisation-premiere-cuisine-stosa)
-
-  La première cuisine Stosa réalisée par FONY, à découvrir en vidéo dans le journal des intérieurs.
-
-  Lire le récit →
-- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
-
-  Séjour
-
-  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
-
-  Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
-
-  Lire le récit →
-- (Photo : Grande table en céramique marbrée sur piètement croisé en métal, dans un séjour clair)
-
-  Photo d’illustration Cattelan Italia, table Tyron : pas la table livrée
-
-  Salle à manger
-
-  ### [Cattelan Italia · Une table prend place](https://fony.be/realisation-table-cattelan-italia)
-
-  Une table Tyron de Cattelan Italia, plateau en céramique, à découvrir dans la salle à manger qui l’accueille.
-
-  Lire le récit →
+- [Cuisine · Stosa · La première cuisine : La première cuisine Stosa réalisée par FONY, à découvrir en vidéo dans le journal des intérieurs.](https://fony.be/realisation-premiere-cuisine-stosa) (Photo : Cuisine Stosa posée par FONY : façades claires, plan de travail et crédence foncés, évier et four encastré.)
+- [Séjour · Goliath · Le fil d’un séjour lumineux : Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.](https://fony.be/realisation-sejour-goliath) (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
+- [Salle à manger · Cattelan Italia · Une table prend place : Une table Tyron de Cattelan Italia, plateau en céramique, à découvrir dans la salle à manger qui l’accueille. Photo d’illustration Cattelan Italia.](https://fony.be/realisation-table-cattelan-italia) (Photo : Table sur piètement croisé, chaises cognac, devant une baie vitrée)
 
 ## Parlons de votre projet.
 
@@ -57,13 +29,12 @@ Apportez une photo de la pièce et ses dimensions. Venez librement, ou prenez re
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=R%C3%A9alisations%20%3A%20des%20int%C3%A9rieurs%20compos%C3%A9s%20avec%20Fony%20Meubles%20https%3A//fony.be/realisations)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisations)
-- [E-mail](mailto:?subject=R%C3%A9alisations%20%3A%20des%20int%C3%A9rieurs%20compos%C3%A9s%20avec%20Fony%20Meubles&body=https%3A//fony.be/realisations)
+- [Partager sur WhatsApp](https://wa.me/?text=R%C3%A9alisations%20%3A%20des%20int%C3%A9rieurs%20compos%C3%A9s%20avec%20Fony%20Meubles%20https%3A//fony.be/realisations)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/realisations)
+- [Envoyer par E-mail](mailto:?subject=R%C3%A9alisations%20%3A%20des%20int%C3%A9rieurs%20compos%C3%A9s%20avec%20Fony%20Meubles&body=https%3A//fony.be/realisations)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

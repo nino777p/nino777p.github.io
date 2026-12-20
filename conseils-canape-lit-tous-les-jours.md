@@ -14,21 +14,25 @@ Conseils · Literie
 
 Le soir, imaginez que vous êtes déjà en pyjama. Où posez-vous la table basse ? Faut-il chercher une place pour les coussins ? Si le canapé devient votre lit chaque nuit, ces petits gestes comptent autant que le premier essai du matelas.
 
-[Mon projet](https://fony.be/magasin-contact?projet=chambre#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-lit-tous-les-jours)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
-- [E-mail](mailto:?subject=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
+- [Partager sur WhatsApp](https://wa.me/?text=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-lit-tous-les-jours)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
+- [Envoyer par E-mail](mailto:?subject=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
+
+Dans ce guide
+
+1. [Trois choses à faire vous-même](https://fony.be/conseils-canape-lit-tous-les-jours#essai)
+2. [Deux mesures sur votre plan](https://fony.be/conseils-canape-lit-tous-les-jours#repere)
+3. [Un canapé-lit qui ne se voit pas](https://fony.be/conseils-canape-lit-tous-les-jours#discret)
+4. [Deux canapés-lits, fermés](https://fony.be/conseils-canape-lit-tous-les-jours#modeles)
+5. [Avant de choisir](https://fony.be/conseils-canape-lit-tous-les-jours#questions)
 
 (Photo : Canapé-lit Diva Divani Rocky en cuir blanc, fermé, vu de face : deux places, têtières relevées, pieds fins en métal noir)
 
 ## Fermé, c’est un canapé.
 
 Photo Diva Divani : le canapé-lit Rocky, fermé.
-
-Au magasin
 
 ## Trois choses à faire vous-même.
 
@@ -93,6 +97,22 @@ Diva Divani
 
 Mises en ambiance Diva Divani.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [Les canapés-lits : Les fabricants et les matelas.](https://fony.be/literie#canapes-lits) (Photo : Canapé-lit Diva Divani Long Beach en tissu beige, fermé, aux accoudoirs arrondis, mis en ambiance dans un salon clair)
+- [Les salons : Canapés fixes, relax et à composer.](https://fony.be/salon) (Photo : Canapé d’angle Max Divani Coffee en cuir gris taupe avec son pouf.)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Mesurer sa pièce : Les mesures à prendre avant de venir.](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
+- [Par où commencer ? : Cinq situations, cinq points de départ.](https://fony.be/conseils-amenager-maison-selon-son-projet) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
+
 Vos questions
 
 ## Avant de choisir.
@@ -113,26 +133,6 @@ Cela dépend du mécanisme. La notice du modèle le précise ; sur un modèle 
 
 Posez la question pour le modèle choisi : certains mécanismes le permettent, d’autres non.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### Les canapés-lits
-
-  Les fabricants et les matelas.
-
-  [Voir les canapés-lits](https://fony.be/literie#canapes-lits)
-- ### Mesurer sa pièce
-
-  Les mesures à prendre avant de venir.
-
-  [Lire le guide](https://fony.be/conseils-mesurer-sa-piece)
-- ### Par où commencer ?
-
-  Cinq situations, cinq points de départ.
-
-  [Lire le guide](https://fony.be/conseils-amenager-maison-selon-son-projet)
-
 ## Venez avec votre plan.
 
 La largeur de la pièce et la place de la porte : nous regardons avec vous ce qui s’ouvre chez vous. Avec ou sans rendez-vous.
@@ -141,15 +141,8 @@ La largeur de la pièce et la place de la porte : nous regardons avec vous ce q
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-canape-lit-tous-les-jours%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-canape-lit-tous-les-jours)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
-- [E-mail](mailto:?subject=Quel%20canap%C3%A9-lit%20pour%20dormir%20tous%20les%20jours%20%3F%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-canape-lit-tous-les-jours)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

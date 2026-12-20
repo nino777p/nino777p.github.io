@@ -1,10 +1,10 @@
-# Soldes meubles et canapés à Binche, janvier 2027 — Fony Meubles
+# Soldes meubles et canapés à Binche | 2–31 janvier 2027
 
 > Soldes d’hiver chez Fony Meubles, entre Binche et La Louvière, du 2 au 31 janvier 2027 : canapés, salons, literie, tables. Déstockage en cours au magasin.
 
 Adresse de la page : https://fony.be/soldes-meubles
 
-(Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
 1. [Accueil](https://fony.be/)
 2. [Offres](https://fony.be/offres)
@@ -14,11 +14,10 @@ Soldes
 
 # Les soldes d’hiver, en janvier.
 
-Les soldes d’hiver ont lieu du samedi 2 janvier au 31 janvier 2027. Vous n’êtes pas obligé d’attendre : le déstockage de l’exposition a lieu en ce moment au magasin.
+Soldes du 2 au 31 janvier 2027. Découvrez dès maintenant nos offres de déstockage.
 
-[Voir les offres du moment](https://fony.be/offres) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Voir les offres du moment](https://fony.be/offres)
 
-- Du 2 au 31 janvier 2027
 - Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
 - Nous livrons nous-mêmes. Livraison comprise.
 
@@ -35,33 +34,17 @@ Comment ça se passe
 - ### Essayer avant de choisir
 
   Un canapé ou un relax se choisissent en s’asseyant dessus, un matelas en s’allongeant. Venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
 - ### La livraison
 
   Nous livrons et installons nous-mêmes, à Binche, à La Louvière et dans les localités voisines. Livraison comprise.
-
-  [Les trajets et la livraison](https://fony.be/magasin-meubles-pres-de-chez-vous)
 
 Rayon par rayon
 
 ## Canapés, literie, tables.
 
-- ### Soldes canapés et salons
-
-  Canapés d’angle, salons en cuir ou en tissu, canapés et fauteuils relax électriques. Les modèles en soldes changent d’une saison à l’autre : ils s’essaient au magasin.
-
-  [Le rayon salon](https://fony.be/salon)
-- ### Soldes literie
-
-  Boxsprings, matelas et sommiers. Un matelas se choisit allongé : prenez dix minutes pour l’essayer avant de décider.
-
-  [Le rayon literie](https://fony.be/literie)
-- ### Soldes tables et chaises
-
-  Tables de salle à manger fixes ou extensibles, en céramique ou en bois, chaises et buffets à voir sur place.
-
-  [Tables et chaises](https://fony.be/tables-chaises)
+- [Soldes canapés et salons : Canapés d’angle, salons en cuir ou en tissu, canapés et fauteuils relax électriques. Les modèles en soldes changent d’une saison à l’autre : ils s’essaient au magasin.](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Soldes literie : Boxsprings, matelas et sommiers. Un matelas se choisit allongé : prenez dix minutes pour l’essayer avant de décider.](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Soldes tables et chaises : Tables de salle à manger fixes ou extensibles, en céramique ou en bois, chaises et buffets à voir sur place.](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
 
 Vos questions
 
@@ -69,7 +52,7 @@ Vos questions
 
 ### Quand ont lieu les soldes d’hiver 2027 en Belgique ?
 
-Du samedi 2 au dimanche 31 janvier 2027 : c’est la période légale. Le magasin est fermé le dimanche, le dernier jour d’ouverture est donc le samedi 30 janvier.
+Du samedi 2 au dimanche 31 janvier 2027 : c’est la période légale. Tous les dimanches de janvier, le magasin est ouvert de 10 h 30 à 18 h 30.
 
 ### Faut-il attendre les soldes pour acheter un meuble ?
 
@@ -105,13 +88,12 @@ Les pièces se voient et s’essaient sur place, du lundi au samedi, avec ou san
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Soldes%20meubles%20et%20canap%C3%A9s%20%C3%A0%20Binche%2C%20janvier%202027%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/soldes-meubles)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/soldes-meubles)
-- [E-mail](mailto:?subject=Soldes%20meubles%20et%20canap%C3%A9s%20%C3%A0%20Binche%2C%20janvier%202027%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/soldes-meubles)
+- [Partager sur WhatsApp](https://wa.me/?text=Soldes%20meubles%20et%20canap%C3%A9s%20%C3%A0%20Binche%20%7C%202%E2%80%9331%20janvier%202027%20https%3A//fony.be/soldes-meubles)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/soldes-meubles)
+- [Envoyer par E-mail](mailto:?subject=Soldes%20meubles%20et%20canap%C3%A9s%20%C3%A0%20Binche%20%7C%202%E2%80%9331%20janvier%202027&body=https%3A//fony.be/soldes-meubles)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

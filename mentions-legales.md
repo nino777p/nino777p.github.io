@@ -30,3 +30,5 @@ Le traitement des données collectées via les formulaires de ce site est décri
 ## Droit applicable
 
 Le présent site est soumis au droit belge.
+
+Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre Binche et La Louvière). Téléphone : 064 46 07 72. E-mail : info@fony.be. Horaires et itinéraire : https://fony.be/magasin-contact

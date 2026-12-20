@@ -6,8 +6,6 @@ Adresse de la page : https://fony.be/tables-akante
 
 (Photo : Table à rallonge au plateau céramique clair sur pied central en étoile, chaises grises)
 
-(Photo : Grande table à rallonge au plateau céramique marbré, chaises vertes, parquet en bois)
-
 1. [Accueil](https://fony.be/)
 2. [Salle à manger](https://fony.be/tables-chaises)
 3. Akante
@@ -18,202 +16,146 @@ Rallonge intégrée, plateau en céramique
 
 Rallonge centrale, latérales synchronisées ou indépendantes : choisissez la table selon votre espace et le nombre de convives.
 
-[Comparer les modèles](https://fony.be/tables-akante#modeles) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Comparer les modèles](https://fony.be/tables-akante#modeles)
 
-- Tables à rallonge
-- Plateaux en céramique
-- Première visite et conseil offerts
+[(Photo : Table Akante Milazzo en cours d’ouverture : le plateau pivote et découvre les deux rallonges latérales)](https://fony.be/tables-extensibles-ceramique)
 
-La collection
+La rallonge
+
+## Rangée dans la table.
+
+[Comparer les mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique)
+
+Photo Akante, table Milazzo.
+
+Les rallonges
 
 ## Les tables Akante.
 
-1. (Photo : Table à rallonge au plateau céramique clair sur pied central en étoile, chaises grises)
+- [(Photo : Table Akante Phoenix au plateau clair dans une salle à manger, entourée de chaises grises)
 
-   01
+  ### Phoenix
 
-   ### Phoenix
+  Rallonge centrale](https://fony.be/tables-akante-phoenix)
+- [(Photo : Table Akante Kheops au plateau en céramique argile devant un mur vert, avec une chaise noire et un lampadaire)
 
-   Plateau en céramique aux bords arrondis, pied central en étoile et rallonge au centre : 160 ou 200 cm fermée, 210 ou 260 cm ouverte.
+  ### Kheops
 
-   [Dimensions et versions de Phoenix](https://fony.be/tables-akante-phoenix)
-2. (Photo : Table Akante Kheops au plateau en céramique argile devant un mur vert, avec une chaise noire et un lampadaire)
+  Rallonges synchronisées](https://fony.be/tables-akante-kheops)
+- [(Photo : Table Akante Milazzo au plateau chêne clair entourée de quatre fauteuils en velours terracotta)
 
-   02
+  ### Milazzo
 
-   ### Kheops
+  Rallonges synchronisées](https://fony.be/tables-akante-milazzo)
+- [(Photo : Table Akante Missouri à plateau marbré et pieds noirs, entourée de chaises vertes sur un tapis.)
 
-   Deux rallonges latérales qui sortent ensemble : 120, 130 ou 160 cm fermée, 180, 190 ou 240 cm ouverte.
+  ### Missouri
 
-   [Dimensions et versions de Kheops](https://fony.be/tables-akante-kheops)
-3. (Photo : Table Akante Milazzo au plateau chêne clair entourée de quatre fauteuils en velours terracotta)
+  Rallonges indépendantes](https://fony.be/tables-akante-missouri)
+- [(Photo : Table ronde Akante New Austin au plateau marbré, entourée de quatre chaises vertes, vue de dessus)
 
-   03
+  ### Austin
 
-   ### Milazzo
+  Rallonges synchronisées](https://fony.be/tables-akante-austin)
+- [(Photo : Table Akante Grande Ontario au plateau marbré dans une salle à manger aux murs clairs, avec trois fauteuils beiges)
 
-   Format compact avec deux rallonges sous le plateau : 120 ou 130 cm fermée, 180 ou 190 cm ouverte.
+  ### Ontario
 
-   [Dimensions et versions de Milazzo](https://fony.be/tables-akante-milazzo)
-4. (Photo : Grande table à rallonge au plateau céramique marbré, chaises vertes, parquet en bois)
+  Rallonges indépendantes](https://fony.be/tables-akante-ontario)
+- [(Photo : Table Akante Influence fermée sur fond blanc : plateau rectangulaire en céramique marbrée, pied central à branches en acier noir)
 
-   04
+  ### Influence
 
-   ### Missouri
+  Rallonges indépendantes](https://fony.be/tables-akante-influence)
+- [(Photo : Table Akante Vancouver fermée sur fond blanc : plateau en céramique marbrée blanche, pied central à branches en acier noir)
 
-   Céramique marbrée : 150 ou 190 cm fermée, 230 ou 270 cm ouverte, jusqu’à dix ou douze convives.
+  ### Vancouver
 
-   [Dimensions et versions de Missouri](https://fony.be/tables-akante-missouri)
-5. (Photo : Table ronde Akante New Austin au plateau marbré, entourée de quatre chaises vertes, vue de dessus)
-
-   05
-
-   ### Austin
-
-   Oblongue fermée, ronde ouverte : 135 × 95 cm, puis un cercle de 135 cm. Les deux autres versions mesurent 150 × 100 et 190 × 115 cm fermées et forment des cercles de 150 et 190 cm une fois ouvertes.
-
-   [Dimensions et versions d’Austin](https://fony.be/tables-akante-austin)
-6. (Photo : Table Akante Grande Ontario au plateau marbré dans une salle à manger aux murs clairs, avec trois fauteuils beiges)
-
-   06
-
-   ### Ontario
-
-   Rectangulaire à deux rallonges indépendantes : elle passe de 150 à 230 cm, de 190 à 270 cm, ou de 200 à 300 cm en Grande Ontario.
-
-   [Dimensions et versions d’Ontario](https://fony.be/tables-akante-ontario)
-7. (Photo : Table Akante Influence fermée sur fond blanc : plateau rectangulaire en céramique marbrée, pied central à branches en acier noir)
-
-   07
-
-   ### Influence
-
-   Plateau rectangulaire, pied central noir (ou taupe avec les finitions Marbre mat et Argile) et deux rallonges indépendantes : 150 ou 190 cm fermée, 230 ou 270 cm ouverte.
-
-   [Dimensions et versions d’Influence](https://fony.be/tables-akante-influence)
-8. (Photo : Table Akante Vancouver fermée sur fond blanc : plateau en céramique marbrée blanche, pied central à branches en acier noir)
-
-   08
-
-   ### Vancouver
-
-   Bords arrondis, pied central à branches et rallonge centrale automatique : 160 ou 200 cm fermée, 210 ou 260 cm ouverte.
-
-   [Dimensions et versions de Vancouver](https://fony.be/tables-akante-vancouver)
-
-Avec nous, au magasin
-
-## Choisir sa table Akante.
-
-Fony Meubles est revendeur Akante. Votre table se choisit avec nous, au magasin de Leval-Trahegnies, près de Binche, de la première visite à la livraison.
-
-- ### Le conseil
-
-  La première visite et le conseil sont offerts, avec ou sans rendez-vous. Notre équipe part de votre pièce et du nombre de convives pour vous orienter vers un modèle.
-- ### Les dimensions
-
-  Apportez les dimensions de votre pièce et, si vous le pouvez, quelques photos. Une table à rallonge se compare fermée, puis ouverte : notre page sur les [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) présente les modèles par mécanisme de rallonge. Pour le nombre de places, voyez notre guide [Quelle taille de table ?](https://fony.be/conseils-taille-table-salle-a-manger)
-- ### Le plateau
-
-  La finition du plateau en céramique se choisit avec nous. Pour accorder une pierre veinée à votre sol et à votre lumière, nos repères sont dans [les tendances](https://fony.be/tendances). Vous hésitez encore avec le bois ? Lisez notre guide [Table en céramique ou en bois ?](https://fony.be/conseils-table-ceramique-ou-bois)
-- ### Le prix
-
-  Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
-- ### La commande et la livraison
-
-  Une fois le modèle retenu, la table se commande dans les dimensions et la finition choisies. Nous la livrons et l’installons nous-mêmes.
-
-Vous préférez composer la forme, le plateau et le pied de votre table ? Les [tables Perfecta](https://fony.be/tables-perfecta) se composent ainsi, avec leurs chaises assorties.
+  Rallonge centrale](https://fony.be/tables-akante-vancouver)
 
 Devant le canapé
 
 ## Les tables basses Akante.
 
-En céramique ou en verre, pour accompagner le canapé.
+- [(Photo : Table basse Akante Goliath sur fond blanc : plateau ovale en céramique marbrée blanche, deux pieds en acier noir)
 
-- (Photo : Table basse Akante Goliath sur fond blanc : plateau ovale en céramique marbrée blanche, deux pieds en acier noir)
+  ### Goliath](https://fony.be/catalogue-modele-goliath)
+- [(Photo : Table basse Akante Galet sur fond blanc : plateau en céramique marbrée noire en forme de galet, trois pieds noirs)
 
-  ### [Goliath](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+  ### Galet](https://fony.be/catalogue-modele-galet)
+- [(Photo : Table basse ronde Akante Tamara sur fond blanc : plateau en céramique marbrée blanche, structure en acier poli)
 
-  Plateau ovale en céramique, 140 × 70 cm, hauteur 38 cm.
+  ### Tamara](https://fony.be/catalogue-modele-tamara)
+- [(Photo : Table basse ronde Akante Venezia sur fond blanc : plateau en verre fumé, piétement fin en acier noir)
 
-  En parler au magasin
-- (Photo : Table basse Akante Galet sur fond blanc : plateau en céramique marbrée noire en forme de galet, trois pieds noirs)
+  ### Venezia](https://fony.be/catalogue-modele-venezia)
 
-  ### [Galet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+Vos questions
 
-  Plateau en céramique en forme de galet, 92 × 76 cm, hauteur 33 cm. Voir la fiche de la [table basse Akante Galet](https://fony.be/catalogue-modele-galet).
+## Choisir sa table Akante.
 
-  En parler au magasin
-- (Photo : Table basse ronde Akante Tamara sur fond blanc : plateau en céramique marbrée blanche, structure en acier poli)
+### La table ouverte laissera-t-elle assez de place ?
 
-  ### [Tamara](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+Marquez au sol les dimensions de la table fermée puis ouverte. Reculez une chaise. Comparez les [mécanismes de rallonge](https://fony.be/tables-extensibles-ceramique) et vérifiez le [nombre de places](https://fony.be/conseils-taille-table-salle-a-manger).
 
-  Ronde, plateau en céramique de 90 cm, structure en acier poli.
+### Comment choisir le décor du plateau ?
 
-  En parler au magasin
-- (Photo : Table basse ronde Akante Venezia sur fond blanc : plateau en verre fumé, piétement fin en acier noir)
+Une photo de votre sol à la lumière du jour aide à juger les veinures. Consultez nos [repères sur les matières](https://fony.be/tendances) et notre [comparatif entre céramique et bois](https://fony.be/conseils-table-ceramique-ou-bois).
 
-  ### [Venezia](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+### Puis-je choisir séparément la forme, le pied et le plateau ?
 
-  Ronde, plateau en verre trempé fumé de 90 cm, piétement en acier noir.
+Pour composer ces trois éléments et assortir les chaises, découvrez les [tables Perfecta](https://fony.be/tables-perfecta).
 
-  En parler au magasin
+### Qui livre la table Akante ?
+
+FONY est revendeur Akante. Nous commandons la table dans les dimensions et la finition choisies avec vous, puis notre équipe la livre et l’installe.
+
+### Quel est le prix d’une table Akante ?
+
+Pour le prix, venez nous rendre visite au magasin : le choix est large, et nous vous donnons le prix du modèle qui vous intéresse. Vous pouvez aussi nous appeler au 064 46 07 72.
+
+## Chez nos clients
+
+- [Séjour · Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath) (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
 
 Voir aussi
 
 ## Les autres tables.
 
-- ### Cattelan Italia
+- [Sedit](https://fony.be/tables-sedit) (Photo : Table Sedit au plateau clair sur piètement en fils dorés, chaises ocre)
+- [Perfecta](https://fony.be/tables-perfecta) (Photo : Table haute Perfecta Onyx au plateau effet marbre sur pied croisé clair, avec quatre tabourets orange)
+- [Cattelan Italia](https://fony.be/tables-cattelan) (Photo : Table ovale Botero Keramik sur pied central arrondi, avec des chaises écrues.)
+- [Capodarte](https://fony.be/capodarte) (Photo : Table au plateau allongé et arrondi, posée sur deux pieds sombres aux formes ovales)
+- [Toutes nos tables](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
 
-  Des tables en céramique au design affirmé.
+Conseils
 
-  [Voir les tables Cattelan](https://fony.be/tables-cattelan)
-- ### Sedit
+## Pour préparer votre visite.
 
-  Céramique ou bois, fabriquées en Italie.
+- [Quelle taille de table pour 4, 6 ou 8 personnes ?](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+- [Table en céramique ou en bois ?](https://fony.be/conseils-table-ceramique-ou-bois) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
+- [Quelles chaises avec une table en bois ?](https://fony.be/conseils-chaises-table-en-bois) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
 
-  [Voir les tables Sedit](https://fony.be/tables-sedit)
-- ### Perfecta
+## Parlons de votre table.
 
-  Des tables à composer, avec leurs chaises.
+Apportez les dimensions de la pièce et indiquez combien de personnes vous recevez.
 
-  [Voir les tables Perfecta](https://fony.be/tables-perfecta)
-- ### Toutes nos tables
+- Tables à rallonge
+- Plateaux en céramique
+- Première visite et conseil offerts
 
-  Et les chaises qui vont avec.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
-
-## Dans nos réalisations
-
-- (Photo : Table de repas Goliath au plateau en céramique veinée, entourée de chaises claires dans le séjour.)
-
-  Séjour
-
-  ### [Goliath · Le fil d’un séjour lumineux](https://fony.be/realisation-sejour-goliath)
-
-  Une table Goliath d’Akante, des meubles Tomasella, puis une console. Le récit d’un séjour aménagé en deux temps avec FONY.
-
-  Lire le récit →
-
-## Venez voir nos tables au magasin.
-
-Au magasin, essayez les mécanismes des tables exposées : c’est la meilleure façon de choisir.
-
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger&besoin=tables-akante#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/tables-akante%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-akante)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-akante)
-- [E-mail](mailto:?subject=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-akante)
+- [Partager sur WhatsApp](https://wa.me/?text=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-akante)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-akante)
+- [Envoyer par E-mail](mailto:?subject=Tables%20Akante%20en%20c%C3%A9ramique%20%3A%20mod%C3%A8les%20et%20dimensions%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-akante)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

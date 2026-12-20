@@ -14,13 +14,19 @@ Conseils · Dressing
 
 Pour une penderie fermée, deux compositions Tomasella donnent le repère : 62 cm de profondeur extérieure à portes battantes, 68,6 cm à portes coulissantes. Partez de vos vêtements les plus encombrants : ce sont eux qui donnent la vôtre.
 
-[Parler de mon dressing](https://fony.be/magasin-contact?projet=sur-mesure#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-
 Partager cet article
 
-- [WhatsApp](https://wa.me/?text=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-profondeur-dressing)
-- [E-mail](mailto:?subject=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
+- [Partager sur WhatsApp](https://wa.me/?text=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-profondeur-dressing)
+- [Envoyer par E-mail](mailto:?subject=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
+
+Dans ce guide
+
+1. [La profondeur selon le système](https://fony.be/conseils-profondeur-dressing#mesures)
+2. [Les mesures qui décident](https://fony.be/conseils-profondeur-dressing#reperes)
+3. [La place pour ouvrir et pour s’habiller](https://fony.be/conseils-profondeur-dressing#portes)
+4. [Les manteaux toucheront-ils les portes ?](https://fony.be/conseils-profondeur-dressing#manteaux)
+5. [Avant de choisir](https://fony.be/conseils-profondeur-dressing#questions)
 
 ## La profondeur selon le système.
 
@@ -92,6 +98,24 @@ L’essai à la maison
 
   Demandez deux mesures sur votre plan, la profondeur extérieure portes fermées et celle réellement libre pour vos cintres.
 
+Voir aussi
+
+## Continuer votre choix.
+
+- [La chambre : Lits, chevets, armoires et dressings.](https://fony.be/chambre) (Photo : Chambre Tomasella : lit Cocoon à tête arrondie devant un mur de panneaux clairs)
+- [Les rangements : Modules ou sur mesure.](https://fony.be/rangements) (Photo : Mur d’armoires Tomasella clair avec une niche ouverte pour les manteaux)
+- [Sur mesure : Sous pente, dans un renfoncement, d’un mur à l’autre.](https://fony.be/sur-mesure) (Photo : Mur de rangements Tomasella avec vitrines, derrière une table de repas)
+
+Conseils
+
+## Continuer votre lecture.
+
+Tous nos guides sont réunis sur la page [Conseils](https://fony.be/conseils).
+
+- [Que ranger sous un escalier ? : Un aspirateur, des chaussures ou une penderie occupent la pente différemment.](https://fony.be/conseils-placard-sous-escalier) (Photo : Rangements Tomasella intégrés sous un escalier, dans un séjour clair)
+- [Quelle taille de lit pour ma chambre ? : 140, 160 ou 180 cm : ce que ça change.](https://fony.be/conseils-taille-lit-chambre) (Photo : Chambre Tomasella : lit rembourré Luna et chevets)
+- [Mesurer sa pièce : Les mesures à prendre avant de venir.](https://fony.be/conseils-mesurer-sa-piece) (Photo : Séjour Tomasella : meuble TV suspendu en bois et terracotta, table d’appoint ronde et tapis)
+
 Vos questions
 
 ## Avant de choisir.
@@ -116,26 +140,6 @@ Battantes si vous avez la place devant : on voit tout l’intérieur d’un cou
 
 Si vous gardez le lit proche du mur, commencez par mesurer la place devant une armoire fermée. Si vous pouvez entrer dans un renfoncement, un dressing ouvert permet de voir les vêtements d’un coup d’œil. Dans les deux cas, essayez le passage et l’ouverture des tiroirs.
 
-Voir aussi
-
-## Continuer votre choix.
-
-- ### La chambre
-
-  Lits, chevets, armoires et dressings.
-
-  [Voir la chambre](https://fony.be/chambre)
-- ### Les rangements
-
-  Modules ou sur mesure.
-
-  [Voir les rangements](https://fony.be/rangements)
-- ### Sur mesure
-
-  Sous pente, dans un renfoncement, d’un mur à l’autre.
-
-  [Voir le sur-mesure](https://fony.be/sur-mesure)
-
 ## Venez avec les mesures de votre mur.
 
 Largeur, hauteur sous plafond, emplacement de la porte et de la fenêtre : nous dessinons le rangement avec vous. Avec ou sans rendez-vous.
@@ -144,15 +148,8 @@ Largeur, hauteur sous plafond, emplacement de la porte et de la fenêtre : nous
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/conseils-profondeur-dressing%29%20%3A%20)
 
-Partager cet article
-
-- [WhatsApp](https://wa.me/?text=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/conseils-profondeur-dressing)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/conseils-profondeur-dressing)
-- [E-mail](mailto:?subject=Profondeur%20d%E2%80%99un%20dressing%20%3A%2062%20%C3%A0%2069%20cm%2C%20rep%C3%A8res%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/conseils-profondeur-dressing)
-
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

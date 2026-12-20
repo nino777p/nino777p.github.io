@@ -1,10 +1,10 @@
 # Magasin de meubles près de Nivelles — Fony Meubles
 
-> Fony Meubles, à Leval-Trahegnies près de Binche, à 27 minutes de Nivelles par l’E19 : salons et relax à essayer, tables et chaises. Livraison à Nivelles.
+> Depuis Nivelles, comptez environ 27 min par l’E19 jusqu’à FONY Meubles. Préparez le plan de votre salle à manger. Nous livrons et installons à Nivelles.
 
 Adresse de la page : https://fony.be/magasin-meubles-nivelles
 
-(Photo : Rendu du fabricant : canapé deux places en cuir gris anthracite, dossiers réglables, devant un mur de pierre)
+(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
 
 (Photo : Deux canapés en cuir brun foncé dans un séjour, l’un avec une place relax ouverte)
 
@@ -17,119 +17,66 @@ Nivelles, Seneffe, Feluy
 
 # Votre magasin de meubles près de Nivelles.
 
-Depuis Nivelles, moins d’une demi-heure par l’E19. Fony Meubles n’a qu’un magasin, à Leval-Trahegnies, dans l’entité de Binche. Depuis Nivelles, l’essentiel du trajet se fait par l’autoroute ; depuis Seneffe, par la N27.
-
-[Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY) [Mon projet](https://fony.be/magasin-contact#visite)
-
-- À 32 km du centre de Nivelles
-- Parking facile d’accès
-- Livraison par nos soins à Nivelles
-
-Pour venir
-
-## Depuis Nivelles.
-
-- ### Le trajet
-
-  Comptez environ 32 km et 27 minutes depuis le centre de Nivelles, selon la circulation : l’E19 en direction de Mons, puis la N55 vers Binche. Depuis Seneffe, comptez environ 20 min par la N27 ; depuis Feluy, environ 20 min ; depuis Arquennes, environ 25 min. Ces temps s’entendent hors embouteillages. Le magasin est sur la N90, la route de Charleroi.
-
-  [Ouvrir l’itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
-- ### Préparer la visite
-
-  Pour préparer votre déplacement, apportez les dimensions de votre pièce et, si vous le pouvez, quelques photos. Vous pouvez aussi nous décrire votre projet à l’avance : nous préparons votre venue.
-
-  [Horaires et contact](https://fony.be/magasin-contact)
-- ### La livraison
-
-  Nous livrons et installons nous-mêmes à Nivelles, à Seneffe et à Pont-à-Celles. Vous n’avez pas à transporter votre canapé ou votre table.
-
-Au magasin
+Les pièces
 
 ## Ce que vous venez voir.
 
-Découvrez nos univers et demandez-nous quels modèles sont exposés avant votre visite.
+- [Salon](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Salle à manger](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+- [Séjour](https://fony.be/living) (Photo : Séjour Tomasella : meuble TV et boiseries autour de deux canapés clairs)
+- [Chambre](https://fony.be/chambre) (Photo : Lit Tomasella Corinto en bois clair à tête de lit tapissée beige, avec un chevet assorti.)
+- [Literie](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+- [Cuisine](https://fony.be/cuisine) (Photo : Cuisine moderne Stosa Metropolis avec îlot central)
+- [Sur mesure](https://fony.be/sur-mesure) (Photo : Armoire-dressing Tomasella Doxa à portes coulissantes)
 
-- (Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+## De Nivelles à Leval-Trahegnies
 
-  ### [Tables et chaises](https://fony.be/tables-chaises)
+### Quelle adresse indiquer en partant de Nivelles ?
 
-  Tables en céramique, en bois, extensibles, et leurs chaises.
+Notre seul magasin se trouve route de Charleroi 160/1 à Leval-Trahegnies, dans l’entité de Binche. Du centre de Nivelles, suivez l’E19 vers Mons puis la N55 vers Binche. Le magasin se situe sur la N90. Prévoyez environ 32 km et 27 min en voiture hors embouteillages.
 
-  Voir les tables
-- (Photo : Canapé d’angle en cuir cognac sur pieds en métal noir, appuie-têtes relevés, dans un séjour)
+### Par où passer depuis Seneffe ?
 
-  ### [Salons et relax](https://fony.be/salon)
+Vous pouvez rejoindre la N55 par la N27. Depuis Seneffe, comptez environ 20 min en voiture. Prévoyez également 20 min depuis Feluy et 25 min depuis Arquennes. Ces durées sont données à titre indicatif, hors embouteillages.
 
-  Canapés et fauteuils relax italiens et européens, à essayer.
+### Livrez-vous et installez-vous à Nivelles ?
 
-  Voir les salons
-- (Photo : Meuble TV Tomasella avec rangements suspendus dans un salon)
+Nous livrons et installons nous-mêmes à Nivelles et alentours, en Brabant wallon. Nous desservons également Seneffe et Pont-à-Celles, comme dans le reste du Hainaut et la province de Namur.
 
-  ### [Séjour](https://fony.be/living)
+### Et si le projet se situe plus au nord, vers Bruxelles ?
 
-  Meubles TV et bibliothèques adaptés à votre mur.
+Nous livrons à Nivelles et alentours. Pour un projet plus au nord, indiquez la commune de livraison dans le [formulaire de contact](https://fony.be/magasin-contact#visite) avant votre déplacement.
 
-  Voir le séjour
+- [Tables et chaises](https://fony.be/tables-chaises) (Photo : Table ovale en céramique claire sur pied central, fauteuils écrus, devant de grandes fenêtres)
 
-(Photo : Table ovale en céramique claire sur pied central, fauteuils écrus, devant de grandes fenêtres)
+## Préparer une visite pour la salle à manger
 
-Votre projet
+### Quelles mesures prendre pour les repas de famille ?
 
-## Préparez votre salle à manger.
+Notez le nombre de convives au quotidien et quand vous recevez. Marquez au sol les contours de la table fermée, puis déployée. Le [guide des dimensions de table](https://fony.be/conseils-taille-table-salle-a-manger) vous aide à vérifier le recul des chaises et le passage vers la cuisine.
 
-Mesurez la table fermée et déployée en laissant assez de place pour tirer les chaises et circuler. Le [guide des dimensions de table](https://fony.be/conseils-taille-table-salle-a-manger) vous aide à préparer ces mesures ; découvrez ensuite nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique).
+### Quelles photos apporter pour le choix du plateau ?
 
-[Voir les tables et chaises](https://fony.be/tables-chaises)
+Une vue de la pièce et un détail du sol ou du buffet suffisent pour commencer. Notre [comparatif bois et céramique](https://fony.be/conseils-table-ceramique-ou-bois) permet de préparer vos questions sur l’entretien. Comparez ensuite les formats des [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique).
 
-Vos projets
+### Pouvons-nous aussi choisir un canapé lors de cette visite ?
 
-## Literie, chambre, cuisine.
+Oui. Ajoutez à votre plan la longueur du mur réservé au canapé. Mesurez le retour d’un [salon d’angle](https://fony.be/salon-canapes-angle) ou la profondeur d’un [relax électrique](https://fony.be/salon-canapes-relax-electriques) en position allongée. Emportez une photo de vos chaises pour comparer les teintes des [canapés italiens en cuir](https://fony.be/salon-canapes-cuir-italiens).
 
-- ### La literie
+### Par où commencer pour meubler aussi la chambre ?
 
-  Matelas, sommiers et boxsprings s’essaient au magasin, allongé, dans votre position habituelle. Avant de prendre la route, lisez notre guide pour [choisir un matelas](https://fony.be/literie-choisir-matelas).
+Indiquez les dimensions du couchage sur le plan de la [chambre](https://fony.be/chambre), puis vérifiez l’espace disponible de chaque côté pour les chevets. Pour préparer l’essai de la literie, consultez nos conseils pour [choisir un matelas](https://fony.be/literie-choisir-matelas).
 
-  [Voir la literie](https://fony.be/literie)
-- ### La chambre
+### Peut-on discuter d’une cuisine ou d’un dressing avant le déplacement ?
 
-  Lits, chevets et armoires se composent selon votre [chambre](https://fony.be/chambre), avec des finitions assorties. Apportez les dimensions du mur à aménager.
-- ### La cuisine et le sur-mesure
-
-  Nous concevons avec vous des [cuisines italiennes Stosa](https://fony.be/cuisine) et des [dressings sur mesure](https://fony.be/sur-mesure), livrés et installés par nos soins. Décrivez-nous la pièce avant de venir : nous préparons votre visite.
-
-  [Décrire mon projet](https://fony.be/magasin-contact#visite)
-
-Vos questions
-
-## Avant de prendre la route.
-
-### Fony Meubles a-t-il un magasin à Nivelles ?
-
-Non. Notre seul magasin est à Leval-Trahegnies, dans l’entité de Binche, à environ 27 minutes du centre de Nivelles.
-
-### Livrez-vous à Nivelles ?
-
-Oui. Nous livrons et installons nous-mêmes à Nivelles, ainsi que dans le Hainaut et la province de Namur.
-
-### Où voir un salon en cuir, un canapé d’angle ou un salon relax près de Nivelles ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [canapés en cuir italiens](https://fony.be/salon-canapes-cuir-italiens), nos [canapés d’angle](https://fony.be/salon-canapes-angle) et nos [canapés relax électriques](https://fony.be/salon-canapes-relax-electriques). Les cuirs et les tissus se voient au magasin.
-
-### Où voir une table en céramique ou une table extensible près de Nivelles ?
-
-Au magasin, à Leval-Trahegnies. Avant votre visite, comparez en ligne nos [tables extensibles en céramique](https://fony.be/tables-extensibles-ceramique) et lisez notre [comparatif table en céramique ou en bois](https://fony.be/conseils-table-ceramique-ou-bois). Les échantillons de plateaux se voient au magasin.
-
-### Pourquoi venir de Nivelles pour un canapé ?
-
-Un [canapé relax](https://fony.be/salon-canapes-relax-electriques) ne se choisit pas sur photo : il faut s’asseoir, ouvrir le repose-jambes, régler l’appui-tête. Au magasin, vous comparez plusieurs assises et plusieurs revêtements dans la même visite.
-
-### Livrez-vous plus au nord, vers Bruxelles ?
-
-Oui, sur demande. Ailleurs en Belgique, Bruxelles comprise, la livraison s’organise au cas par cas : [indiquez-nous votre adresse](https://fony.be/magasin-contact#visite).
+Oui. Dites-nous quelle pièce vous souhaitez aménager en premier. Pour une [cuisine Stosa](https://fony.be/cuisine) ou un [dressing sur mesure](https://fony.be/sur-mesure), un croquis indiquant les portes et les fenêtres nous aide à préparer votre visite.
 
 ## Venez nous voir à Leval-Trahegnies.
 
-Notre équipe vous accueille et vous conseille au magasin. Parking facile d’accès, avec ou sans rendez-vous.
+Venez avec ou sans rendez-vous. Un parking est à votre disposition.
+
+- À 32 km du centre de Nivelles
+- Livraison par nos soins à Nivelles
 
 [Mon projet](https://fony.be/magasin-contact#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
@@ -137,13 +84,12 @@ Notre équipe vous accueille et vous conseille au magasin. Parking facile d’ac
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Nivelles%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-nivelles)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-nivelles)
-- [E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Nivelles%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-nivelles)
+- [Partager sur WhatsApp](https://wa.me/?text=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Nivelles%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/magasin-meubles-nivelles)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/magasin-meubles-nivelles)
+- [Envoyer par E-mail](mailto:?subject=Magasin%20de%20meubles%20pr%C3%A8s%20de%20Nivelles%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/magasin-meubles-nivelles)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

@@ -6,8 +6,6 @@ Adresse de la page : https://fony.be/tables-perfecta
 
 (Photo : Table ovale Perfecta Canvas au plateau effet marbre sur deux pieds à lamelles, entourée de six chaises claires)
 
-(Photo : Table haute Perfecta Onyx au plateau effet marbre sur pied croisé clair, avec quatre tabourets orange)
-
 1. [Accueil](https://fony.be/)
 2. [Salle à manger](https://fony.be/tables-chaises)
 3. Perfecta
@@ -18,11 +16,45 @@ Adresse de la page : https://fony.be/tables-perfecta
 
 Une table dont vous choisissez la forme, les dimensions, le plateau et le pied, avec les chaises qui vont avec. Nous la composons avec vous au magasin.
 
-[Mon projet table](https://fony.be/magasin-contact?projet=salle-a-manger#visite) [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+[Voir les modèles](https://fony.be/tables-perfecta#modeles)
 
-- Forme et dimensions au choix
-- Chaises et tabourets assortis
-- Première visite et conseil offerts
+[(Photo : Table haute Perfecta Onyx au plateau effet marbre sur pied croisé clair, avec quatre tabourets orange)](https://fony.be/catalogue-modele-perfecta-onyx)
+
+En hauteur de table ou en table haute
+
+## La table et ses chaises.
+
+[Voir la table Perfecta Onyx](https://fony.be/catalogue-modele-perfecta-onyx)
+
+Photo Perfecta, table Onyx.
+
+La collection
+
+## Les tables Perfecta.
+
+- [(Photo : Table Perfecta Canvas sur fond blanc : plateau ovale noir marbré, deux pieds cintrés à lamelles en acier noir)
+
+  ### Canvas](https://fony.be/catalogue-modele-canvas)
+- [(Photo : Table Perfecta Onyx sur fond blanc : plateau en décor chêne aux angles arrondis, pied central croisé en acier noir)
+
+  ### Onyx](https://fony.be/catalogue-modele-perfecta-onyx)
+- [(Photo : Table extensible Vienna de Perfecta, plateau rectangulaire foncé sur quatre pieds droits.)
+
+  ### Vienna](https://fony.be/catalogue-modele-perfecta-vienna)
+
+Autour de la table
+
+## Chaises et tabourets Perfecta.
+
+- [(Photo : Chaises Perfecta Claudio à coque, en rouge et en vert anis, autour de deux tables rondes)
+
+  ### Claudio](https://fony.be/catalogue-modele-perfecta-claudio)
+- [(Photo : Chaise Sunny de Perfecta avec assise foncée, dossier ajouré en haut et pieds noirs.)
+
+  ### Sunny](https://fony.be/catalogue-modele-perfecta-sunny)
+- [(Photo : Tabouret BarClaudio de Perfecta avec coque, pieds noirs et repose-pieds.)
+
+  ### BarClaudio](https://fony.be/catalogue-modele-perfecta-bar-claudio)
 
 Sur commande
 
@@ -41,60 +73,7 @@ Sur commande
 
   En acier laqué époxy, dans plusieurs coloris. Chaque modèle a son dessin de pied.
 
-Sur catalogue
-
-## Les tables Perfecta.
-
-Canvas et Onyx en photos. Nous proposons aussi Vienna, dans les petits formats : de 80 × 80 à 150 × 90 cm, avec trois versions à allonge (de 80 à 140 cm, de 110 à 183 cm, de 120 à 200 cm).
-
-1. (Photo : Table ovale Perfecta Canvas au plateau effet marbre sur deux pieds à lamelles, entourée de six chaises claires)
-
-   (Photo : Table Perfecta Canvas sur fond blanc : plateau ovale noir marbré, deux pieds cintrés à lamelles en acier noir)
-
-   01
-
-   ### Canvas
-
-   Deux pieds à lamelles en acier. Ovale de 180 × 100 ou 220 × 120 cm, ellipse de 240 × 120 cm, ronde de 140 cm ; une version ovale s’allonge de 180 à 260 cm.
-2. (Photo : Table haute Perfecta Onyx au plateau effet marbre sur pied croisé clair, avec quatre tabourets orange)
-
-   (Photo : Table Perfecta Onyx sur fond blanc : plateau en décor chêne aux angles arrondis, pied central croisé en acier noir)
-
-   02
-
-   ### Onyx
-
-   Un pied central croisé. Ronde de 100 à 140 cm, ovale de 150 à 220 cm, rectangulaire de 180 ou 200 cm, en hauteur de table ou en table haute. Voir la fiche de la [table Perfecta Onyx](https://fony.be/catalogue-modele-perfecta-onyx).
-
-Autour de la table
-
-## Chaises et tabourets Perfecta.
-
-Le pied et le revêtement se choisissent pour s’accorder à la table. Nous proposons aussi la chaise Sunny. Voir la fiche de la [chaise Perfecta Claudio](https://fony.be/catalogue-modele-perfecta-claudio).
-
-- (Photo : Chaises Perfecta Claudio à coque, en rouge et en vert anis, autour de deux tables rondes)
-
-  ### [Claudio](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
-
-  Chaise à coque, déclinée aussi en tabouret de bar.
-
-  En parler au magasin
-- (Photo : Tabourets de bar Perfecta BarElite en revêtement cognac autour d’une table haute, devant une baie vitrée)
-
-  ### [Elite](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
-
-  Tabouret de bar à dossier, pour une table haute.
-
-  En parler au magasin
-- (Photo : Tabourets de bar Perfecta BarGirona gris autour d’une table haute sombre, dans une cuisine)
-
-  ### [Girona](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
-
-  Tabouret de bar pivotant.
-
-  En parler au magasin
-
-Avec nous, au magasin
+Avec nous
 
 ## Composer sa table Perfecta.
 
@@ -110,6 +89,24 @@ Revendeur Perfecta, nous composons votre table avec vous, au magasin de Leval-Tr
 
   La table se commande dans la forme, les dimensions, le plateau et le pied retenus, avec les chaises assorties. La livraison et l’installation sont assurées par nos soins.
 
+Voir aussi
+
+## Les autres tables.
+
+- [Akante](https://fony.be/tables-akante) (Photo : Table Akante Phoenix au plateau clair dans une salle à manger, entourée de chaises grises)
+- [Sedit](https://fony.be/tables-sedit) (Photo : Table Sedit au plateau clair sur piètement en fils dorés, chaises ocre)
+- [Cattelan Italia](https://fony.be/tables-cattelan) (Photo : Table ovale Botero Keramik sur pied central arrondi, avec des chaises écrues.)
+- [Capodarte](https://fony.be/capodarte) (Photo : Table au plateau allongé et arrondi, posée sur deux pieds sombres aux formes ovales)
+- [Toutes nos tables](https://fony.be/tables-chaises) (Photo : Table ovale, chaises et buffet Tomasella Bliss devant un mur en bois)
+
+Conseils
+
+## Pour préparer votre visite.
+
+- [Quelle taille de table pour 4, 6 ou 8 personnes ?](https://fony.be/conseils-taille-table-salle-a-manger) (Photo : Table ronde Sedit au plateau sombre, deux chaises, devant une cheminée)
+- [Table en céramique ou en bois ?](https://fony.be/conseils-table-ceramique-ou-bois) (Photo : Plateau de table Mobliberica en céramique claire, vu de près, piètement croisé sombre)
+- [Quelles chaises avec une table en bois ?](https://fony.be/conseils-chaises-table-en-bois) (Photo : Chaises Modulax Harmony à dossier rond en bois et tissu écru autour d’une table ovale.)
+
 Vos questions
 
 ## Avant de composer.
@@ -122,52 +119,50 @@ Oui, parmi les formats prévus par le fabricant pour chaque modèle : ronde, ov
 
 Oui. Perfecta fabrique aussi des chaises et des tabourets de bar : le pied et le revêtement se choisissent pour s’accorder à la table.
 
+### La table Canvas de 180 × 100 cm existe-t-elle avec une allonge ?
+
+Oui. La [table Canvas](https://fony.be/catalogue-modele-canvas) de 180 × 100 cm existe en version fixe ou extensible à 260 × 100 cm. Perfecta propose aussi un ovale danois de 220 × 120 cm, une ellipse de 240 × 120 cm et un plateau rond de 140 cm de diamètre. Les revêtements dépendent du format.
+
+### Quels formats comparer pour la table Onyx ?
+
+Pour la [table Onyx](https://fony.be/catalogue-modele-perfecta-onyx), comparez les ovales danois de 150 × 90 cm et de 180 × 100 cm. Il existe aussi un ovale danois de 220 × 120 cm et des plateaux ronds de 100, 110, 120 ou 140 cm de diamètre. Certaines versions existent en table haute.
+
+### Quelle place prévoir pour une table Vienna ouverte ?
+
+Chez FONY, nous proposons trois formats extensibles. La Vienna de 80 × 80 cm passe à 140 × 80 cm, celle de 110 × 70 cm à 183 × 70 cm et celle de 120 × 80 cm à 200 × 80 cm.
+
+### Quelle hauteur choisir avec des chaises ou des tabourets ?
+
+Comptez environ 75 cm pour une table de repas et 90 cm pour une table à hauteur de plan de travail avec tabourets. Vérifiez la hauteur de la version retenue avec celle de votre assise.
+
+### Où trouver les autres modèles ?
+
+Consultez le [Catalogue](https://fony.be/catalogue) pour retrouver notamment les tabourets Perfecta [Elite](https://fony.be/catalogue-modele-perfecta-bar-elite) et [Girona](https://fony.be/catalogue-modele-perfecta-bar-girona).
+
 ### Quelle est la garantie ?
 
 Perfecta garantit ses meubles deux ans contre les défauts de fabrication.
-
-Voir aussi
-
-## Les autres tables.
-
-- ### Akante
-
-  Des tables en céramique à rallonge.
-
-  [Voir les tables Akante](https://fony.be/tables-akante)
-- ### Cattelan Italia
-
-  Des tables en céramique au design affirmé.
-
-  [Voir les tables Cattelan](https://fony.be/tables-cattelan)
-- ### Capodarte
-
-  Tables, chaises et décoration, d’une marque italienne.
-
-  [Voir Capodarte](https://fony.be/capodarte)
-- ### Toutes nos tables
-
-  Et les chaises qui vont avec.
-
-  [Voir la salle à manger](https://fony.be/tables-chaises)
 
 ## Composons votre table au magasin.
 
 Apportez les dimensions de votre pièce : notre équipe choisit avec vous la forme, le plateau, le pied et les chaises. Parking facile d’accès, avec ou sans rendez-vous.
 
-[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger#visite)
+- Forme et dimensions au choix
+- Chaises et tabourets assortis
+- Première visite à domicile, prise de mesures et conseil offerts
+
+[Mon projet](https://fony.be/magasin-contact?projet=salle-a-manger&besoin=tables-perfecta#visite)
 [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20apr%C3%A8s%20avoir%20vu%20votre%20site%20%28https%3A//fony.be/tables-perfecta%29%20%3A%20)
 
 Partager cette page
 
-- [WhatsApp](https://wa.me/?text=Tables%20et%20chaises%20Perfecta%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-perfecta)
-- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-perfecta)
-- [E-mail](mailto:?subject=Tables%20et%20chaises%20Perfecta%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-perfecta)
+- [Partager sur WhatsApp](https://wa.me/?text=Tables%20et%20chaises%20Perfecta%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/tables-perfecta)
+- [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/tables-perfecta)
+- [Envoyer par E-mail](mailto:?subject=Tables%20et%20chaises%20Perfecta%2C%20revendeur%20%C3%A0%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/tables-perfecta)
 
 Adresse
-:   [Route de Charleroi 160/1
-    7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
+:   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 
 Lundi
 :   13h30 – 18h30

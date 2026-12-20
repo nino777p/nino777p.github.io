@@ -6,4 +6,4 @@ Chaise de bar en tissu. Pieds noirs.
 
 ## Configurations et dimensions
 
-- Miami Ash · H 104 × L 58 × P 65 cm · [Choisir pour mon devis](https://fony.be/catalogue.html#produit=maxfurn-bar-bologna&variante=394200001)
+- Miami Ash · H 104 × L 58 × P 65 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=maxfurn-bar-bologna&variante=miami-ash-pieds-noirs)
