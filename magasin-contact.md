@@ -51,7 +51,7 @@ WhatsApp
 :   [Écrire au magasin sur WhatsApp (nouvel onglet)](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.)
 
 Réseaux
-:   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/)
+:   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/) · [YouTube](https://www.youtube.com/@fonymeubles) · [Pinterest](https://www.pinterest.com/fony_meubles/)
 
 ### Services
 
