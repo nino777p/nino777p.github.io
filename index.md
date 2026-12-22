@@ -6,6 +6,14 @@ Adresse de la page : https://fony.be/
 
 (Photo : Grand séjour Tomasella : table, salon et boiseries dans la même pièce)
 
+(Photo : Cuisine Stosa Metropolis ouverte sur le séjour, façades mates et plan de travail foncé)
+
+(Photo : Table à pied central en céramique effet travertin, entourée de fauteuils cognac dans une salle à manger lumineuse)
+
+(Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+
+(Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
+
 Italian Living
 
 # Votre intérieur, de la première idée à la pose.

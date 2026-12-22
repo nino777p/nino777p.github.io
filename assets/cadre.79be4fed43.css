@@ -201,7 +201,7 @@ visibility:hidden;opacity:0;transform:none;transition:none}
 .pied-titre{margin:0 0 16px;font-size:var(--t-mini);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-sur-nuit)}
 .pied-liste li+li{margin-top:6px}
 .pied-horaires{margin:12px 0}
-.pied-horaires div{display:flex;justify-content:space-between;gap:16px;max-width:280px}
+.pied-horaires div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;max-width:280px}
 .pied-horaires span:last-child{color:var(--sur-nuit);font-variant-numeric:tabular-nums}
 .pied-bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;margin-top:72px;padding:24px 0 28px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
 .pied-bas ul{display:flex;flex-wrap:wrap;gap:8px 24px}

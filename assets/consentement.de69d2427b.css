@@ -6,17 +6,27 @@
 .bouton:active{transform:scale(.98);transition-duration:.1s}
 .visuellement-cache{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* Bandeau cookies (09/12/2026, nino : pixel Meta) : posé en bas de l'écran, sans voile ni blocage ; sur téléphone, tout en bas,
-   et il monte au-dessus du bandeau de contact quand celui-ci apparaît (12/12/2026, étape 3 : html.bandeau-monte). « Refuser » et « Accepter » : même taille, même style, côte à côte. */
+   et il monte au-dessus du bandeau de contact quand celui-ci apparaît (12/12/2026, étape 3 : html.bandeau-monte). « Tout refuser », « Tout accepter » et « Personnaliser » : même style, côte à côte. */
 .consentement{position:fixed;z-index:46;left:24px;bottom:24px;max-width:560px;display:grid;gap:14px;padding:18px 20px;
   background:var(--nuit);color:var(--sur-nuit);border:1px solid rgba(255,255,255,.14);border-radius:var(--rayon);box-shadow:0 18px 48px rgba(0,0,0,.28)}
 .consentement[hidden]{display:none}
+/* pages hors gabarit (Catalogue, collections) : sans 02-base.css, l'attribut hidden doit gagner sur les display des boutons et des cases */
+.consentement [hidden]{display:none!important}
 .consentement-titre{margin:0 0 6px;font-family:inherit;font-size:16px;font-weight:700;letter-spacing:0;line-height:1.3;color:var(--sur-nuit)}
 .consentement p{margin:0;font-size:15px;line-height:1.45;color:var(--sur-nuit)}
 .consentement a{color:var(--sur-nuit);text-decoration:underline;text-underline-offset:3px}
 .consentement-avertissement{margin-top:10px!important;font-weight:600}
 .consentement-fermer{min-height:44px;padding:0 4px;background:none;border:0;color:var(--sur-nuit);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.consentement-choix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.consentement-bouton{min-height:48px;padding:0 18px;border-color:var(--sur-nuit);background:transparent;color:var(--sur-nuit);font-weight:600}
+/* (21/12/2026, bandeau unique Statistiques + Publicité) trois boutons, même style : « Tout refuser », « Tout accepter »,
+   « Personnaliser » (ou « Enregistrer mes choix » une fois les cases montrées). Côte à côte, colonnes à la largeur de leur texte,
+   l'espace restant partagé entre elles. */
+.consentement-choix{display:grid;grid-template-columns:repeat(3,auto);gap:12px}
+.consentement-bouton{min-height:48px;padding:0 12px;border-color:var(--sur-nuit);background:transparent;color:var(--sur-nuit);font-weight:600;text-align:center;line-height:1.2}
+/* « Personnaliser » : une case par finalité, jamais cochée d'avance */
+.consentement-details{margin:0;padding:0;border:0;min-width:0;display:grid;gap:8px}
+.consentement-case{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:4px 0;font-size:15px;line-height:1.4;cursor:pointer}
+.consentement-case input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--sur-nuit);cursor:pointer}
+.consentement-case input:focus-visible{outline:2px solid var(--sur-nuit);outline-offset:3px}
 .consentement-bouton:focus-visible,.consentement a:focus-visible{outline:2px solid var(--sur-nuit);outline-offset:3px}
 @media (hover:hover){.consentement-bouton:hover{background:var(--sur-nuit);color:var(--nuit)}}
 @media (max-width:960px){
@@ -26,8 +36,14 @@
   html.bandeau-monte .consentement{transform:translateY(-96px)}
   /* 116 px : barre du bas (76 px), son médaillon qui dépasse de 14 px et la marge (13/12/2026) ; 80 px : en-tête mobile (68 px) et marge, pour que le haut du bandeau reste visible en paysage */
   .consentement p{font-size:14px;line-height:1.4}
-  .consentement-choix{gap:10px}
-  .consentement-bouton{min-height:46px;padding:0 12px}
+  /* une seule rangée : le bandeau garde la hauteur d'avant le 21/12 et ne recouvre pas le titre des pages (recette ensemble_390) ;
+     sous 380 px environ, un libellé peut passer sur deux lignes, dans la même hauteur de bouton */
+  .consentement-choix{gap:8px}
+  .consentement-bouton{min-height:46px;padding:0 6px;font-size:14px;letter-spacing:0}
+  /* vue « Personnaliser » : « Enregistrer mes choix », trop long pour la rangée, passe dessous, sur toute la largeur */
+  .consentement--details .consentement-choix{grid-template-columns:1fr 1fr}
+  .consentement--details [data-consentement-enregistrer]{grid-column:1 / -1}
+  .consentement-case{font-size:14px}
 }
 /* bandeau visible : sa hauteur est réservée pour que l'élément qui reçoit le focus reste au-dessus (15-consentement.js) */
 html.avec-consentement{scroll-padding-bottom:calc(var(--consentement-h,0px) + 24px)}

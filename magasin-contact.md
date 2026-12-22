@@ -101,7 +101,7 @@ Nous livrons et installons nous-mêmes à Binche, La Louvière, Mons, Charleroi 
 
 ### Quels délais de livraison ?
 
-Comptez 8 à 10 semaines pour un modèle commandé. Certains canapés en stock sont livrés en deux semaines.
+Comptez 8 à 10 semaines pour un modèle commandé. Certains canapés sont en stock ou livrés dans les deux semaines ; un modèle en stock peut même être livré en 48 h, selon le planning et les disponibilités.
 
 ### Un souci après la livraison ?
 
