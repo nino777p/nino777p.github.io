@@ -1,6 +1,6 @@
 # Catalogue de meubles FONY
 
-Livraison comprise.
+Livraison comprise. Pour Perfecta, voir les conditions sur chaque fiche.
 
 [Table de salle à manger Cattelan Italia Tyron Keramik](https://fony.be/table-cattelan-tyron)
 
@@ -60,6 +60,13 @@ Livraison comprise.
 - [Chaise de bar Maxfurn Dex](https://fony.be/catalogue-modele-maxfurn-bar-dex)
 - [Chaise de bar Maxfurn Jamaica](https://fony.be/catalogue-modele-maxfurn-bar-jamaica)
 - [Chaise de salle à manger Cattelan Italia Scarlett ML](https://fony.be/chaise-cattelan-scarlett)
+- [Table de salle à manger Lievens Lyra](https://fony.be/catalogue-modele-lievens-lyra)
+- [Table Linéa](https://fony.be/catalogue-modele-lievens-colargo)
+- [Table de salle à manger Lievens Solara](https://fony.be/catalogue-modele-lievens-solara)
+- [Chaise de salle à manger Lievens Pacho](https://fony.be/catalogue-modele-lievens-pacho)
+- [Chaise de salle à manger Lievens Renoir](https://fony.be/catalogue-modele-lievens-renoir)
+- [Chaise de salle à manger Lievens Tempest](https://fony.be/catalogue-modele-lievens-tempest)
+- [Chaise de salle à manger Lievens Tokyo](https://fony.be/catalogue-modele-lievens-tokyo)
 - [Canapé Max Divani Coffee](https://fony.be/salon-max-divani-coffee)
 - [Canapé relax Max Divani Curry](https://fony.be/salon-max-divani-curry)
 - [Fauteuil Max Divani Dana](https://fony.be/salon-max-divani-dana)
@@ -77,6 +84,10 @@ Livraison comprise.
 - [Table basse Akante Venezia](https://fony.be/catalogue-modele-venezia)
 - [Table basse Akante Tamara](https://fony.be/catalogue-modele-tamara)
 - [Table basse Akante Goliath](https://fony.be/catalogue-modele-goliath)
+- [Canapé relax Confortluxe Gus](https://fony.be/catalogue-modele-confortluxe-gus)
+- [Canapé relax Confortluxe Maré](https://fony.be/catalogue-modele-confortluxe-mare)
+- [Canapé Confortluxe Calpe](https://fony.be/catalogue-modele-confortluxe-calpe)
+- [Fauteuil Confortluxe Gus Lift](https://fony.be/catalogue-modele-confortluxe-gus-lift)
 - [Buffet Movis Radius](https://fony.be/catalogue-modele-radius)
 - [Buffet Movis Riga](https://fony.be/catalogue-modele-movis-riga-buffet)
 - [Vaisselier Movis Riga](https://fony.be/catalogue-modele-movis-riga-vaisselier)

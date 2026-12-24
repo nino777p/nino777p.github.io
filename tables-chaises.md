@@ -164,6 +164,16 @@ Cerata est une collection de tables en céramique de De Eiken Zetel. Cette maiso
 - [Capodarte](https://fony.be/capodarte) (Photo : Table au plateau allongé et arrondi, posée sur deux pieds sombres aux formes ovales)
 - [Mobliberica](https://fony.be/mobliberica) (Photo : Table Julia de Mobliberica au plateau foncé, entourée de quatre chaises de couleurs différentes.)
 
+## Les modèles Lievens.
+
+- [Lyra](https://fony.be/catalogue-modele-lievens-lyra) (Photo : Lyra, plateau Elysium brown et piètement en frêne naturel)
+- [Table Linéa · Extensible de 2 à 3 mètres](https://fony.be/catalogue-modele-lievens-colargo) (Photo : Table Linéa, plateau brun marbré et pied en X)
+- [Solara](https://fony.be/catalogue-modele-lievens-solara) (Photo : Solara en céramique avec chaises Tokyo)
+- [Pacho](https://fony.be/catalogue-modele-lievens-pacho) (Photo : Chaise Pacho de Lievens)
+- [Renoir](https://fony.be/catalogue-modele-lievens-renoir) (Photo : Chaise Renoir de Lievens)
+- [Tempest](https://fony.be/catalogue-modele-lievens-tempest) (Photo : Chaise Tempest de Lievens)
+- [Tokyo](https://fony.be/catalogue-modele-lievens-tokyo) (Photo : Chaise Tokyo de Lievens)
+
 ## Préparons votre salle à manger.
 
 Apportez les dimensions et une photo de votre pièce. Le magasin se situe à Leval-Trahegnies, entre [Binche](https://fony.be/magasin-meubles-binche) et [La Louvière](https://fony.be/magasin-meubles-la-louviere), à environ 24 minutes de [Mons](https://fony.be/magasin-meubles-mons).

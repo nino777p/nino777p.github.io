@@ -21,3 +21,5 @@ Oui, Perfecta propose plusieurs revêtements pour la Sunny. Le piètement est en
 ## Configurations et dimensions
 
 - Revêtement et piètement à préciser · L 44 × P 54 × H 89 cm · assise H 47 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-sunny&variante=revetement-et-pietement-a-preciser)
+
+Pour les meubles Perfecta, la livraison est offerte dans un rayon de 15 km autour du magasin de Leval-Trahegnies. Au-delà, contactez-nous sur WhatsApp. Retrait possible au magasin.

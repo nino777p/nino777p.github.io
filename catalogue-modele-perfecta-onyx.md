@@ -21,3 +21,5 @@ Oui, certaines versions d’Onyx sont proposées en table haute. Précisez le fo
 
 - Plateau et pied à préciser · 150 × 90 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-onyx&variante=plateau-et-pied-a-preciser-150-90-cm)
 - Plateau et pied à préciser · 180 × 100 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-onyx&variante=plateau-et-pied-a-preciser-180-100-cm)
+
+Pour les meubles Perfecta, la livraison est offerte dans un rayon de 15 km autour du magasin de Leval-Trahegnies. Au-delà, contactez-nous sur WhatsApp. Retrait possible au magasin.

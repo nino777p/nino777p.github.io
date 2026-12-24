@@ -87,9 +87,13 @@ Par envie
 - ### Fauteuils relax et releveurs
 
   De Eiken Zetel. [Bien choisir son fauteuil relax](https://fony.be/salon-fauteuils-relax-releveurs)
-- ### Confortluxe
 
-  Canapés, canapés relax et fauteuils releveurs.
+## Les modèles Confortluxe.
+
+- [Gus](https://fony.be/catalogue-modele-confortluxe-gus) (Photo : Deux canapés Gus et un fauteuil, repose-pieds ouverts)
+- [Maré](https://fony.be/catalogue-modele-confortluxe-mare) (Photo : Salon Maré en cuir beige avec un canapé en position relax)
+- [Calpe](https://fony.be/catalogue-modele-confortluxe-calpe) (Photo : Composition d’angle Calpe)
+- [Gus Lift](https://fony.be/catalogue-modele-confortluxe-gus-lift) (Photo : Fauteuil releveur Gus Lift)
 
 La matière
 

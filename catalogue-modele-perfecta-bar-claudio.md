@@ -20,3 +20,5 @@ Oui. L’assise de la chaise Claudio est à 45 cm du sol et celle de ce tabouret
 ## Configurations et dimensions
 
 - Coloris et piètement à préciser · L 46 × P 51 × H 101 cm · assise H 65 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-bar-claudio&variante=coloris-et-pietement-a-preciser)
+
+Pour les meubles Perfecta, la livraison est offerte dans un rayon de 15 km autour du magasin de Leval-Trahegnies. Au-delà, contactez-nous sur WhatsApp. Retrait possible au magasin.

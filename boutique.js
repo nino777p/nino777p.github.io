@@ -223,7 +223,9 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const rayonInitial = parId("rayon-courant").textContent;
   const stockage = document.body.dataset.stockageDevis || "fony.apercu.boutique.devis.v1";
   const session = "boutique-" + Date.now();
-  const euro = new Intl.NumberFormat("fr-BE", { style: "currency", currency: "EUR" });
+  const euro = {format: montant => new Intl.NumberFormat("fr-FR", {
+    minimumFractionDigits: Number.isInteger(montant) ? 0 : 2, maximumFractionDigits: 2
+  }).format(montant) + " €"};
   const ordre = new Intl.Collator("fr-BE", { sensitivity: "base", numeric: true });
   const {normaliser, indexerRecherche, paginer, adapterImage} = globalThis.moteurCatalogue;
   const jourBelge = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels", year: "numeric", month: "2-digit", day: "2-digit" });
@@ -233,7 +235,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const prixUnitaire = (p, montant) => montant == null ? "" : euro.format(montant) + " " + unite(p);
   function explicationDevis(p) {
     const debut = p.rayon === "Salon" ? "Le prix dépend de la composition et du revêtement." : "Le prix dépend des dimensions et de la finition.";
-    return [debut, "Choisissez votre version et ajoutez-la à votre sélection pour en parler avec nous.", window.contactFony?.livraison].filter(Boolean).join(" ");
+    return [debut, "Choisissez votre version et ajoutez-la à votre sélection pour en parler avec nous.", (p.marque === "Perfecta" ? "" : window.contactFony?.livraison)].filter(Boolean).join(" ");
   }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
   function dateISO(texte) {
@@ -470,12 +472,12 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     n.addEventListener("pointerleave", () => clearTimeout(survol), { passive: true });
     n.dataset.produit = p.id;
     const corps = element("span", "carte-contenu");
-    const plusieursPrix = prixGrille(choix) != null && variantes.some(v => prixGrille(v) !== prixGrille(choix));
+    const versionChiffree = p.variantes.length > 1 || p.marque === "Perfecta";
     corps.append(element("span", "carte-marque", p.marque), element("strong", "carte-nom", p.modele),
-      element("span", "carte-famille", p.famille));
+      element("span", "carte-famille", p.sousTitre || p.famille));
     // (13/12/2026, refonte « showroom ») sans prix à afficher, la carte montre le meuble, sa marque et sa famille : ni
     // « Sur devis » ni phrase sur le devis dans la grille ; la fiche garde l'explication.
-    if (prixGrille(choix) != null) corps.append(element("span", "carte-prix", (plusieursPrix ? "Dès " : "") + prixUnitaire(p, prixGrille(choix))));
+    if (prixGrille(choix) != null) corps.append(element("span", "carte-prix", prixUnitaire(p, prixGrille(choix)) + (versionChiffree ? " · " + [choix.libelleChoix, choix.dimensions && !choix.libelleChoix.includes(choix.dimensions) && choix.dimensions].filter(Boolean).join(" · ") : "")));
     if (vue === "catalogue" && choix.offre) corps.append(element("span", "carte-prix-habituel", tarif(p, choix)));
     if (vue === "destockage") corps.append(element("span", "carte-statut", choix.destockage));
     corps.append(element("span", "carte-action", "Découvrir"));
@@ -1161,7 +1163,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
         note.textContent = "Vérifiez les quantités avant d’ouvrir WhatsApp.";
         return;
       }
-      const version = questionPerfecta(p.id) && !choixExplicite ? null : v;
+      const version = questionPerfecta(p.id) && !choixExplicite && v.prix == null ? null : v;
       const nombre = p.id === "perfecta-claudio" && (!quantiteExplicite || sansQuantite) ? null : Number(quantite);
       const demande = globalThis.whatsappCatalogue.preparerDiscussion(numero, p, version, adresseFiche(p, version), nombre);
       if (discussion && !demande.aCopier) bloc.replaceChildren(lien);
@@ -1235,7 +1237,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     section.append(element("h3", "", "Dans la même collection"), liste);
     for (const p of assortis) {
       const choix = premierPrix(p.variantes, v => v.prix);
-      const plusieursPrix = choix.prix != null && p.variantes.some(v => v.prix !== choix.prix);
+      const plusieursPrix = p.variantes.length > 1;
       const lien = element("a", "suggestion-collection");
       lien.href = ancre(p, choix);
       const vignette = image(p, "suggestion-visuel", true, choix.image ? choix : undefined);
@@ -1245,7 +1247,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       }
       const texte = element("span", "suggestion-texte");
       texte.append(element("strong", "", p.modele),
-        element("span", "", choix.prix == null ? p.famille : (plusieursPrix ? "Dès " : "") + prixUnitaire(p, choix.prix)));
+        element("span", "", choix.prix == null || plusieursPrix ? p.famille : prixUnitaire(p, choix.prix)));
       lien.append(texte);
       const item = element("li");
       item.append(lien); liste.append(item);
@@ -1263,6 +1265,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     const titre = element("h2", "fiche-titre", p.modele);
     titre.id = "titre-fiche"; titre.tabIndex = -1; fiche.setAttribute("aria-labelledby", titre.id);
     corps.append(element("p", "fiche-marque", [p.marque, p.famille].filter(Boolean).join(" · ")), titre);
+    if (p.sousTitre) corps.append(element("p", "fiche-resume", p.sousTitre));
     if (p.resume) corps.append(element("p", "fiche-resume", p.resume));
     if (p.ficheSalon?.conseilVisite) corps.append(element("p", "", p.ficheSalon.conseilVisite));
     if (p.ficheSalon?.aVenir) corps.append(element("p", "", "Prochainement dans notre collection."));
@@ -1310,14 +1313,14 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     const actions = element("div", "fiche-actions");
     let lienTechnique;
     function actualiserPrix() {
-      prix.textContent = tarif(p, choixOuvert);
+      prix.textContent = prixDuJour(choixOuvert) == null ? "" : (choixOuvert.offre ? "" : "Prix normal · ") + tarif(p, choixOuvert);
       prix.hidden = !prix.textContent;
       explication.hidden = prixDuJour(choixOuvert) != null;
     }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
       const sansFormat = p.id === "perfecta-vienna" && choixOuvert.dimensions === "Format extensible à préciser";
-      choixAdresse = questionPerfecta(p.id) && (!choixExplicite || sansFormat) ? null : choixOuvert;
+      choixAdresse = questionPerfecta(p.id) && ((!choixExplicite && choixOuvert.prix == null) || sansFormat) ? null : choixOuvert;
       if (lienTechnique) lienTechnique.href = lienVersion(p, choixAdresse);
       actualiserPrix();
       statut.hidden = !choixOuvert.destockage;
@@ -1328,7 +1331,10 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       afficherPlan(plan, p, choixOuvert);
       dimensions.hidden = !choixOuvert.dimensions;
       dimensions.textContent = choixOuvert.dimensions ? "Dimensions · " + choixOuvert.dimensions : "";
-      details.textContent = choixOuvert.details || "";
+      const apercu = p.brouillon && choixOuvert.apercuPrive;
+      details.textContent = apercu
+        ? [apercu.libelle, apercu.valeur, choixOuvert.finition, apercu.precision].filter(Boolean).join(" · ")
+        : [choixOuvert.prix != null ? choixOuvert.finition : "", choixOuvert.details].filter(Boolean).join(" · ");
       details.hidden = !details.textContent;
       q.min = String(choixOuvert.minimum); q.step = String(choixOuvert.pas); q.setCustomValidity("");
       if (!compteValide(q.value, choixOuvert)) q.value = String(choixOuvert.minimum);
@@ -1354,6 +1360,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       retour.textContent = p.modele + " ajouté à votre sélection · " + total + " au total pour ce choix.";
     }), bouton("action-secondaire", "Voir ma sélection", e => ouvrirDevis(e.currentTarget)));
     corps.append(label, plan, ref, dimensions, details, statut, prix);
+    if (p.marque === "Perfecta" && window.contactFony?.livraisonPerfecta)
+      corps.append(element("p", "fiche-details", window.contactFony.livraisonPerfecta));
     if (p.id === "dario" && sansPrix) {
       // La quantité suit les mesures, puis les actions. Même ordre à la lecture et au clavier.
       actions.dataset.sousMesures = "";

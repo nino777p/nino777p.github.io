@@ -23,3 +23,5 @@ Indiquez les dimensions de votre pièce et la position des portes. Nous regarder
 - Plateau et piètement à préciser · 80 × 80 cm, ouverte 140 × 80 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-vienna&variante=plateau-et-pietement-a-preciser-80-80-cm-ouverte-140-80-cm)
 - Plateau et piètement à préciser · 110 × 70 cm, ouverte 183 × 70 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-vienna&variante=plateau-et-pietement-a-preciser-110-70-cm-ouverte-183-70-cm)
 - Plateau et piètement à préciser · 120 × 80 cm, ouverte 200 × 80 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-vienna&variante=plateau-et-pietement-a-preciser-120-80-cm-ouverte-200-80-cm)
+
+Pour les meubles Perfecta, la livraison est offerte dans un rayon de 15 km autour du magasin de Leval-Trahegnies. Au-delà, contactez-nous sur WhatsApp. Retrait possible au magasin.

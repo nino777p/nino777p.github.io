@@ -13,3 +13,5 @@ Claudio associe une coque en polypropylène à un piètement tubulaire en acier.
 ## Configurations et dimensions
 
 - Coloris et piètement à préciser · L 44 × P 52,5 × H 80,5 cm · assise H 45 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=perfecta-claudio&variante=coloris-et-pietement-a-preciser)
+
+Pour les meubles Perfecta, la livraison est offerte dans un rayon de 15 km autour du magasin de Leval-Trahegnies. Au-delà, contactez-nous sur WhatsApp. Retrait possible au magasin.
