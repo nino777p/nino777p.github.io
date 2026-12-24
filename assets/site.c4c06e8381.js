@@ -629,17 +629,29 @@
       if (m.closest('a[hidden]')) return;
       var rr = m.getBoundingClientRect(); zones.push({ g: rr.left - 9, d: rr.right + 9, h: hautBarre + (rr.top - rb.top) - 9 });
     });
-    var zone = document.querySelector('main') || document.body, l = zone.querySelectorAll('h1,a[href],button,summary,input,select,textarea,[role="button"]');
+    var zone = document.querySelector('main .ouverture') || document.querySelector('.ouverture');
+    if (!zone) return gene;
+    var l = zone.querySelectorAll('h1,a[href],button,summary,input,select,textarea,[role="button"]');
     for (var i = 0; i < l.length && !gene; i++) {
       var e = l[i], r = e.getBoundingClientRect();
       if (r.width < 2 || r.height < 2 || r.top >= H || r.bottom <= 0) continue;
-      if (r.top >= hautBarre - 2 && !(e.classList.contains('bouton') && e.closest('.ouverture'))) continue;
+      if (r.top >= hautBarre - 2) continue;
       if (e.tagName !== 'H1' && (r.height > 96 || e.querySelector('img,picture,video'))) continue;
       if (e.closest('.s2-bandeau,.consentement,dialog,[hidden]')) continue;
-      if (e.checkVisibility && !e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) continue;
+      if (e.checkVisibility ? !e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }) : invisible(e, zone)) continue;
       for (var k = 0; k < zones.length && !gene; k++) { var z = zones[k]; if (r.bottom > z.h && r.right > z.g && r.left < z.d) gene = true; }
     }
     return gene;
+  }
+  function invisible(e, limite) {
+    var s = getComputedStyle(e);
+    if (s.visibility === 'hidden' || s.visibility === 'collapse') return true;
+    for (var n = e; n && n.nodeType === 1; n = n.parentElement) {
+      s = getComputedStyle(n);
+      if (s.display === 'none' || parseFloat(s.opacity) === 0) return true;
+      if (n === limite) break;
+    }
+    return false;
   }
   function remesurer() { gene = null; demander(); }
   b.hidden = false; b.classList.add('s2-pret');
