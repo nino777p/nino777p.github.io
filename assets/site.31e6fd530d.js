@@ -1080,6 +1080,7 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
   function offres(jour) {
     var barre = document.querySelector('[data-s2-bandeau]'); if (!barre) return;
     var lien = barre.querySelector('.s2-bandeau-offres'); if (!lien) return;
+    if (barre.getAttribute('data-offres-defaut') === 'flash') return;
     var enCours = (barre.getAttribute('data-offres') || '').split(' ').some(function (plage) {
       var m = /^(\d{4}-\d\d-\d\d)\/(\d{4}-\d\d-\d\d)$/.exec(plage);
       return !!m && m[1] <= jour && jour <= m[2];

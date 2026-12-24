@@ -28,6 +28,7 @@
 --hab-tete:77px;--hab-barre:0px;
 --hab-voile:rgba(242,237,229,.75);--hab-voile-plein:#F2EDE5;--hab-barre-fond:rgba(250,247,242,.94);--hab-barre-plein:#FAF7F2;--hab-doux:#E9E3D9;
 --hab-flash:#CB5A1E;--hab-flash-libelle:var(--hab-encre);--hab-cuivre:#8A4F33;
+--hab-soldes:#C21F2B;--hab-soldes-haut:#D43642;--hab-soldes-bas:#951420;--hab-soldes-libelle:var(--hab-encre);
 }
 :root[data-habillage="maquette"]{
 --fond:#faf8f3;--encre:#221e19;--accent:#8a4f33;--trait:#d8d1c5;
@@ -323,8 +324,12 @@ html:root .entree:is(:hover,:active) :is(img,.entree-fleche){transform:none}
 :root{--hab-barre:calc(90px + env(safe-area-inset-bottom))}
 html{scroll-padding-bottom:calc(102px + env(safe-area-inset-bottom))}
 .s2-bandeau.s2-pret ~ .pied .pied-bas{padding-bottom:calc(var(--hab-barre) + 20px)}
+.s2-bandeau{--bd-ombre-barre:0 -6px 20px rgba(36,28,19,.07),inset 0 1px 0 rgba(255,255,255,.65);--bd-lueur:none;
+--bd-portee:0 5px 9px rgba(46,30,16,.24),0 2px 3px rgba(46,30,16,.16);--bd-portee-flash:0 6px 11px rgba(46,30,16,.26),0 2px 4px rgba(46,30,16,.17);
+--bd-portee-wa:0 7px 13px rgba(46,30,16,.26),0 2px 4px rgba(46,30,16,.17);--bd-filet-wa:0 0 0 0 transparent}
+.s2-bandeau-flash{--bd-f:var(--hab-flash);--bd-f-haut:#DD6A2A;--bd-f-bas:#A9470F;--bd-f-creux:rgba(90,30,0,.26);--bd-f-halo:34%}
 .s2-bandeau.s2-pret{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;z-index:45;left:0;right:0;bottom:0;padding:0 max(8px,calc((100vw - 548px)/2)) env(safe-area-inset-bottom);
-background:var(--hab-barre-fond);-webkit-backdrop-filter:blur(19px);backdrop-filter:blur(19px);border-top:1px solid rgba(68,49,24,.08);box-shadow:0 -4px 28px rgba(36,28,19,.03);
+background-color:var(--hab-barre-fond);background-image:var(--bd-lueur);-webkit-backdrop-filter:blur(19px);backdrop-filter:blur(19px);border-top:1px solid rgba(68,49,24,.08);box-shadow:var(--bd-ombre-barre);
 font-family:var(--sans);color:var(--hab-encre);opacity:0;visibility:hidden;pointer-events:none;
 transition:opacity .14s var(--hab-courbe),visibility 0s linear .14s}
 .s2-bandeau-liens{display:contents}
@@ -337,13 +342,15 @@ html.avec-consentement .s2-bandeau.s2-pret{opacity:0;visibility:hidden;pointer-e
 .s2-bandeau svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--hab-courbe)}
 .s2-bandeau-relief:active .s2-bandeau-medaillon{transform:scale(.95);transition-duration:.1s}
 .s2-bandeau-liens a.s2-bandeau-relief{justify-content:flex-end;gap:5px;padding:0 4px 13px;font-weight:740}
-.s2-bandeau-medaillon{display:grid;place-items:center;position:relative;width:46px;height:46px;margin-top:-15px;border-radius:50%;background:var(--hab-cuivre);color:#F7ECDB;box-shadow:0 0 0 1px #E4C9A0,0 0 0 4px var(--hab-barre-plein),0 6px 14px rgba(0,0,0,.30);transition:transform .2s var(--hab-courbe)}
+.s2-bandeau-medaillon{display:grid;place-items:center;position:relative;width:46px;height:46px;margin-top:-15px;border-radius:50%;background:linear-gradient(180deg,#9C5E40 0%,var(--hab-cuivre) 52%,#6F3D26 100%);color:#F7ECDB;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.38),inset 0 -5px 8px rgba(0,0,0,.20),0 0 0 1px #E4C9A0,0 0 0 4px var(--hab-barre-plein),var(--bd-portee);transition:transform .2s var(--hab-courbe)}
 .s2-bandeau-medaillon svg{width:23px;height:23px;stroke-width:1.5}
-.s2-bandeau-flash .s2-bandeau-medaillon{width:53px;height:53px;margin-top:-23px;background:var(--hab-flash);color:#fff;box-shadow:0 0 0 1px #F5D9B8,0 0 0 5px var(--hab-barre-plein),0 0 0 9px color-mix(in srgb,var(--hab-flash) 34%,transparent),0 8px 18px rgba(0,0,0,.36)}
+.s2-bandeau-flash .s2-bandeau-medaillon{width:53px;height:53px;margin-top:-23px;background:linear-gradient(180deg,var(--bd-f-haut) 0%,var(--bd-f) 50%,var(--bd-f-bas) 100%);color:#fff;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.42),inset 0 -6px 9px var(--bd-f-creux),0 0 0 1px #F5D9B8,0 0 0 5px var(--hab-barre-plein),0 0 0 9px color-mix(in srgb,var(--bd-f) var(--bd-f-halo),transparent),var(--bd-portee-flash)}
 .s2-bandeau-flash .s2-bandeau-medaillon svg{width:26px;height:26px;stroke-width:1.6}
 .s2-bandeau-flash > span:last-child{color:var(--hab-flash-libelle)}
 .s2-bandeau-flash:not(.s2-bandeau-itineraire) .s2-bandeau-medaillon::after{content:"";position:absolute;top:0;right:0;width:12px;height:12px;border-radius:50%;background:#F7ECDB;box-shadow:0 0 0 3px var(--hab-barre-plein)}
-.s2-bandeau[data-itineraire="cuivre"] .s2-bandeau-itineraire .s2-bandeau-medaillon{width:53px;height:53px;margin-top:-23px;background:var(--hab-cuivre);color:#F7ECDB;box-shadow:0 0 0 1px #E4C9A0,0 0 0 5px var(--hab-barre-plein),0 8px 18px rgba(0,0,0,.32)}
+.s2-bandeau-soldes{--bd-f:var(--hab-soldes);--bd-f-haut:var(--hab-soldes-haut);--bd-f-bas:var(--hab-soldes-bas);--bd-f-creux:rgba(70,0,8,.28);--bd-f-halo:38%}
+.s2-bandeau-soldes.s2-bandeau-flash > span:last-child{color:var(--hab-soldes-libelle)}
+.s2-bandeau[data-itineraire="cuivre"] .s2-bandeau-itineraire .s2-bandeau-medaillon{width:53px;height:53px;margin-top:-23px;background:linear-gradient(180deg,#9C5E40 0%,var(--hab-cuivre) 52%,#6F3D26 100%);color:#F7ECDB;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.38),inset 0 -5px 8px rgba(0,0,0,.20),0 0 0 1px #E4C9A0,0 0 0 5px var(--hab-barre-plein),var(--bd-portee-flash)}
 .s2-bandeau[data-itineraire="cuivre"] .s2-bandeau-itineraire .s2-bandeau-medaillon svg{width:26px;height:26px}
 .s2-bandeau[data-itineraire="cuivre"] .s2-bandeau-itineraire > span:last-child{color:inherit}
 .s2-bandeau-liens a.s2-bandeau-relief:focus-visible .s2-bandeau-medaillon{outline:2px solid var(--hab-focus);outline-offset:3px}
@@ -351,14 +358,14 @@ html:root .s2-bandeau a.s2-bandeau-relief[data-fony-appui]{background-color:tran
 html:root .s2-bandeau a.s2-bandeau-relief[data-fony-appui] svg{transform:none}
 html:root .s2-bandeau a.s2-bandeau-relief[data-fony-appui] .s2-bandeau-medaillon{transform:var(--pression-icone);transition:none}
 .s2-bandeau-liens .s2-bandeau-wa{justify-content:flex-end;gap:5px;padding:0 0 13px;overflow-wrap:normal;color:var(--hab-whatsapp);font-weight:740}
-.s2-bandeau-rond{display:grid;place-items:center;width:58px;height:58px;margin-top:-28px;border-radius:50%;background:var(--hab-whatsapp);color:#fff;box-shadow:0 0 0 5px var(--hab-barre-plein),0 6px 16px rgba(16,70,55,.13);transition:transform .2s var(--hab-courbe)}
+.s2-bandeau-rond{display:grid;place-items:center;width:58px;height:58px;margin-top:-28px;border-radius:50%;background:linear-gradient(180deg,#1A5D47 0%,var(--hab-whatsapp) 50%,#0B3325 100%);color:#fff;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.30),inset 0 -6px 10px rgba(0,0,0,.26),var(--bd-filet-wa),0 0 0 5px var(--hab-barre-plein),var(--bd-portee-wa);transition:transform .2s var(--hab-courbe)}
 .s2-bandeau-rond svg{width:30px;height:30px;stroke-width:1.5}
 .s2-bandeau-wa:active .s2-bandeau-rond{transform:scale(.95);transition-duration:.1s}
 .s2-bandeau-liens a.s2-bandeau-wa:focus-visible{outline:2px solid var(--hab-focus);outline-offset:-6px}
 .s2-bandeau-wa:focus-visible .s2-bandeau-rond{outline:2px solid var(--hab-whatsapp);outline-offset:3px}
 }
 @media (max-width:960px) and (hover:hover) and (pointer:fine){.s2-bandeau-relief:hover .s2-bandeau-medaillon{transform:translateY(-2px)}.s2-bandeau-wa:hover .s2-bandeau-rond{transform:translateY(-3px)}}
-@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){@media (max-width:960px){.s2-bandeau.s2-pret{background:var(--hab-barre-plein)}}}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){@media (max-width:960px){.s2-bandeau.s2-pret{background-color:var(--hab-barre-plein)}}}
 .hab-panneau{position:fixed;inset:auto 0 0;width:min(100%,520px);max-width:100%;max-height:86dvh;margin:0 auto;padding:23px 24px calc(29px + env(safe-area-inset-bottom));border:0;border-radius:24px 24px 0 0;background:var(--hab-fond);color:var(--hab-encre);font-family:var(--sans);overflow:auto;overscroll-behavior:contain;transform-origin:bottom center}
 .hab-panneau::backdrop{background:rgba(20,15,11,.32)}
 .hab-panneau[open]::backdrop{animation:hab-fond .15s ease-out both}
@@ -394,9 +401,11 @@ html.au-clavier .hab-panneau[open]::backdrop{animation:none}
 @media (hover:hover) and (pointer:fine){.hab-choix:hover{color:var(--hab-selection)}}
 @media (prefers-reduced-motion:reduce){.s2-bandeau.s2-pret,.s2-bandeau svg,.s2-bandeau-medaillon,.s2-bandeau-rond,.hab-fermer,.hab-ligne button,.hab-long{transition:none}.hab-panneau[open]::backdrop{animation:none}.s2-bandeau-wa:active .s2-bandeau-rond,.s2-bandeau-relief:active .s2-bandeau-medaillon,.hab-fermer:active,.hab-ligne button:active,.hab-long:active{transform:none}}
 @media (max-width:960px){
-:root[data-habillage="noyer"] .s2-bandeau{--hab-encre:#F7ECDB;--hab-barre-fond:rgba(45,34,27,.97);--hab-barre-plein:#2D221B;--hab-accent:#E4B996;--hab-focus:#E4B996;--hab-flash-libelle:#F6BE98}
+:root[data-habillage="noyer"] .s2-bandeau{--hab-encre:#F7ECDB;--hab-barre-fond:rgba(45,34,27,.97);--hab-barre-plein:#2D221B;--hab-accent:#E4B996;--hab-focus:#E4B996;--hab-flash-libelle:#F6BE98;--hab-soldes-libelle:#FFC4BC;
+--bd-ombre-barre:0 -10px 26px rgba(20,14,10,.22),inset 0 1px 0 rgba(255,255,255,.10);--bd-lueur:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,0) 46%);
+--bd-portee:0 9px 16px rgba(0,0,0,.50),0 3px 5px rgba(0,0,0,.32);--bd-portee-flash:0 11px 20px rgba(0,0,0,.52),0 3px 6px rgba(0,0,0,.34);
+--bd-portee-wa:0 12px 22px rgba(0,0,0,.52),0 3px 6px rgba(0,0,0,.34);--bd-filet-wa:0 0 0 1px #E4C9A0}
 :root[data-habillage="noyer"] .s2-bandeau.s2-pret{border-top-color:rgba(247,236,219,.1)}
 :root[data-habillage="noyer"] .s2-bandeau-liens .s2-bandeau-wa{color:#F7ECDB}
 :root[data-habillage="noyer"] .s2-bandeau-wa:focus-visible .s2-bandeau-rond{outline-color:#E4B996}
-:root[data-habillage="noyer"] .s2-bandeau-rond{box-shadow:0 0 0 1px #E4C9A0,0 0 0 5px var(--hab-barre-plein),0 6px 16px rgba(0,0,0,.25)}
 }
