@@ -233,9 +233,9 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const estChaise = p => /^Chaises?(?: |$)/i.test(p.famille);
   const unite = p => estChaise(p) ? "TVAC par chaise" : "TVAC par pièce";
   const prixUnitaire = (p, montant) => montant == null ? "" : euro.format(montant) + " " + unite(p);
-  function explicationDevis(p) {
+  function explicationDevis(p, livraisonPerfecta) {
     const debut = p.rayon === "Salon" ? "Le prix dépend de la composition et du revêtement." : "Le prix dépend des dimensions et de la finition.";
-    return [debut, "Choisissez votre version et ajoutez-la à votre sélection pour en parler avec nous.", (p.marque === "Perfecta" ? "" : window.contactFony?.livraison)].filter(Boolean).join(" ");
+    return [debut, "Choisissez votre version et ajoutez-la à votre sélection pour en parler avec nous.", (livraisonPerfecta ? "" : window.contactFony?.livraison)].filter(Boolean).join(" ");
   }
   const tarif = (p, v) => (v.offre ? "Offre FONY · " : "") + prixUnitaire(p, prixDuJour(v));
   function dateISO(texte) {
@@ -1278,7 +1278,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     for (const v of variantes) select.add(new Option(v.libelleChoix, v.cle));
     select.value = choix.cle; label.append(select);
     const prix = element("p", "fiche-prix"), ref = element("p", "fiche-reference");
-    const explication = element("p", "fiche-details", explicationDevis(p));
+    const livraisonPerfecta = p.marque === "Perfecta" && window.contactFony?.livraisonPerfecta?.trim();
+    const explication = element("p", "fiche-details", explicationDevis(p, livraisonPerfecta));
     const renseignements = element("div", "fiche-contact");
     const sansPrix = p.variantes.every(v => prixDuJour(v) == null);
     const numero = window.contactFony?.whatsapp ?? (sansPrix ? lienWhatsApp.dataset.whatsapp : "");
@@ -1360,8 +1361,8 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       retour.textContent = p.modele + " ajouté à votre sélection · " + total + " au total pour ce choix.";
     }), bouton("action-secondaire", "Voir ma sélection", e => ouvrirDevis(e.currentTarget)));
     corps.append(label, plan, ref, dimensions, details, statut, prix);
-    if (p.marque === "Perfecta" && window.contactFony?.livraisonPerfecta)
-      corps.append(element("p", "fiche-details", window.contactFony.livraisonPerfecta));
+    if (livraisonPerfecta)
+      corps.append(element("p", "fiche-details", livraisonPerfecta));
     if (p.id === "dario" && sansPrix) {
       // La quantité suit les mesures, puis les actions. Même ordre à la lecture et au clavier.
       actions.dataset.sousMesures = "";

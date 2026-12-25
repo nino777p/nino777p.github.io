@@ -1,6 +1,6 @@
 # Confortluxe Gus
 
-Les canapés Gus et le fauteuil sont en cuir Massivo. Les photos montrent deux canapés relax et un fauteuil relax.
+Les canapés Gus et le fauteuil sont en cuir Massivo. Le fauteuil relax et le 2 places relax visibles sur les photos sont en option. L’ensemble comprend le 2 places fixe, sans fauteuil.
 
 ## Configurations et dimensions
 
