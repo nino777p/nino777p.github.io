@@ -182,7 +182,7 @@ Mardi au samedi
 :   10h30 – 18h30
 
 Dimanche
-:   Fermé
+:   Fermé habituellement. Fermetures exceptionnelles les 25 décembre 2026 et 1er janvier 2027. Ouvert tous les dimanches de janvier 2027 de 10 h 30 à 18 h 30.
 
 Téléphone
 :   [064 46 07 72](tel:+3264460772)

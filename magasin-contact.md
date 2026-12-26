@@ -21,7 +21,7 @@ Mar.–sam.
 :   10h30 – 18h30
 
 Dim.
-:   Fermé
+:   Fermé habituellement. Fermetures exceptionnelles les 25 décembre 2026 et 1er janvier 2027. Ouvert tous les dimanches de janvier 2027 de 10 h 30 à 18 h 30.
 
 FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez-nous à Leval-Trahegnies, entre Binche et La Louvière.
 
@@ -39,7 +39,7 @@ Mardi au samedi
 :   10h30 – 18h30
 
 Dimanche
-:   Fermé
+:   Fermé habituellement.
 
 Téléphone
 :   [064 46 07 72](tel:+3264460772)
