@@ -51,7 +51,7 @@ WhatsApp
 :   [Écrire au magasin sur WhatsApp (nouvel onglet)](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.)
 
 Réseaux
-:   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/) · [YouTube](https://www.youtube.com/@fonymeubles) · [Pinterest](https://www.pinterest.com/fony_meubles/)
+:   [Instagram](https://www.instagram.com/fonymeubles/) · [Facebook](https://www.facebook.com/fonymeubles/) · [YouTube](https://www.youtube.com/@fonymeubles) · [Pinterest](https://www.pinterest.com/fony_meubles/) · [TikTok](https://www.tiktok.com/@fony.meubles)
 
 ### Services
 
@@ -59,15 +59,15 @@ Livraison et installation par nos soins. Démontage et évacuation de l’ancien
 
 ### Paiement
 
-Notre équipe vous renseigne au magasin sur les modalités de paiement.
+Paiement par carte de débit et sans contact. Notre équipe vous renseigne au magasin sur les autres modalités de paiement.
 
 ### Pour venir
 
-Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous), ou directement depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), [Mons](https://fony.be/magasin-meubles-mons), Thuin et Beaumont.
+Route de Charleroi 160/1, 7134 Leval-Trahegnies (Binche). Parking gratuit, facile d’accès. Comptez environ 16 min depuis La Louvière, 22 min depuis Charleroi et 24 min depuis Mons, hors embouteillages. [Temps de trajet depuis votre localité](https://fony.be/magasin-meubles-pres-de-chez-vous), ou directement depuis [La Louvière](https://fony.be/magasin-meubles-la-louviere), [Mons](https://fony.be/magasin-meubles-mons), Thuin et Beaumont.
 
 ### Sur place
 
-Essayez nos salons, fauteuils relax et couchages, comparez les matières et découvrez le fonctionnement des tables à rallonge. Notre équipe vous présente aussi les collections disponibles sur commande. Une partie vient de nos [fabricants italiens](https://fony.be/meubles-italiens).
+Notre exposition s’étend sur deux niveaux. Essayez nos salons, fauteuils relax et couchages, comparez les matières et découvrez le fonctionnement des tables à rallonge. Notre équipe vous présente aussi les collections disponibles sur commande. Une partie vient de nos [fabricants italiens](https://fony.be/meubles-italiens).
 
 [Ouvrir dans Google Maps](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)
 

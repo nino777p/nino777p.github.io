@@ -4,7 +4,7 @@ Table fixe au plateau en forme de bateau et au piètement en frêne. Le plateau 
 
 ## Configurations et dimensions
 
-- Céramique 12 mm, décor Elysium brown, Elysium black ou travertine beige, piètement en frêne brun, naturel ou noir · 220 × 108 × 76 cm · Offre de janvier · Céramique Elysium Brown, piètement en frêne. · Prix d’avant 2 800 € · du 2 au 31 janvier 2027 · 2 520 € TVAC
+- Céramique 12 mm, décor Elysium brown, Elysium black ou travertine beige, piètement en frêne brun, naturel ou noir · 220 × 108 × 76 cm · Offre de janvier · Céramique Elysium Brown, piètement en frêne. · Prix d’avant 2 800 € · du 2 au 31 janvier 2027 · 2 660 € TVAC
 - Céramique 12 mm, décor Elysium brown, Elysium black ou travertine beige, piètement en frêne brun, naturel ou noir · 260 × 110 × 76 cm
 - Plateau et piètement en frêne brun ou noir · 220 × 108 × 76 cm
 - Plateau et piètement en frêne brun ou noir · 260 × 110 × 76 cm
