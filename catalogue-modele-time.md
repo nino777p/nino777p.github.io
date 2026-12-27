@@ -10,4 +10,6 @@ Time est une collection de compositions de séjour Tomasella : les meubles se co
 
 ## Configurations et dimensions
 
-- Composition murale · modules et finitions à préciser · [Choisir pour ma sélection](https://fony.be/catalogue#produit=time&variante=composition-murale-modules-et-finitions-a-preciser)
+- Composition murale · modules et finitions à préciser
+
+[Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%20FONY%2C%20je%20souhaite%20des%20renseignements%20sur%20ce%20mod%C3%A8le%20%3A%0A%0ATomasella%20Time%0Ahttps%3A%2F%2Ffony.be%2Fcatalogue-modele-time) · Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies · [Itinéraire](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

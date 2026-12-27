@@ -586,32 +586,36 @@ body:not([data-vue="catalogue"])[data-vue] .carte-exception { display: none; }
   touch-action: auto;
 }
 
-/* Fiches à plusieurs variantes visibles. Conserver le bouton plein pour un choix unique. */
-.fiche-statique [data-discussions] {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  gap: .55rem .85rem;
-  max-width: 52rem;
-  margin: 1.65rem 0 1.75rem;
+/* Fiches techniques uniquement. Les liens partagés visent la version dans le tableau. */
+.fiche-statique :is(tr[id^="configuration-"],td[id^="discussion-"]) {
+  scroll-margin-block-start: calc(var(--hab-tete, 0px) + 2rem + env(safe-area-inset-top));
 }
-.fiche-statique [data-discussions] h2 { grid-column: 1 / -1; margin: 0 0 .35rem; }
-.fiche-statique [data-discussions] [data-discussion-variante] > p { margin: 0; }
-.fiche-statique [data-discussions] a {
-  justify-content: space-between;
-  gap: .8rem;
-  width: 100%;
-  background: #f6f2ec;
-  color: #4f3224;
-  border-color: #8a4f33;
-  font-weight: 600;
-  text-align: left;
-  text-decoration: none;
+.fiche-statique :is(tr:target, tr:has(td:target)) { background-color: #f7f3ed; }
+.fiche-statique [data-contact-modele] {
+  display: grid;
+  justify-items: start;
+  gap: .4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e6ddd3;
+}
+.fiche-statique [data-contact-modele] address {
+  margin-top: .55rem;
+  font-style: normal;
+  line-height: 1.5;
+}
+.fiche-statique [data-contact-modele] a {
+  min-height: 44px;
+  max-width: 100%;
   overflow-wrap: anywhere;
 }
-.fiche-statique [data-discussions] a::after { content: "→"; font-weight: 500; }
-.fiche-statique [data-discussions] a:is(:hover, :focus-visible) {
-  background: #8a4f33;
-  color: #fff;
+.fiche-statique [data-contact-modele] a:not(.action-principale) {
+  color: #774326;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 600px) {
+  .fiche-statique [data-contact-modele] .action-principale { width: 100%; justify-content: center; }
 }
 
 /* Prix TVAC de la version sélectionnée. */

@@ -8,35 +8,21 @@ Adresse de la page : https://fony.be/soldes-meubles
 
 Prix TVAC. Livraison comprise.
 
-## Offres de janvier
-
-[Petit prix ↓](https://fony.be/soldes-meubles#petits-prix)
-
-- [Ensemble Emu](https://fony.be/salon-max-divani-emu) · Offre de janvier · Prix d’avant 3 800 € · **3 490 €** TVAC · du 2 au 31 janvier 2027 · Canapé d’angle en cuir catégorie 20, à gauche ou à droite. Un relax électrique inclus. · 295 × 238 cm · (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
-- [Gus](https://fony.be/catalogue-modele-confortluxe-gus?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 2 919 € · **2 490 €** TVAC · du 2 au 31 janvier 2027 · Cuir beige Massivo. 3 places avec 2 relax électriques et 2 places fixe. · Fauteuil et relax du 2 places en option. Cuir Massivo, teinte Cloud sur la photo principale. · (Photo : Deux canapés Gus et un fauteuil, repose-pieds ouverts)
-- [Maré](https://fony.be/catalogue-modele-confortluxe-mare?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 3 071 € · **2 609 €** TVAC · du 2 au 31 janvier 2027 · Tout cuir beige. 3 places avec 2 relax électriques et 2 places fixe. · (Photo : Salon Maré en cuir beige avec un canapé en position relax)
-- [Boxspring 2C électrique](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique?variante=ensemble-electrique#prix-ensemble-electrique) · Offre de janvier · Prix d’avant 2 999 € · **2 590 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Photo indicative du modèle Egor. · (Photo : Illustration du boxspring électrique Egor à plat)
-- [Boxspring 2C fixe](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe?variante=ensemble-fixe#prix-ensemble-fixe) · Offre de janvier · Prix d’avant 1 990 € · **1 789 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Tête de lit Jorn présentée à titre indicatif. · (Photo : Boxspring fixe illustré avec la tête de lit Jorn)
+- [Gus](https://fony.be/catalogue-modele-confortluxe-gus?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 2 919 € · **2 490 €** TVAC · du 2 au 31 janvier 2027 · Cuir beige Massivo. 3 places avec 2 relax électriques et 2 places fixe. · 3 places 194 × 94 × 109 cm et 2 places 138 × 94 × 109 cm · Fauteuil et relax du 2 places en option. Cuir Massivo, teinte Cloud sur la photo principale. · (Photo : Deux canapés Gus et un fauteuil, repose-pieds ouverts)
+- [Nola](https://fony.be/catalogue-modele-salon-nola?variante=angle-260-230#prix-angle-260-230) · Petit prix · **1 090 €** TVAC · Canapé d’angle à gauche ou à droite. · 260 × 230 cm · Angle à droite sur la photo. · (Photo : Canapé d’angle Nola, retour à droite vu de face)
 - [Lyra 220 céramique](https://fony.be/catalogue-modele-lievens-lyra?variante=ceramique-220#prix-ceramique-220) · Offre de janvier · Prix d’avant 2 800 € · **2 520 €** TVAC · du 2 au 31 janvier 2027 · Céramique Elysium Brown, piètement en frêne. · 220 × 108 × 76 cm · (Photo : Lyra, plateau Elysium brown et piètement en frêne naturel)
+- [Ensemble Emu](https://fony.be/salon-max-divani-emu) · Offre de janvier · Prix d’avant 3 800 € · **3 490 €** TVAC · du 2 au 31 janvier 2027 · Canapé d’angle en cuir catégorie 20, à gauche ou à droite. Un relax électrique inclus. · 295 × 238 cm · (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Sienna](https://fony.be/catalogue-modele-salon-sienna?variante=angle-298-170#prix-angle-298-170) · Petit prix · **1 190 €** TVAC · Canapé avec méridienne à gauche ou à droite. · 298 × 170 cm · Photo d’une autre dimension, méridienne à droite. · (Photo : Canapé Sienna avec méridienne à droite, illustré dans une autre dimension)
 - [Table Linéa](https://fony.be/catalogue-modele-lievens-colargo?variante=peregrina-beige-x-leg#prix-peregrina-beige-x-leg) · Offre de janvier · Prix d’avant 1 890 € · **1 790 €** TVAC · du 2 au 31 janvier 2027 · Céramique Peregrina beige, pied en X. Deux allonges de 50 cm. · 200 à 300 × 110 × 76 cm · La photo montre une autre finition. · (Photo : Table Linéa, plateau brun marbré et pied en X)
+- [Maré](https://fony.be/catalogue-modele-confortluxe-mare?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 3 071 € · **2 609 €** TVAC · du 2 au 31 janvier 2027 · Tout cuir beige. 3 places avec 2 relax électriques et 2 places fixe. · 3 places 202 × 94 × 108 cm et 2 places 154 × 94 × 108 cm · (Photo : Salon Maré en cuir beige avec un canapé en position relax)
+- [Boxspring 2C électrique](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique?variante=ensemble-electrique#prix-ensemble-electrique) · Offre de janvier · Prix d’avant 2 999 € · **2 590 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Photo indicative du modèle Egor. · (Photo : Modèle Egor en position à plat, illustration du boxspring électrique)
+- [Boxspring 2C fixe](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe?variante=ensemble-fixe#prix-ensemble-fixe) · Offre de janvier · Prix d’avant 1 990 € · **1 789 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Tête de lit Jorn présentée à titre indicatif. · (Photo : Boxspring fixe illustré avec la tête de lit Jorn)
+
+Photos des fabricants : modèle, finition, dimensions ou composition peuvent différer. Le détail est sur chaque fiche.
 
 ## Soldes du 2 au 31 janvier 2027
 
 Retrouvez les dernières pièces en soldes au magasin de Leval-Trahegnies. Ouvert tous les dimanches de janvier 2027 de 10 h 30 à 18 h 30.
-
-## Petit prix
-
-- [Nola](https://fony.be/catalogue-modele-salon-nola?variante=angle-260-230#prix-angle-260-230) · Petit prix · **1 090 €** TVAC · Canapé d’angle à gauche ou à droite. · 260 × 230 cm · Angle à droite sur la photo. · (Photo : Salon Nola, angle à droite vu de face)
-- [Sienna](https://fony.be/catalogue-modele-salon-sienna?variante=angle-298-170#prix-angle-298-170) · Petit prix · **1 190 €** TVAC · Canapé avec méridienne à gauche ou à droite. · 298 × 170 cm · Photo d’une autre dimension, méridienne à droite. · (Photo : Salon Sienna, illustration avec méridienne à droite)
-
-- ## Où voir les prix ?
-
-  Les prix TVAC figurent ici, à côté de chaque modèle. Les fiches du Catalogue détaillent les configurations concernées.
-- ## Et pour une autre composition ?
-
-  Les prix indiqués concernent la version décrite. Nous pouvons étudier les autres possibilités avec vous au magasin.
-
-  [Préparer ma visite](https://fony.be/magasin-contact)
 
 Vos questions
 
@@ -44,11 +30,11 @@ Vos questions
 
 ### Quand les prix de janvier s’appliquent-ils ?
 
-Les prix indiqués sur les cartes « Offre de janvier » sont valables du 2 au 31 janvier 2027, pour la composition et la finition précisées.
+Les prix des cartes « Offre » sont valables du 2 au 31 janvier 2027, pour la composition et la finition précisées.
 
 ### Faut-il attendre janvier pour Nola ou Sienna ?
 
-Non. Les deux canapés de la rubrique « Petit prix » sont déjà proposés au tarif indiqué.
+Non. Les deux canapés avec l’étiquette « Petit prix » sont déjà proposés au tarif indiqué.
 
 ### Comment choisir le côté de mon canapé d’angle ?
 

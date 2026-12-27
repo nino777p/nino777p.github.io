@@ -14,6 +14,14 @@ Max Divani
 
 Canapé d’angle et canapé relax
 
+**Offre · 2–31 janvier 2027**
+
+Prix d’avant : ~~3 800 €~~ Prix de l’offre :  **3 490 €** TVAC
+
+Canapé d’angle en cuir catégorie 20, à gauche ou à droite. Un relax électrique inclus.
+
+295 × 238 cm · Livraison comprise.
+
 ## Emu, vue par vue.
 
 - (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
