@@ -2,6 +2,36 @@
 
 (() => {
   const variante = new URLSearchParams(location.search).get("variante");
+  // La page porte déjà les montants de la fabrication. Retirer les annonces
+  // périmées, même dans un onglet laissé ouvert ou restauré depuis le cache.
+  const annonces = [...document.querySelectorAll("[data-prix-janvier]")].filter(bloc => bloc.dataset.prixJanvier);
+  if (annonces.length) {
+    const calendrier = new Intl.DateTimeFormat("sv-SE", { timeZone:"Europe/Brussels",
+      year:"numeric", month:"2-digit", day:"2-digit" });
+    const horloge = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Brussels",
+      hourCycle:"h23", hour:"2-digit", minute:"2-digit", second:"2-digit"});
+    let rappel;
+    function afficherPrix() {
+      const maintenant = new Date();
+      const jour = calendrier.format(maintenant);
+      const cible = variante || location.hash.match(/^#(?:configuration|prix)-([a-z0-9-]+)$/)?.[1];
+      for (const bloc of annonces) {
+        const d = bloc.dataset;
+        bloc.hidden = Boolean(cible && cible !== d.prixJanvier)
+          || Boolean(d.fin && (jour < d.annonce || jour > d.fin));
+      }
+      clearTimeout(rappel);
+      if (annonces.some(bloc => bloc.dataset.fin && jour <= bloc.dataset.fin)) {
+        const [h,m,s] = horloge.format(maintenant).split(":").map(Number);
+        rappel = setTimeout(afficherPrix, (86400 - h*3600 - m*60 - s)*1000 - maintenant.getMilliseconds() + 50);
+      }
+    }
+    afficherPrix();
+    window.addEventListener("hashchange", afficherPrix);
+    window.addEventListener("pageshow", afficherPrix);
+    window.addEventListener("focus", afficherPrix);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) afficherPrix(); });
+  }
   const actions = [...document.querySelectorAll("[data-discussion-variante]")];
   const choix = actions.find(action => action.dataset.discussionVariante === variante);
   const [generale] = document.querySelectorAll("[data-discussion-generale]");

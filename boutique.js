@@ -280,6 +280,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   const panier = new Map();
   let rayon = "", produitOuvert, choixOuvert, choixAdresse, optionsFiche = [];
   let retourFiche, retourDevis, rafraichirFiche, jour = "";
+  let rappelSelection;
   let vue = "catalogue", evenementVisible = false;
   let pageCourante = 1, resultatsCourants = [], rechercheEnAttente;
   let revisionAffichage = 0, revisionFiche = 0, restauration = Promise.resolve();
@@ -1314,9 +1315,38 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
     const actions = element("div", "fiche-actions");
     let lienTechnique;
     function actualiserPrix() {
+      if (rappelSelection) {
+        clearTimeout(rappelSelection);
+        rappelSelection = undefined;
+      }
+      delete prix.dataset.tarifSelection;
       prix.textContent = prixDuJour(choixOuvert) == null ? "" : (choixOuvert.offre ? "" : "Prix normal · ") + tarif(p, choixOuvert);
       prix.hidden = !prix.textContent;
       explication.hidden = prixDuJour(choixOuvert) != null;
+      const info = choixOuvert.prixSelection;
+      if (!info) return;
+      if (info.fin) {
+        const maintenant = new Date();
+        const date = jourBelge.format(maintenant);
+        if (date > info.fin) return;
+        // Seul le panneau qui présente une offre datée doit se relire à minuit.
+        const heure = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Brussels",
+          hourCycle:"h23", hour:"2-digit", minute:"2-digit", second:"2-digit"});
+        const [h,m,s] = heure.format(maintenant).split(":").map(Number);
+        rappelSelection = window.setTimeout?.(() => {
+          if (fiche.open && rafraichirFiche === actualiserPrix) actualiserPrix();
+        }, (86400 - h*3600 - m*60 - s)*1000 - maintenant.getMilliseconds() + 50);
+        if (date < info.annonce) return;
+      }
+      prix.hidden = false;
+      prix.dataset.tarifSelection = info.petitPrix ? "petit" : "janvier";
+      prix.append(element("span", "prix-libelle", info.libelle));
+      if (info.avant) prix.append(element("s", "", info.avant), " ");
+      prix.append(element("strong", "", info.valeur));
+      if (info.periode) prix.append(element("span", "prix-validite", info.periode));
+      prix.append(element("span", "prix-precision", [info.description, info.precision].filter(Boolean).join(" ")));
+      explication.hidden = true;
+      prix.append(element("span", "prix-livraison", window.contactFony?.livraison));
     }
     function actualiser() {
       choixOuvert = variantes.find(v => v.cle === select.value);
@@ -1332,10 +1362,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       afficherPlan(plan, p, choixOuvert);
       dimensions.hidden = !choixOuvert.dimensions;
       dimensions.textContent = choixOuvert.dimensions ? "Dimensions · " + choixOuvert.dimensions : "";
-      const apercu = p.brouillon && choixOuvert.apercuPrive;
-      details.textContent = apercu
-        ? [apercu.libelle, apercu.valeur, choixOuvert.finition, apercu.precision].filter(Boolean).join(" · ")
-        : [choixOuvert.prix != null ? choixOuvert.finition : "", choixOuvert.details].filter(Boolean).join(" · ");
+      details.textContent = [choixOuvert.prix != null ? choixOuvert.finition : "", choixOuvert.details].filter(Boolean).join(" · ");
       details.hidden = !details.textContent;
       q.min = String(choixOuvert.minimum); q.step = String(choixOuvert.pas); q.setCustomValidity("");
       if (!compteValide(q.value, choixOuvert)) q.value = String(choixOuvert.minimum);
@@ -1732,6 +1759,10 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
 
   function fermer(d) {
     if (!d.open) return;
+    if (d === fiche && rappelSelection) {
+      clearTimeout(rappelSelection);
+      rappelSelection = undefined;
+    }
     d.close();
     if (d === devis) { suspendreDemande(); actualiserCompteur(); }
     const cible = d === fiche ? retourFiche : retourDevis;
@@ -1875,7 +1906,10 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   }
   rendreGrille();
   window.addEventListener("pageshow", e => {
-    if (e.persisted) actualiserSelectionEnregistree();
+    if (e.persisted) {
+      actualiserSelectionEnregistree();
+      if (fiche.open && choixOuvert?.prixSelection?.fin) rafraichirFiche();
+    }
   });
   document.addEventListener("fony:ouvrir-selection", e => {
     e.preventDefault();

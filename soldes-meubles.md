@@ -1,84 +1,68 @@
 # Soldes meubles et canapés à Binche | 2–31 janvier 2027
 
-> Soldes d’hiver chez Fony Meubles, entre Binche et La Louvière, du 2 au 31 janvier 2027 : canapés, salons, literie, tables. Déstockage en cours au magasin.
+> Soldes et offres de janvier 2027 chez FONY Meubles à Binche. Découvrez les canapés, les boxsprings et les tables avec leurs prix TVAC. Livraison comprise.
 
 Adresse de la page : https://fony.be/soldes-meubles
 
-(Photo : Canapé Max Divani Coffee deux places en cuir anthracite devant un mur de pierre.)
+# La sélection du magasin
 
-1. [Accueil](https://fony.be/)
-2. [Offres](https://fony.be/offres)
-3. Soldes
+Prix TVAC. Livraison comprise.
 
-Soldes
+## Offres de janvier
 
-# Les soldes d’hiver, en janvier.
+[Petit prix ↓](https://fony.be/soldes-meubles#petits-prix)
 
-Soldes du 2 au 31 janvier 2027. Découvrez dès maintenant nos offres de déstockage.
+- [Ensemble Emu](https://fony.be/salon-max-divani-emu) · Offre de janvier · Prix d’avant 3 800 € · **3 490 €** TVAC · du 2 au 31 janvier 2027 · Canapé d’angle en cuir catégorie 20, à gauche ou à droite. Un relax électrique inclus. · 295 × 238 cm · (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
+- [Gus](https://fony.be/catalogue-modele-confortluxe-gus?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 2 919 € · **2 490 €** TVAC · du 2 au 31 janvier 2027 · Cuir beige Massivo. 3 places avec 2 relax électriques et 2 places fixe. · Fauteuil et relax du 2 places en option. Cuir Massivo, teinte Cloud sur la photo principale. · (Photo : Deux canapés Gus et un fauteuil, repose-pieds ouverts)
+- [Maré](https://fony.be/catalogue-modele-confortluxe-mare?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 3 071 € · **2 609 €** TVAC · du 2 au 31 janvier 2027 · Tout cuir beige. 3 places avec 2 relax électriques et 2 places fixe. · (Photo : Salon Maré en cuir beige avec un canapé en position relax)
+- [Boxspring 2C électrique](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique?variante=ensemble-electrique#prix-ensemble-electrique) · Offre de janvier · Prix d’avant 2 999 € · **2 590 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Photo indicative du modèle Egor. · (Photo : Illustration du boxspring électrique Egor à plat)
+- [Boxspring 2C fixe](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe?variante=ensemble-fixe#prix-ensemble-fixe) · Offre de janvier · Prix d’avant 1 990 € · **1 789 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Tête de lit Jorn présentée à titre indicatif. · (Photo : Boxspring fixe illustré avec la tête de lit Jorn)
+- [Lyra 220 céramique](https://fony.be/catalogue-modele-lievens-lyra?variante=ceramique-220#prix-ceramique-220) · Offre de janvier · Prix d’avant 2 800 € · **2 520 €** TVAC · du 2 au 31 janvier 2027 · Céramique Elysium Brown, piètement en frêne. · 220 × 108 × 76 cm · (Photo : Lyra, plateau Elysium brown et piètement en frêne naturel)
+- [Table Linéa](https://fony.be/catalogue-modele-lievens-colargo?variante=peregrina-beige-x-leg#prix-peregrina-beige-x-leg) · Offre de janvier · Prix d’avant 1 890 € · **1 790 €** TVAC · du 2 au 31 janvier 2027 · Céramique Peregrina beige, pied en X. Deux allonges de 50 cm. · 200 à 300 × 110 × 76 cm · La photo montre une autre finition. · (Photo : Table Linéa, plateau brun marbré et pied en X)
 
-[Voir les offres du moment](https://fony.be/offres)
+## Soldes du 2 au 31 janvier 2027
 
-- Lundi 13h30 – 18h30 · mardi au samedi 10h30 – 18h30
-- Nous livrons nous-mêmes. Livraison comprise.
+Retrouvez les dernières pièces en soldes au magasin de Leval-Trahegnies. Ouvert tous les dimanches de janvier 2027 de 10 h 30 à 18 h 30.
 
-Comment ça se passe
+## Petit prix
 
-## Des soldes à voir sur place.
+- [Nola](https://fony.be/catalogue-modele-salon-nola?variante=angle-260-230#prix-angle-260-230) · Petit prix · **1 090 €** TVAC · Canapé d’angle à gauche ou à droite. · 260 × 230 cm · Angle à droite sur la photo. · (Photo : Salon Nola, angle à droite vu de face)
+- [Sienna](https://fony.be/catalogue-modele-salon-sienna?variante=angle-298-170#prix-angle-298-170) · Petit prix · **1 190 €** TVAC · Canapé avec méridienne à gauche ou à droite. · 298 × 170 cm · Photo d’une autre dimension, méridienne à droite. · (Photo : Salon Sienna, illustration avec méridienne à droite)
 
-- ### Ce qui est concerné
+- ## Où voir les prix ?
 
-  Des dernières pièces du magasin. La sélection change d’une saison à l’autre : elle se voit au magasin.
-- ### Où voir les prix
+  Les prix TVAC figurent ici, à côté de chaque modèle. Les fiches du Catalogue détaillent les configurations concernées.
+- ## Et pour une autre composition ?
 
-  Au magasin, sur chaque pièce, et dans nos publications [Facebook](https://www.facebook.com/fonymeubles/) et [Instagram](https://www.instagram.com/fonymeubles/). Le site ne les affiche pas.
-- ### Essayer avant de choisir
+  Les prix indiqués concernent la version décrite. Nous pouvons étudier les autres possibilités avec vous au magasin.
 
-  Un canapé ou un relax se choisissent en s’asseyant dessus, un matelas en s’allongeant. Venez quand vous voulez pendant les heures d’ouverture, avec ou sans rendez-vous.
-- ### La livraison
-
-  Nous livrons et installons nous-mêmes, à Binche, à La Louvière et dans les localités voisines. Livraison comprise.
-
-Rayon par rayon
-
-## Canapés, literie, tables.
-
-- [Canapés et salons : Canapés d’angle, salons en cuir ou en tissu, canapés et fauteuils relax électriques. Ils s’essaient au magasin.](https://fony.be/salon) (Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
-- [Literie : Boxsprings, matelas et sommiers. Un matelas se choisit allongé : prenez dix minutes pour l’essayer avant de décider.](https://fony.be/literie) (Photo : Chambre au mur de pierre claire : lit tapissé gris sur pieds en bois, linge ocre et brique, tapis tressé)
-- [Tables et chaises : Tables de salle à manger fixes ou extensibles, en céramique ou en bois, chaises et buffets à voir sur place.](https://fony.be/tables-chaises) (Photo : Table Tomasella Aragona et ses chaises dans un séjour ouvert sur le jardin)
+  [Préparer ma visite](https://fony.be/magasin-contact)
 
 Vos questions
 
-## Les soldes, en clair.
+## Avant votre visite.
 
-### Quand ont lieu les soldes d’hiver 2027 en Belgique ?
+### Quand les prix de janvier s’appliquent-ils ?
 
-Du samedi 2 au dimanche 31 janvier 2027 : c’est la période légale. Tous les dimanches de janvier, le magasin est ouvert de 10 h 30 à 18 h 30.
+Les prix indiqués sur les cartes « Offre de janvier » sont valables du 2 au 31 janvier 2027, pour la composition et la finition précisées.
 
-### Faut-il attendre les soldes pour acheter un meuble ?
+### Faut-il attendre janvier pour Nola ou Sienna ?
 
-Pas forcément. Nous renouvelons l’exposition : des pièces présentées au magasin sont proposées à prix réduit en ce moment. Voyez [les offres du moment](https://fony.be/offres).
+Non. Les deux canapés de la rubrique « Petit prix » sont déjà proposés au tarif indiqué.
 
-### Où trouver des soldes sur les canapés et les salons près de Binche et de La Louvière ?
+### Comment choisir le côté de mon canapé d’angle ?
 
-Au magasin Fony Meubles, Route de Charleroi 160/1 à Leval-Trahegnies, entre Binche et La Louvière. Les [salons et les relax](https://fony.be/salon) s’essaient sur place.
+Placez-vous face au canapé. Si la partie longue est à votre droite, c’est un angle à droite. Apportez un plan ou une photo pour comparer les deux sens en magasin.
 
-### Quelle est la meilleure période pour acheter un canapé ou des meubles ?
+### Comment vérifier qu’un meuble convient à ma pièce ?
 
-En Belgique, les soldes ont lieu deux fois par an, en janvier et en juillet. Entre les deux, nous renouvelons l’exposition et des pièces présentées au magasin sont proposées à prix réduit : elles sont sur la page [Offres](https://fony.be/offres).
+Mesurez l’espace disponible et les passages, portes et escaliers compris. Au magasin, nous pouvons revoir les dimensions avec vous.
 
-### Y a-t-il des soldes sur les canapés d’angle, les relax ou les matelas ?
+### Où essayer les meubles près de Binche et de La Louvière ?
 
-Cela dépend de la saison : la sélection se découvre au magasin dès le premier jour des soldes. Appelez le [064 46 07 72](tel:+3264460772) pour savoir si le meuble que vous cherchez en fait partie.
+Venez chez FONY Meubles à Leval-Trahegnies, avec ou sans rendez-vous. Retrouvez [les horaires et l’itinéraire](https://fony.be/magasin-contact).
 
-### Les meubles soldés sont-ils livrés ?
-
-Oui. Nous livrons et installons nous-mêmes. Livraison comprise.
-
-### Une pièce soldée existe-t-elle en plusieurs exemplaires ?
-
-Pas toujours. Une pièce d’exposition est unique : elle revient au premier acheteur. Appelez le magasin au [064 46 07 72](tel:+3264460772) pour vérifier qu’elle est encore là.
-
-## Venez voir les pièces au magasin.
+## Venez essayer les meubles.
 
 Les pièces se voient et s’essaient sur place, du lundi au samedi, avec ou sans rendez-vous.
 

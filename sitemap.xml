@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fony.be/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://fony.be/catalogue</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://fony.be/catalogue</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://fony.be/chambre</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://fony.be/confidentialite</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://fony.be/conseils</loc><lastmod>2026-12-15</lastmod></url>
@@ -155,10 +155,12 @@
 <url><loc>https://fony.be/catalogue-modele-perfecta-vienna</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-perfecta-sunny</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-perfecta-bar-claudio</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-lievens-lyra</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-lievens-colargo</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-confortluxe-gus</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-confortluxe-mare</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-lievens-lyra</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-lievens-colargo</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-confortluxe-gus</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-confortluxe-mare</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-confortluxe-calpe</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-confortluxe-gus-lift</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-lievens-solara</loc><lastmod>2026-12-24</lastmod></url>
@@ -166,4 +168,6 @@
 <url><loc>https://fony.be/catalogue-modele-lievens-renoir</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-lievens-tempest</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-lievens-tokyo</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-salon-nola</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-salon-sienna</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

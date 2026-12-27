@@ -13,17 +13,26 @@ Offres
 
 # Déstockage et soldes.
 
-Les offres du magasin et leurs dates, réunies sur une seule page. Les prix sont affichés en magasin et dans nos publications Facebook et Instagram.
+Les offres de janvier, du 2 au 31 janvier 2027, et les petits prix sont affichés avec leur prix sur la page Soldes.
+
+[Voir les prix](https://fony.be/soldes-meubles)
 
 Le calendrier
 
-## Deux rendez-vous d’ici fin janvier.
+## Trois rendez-vous d’ici fin janvier.
 
 - En ce moment
 
   ### Déstockage de l’exposition
 
   Nous renouvelons l’exposition : salons, relax, tables et rangements présentés au magasin sont proposés à prix réduit. Les pièces disponibles sont publiées sur Facebook et Instagram. Contactez-nous pour vérifier la disponibilité de celle qui vous intéresse.
+- Du 2 au 31 janvier 2027
+
+  ### Offres de janvier
+
+  Des salons, des boxsprings et des tables en offre. Chaque modèle est affiché avec son prix d’avant et son prix de janvier.
+
+  [Voir les offres et leurs prix](https://fony.be/soldes-meubles)
 - Du samedi 2 au dimanche 31 janvier 2027
 
   ### Soldes d’hiver
@@ -48,11 +57,11 @@ Non. Sauf mention « en stock », chaque pièce d’exposition proposée ici e
 
 ### Où voir les prix ?
 
-Au magasin, sur chaque pièce, et dans nos publications [Facebook](https://www.facebook.com/fonymeubles/) et [Instagram](https://www.instagram.com/fonymeubles/).
+Les offres de janvier et les petits prix : sur [la page Soldes](https://fony.be/soldes-meubles), avec leur prix. Les pièces d’exposition : au magasin, sur chaque pièce, et dans nos publications [Facebook](https://www.facebook.com/fonymeubles/) et [Instagram](https://www.instagram.com/fonymeubles/).
 
 ### Et les soldes ?
 
-Les dates et le fonctionnement des soldes sont sur [la page des soldes](https://fony.be/soldes-meubles). Le déstockage de l’exposition, lui, a lieu en ce moment.
+Les soldes d’hiver ont lieu du 2 au 31 janvier 2027. Les dernières pièces en soldes se voient au magasin. Les dates et les dimanches d’ouverture sont rappelés sur [la page Soldes](https://fony.be/soldes-meubles).
 
 ### Une question sur une pièce précise ?
 
