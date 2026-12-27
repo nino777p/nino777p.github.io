@@ -12,22 +12,52 @@
   }
   // La page porte déjà les montants de la fabrication. Retirer les annonces
   // périmées, même dans un onglet laissé ouvert ou restauré depuis le cache.
-  const annonces = [...document.querySelectorAll("[data-prix-janvier]")].filter(bloc => bloc.dataset.prixJanvier);
+  const programme = new Map((globalThis.tarifsFiche || []).map(x => [x.cle, x]));
+  const annonces = [...document.querySelectorAll("[data-prix-janvier], [data-prix-differe]")]
+    .filter(bloc => bloc.dataset.prixJanvier || bloc.dataset.prixDiffere);
   if (annonces.length) {
     const calendrier = new Intl.DateTimeFormat("sv-SE", { timeZone:"Europe/Brussels",
       year:"numeric", month:"2-digit", day:"2-digit" });
     const horloge = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Brussels",
       hourCycle:"h23", hour:"2-digit", minute:"2-digit", second:"2-digit"});
+    const schema = programme.size && [...document.querySelectorAll('script[type="application/ld+json"]')]
+      .find(s => s.textContent.includes('"@graph"') && s.textContent.includes('"Product"'));
+    const graphe = schema && JSON.parse(schema.textContent);
+    const autres = graphe && graphe["@graph"].filter(x =>
+      ![...programme.values()].some(t => t.produit["@id"] === x["@id"]));
     let rappel;
     function afficherPrix() {
       const maintenant = new Date();
       const jour = calendrier.format(maintenant);
       const cible = variante || location.hash.match(/^#(?:configuration|prix)-([a-z0-9-]+)$/)?.[1];
+      const produits = [];
       for (const bloc of annonces) {
         const d = bloc.dataset;
-        bloc.hidden = Boolean(cible && cible !== d.prixJanvier)
-          || Boolean(d.fin && (jour < d.annonce || jour > d.fin));
+        const cle = d.prixJanvier || d.prixDiffere;
+        const relais = programme.get(cle);
+        // Garder les deux dimensions visibles pour comparer leurs prix.
+        if (!relais) {
+          bloc.hidden = Boolean(cible && cible !== cle && annonces.length === 1)
+            || Boolean(d.fin && (jour < d.annonce || jour > d.fin));
+          continue;
+        }
+        const {prix, produit} = relais;
+        const apres = jour > prix.fin;
+        const tarif = apres ? prix.apres : jour >= prix.annonce && prix;
+        bloc.hidden = !tarif;
+        bloc.querySelector("strong").textContent = tarif ? tarif.valeur : "";
+        if (!tarif) continue;
+        d.prixJanvier = cle;
+        d.tarifSelection = apres || !prix.libelle ? "simple" : prix.petitPrix ? "petit" : "janvier";
+        for (const texte of bloc.querySelectorAll(".prix-libelle, .prix-validite, s")) texte.hidden = apres;
+        const offers = {...produit.offers, price:tarif.montantTVAC};
+        if (apres) {
+          delete offers.validFrom;
+          delete offers.priceValidUntil;
+        }
+        produits.push({...produit, offers});
       }
+      if (schema) schema.textContent = JSON.stringify({...graphe, "@graph":[...produits, ...autres]});
       clearTimeout(rappel);
       if (annonces.some(bloc => bloc.dataset.fin && jour <= bloc.dataset.fin)) {
         const [h,m,s] = horloge.format(maintenant).split(":").map(Number);

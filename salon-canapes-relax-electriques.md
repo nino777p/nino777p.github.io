@@ -16,7 +16,18 @@ La sélection
 
 ## Quel canapé relax pour votre quotidien ?
 
-1. (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
+1. [(Photo : Canapé d’angle Alma en tissu crème avec méridienne, relax électrique ouvert, version de 293 cm)](https://fony.be/catalogue-modele-salon-alma)
+
+   La photo montre la version de 293 cm, relax ouvert. Mise en ambiance.
+
+   Un relax et une méridienne
+
+   ### Alma, le relax électrique en angle.
+
+   Vous choisissez la méridienne à gauche ou à droite. Deux longueurs : 278 ou 293 cm.
+
+   [Voir Alma](https://fony.be/catalogue-modele-salon-alma)
+2. (Photo : Canapé relax en cuir beige vu de trois quarts, une place ouverte, commande sur l’accoudoir)
 
    À deux
 
@@ -28,7 +39,7 @@ La sélection
    - [(Photo : Canapé blanc Nicoletti Oakland, une place ouverte à côté d’un canapé gris.)
 
      ### Nicoletti Oakland](https://fony.be/salon-nicoletti-oakland)
-2. (Photo : Deux canapés Max Divani Osaka en cuir brun disposés en angle autour d’une table basse.)
+3. (Photo : Deux canapés Max Divani Osaka en cuir brun disposés en angle autour d’une table basse.)
 
    En famille
 
@@ -40,7 +51,7 @@ La sélection
    - [(Photo : Canapés Max Divani Osaka en cuir anthracite, deux et trois places sur fond blanc.)
 
      ### Max Divani Osaka](https://fony.be/salon-max-divani-osaka)
-3. (Photo : Canapé d’angle en tissu gris, une place relax ouverte, têtières réglables)
+4. (Photo : Canapé d’angle en tissu gris, une place relax ouverte, têtières réglables)
 
    Dans un grand séjour
 

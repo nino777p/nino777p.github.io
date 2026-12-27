@@ -1,6 +1,6 @@
-# Canapés d’angle italiens près de Binche — Fony Meubles
+# Canapés d’angle près de Binche, en cuir ou en tissu | FONY
 
-> Canapés d’angle Max Divani, avec chaise longue ou relax selon le modèle. Comparez les compositions et préparez votre projet chez Fony près de Binche.
+> Canapés d’angle avec méridienne ou relax électrique, en cuir ou en tissu. Comparez les compositions et préparez votre projet chez FONY, près de Binche.
 
 Adresse de la page : https://fony.be/salon-canapes-angle
 
@@ -16,7 +16,18 @@ La sélection
 
 ## Trouvez l’angle adapté à votre séjour.
 
-1. (Photo : Canapé d’angle Zebra en tissu gris vu de trois quarts, appuie-têtes relevés, chaise longue à droite)
+1. [(Photo : Canapé d’angle Alma en tissu crème avec méridienne, relax électrique ouvert, version de 293 cm)](https://fony.be/catalogue-modele-salon-alma)
+
+   La photo montre la version de 293 cm, relax ouvert. Mise en ambiance.
+
+   En tissu
+
+   ### Alma, avec méridienne et relax électrique.
+
+   Vous choisissez la méridienne à gauche ou à droite. Deux longueurs : 278 ou 293 cm.
+
+   [Voir Alma](https://fony.be/catalogue-modele-salon-alma)
+2. (Photo : Canapé d’angle Zebra en tissu gris vu de trois quarts, appuie-têtes relevés, chaise longue à droite)
 
    Pour s’installer à plusieurs
 
@@ -28,7 +39,7 @@ La sélection
    - [(Photo : Canapé d’angle Emu en cuir cognac, appuie-têtes relevés et pieds noirs.)
 
      ### Max Divani Emu](https://fony.be/salon-max-divani-emu)
-2. (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
+3. (Photo : Canapé Max Divani Gala en tissu beige avec fauteuils et tables basses devant une baie vitrée.)
 
    Pour une pièce contemporaine
 
@@ -96,9 +107,9 @@ Notre équipe vous aide à choisir la composition, le revêtement et la version 
 
 Partager cette page
 
-- [Partager sur WhatsApp](https://wa.me/?text=Canap%C3%A9s%20d%E2%80%99angle%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles%20https%3A//fony.be/salon-canapes-angle)
+- [Partager sur WhatsApp](https://wa.me/?text=Canap%C3%A9s%20d%E2%80%99angle%20pr%C3%A8s%20de%20Binche%2C%20en%20cuir%20ou%20en%20tissu%20%7C%20FONY%20https%3A//fony.be/salon-canapes-angle)
 - [Partager sur Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//fony.be/salon-canapes-angle)
-- [Envoyer par E-mail](mailto:?subject=Canap%C3%A9s%20d%E2%80%99angle%20italiens%20pr%C3%A8s%20de%20Binche%20%E2%80%94%20Fony%20Meubles&body=https%3A//fony.be/salon-canapes-angle)
+- [Envoyer par E-mail](mailto:?subject=Canap%C3%A9s%20d%E2%80%99angle%20pr%C3%A8s%20de%20Binche%2C%20en%20cuir%20ou%20en%20tissu%20%7C%20FONY&body=https%3A//fony.be/salon-canapes-angle)
 
 Adresse
 :   [Route de Charleroi 160/1, 7134 Leval-Trahegnies](https://www.google.com/maps/search/?api=1&query=Fony+Meubles%2C+Route+de+Charleroi+160%2F1%2C+7134+Leval-Trahegnies&query_place_id=ChIJddEGBrE5wkcRhED_uvJyEuY)

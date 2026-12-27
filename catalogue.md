@@ -71,6 +71,7 @@ Livraison comprise. Pour Perfecta, voir les conditions sur chaque fiche.
 - [Canapé relax Max Divani Curry](https://fony.be/salon-max-divani-curry)
 - [Fauteuil Max Divani Dana](https://fony.be/salon-max-divani-dana)
 - [Canapé relax Max Divani Emu](https://fony.be/salon-max-divani-emu)
+- [Salon Alma](https://fony.be/catalogue-modele-salon-alma)
 - [Canapé modulable Max Divani Gala](https://fony.be/salon-max-divani-gala)
 - [Canapé Max Divani Osaka](https://fony.be/salon-max-divani-osaka)
 - [Canapé relax Max Divani Tata](https://fony.be/salon-max-divani-tata)

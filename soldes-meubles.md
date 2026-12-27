@@ -8,6 +8,7 @@ Adresse de la page : https://fony.be/soldes-meubles
 
 Prix TVAC. Livraison comprise.
 
+- [Alma](https://fony.be/catalogue-modele-salon-alma?variante=meridienne-278-164#prix-meridienne-278-164) · Petit prix · **1 590 €** TVAC · Prix valable jusqu’au 31 janvier 2027. · Canapé d’angle en tissu avec méridienne et un relax électrique. · 278 × 164 cm · La photo montre la version de 293 cm, relax ouvert. · (Photo : Canapé d’angle Alma en tissu crème avec méridienne, relax électrique ouvert, version de 293 cm)
 - [Gus](https://fony.be/catalogue-modele-confortluxe-gus?variante=ensemble#prix-ensemble) · Offre de janvier · Prix d’avant 2 919 € · **2 590 €** TVAC · du 2 au 31 janvier 2027 · Cuir beige Massivo. 3 places avec 2 relax électriques et 2 places fixe. · 3 places 194 × 94 × 109 cm et 2 places 138 × 94 × 109 cm · Fauteuil et relax du 2 places en option. Cuir Massivo, teinte Cloud sur la photo principale. · (Photo : Deux canapés Gus et un fauteuil, repose-pieds ouverts)
 - [Nola](https://fony.be/catalogue-modele-salon-nola?variante=angle-260-230#prix-angle-260-230) · Petit prix · **1 090 €** TVAC · Canapé d’angle à gauche ou à droite. · 260 × 230 cm · Angle à droite sur la photo. · (Photo : Canapé d’angle Nola, retour à droite vu de face)
 - [Lyra 220 céramique](https://fony.be/catalogue-modele-lievens-lyra?variante=ceramique-220#prix-ceramique-220) · Offre de janvier · Prix d’avant 2 800 € · **2 660 €** TVAC · du 2 au 31 janvier 2027 · Céramique Elysium Brown, piètement en frêne. · 220 × 108 × 76 cm · (Photo : Lyra, plateau Elysium brown et piètement en frêne naturel)
@@ -18,7 +19,7 @@ Prix TVAC. Livraison comprise.
 - [Boxspring 2C électrique](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique?variante=ensemble-electrique#prix-ensemble-electrique) · Offre de janvier · Prix d’avant 2 999 € · **2 590 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Photo indicative du modèle Egor. · (Photo : Modèle Egor en position à plat, illustration du boxspring électrique)
 - [Boxspring 2C fixe](https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe?variante=ensemble-fixe#prix-ensemble-fixe) · Offre de janvier · Prix d’avant 1 990 € · **1 789 €** TVAC · du 2 au 31 janvier 2027 · Matelas et tête de lit compris. · Même prix en 140, 160 et 180 cm · Tête de lit Jorn présentée à titre indicatif. · (Photo : Boxspring fixe illustré avec la tête de lit Jorn)
 
-Photos des fabricants : modèle, finition, dimensions ou composition peuvent différer. Le détail est sur chaque fiche.
+Photos des fabricants et mises en ambiance : modèle, finition, dimensions ou composition peuvent différer. Le détail est sur chaque fiche.
 
 ## Soldes du 2 au 31 janvier 2027
 
@@ -32,9 +33,9 @@ Vos questions
 
 Les prix des cartes « Offre » sont valables du 2 au 31 janvier 2027, pour la composition et la finition précisées.
 
-### Faut-il attendre janvier pour Nola ou Sienna ?
+### Faut-il attendre janvier pour Alma, Nola ou Sienna ?
 
-Non. Les deux canapés avec l’étiquette « Petit prix » sont déjà proposés au tarif indiqué.
+Non. Les trois canapés avec l’étiquette « Petit prix » sont déjà proposés au tarif indiqué.
 
 ### Comment choisir le côté de mon canapé d’angle ?
 

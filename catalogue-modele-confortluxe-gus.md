@@ -1,4 +1,6 @@
-# Confortluxe Gus
+# Canapé relax en cuir Confortluxe Gus
+
+> Canapé Gus en cuir Massivo : 3 places avec 2 relax électriques, plus un 2 places fixe. Fauteuil relax en option. Venez nous voir chez FONY, près de Binche.
 
 Les canapés Gus et le fauteuil sont en cuir Massivo. Le fauteuil relax et le 2 places relax visibles sur les photos sont en option. L’ensemble comprend le 2 places fixe, sans fauteuil.
 

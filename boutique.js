@@ -412,8 +412,10 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
         if (source.credit) img.title = source.credit;
         cadre.append(img);
         if (!petite && (source.credit || vueModele || autreFinition)) {
-          const credit = [autreFinition && "Modèle présenté en " + autreFinition.finition + ".",
-            source.credit, autreFinition ? "Finition choisie non illustrée." : vueModele && "Visuel du modèle : la finition illustrée peut différer de votre choix."].filter(Boolean).join(" ");
+          const precision = autreFinition ? "Finition choisie non illustrée." : vueModele && "Visuel du modèle : la finition illustrée peut différer de votre choix.";
+          const mention = precision && source.credit && !/[.!?…]\s*$/.test(source.credit)
+            ? source.credit.trimEnd() + "." : source.credit;
+          const credit = [autreFinition && "Modèle présenté en " + autreFinition.finition + ".", mention, precision].filter(Boolean).join(" ");
           cadre.append(element("small", "fiche-credit", credit));
         }
       }
@@ -1276,7 +1278,11 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       "Matières proposées · " + (Array.isArray(p.matiere) ? p.matiere.join(", ") : p.matiere)));
     const label = element("label", "fiche-champ", estChaise(p) ? "Finition et version" : "Configuration"), select = element("select");
     select.id = "variante-fiche";
-    for (const v of variantes) select.add(new Option(v.libelleChoix, v.cle));
+    // Quand seule la taille change, la mettre en premier pour les petits écrans.
+    const parTaille = variantes.length > 1 && variantes.every(v => v.dimensions &&
+      v.finition === variantes[0].finition && (v.prixSelection || v.prixProgramme)) &&
+      new Set(variantes.map(v => v.dimensions)).size === variantes.length;
+    for (const v of variantes) select.add(new Option(parTaille ? v.dimensions : v.libelleChoix, v.cle));
     select.value = choix.cle; label.append(select);
     const prix = element("p", "fiche-prix"), ref = element("p", "fiche-reference");
     const livraisonPerfecta = p.marque === "Perfecta" && window.contactFony?.livraisonPerfecta?.trim();
@@ -1323,24 +1329,25 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
       prix.textContent = prixDuJour(choixOuvert) == null ? "" : (choixOuvert.offre ? "" : "Prix normal · ") + tarif(p, choixOuvert);
       prix.hidden = !prix.textContent;
       explication.hidden = prixDuJour(choixOuvert) != null;
-      const info = choixOuvert.prixSelection;
+      let info = choixOuvert.prixSelection || choixOuvert.prixProgramme;
       if (!info) return;
       if (info.fin) {
         const maintenant = new Date();
         const date = jourBelge.format(maintenant);
-        if (date > info.fin) return;
+        if (date > info.fin && !info.apres) return;
         // Seul le panneau qui présente une offre datée doit se relire à minuit.
         const heure = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Brussels",
           hourCycle:"h23", hour:"2-digit", minute:"2-digit", second:"2-digit"});
         const [h,m,s] = heure.format(maintenant).split(":").map(Number);
-        rappelSelection = window.setTimeout?.(() => {
+        if (date <= info.fin) rappelSelection = window.setTimeout?.(() => {
           if (fiche.open && rafraichirFiche === actualiserPrix) actualiserPrix();
         }, (86400 - h*3600 - m*60 - s)*1000 - maintenant.getMilliseconds() + 50);
         if (date < info.annonce) return;
+        if (date > info.fin) info = {...info.apres, description:info.description, precision:info.precision};
       }
       prix.hidden = false;
-      prix.dataset.tarifSelection = info.petitPrix ? "petit" : "janvier";
-      prix.append(element("span", "prix-libelle", info.libelle));
+      prix.dataset.tarifSelection = info.petitPrix ? "petit" : info.libelle ? "janvier" : "simple";
+      if (info.libelle) prix.append(element("span", "prix-libelle", info.libelle));
       if (info.avant) prix.append(element("s", "", info.avant), " ");
       prix.append(element("strong", "", info.valeur));
       if (info.periode) prix.append(element("span", "prix-validite", info.periode));
@@ -1908,7 +1915,7 @@ globalThis.creerBibliothequeCatalogue = (manifest, recevoirIndex, fetcher = (...
   window.addEventListener("pageshow", e => {
     if (e.persisted) {
       actualiserSelectionEnregistree();
-      if (fiche.open && choixOuvert?.prixSelection?.fin) rafraichirFiche();
+      if (fiche.open && (choixOuvert?.prixSelection?.fin || choixOuvert?.prixProgramme)) rafraichirFiche();
     }
   });
   document.addEventListener("fony:ouvrir-selection", e => {

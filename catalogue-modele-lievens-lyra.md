@@ -1,5 +1,7 @@
 # Lievens Lyra
 
+> Table fixe Lievens Lyra au plateau en forme de bateau, en céramique ou en frêne, longue de 220 ou 260 cm. Venez avec vos mesures chez FONY, près de Binche.
+
 Table fixe au plateau en forme de bateau et au piètement en frêne. Le plateau existe en céramique de 12 mm ou en frêne de 40 mm.
 
 ## Configurations et dimensions

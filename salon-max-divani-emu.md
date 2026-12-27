@@ -1,6 +1,6 @@
-# Max Divani Emu, canapé à appuie-têtes réglables — Fony Meubles
+# Canapé d’angle cuir Max Divani Emu avec ou sans relax | FONY
 
-> Canapé Max Divani Emu : appuie-têtes réglables, en angle ou en 2 et 3 places, relax électrique en option, cuir ou tissu. À voir au magasin près de Binche.
+> Canapé d’angle Emu de Max Divani, cuir ou tissu, relax électrique en option. Existe en 2 et 3 places. Fabriqué en Italie. À voir au magasin près de Binche.
 
 Adresse de la page : https://fony.be/salon-max-divani-emu
 
@@ -10,9 +10,9 @@ Max Divani
 
 1 / 2 photos
 
-# Max Divani Emu
+# Canapé d’angle Emu de Max Divani
 
-Canapé d’angle et canapé relax
+Cuir ou tissu, avec ou sans relax électrique
 
 **Offre · 2–31 janvier 2027**
 

@@ -1,4 +1,6 @@
-# Confortluxe Maré
+# Salon en cuir Confortluxe Maré
+
+> Salon Maré en cuir noir, taupe ou beige, avec un 3 places à 2 relax électriques et un 2 places fixe. Venez choisir votre teinte chez FONY, près de Binche.
 
 Le salon Maré existe en cuir noir, taupe ou beige. Les photos montrent le 3 places à deux relax électriques et le 2 places fixe.
 

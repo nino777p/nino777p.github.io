@@ -1,4 +1,6 @@
-# Lievens Table Linéa
+# Table Linéa extensible en céramique
+
+> Table Linéa extensible de 2 à 3 mètres grâce à deux allonges de 50 cm, plateau en céramique et pied en X. Venez avec vos mesures chez FONY, près de Binche.
 
 Les deux allonges de 50 cm prolongent le veinage du plateau en forme de bateau. Les visuels illustrent une partie des finitions disponibles.
 

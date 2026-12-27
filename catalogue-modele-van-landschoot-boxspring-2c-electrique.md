@@ -1,6 +1,6 @@
-# Boxspring 2C électrique de Van Landschoot
+# Boxspring électrique 2C de Van Landschoot
 
-> Boxspring 2C électrique de Van Landschoot avec sommier réglable, matelas et tête de lit. Choisissez un couchage de 140, 160 ou 180 cm chez FONY Meubles.
+> Boxspring électrique 2C de Van Landschoot en 140, 160 ou 180 cm, avec sommier réglable, matelas et tête de lit. Venez nous voir chez FONY, près de Binche.
 
 Le boxspring 2C électrique de Van Landschoot comprend un sommier réglable, le matelas et la tête de lit. Le couchage existe en 140, 160 ou 180 cm de large. Le modèle Egor, photographié à plat, sert uniquement d’illustration.
 

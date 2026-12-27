@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fony.be/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://fony.be/catalogue</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://fony.be/catalogue</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://fony.be/chambre</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://fony.be/confidentialite</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://fony.be/conseils</loc><lastmod>2026-12-15</lastmod></url>
@@ -29,7 +29,7 @@
   <url><loc>https://fony.be/salon-max-divani-coffee</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/salon-max-divani-curry</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/salon-max-divani-dana</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://fony.be/salon-max-divani-emu</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://fony.be/salon-max-divani-emu</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://fony.be/salon-max-divani-gala</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/salon-max-divani-kuma</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/salon-max-divani-nest</loc><lastmod>2026-12-27</lastmod></url>
@@ -48,8 +48,8 @@
   <url><loc>https://fony.be/tables-akante-ontario</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/tables-akante-phoenix</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/tables-akante-vancouver</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://fony.be/salon-canapes-relax-electriques</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://fony.be/salon-canapes-angle</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://fony.be/salon-canapes-relax-electriques</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://fony.be/salon-canapes-angle</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://fony.be/salon-canapes-cuir-italiens</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://fony.be/salon-nicoletti</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://fony.be/tables-extensibles-ceramique</loc><lastmod>2026-12-15</lastmod></url>
@@ -152,15 +152,16 @@
 <url><loc>https://fony.be/catalogue-modele-maxfurn-bar-bologna</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-maxfurn-bar-dex</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-maxfurn-bar-jamaica</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-salon-alma</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-perfecta-vienna</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-perfecta-sunny</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-perfecta-bar-claudio</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-lievens-lyra</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-lievens-colargo</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-confortluxe-gus</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-confortluxe-mare</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-lievens-lyra</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-lievens-colargo</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-confortluxe-gus</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-confortluxe-mare</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-fixe</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fony.be/catalogue-modele-van-landschoot-boxspring-2c-electrique</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-confortluxe-calpe</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-confortluxe-gus-lift</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fony.be/catalogue-modele-lievens-solara</loc><lastmod>2026-12-27</lastmod></url>

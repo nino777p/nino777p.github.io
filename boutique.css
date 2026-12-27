@@ -630,6 +630,8 @@ body:not([data-vue="catalogue"])[data-vue] .carte-exception { display: none; }
 [data-tarif-selection] .prix-precision {color:#62554a;font-weight:400}
 [data-tarif-selection] .prix-livraison {color:#254e3d;font-weight:650}
 [data-tarif-selection="petit"] :is(.prix-libelle,strong) {color:#254e3d}
+[data-tarif-selection="simple"] :is(.prix-libelle,strong) {color:var(--nuit,#2b241f)}
+[data-tarif-selection] [hidden],.prix-version[data-prix-differe][hidden] {display:none}
 @media (max-width:680px){
   .prix-version[data-prix-janvier] {grid-template-columns:1fr;padding:1rem 1.125rem;gap:.55rem}
   .fiche-statique:has([data-prix-janvier]) .photos-techniques {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:1rem 0}

@@ -1,6 +1,6 @@
 # Boxspring 2C fixe de Van Landschoot
 
-> Le boxspring 2C fixe de Van Landschoot comprend le matelas et la tête de lit. Choisissez un couchage de 140, 160 ou 180 cm chez FONY à Leval-Trahegnies.
+> Boxspring 2C fixe de Van Landschoot en 140 × 200, 160 × 200 ou 180 × 200 cm, avec matelas et tête de lit. Venez nous voir chez FONY à Leval-Trahegnies.
 
 Le boxspring 2C fixe de Van Landschoot comprend le sommier, le matelas et la tête de lit. Choisissez une largeur de couchage de 140, 160 ou 180 cm. La tête de lit Jorn sur la photo est présentée à titre indicatif.
 
