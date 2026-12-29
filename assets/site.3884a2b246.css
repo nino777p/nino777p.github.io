@@ -906,6 +906,20 @@ html[data-page^="conseils-"] main section[id]{scroll-margin-top:72px}
 .tete-acces-horaires div{display:flex;gap:6px}
 .tete-acces-horaires dt{font-weight:650}
 .tete-acces-horaires dd{margin:0;color:var(--encre-2)}
+.tete-vue{margin:26px 0 24px}
+.tete-vue picture{display:block}
+.tete-vue img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.tete-vue figcaption{margin-top:14px}
+.tete-vue figcaption span{display:block}
+.tete-vue-titre{font-family:var(--serif);font-size:22px;line-height:1.2;font-weight:var(--serif-graisse);font-variation-settings:var(--serif-reglages);letter-spacing:var(--serif-esp);color:var(--encre)}
+.tete-vue-texte{margin-top:2px;font-size:var(--t-petit);color:var(--encre-2)}
+@media (min-width:961px){
+.tete-page--vue .conteneur{display:grid;grid-template-columns:minmax(0,640px) min(496px,42%);grid-template-rows:repeat(6,auto) 1fr;column-gap:40px;justify-content:space-between}
+.tete-page--vue .conteneur>*{grid-column:1;justify-self:start}
+.tete-page--vue .conteneur>.ariane{grid-column:1/-1;grid-row:1}
+.tete-page--vue .conteneur>.tete-vue{grid-column:2;grid-row:2/-1;justify-self:stretch;align-self:start;margin:0}
+.tete-page--vue .tete-vue img{aspect-ratio:3/2}
+}
 .ariane--clair ol{color:var(--encre-2)}
 .ariane--clair li+li::before{color:var(--trait-2)}
 .ariane--clair a{color:var(--encre);text-decoration-color:var(--trait-2)}

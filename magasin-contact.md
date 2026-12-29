@@ -23,6 +23,10 @@ Mar.–sam.
 Dim.
 :   Fermé habituellement. Fermetures exceptionnelles les 25 décembre 2026 et 1er janvier 2027. Ouvert tous les dimanches de janvier 2027 de 10 h 30 à 18 h 30.
 
+ (Photo : Façade du magasin Fony Meubles à Leval-Trahegnies : bardage clair, enseigne, grandes vitrines et parking devant l’entrée.)
+
+Deux niveaux d’exposition : rez-de-chaussée et étage.
+
 FONY vous accompagne dans le choix de votre mobilier et l’aménagement de votre intérieur. Retrouvez-nous à Leval-Trahegnies, entre Binche et La Louvière.
 
 [Mon projet](https://fony.be/magasin-contact#visite) [Écrire sur WhatsApp](https://wa.me/3264460772?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20renseignement.) [Appeler](tel:+3264460772)
