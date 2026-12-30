@@ -24,7 +24,7 @@ window.tarifsFiche = [
       "name": "Salon Alma · Canapé d’angle en tissu avec méridienne et un relax électrique. · 278 × 164 cm",
       "url": "https://fony.be/catalogue-modele-salon-alma?variante=meridienne-278-164#prix-meridienne-278-164",
       "description": "Canapé d’angle Alma en tissu, 278 ou 293 × 164 cm, avec méridienne à gauche ou à droite et un relax électrique. Venez nous voir chez FONY, près de Binche. La photo montre la version de 293 cm, relax ouvert.",
-      "image": "https://fony.be/assets/catalogue-vignettes/43809313a47b88e3819f-1400.webp",
+      "image": "https://fony.be/assets/catalogue-vignettes/e6445d6334a53db77db2-1400.webp",
       "offers": {
         "@type": "Offer",
         "price": 1590,
