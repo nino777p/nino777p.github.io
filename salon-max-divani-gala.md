@@ -59,6 +59,7 @@ Largeurs
 | --- | --- |
 | Fauteuil | 125 cm |
 | Canapé deux places | 252 cm |
+| Canapé deux places, un côté ouvert | 278 cm |
 | Canapé avec chaise longue | 292 cm |
 | Trois places avec chaise longue | 299 cm |
 | Angle | 378 cm |
@@ -95,6 +96,7 @@ Options
 
 |  |  |
 | --- | --- |
+| Cuirs au choix | Butterfly, Soave ou Satin |
 | Détail d’accoudoir | En cuir, six coloris |
 | Coutures | Contrastées, en option |
 
@@ -127,6 +129,7 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Canapé avec chaise longue · L 292 × P 160 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=canape-avec-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/gala-canape-avec-chaise-longue.png)
 - Fauteuil · L 125 × P 105 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/gala-fauteuil.png)
 - Canapé deux places · L 252 × P 105 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=canape-deux-places) · [Dessin coté](https://fony.be/assets/plans-salons/gala-canape-deux-places.png)
+- Canapé deux places, un côté ouvert · L 278 × P 105 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=canape-deux-places-un-cote-ouvert) · [Dessin coté](https://fony.be/assets/plans-salons/gala-canape-deux-places-un-cote-ouvert.png)
 - Trois places avec chaise longue · L 299 × P 160 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=trois-places-avec-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/gala-trois-places-avec-chaise-longue.png)
 - Angle · L 378 × P 277 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/gala-angle.png)
 - Grand angle · L 418 × P 291 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=gala&variante=grand-angle) · [Dessin coté](https://fony.be/assets/plans-salons/gala-grand-angle.png)

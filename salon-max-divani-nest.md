@@ -51,6 +51,8 @@ Largeurs
 | Trois places avec un relax | 242 cm |
 | Trois places avec relax et chaise longue | 287 cm |
 | Angle avec un relax | 297 cm |
+| Fauteuil | 110 cm |
+| Pouf carré | 60 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
 
@@ -119,4 +121,6 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Trois places avec un relax · L 242 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=nest&variante=trois-places-avec-un-relax) · [Dessin coté](https://fony.be/assets/plans-salons/nest-trois-places-avec-un-relax.png)
 - Trois places avec relax et chaise longue · L 287 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=nest&variante=trois-places-avec-relax-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/nest-trois-places-avec-relax-et-chaise-longue.png)
 - Angle avec un relax · L 297 × P 249 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=nest&variante=angle-avec-un-relax) · [Dessin coté](https://fony.be/assets/plans-salons/nest-angle-avec-un-relax.png)
+- Fauteuil · L 110 × P 100 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=nest&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/nest-fauteuil.png)
+- Pouf carré · L 60 × P 60 × H 48 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=nest&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/nest-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=nest&variante=composition-magasin)

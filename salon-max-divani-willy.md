@@ -53,6 +53,8 @@ Largeurs
 | Trois places avec deux relax | 232 cm |
 | Trois places avec relax et chaise longue | 268 cm |
 | Angle avec relax | 358 cm |
+| Fauteuil | 112 cm |
+| Pouf carré | 60 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
 
@@ -86,7 +88,7 @@ Fonctions et options
 |  |  |
 | --- | --- |
 | Relax | Électrique, à boutons |
-| Appuie-têtes | Réglables à la main |
+| Appuie-têtes | Réglables à la main, selon la composition |
 | Option | Coutures contrastées |
 
 ## Avant de choisir Willy.
@@ -121,4 +123,6 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Trois places avec deux relax · L 232 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=willy&variante=trois-places-avec-deux-relax) · [Dessin coté](https://fony.be/assets/plans-salons/willy-trois-places-avec-deux-relax.png)
 - Trois places avec relax et chaise longue · L 268 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=willy&variante=trois-places-avec-relax-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/willy-trois-places-avec-relax-et-chaise-longue.png)
 - Angle avec relax · L 358 × P 286 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=willy&variante=angle-avec-relax) · [Dessin coté](https://fony.be/assets/plans-salons/willy-angle-avec-relax.png)
+- Fauteuil · L 112 × P 101 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=willy&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/willy-fauteuil.png)
+- Pouf carré · L 60 × P 60 × H 48 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=willy&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/willy-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=willy&variante=composition-magasin)

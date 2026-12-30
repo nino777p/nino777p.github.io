@@ -64,7 +64,10 @@ Largeur × profondeur
 | Trois places avec relax et chaise longue | 305 cm |
 | Composition d’angle avec relax | 370 × 230 cm |
 | Composition d’angle avec relax | 370 × 260 cm |
+| Composition d’angle avec relax | 316 × 316 cm |
 | Composition d’angle | 439 × 224 cm |
+| Fauteuil | 120 × 117 cm |
+| Pouf carré | 85 × 85 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
 
@@ -91,6 +94,7 @@ Fabrication
 | Structure | Bois |
 | Assise | Ressorts ensachés, mousse polyuréthane |
 | Dossier et accoudoirs | Mousse polyuréthane |
+| Confort | Standard |
 
 Fonctions et options
 
@@ -98,7 +102,7 @@ Fonctions et options
 | --- | --- |
 | Relax | Électrique, à boutons |
 | Appuie-têtes | Réglables à la main ou électriques, selon l’élément |
-| Option | Coutures contrastées |
+| Option | Détail en cuir sur l’accoudoir |
 
 ## Avant de choisir Tata.
 
@@ -130,5 +134,8 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Composition d’angle avec relax · L 370 × P 230 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=composition-d-angle-l-370-p-230-cm) · [Dessin coté](https://fony.be/assets/plans-salons/tata-composition-d-angle-l-370-p-230-cm.png)
 - Trois places avec relax et chaise longue · L 305 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=trois-places-avec-relax-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/tata-trois-places-avec-relax-et-chaise-longue.png)
 - Composition d’angle avec relax · L 370 × P 260 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=composition-d-angle-l-370-p-260-cm) · [Dessin coté](https://fony.be/assets/plans-salons/tata-composition-d-angle-l-370-p-260-cm.png)
+- Composition d’angle avec relax · L 316 × P 316 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=composition-d-angle-avec-relax-l-316-p-316-cm) · [Dessin coté](https://fony.be/assets/plans-salons/tata-composition-d-angle-avec-relax-l-316-p-316-cm.png)
 - Composition d’angle · L 439 × P 224 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=composition-d-angle-l-439-p-224-cm) · [Dessin coté](https://fony.be/assets/plans-salons/tata-composition-d-angle-l-439-p-224-cm.png)
+- Fauteuil · L 120 × P 117 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/tata-fauteuil.png)
+- Pouf carré · L 85 × P 85 × H 45 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=tata&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/tata-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=tata&variante=composition-magasin)

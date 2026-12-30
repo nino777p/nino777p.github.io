@@ -43,7 +43,7 @@ Un salon sur pieds en bois, en trois places, deux places et fauteuil. Assise sur
 
 - **Trois éléments**  :  3 places, 2 places ou fauteuil
 - **Ressorts ensachés**  :  Confort standard ou ferme
-- **Deux relax électriques**  :  En option sur le 3 places
+- **Relax électrique**  :  En option : 3 places, 2 places, fauteuil
 
 Dimensions
 
@@ -52,6 +52,9 @@ Dimensions
 | Hauteur | 100 cm |
 | Profondeur | 95 cm |
 | Hauteur d’assise | 47 cm |
+| Profondeur d’assise | 48 cm |
+| Largeur d’accoudoir | 26 cm |
+| Hauteur d’accoudoir | 56 cm |
 | Profondeur relax ouvert | 153 cm |
 
 Largeurs
@@ -60,6 +63,8 @@ Largeurs
 | --- | --- |
 | Trois places | 204 cm |
 | Deux places | 172 cm |
+| Fauteuil | 112 cm |
+| Pouf carré | 60 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
 
@@ -86,20 +91,21 @@ Fabrication
 | Structure | Bois |
 | Assise | Ressorts ensachés, mousse polyuréthane, confort standard ou ferme |
 | Dossier | Flocons de polyester |
-| Pieds | Bois |
+| Pieds | Bois, hauteur 4 cm, sept finitions |
 
 Fonctions et options
 
 |  |  |
 | --- | --- |
-| Relax | Électrique, à boutons ; deux relax en option sur le trois places |
+| Relax | Électrique, à boutons ; en option sur le trois places, le deux places et le fauteuil |
+| Appuie-têtes | Réglables à la main ou électriques, en option sur les places relax |
 | Option | Coutures contrastées |
 
 ## Avant de choisir Osaka.
 
 ### Peut-on avoir un relax sur Osaka ?
 
-Oui : le trois places peut recevoir deux relax électriques. Relax ouvert, il mesure 153 cm de profondeur, contre 95 cm refermé.
+Oui : le trois places et le deux places peuvent recevoir deux relax électriques, le fauteuil un. Relax ouvert, la profondeur passe de 95 à 153 cm.
 
 ## On en parle quand vous voulez.
 
@@ -126,3 +132,5 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Trois places · largeur 204 cm · L 204 × P 95 × H 100 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=osaka&variante=trois-places-largeur-204-cm)
 - Chaise longue, accoudoir à gauche sur le plan · L 102 × P 159 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=osaka&variante=chaise-longue-accoudoir-a-gauche-sur-le-plan) · [Dessin coté](https://fony.be/assets/plans-salons/osaka-chaise-longue-accoudoir-a-gauche-sur-le-plan.png)
 - Chaise longue, accoudoir à droite sur le plan · L 102 × P 159 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=osaka&variante=chaise-longue-accoudoir-a-droite-sur-le-plan) · [Dessin coté](https://fony.be/assets/plans-salons/osaka-chaise-longue-accoudoir-a-droite-sur-le-plan.png)
+- Fauteuil · L 112 × P 95 × H 100 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=osaka&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/osaka-fauteuil.png)
+- Pouf carré · L 60 × P 60 × H 45 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=osaka&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/osaka-pouf-carre.png)

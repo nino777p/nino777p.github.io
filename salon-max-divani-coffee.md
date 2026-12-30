@@ -46,15 +46,16 @@ Dimensions
 | Hauteur | 88 cm |
 | Profondeur | 112 cm |
 
-Largeurs
+Largeur × profondeur
 
 |  |  |
 | --- | --- |
-| Deux places | 216 cm |
-| Trois places | 236 cm |
+| Deux places | 216 × 112 cm |
+| Trois places | 236 × 112 cm |
 | Trois places avec chaise longue | 322 cm |
-| Angle | 316 cm |
-| Pouf carré | 112 cm |
+| Angle | 316 × 316 cm |
+| Angle avec méridienne | 316 × 229 cm |
+| Pouf carré | 112 × 112 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres.
 
@@ -122,5 +123,6 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Deux places · L 216 × P 112 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=coffee&variante=deux-places) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-deux-places.png)
 - Trois places avec chaise longue · L 322 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=coffee&variante=trois-places-avec-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-trois-places-avec-chaise-longue.png)
 - Angle · L 316 × P 316 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=coffee&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-angle.png)
+- Angle avec méridienne · L 316 × P 229 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=coffee&variante=angle-avec-meridienne) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-angle-avec-meridienne.png)
 - Pouf carré · L 112 × P 112 × H 44 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=coffee&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/coffee-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=coffee&variante=composition-magasin)

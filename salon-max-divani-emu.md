@@ -65,8 +65,10 @@ Largeurs
 | Deux places avec deux relax | 204 cm |
 | Trois places avec deux relax | 234 cm |
 | Trois places avec chaise longue | 291 cm |
+| Trois places avec relax et chaise longue | 295 cm |
 | Angle | 285 cm |
 | Angle avec un relax | 295 cm |
+| Angle avec deux relax | 312 cm |
 | Pouf carré | 80 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
@@ -130,7 +132,9 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Deux places avec deux relax · L 204 × P 109 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=deux-places-avec-deux-relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-deux-places-avec-deux-relax.png)
 - Trois places avec deux relax · L 234 × P 109 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=trois-places-avec-deux-relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-trois-places-avec-deux-relax.png)
 - Trois places avec chaise longue · L 291 × P 171 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=trois-places-avec-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/emu-trois-places-avec-chaise-longue.png)
+- Trois places avec relax et chaise longue · L 295 × P 171 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=trois-places-avec-relax-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/emu-trois-places-avec-relax-et-chaise-longue.png)
 - Angle · L 285 × P 238 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=angle) · [Dessin coté](https://fony.be/assets/plans-salons/emu-angle.png)
 - Angle avec un relax · L 295 × P 238 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=angle-avec-un-relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-angle-avec-un-relax.png)
+- Angle avec deux relax · L 312 × P 251 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=angle-avec-deux-relax) · [Dessin coté](https://fony.be/assets/plans-salons/emu-angle-avec-deux-relax.png)
 - Pouf carré · L 80 × P 80 × H 47 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=emu&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/emu-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=emu&variante=composition-magasin)

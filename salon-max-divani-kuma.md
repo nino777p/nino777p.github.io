@@ -53,6 +53,8 @@ Largeurs
 | Deux places et chaise longue | 227 cm |
 | Trois places avec relax et chaise longue | 277 cm |
 | Angle avec deux relax | 362 cm |
+| Fauteuil | 113 cm |
+| Pouf carré | 60 cm |
 
 D’après la fiche du fabricant. Dimensions en centimètres, relax fermé, sauf mention.
 
@@ -87,7 +89,7 @@ Fonctions et options
 |  |  |
 | --- | --- |
 | Relax | Électrique, à boutons |
-| Appui-tête | Électrique |
+| Appui-tête | Électrique, selon la composition |
 | Option | Coutures contrastées |
 
 ## Avant de choisir Kuma.
@@ -122,4 +124,6 @@ Magasin : Fony Meubles, Route de Charleroi 160/1, 7134 Leval-Trahegnies (entre B
 - Deux places et chaise longue · L 227 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=kuma&variante=deux-places-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-deux-places-et-chaise-longue.png)
 - Trois places avec relax et chaise longue · L 277 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=kuma&variante=trois-places-avec-relax-et-chaise-longue) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-trois-places-avec-relax-et-chaise-longue.png)
 - Angle avec deux relax · L 362 × P 289 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=kuma&variante=angle-avec-deux-relax) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-angle-avec-deux-relax.png)
+- Fauteuil · L 113 × P 98 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=kuma&variante=fauteuil) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-fauteuil.png)
+- Pouf carré · L 60 × P 60 × H 48 cm · [Choisir pour ma sélection](https://fony.be/catalogue#produit=kuma&variante=pouf-carre) · [Dessin coté](https://fony.be/assets/plans-salons/kuma-pouf-carre.png)
 - [Demander une autre composition en magasin](https://fony.be/catalogue#produit=kuma&variante=composition-magasin)
