@@ -10175,5 +10175,817 @@
    1171
   ],
   "og": "fony-facade-leval-trahegnies-og.jpg"
+ },
+ "piece-canape-rouille": {
+  "id": "piece-canape-rouille",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Canapé d’angle rouille",
+  "source": "piece-canape-rouille.jpg",
+  "w": 2016,
+  "h": 1134,
+  "files": {
+   "600": "piece-canape-rouille-600.webp",
+   "900": "piece-canape-rouille-900.webp",
+   "1400": "piece-canape-rouille-1400.webp",
+   "2000": "piece-canape-rouille-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-canape-rouille-600.avif",
+   "900": "piece-canape-rouille-900.avif",
+   "1100": "piece-canape-rouille-1100.avif",
+   "1400": "piece-canape-rouille-1400.avif",
+   "2000": "piece-canape-rouille-2000.avif"
+  },
+  "ratio": [
+   2016,
+   1134
+  ]
+ },
+ "piece-canape-ocre": {
+  "id": "piece-canape-ocre",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Canapé d’angle ocre",
+  "source": "piece-canape-ocre.jpg",
+  "w": 1814,
+  "h": 1020,
+  "files": {
+   "600": "piece-canape-ocre-600.webp",
+   "900": "piece-canape-ocre-900.webp",
+   "1400": "piece-canape-ocre-1400.webp",
+   "1814": "piece-canape-ocre-1814.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-canape-ocre-600.avif",
+   "900": "piece-canape-ocre-900.avif",
+   "1100": "piece-canape-ocre-1100.avif",
+   "1400": "piece-canape-ocre-1400.avif",
+   "1814": "piece-canape-ocre-1814.avif"
+  },
+  "ratio": [
+   1814,
+   1020
+  ]
+ },
+ "piece-table-mike": {
+  "id": "piece-table-mike",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon Mike",
+  "source": "piece-table-mike.jpg",
+  "w": 1875,
+  "h": 1055,
+  "files": {
+   "600": "piece-table-mike-600.webp",
+   "900": "piece-table-mike-900.webp",
+   "1400": "piece-table-mike-1400.webp",
+   "1875": "piece-table-mike-1875.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-mike-600.avif",
+   "900": "piece-table-mike-900.avif",
+   "1100": "piece-table-mike-1100.avif",
+   "1400": "piece-table-mike-1400.avif",
+   "1875": "piece-table-mike-1875.avif"
+  },
+  "ratio": [
+   1875,
+   1055
+  ]
+ },
+ "piece-meuble-manguier": {
+  "id": "piece-meuble-manguier",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble en manguier",
+  "source": "piece-meuble-manguier.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-meuble-manguier-600.webp",
+   "900": "piece-meuble-manguier-900.webp",
+   "1400": "piece-meuble-manguier-1400.webp",
+   "1920": "piece-meuble-manguier-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-meuble-manguier-600.avif",
+   "900": "piece-meuble-manguier-900.avif",
+   "1100": "piece-meuble-manguier-1100.avif",
+   "1400": "piece-meuble-manguier-1400.avif",
+   "1920": "piece-meuble-manguier-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-bar-a-vin-manguier": {
+  "id": "piece-bar-a-vin-manguier",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Bar à vin en manguier",
+  "source": "piece-bar-a-vin-manguier.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-bar-a-vin-manguier-600.webp",
+   "900": "piece-bar-a-vin-manguier-900.webp",
+   "1400": "piece-bar-a-vin-manguier-1400.webp",
+   "1920": "piece-bar-a-vin-manguier-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-bar-a-vin-manguier-600.avif",
+   "900": "piece-bar-a-vin-manguier-900.avif",
+   "1100": "piece-bar-a-vin-manguier-1100.avif",
+   "1400": "piece-bar-a-vin-manguier-1400.avif",
+   "1920": "piece-bar-a-vin-manguier-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-rimini": {
+  "id": "piece-rimini",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble TV Rimini",
+  "source": "piece-rimini.jpg",
+  "w": 2016,
+  "h": 1134,
+  "files": {
+   "600": "piece-rimini-600.webp",
+   "900": "piece-rimini-900.webp",
+   "1400": "piece-rimini-1400.webp",
+   "2000": "piece-rimini-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-rimini-600.avif",
+   "900": "piece-rimini-900.avif",
+   "1100": "piece-rimini-1100.avif",
+   "1400": "piece-rimini-1400.avif",
+   "2000": "piece-rimini-2000.avif"
+  },
+  "ratio": [
+   2016,
+   1134
+  ]
+ },
+ "piece-table-carree": {
+  "id": "piece-table-carree",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon carrée",
+  "source": "piece-table-carree.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-carree-600.webp",
+   "900": "piece-table-carree-900.webp",
+   "1400": "piece-table-carree-1400.webp",
+   "1920": "piece-table-carree-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-carree-600.avif",
+   "900": "piece-table-carree-900.avif",
+   "1100": "piece-table-carree-1100.avif",
+   "1400": "piece-table-carree-1400.avif",
+   "1920": "piece-table-carree-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-ensemble-beton": {
+  "id": "piece-ensemble-beton",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Ensemble 3 pièces, décor béton",
+  "source": "piece-ensemble-beton.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-ensemble-beton-600.webp",
+   "900": "piece-ensemble-beton-900.webp",
+   "1400": "piece-ensemble-beton-1400.webp",
+   "1920": "piece-ensemble-beton-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-ensemble-beton-600.avif",
+   "900": "piece-ensemble-beton-900.avif",
+   "1100": "piece-ensemble-beton-1100.avif",
+   "1400": "piece-ensemble-beton-1400.avif",
+   "1920": "piece-ensemble-beton-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-bois-clair": {
+  "id": "piece-table-bois-clair",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon, décor bois clair",
+  "source": "piece-table-bois-clair.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-bois-clair-600.webp",
+   "900": "piece-table-bois-clair-900.webp",
+   "1400": "piece-table-bois-clair-1400.webp",
+   "1920": "piece-table-bois-clair-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-bois-clair-600.avif",
+   "900": "piece-table-bois-clair-900.avif",
+   "1100": "piece-table-bois-clair-1100.avif",
+   "1400": "piece-table-bois-clair-1400.avif",
+   "1920": "piece-table-bois-clair-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-fauteuil-pivotant": {
+  "id": "piece-fauteuil-pivotant",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil pivotant",
+  "source": "piece-fauteuil-pivotant.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-fauteuil-pivotant-600.webp",
+   "900": "piece-fauteuil-pivotant-900.webp",
+   "1400": "piece-fauteuil-pivotant-1400.webp",
+   "1920": "piece-fauteuil-pivotant-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-fauteuil-pivotant-600.avif",
+   "900": "piece-fauteuil-pivotant-900.avif",
+   "1100": "piece-fauteuil-pivotant-1100.avif",
+   "1400": "piece-fauteuil-pivotant-1400.avif",
+   "1920": "piece-fauteuil-pivotant-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-meuble-tv-125": {
+  "id": "piece-meuble-tv-125",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble TV, décor bois",
+  "source": "piece-meuble-tv-125.jpg",
+  "w": 1512,
+  "h": 850,
+  "files": {
+   "600": "piece-meuble-tv-125-600.webp",
+   "900": "piece-meuble-tv-125-900.webp",
+   "1400": "piece-meuble-tv-125-1400.webp",
+   "1512": "piece-meuble-tv-125-1512.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-meuble-tv-125-600.avif",
+   "900": "piece-meuble-tv-125-900.avif",
+   "1100": "piece-meuble-tv-125-1100.avif",
+   "1400": "piece-meuble-tv-125-1400.avif",
+   "1512": "piece-meuble-tv-125-1512.avif"
+  },
+  "ratio": [
+   1512,
+   850
+  ]
+ },
+ "piece-console-manguier": {
+  "id": "piece-console-manguier",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Console en manguier recyclé",
+  "source": "piece-console-manguier.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-console-manguier-600.webp",
+   "900": "piece-console-manguier-900.webp",
+   "1400": "piece-console-manguier-1400.webp",
+   "1920": "piece-console-manguier-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-console-manguier-600.avif",
+   "900": "piece-console-manguier-900.avif",
+   "1100": "piece-console-manguier-1100.avif",
+   "1400": "piece-console-manguier-1400.avif",
+   "1920": "piece-console-manguier-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-meuble-bar": {
+  "id": "piece-meuble-bar",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble bar, décor bois et noir",
+  "source": "piece-meuble-bar.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-meuble-bar-600.webp",
+   "900": "piece-meuble-bar-900.webp",
+   "1400": "piece-meuble-bar-1400.webp",
+   "1920": "piece-meuble-bar-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-meuble-bar-600.avif",
+   "900": "piece-meuble-bar-900.avif",
+   "1100": "piece-meuble-bar-1100.avif",
+   "1400": "piece-meuble-bar-1400.avif",
+   "1920": "piece-meuble-bar-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-tyler": {
+  "id": "piece-tyler",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble bar Tyler",
+  "source": "piece-tyler.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-tyler-600.webp",
+   "900": "piece-tyler-900.webp",
+   "1400": "piece-tyler-1400.webp",
+   "1920": "piece-tyler-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-tyler-600.avif",
+   "900": "piece-tyler-900.avif",
+   "1100": "piece-tyler-1100.avif",
+   "1400": "piece-tyler-1400.avif",
+   "1920": "piece-tyler-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaises-pivotantes": {
+  "id": "piece-chaises-pivotantes",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Chaise pivotante",
+  "source": "piece-chaises-pivotantes.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaises-pivotantes-600.webp",
+   "900": "piece-chaises-pivotantes-900.webp",
+   "1400": "piece-chaises-pivotantes-1400.webp",
+   "1920": "piece-chaises-pivotantes-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaises-pivotantes-600.avif",
+   "900": "piece-chaises-pivotantes-900.avif",
+   "1100": "piece-chaises-pivotantes-1100.avif",
+   "1400": "piece-chaises-pivotantes-1400.avif",
+   "1920": "piece-chaises-pivotantes-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-etagere-manguier": {
+  "id": "piece-etagere-manguier",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Étagère Raja",
+  "source": "piece-etagere-manguier.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-etagere-manguier-600.webp",
+   "900": "piece-etagere-manguier-900.webp",
+   "1400": "piece-etagere-manguier-1400.webp",
+   "1920": "piece-etagere-manguier-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-etagere-manguier-600.avif",
+   "900": "piece-etagere-manguier-900.avif",
+   "1100": "piece-etagere-manguier-1100.avif",
+   "1400": "piece-etagere-manguier-1400.avif",
+   "1920": "piece-etagere-manguier-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-othello": {
+  "id": "piece-othello",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table Othello",
+  "source": "piece-othello.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-othello-600.webp",
+   "900": "piece-othello-900.webp",
+   "1400": "piece-othello-1400.webp",
+   "1920": "piece-othello-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-othello-600.avif",
+   "900": "piece-othello-900.avif",
+   "1100": "piece-othello-1100.avif",
+   "1400": "piece-othello-1400.avif",
+   "1920": "piece-othello-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-ravello": {
+  "id": "piece-ravello",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon d’angle Ravello",
+  "source": "piece-ravello.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-ravello-600.webp",
+   "900": "piece-ravello-900.webp",
+   "1400": "piece-ravello-1400.webp",
+   "1920": "piece-ravello-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-ravello-600.avif",
+   "900": "piece-ravello-900.avif",
+   "1100": "piece-ravello-1100.avif",
+   "1400": "piece-ravello-1400.avif",
+   "1920": "piece-ravello-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-salon-3-2-relax": {
+  "id": "piece-salon-3-2-relax",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon 3 + 2 places relax",
+  "source": "piece-salon-3-2-relax.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-salon-3-2-relax-600.webp",
+   "900": "piece-salon-3-2-relax-900.webp",
+   "1400": "piece-salon-3-2-relax-1400.webp",
+   "1920": "piece-salon-3-2-relax-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-salon-3-2-relax-600.avif",
+   "900": "piece-salon-3-2-relax-900.avif",
+   "1100": "piece-salon-3-2-relax-1100.avif",
+   "1400": "piece-salon-3-2-relax-1400.avif",
+   "1920": "piece-salon-3-2-relax-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-massif": {
+  "id": "piece-table-massif",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon en bois massif",
+  "source": "piece-table-massif.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-massif-600.webp",
+   "900": "piece-table-massif-900.webp",
+   "1400": "piece-table-massif-1400.webp",
+   "1920": "piece-table-massif-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-massif-600.avif",
+   "900": "piece-table-massif-900.avif",
+   "1100": "piece-table-massif-1100.avif",
+   "1400": "piece-table-massif-1400.avif",
+   "1920": "piece-table-massif-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-ceramique": {
+  "id": "piece-table-ceramique",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table extensible en céramique",
+  "source": "piece-table-ceramique.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-ceramique-600.webp",
+   "900": "piece-table-ceramique-900.webp",
+   "1400": "piece-table-ceramique-1400.webp",
+   "1920": "piece-table-ceramique-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-ceramique-600.avif",
+   "900": "piece-table-ceramique-900.avif",
+   "1100": "piece-table-ceramique-1100.avif",
+   "1400": "piece-table-ceramique-1400.avif",
+   "1920": "piece-table-ceramique-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaise-deperlante": {
+  "id": "piece-chaise-deperlante",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 4 chaises en tissu déperlant",
+  "source": "piece-chaise-deperlante.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-deperlante-600.webp",
+   "900": "piece-chaise-deperlante-900.webp",
+   "1400": "piece-chaise-deperlante-1400.webp",
+   "1920": "piece-chaise-deperlante-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-deperlante-600.avif",
+   "900": "piece-chaise-deperlante-900.avif",
+   "1100": "piece-chaise-deperlante-1100.avif",
+   "1400": "piece-chaise-deperlante-1400.avif",
+   "1920": "piece-chaise-deperlante-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-vitrine-bruges": {
+  "id": "piece-vitrine-bruges",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Vitrine Bruges",
+  "source": "piece-vitrine-bruges.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-vitrine-bruges-600.webp",
+   "900": "piece-vitrine-bruges-900.webp",
+   "1400": "piece-vitrine-bruges-1400.webp",
+   "1920": "piece-vitrine-bruges-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-vitrine-bruges-600.avif",
+   "900": "piece-vitrine-bruges-900.avif",
+   "1100": "piece-vitrine-bruges-1100.avif",
+   "1400": "piece-vitrine-bruges-1400.avif",
+   "1920": "piece-vitrine-bruges-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-travertin": {
+  "id": "piece-table-travertin",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ronde, travertin composite",
+  "source": "piece-table-travertin.jpg",
+  "w": 2318,
+  "h": 1304,
+  "files": {
+   "600": "piece-table-travertin-600.webp",
+   "900": "piece-table-travertin-900.webp",
+   "1400": "piece-table-travertin-1400.webp",
+   "2000": "piece-table-travertin-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-travertin-600.avif",
+   "900": "piece-table-travertin-900.avif",
+   "1100": "piece-table-travertin-1100.avif",
+   "1400": "piece-table-travertin-1400.avif",
+   "2000": "piece-table-travertin-2000.avif"
+  },
+  "ratio": [
+   2318,
+   1304
+  ]
+ },
+ "piece-fauteuil-club": {
+  "id": "piece-fauteuil-club",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil club pivotant",
+  "source": "piece-fauteuil-club.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-fauteuil-club-600.webp",
+   "900": "piece-fauteuil-club-900.webp",
+   "1400": "piece-fauteuil-club-1400.webp",
+   "1920": "piece-fauteuil-club-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-fauteuil-club-600.avif",
+   "900": "piece-fauteuil-club-900.avif",
+   "1100": "piece-fauteuil-club-1100.avif",
+   "1400": "piece-fauteuil-club-1400.avif",
+   "1920": "piece-fauteuil-club-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-manguier": {
+  "id": "piece-table-manguier",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon en manguier",
+  "source": "piece-table-manguier.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-manguier-600.webp",
+   "900": "piece-table-manguier-900.webp",
+   "1400": "piece-table-manguier-1400.webp",
+   "1920": "piece-table-manguier-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-manguier-600.avif",
+   "900": "piece-table-manguier-900.avif",
+   "1100": "piece-table-manguier-1100.avif",
+   "1400": "piece-table-manguier-1400.avif",
+   "1920": "piece-table-manguier-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaise-idea": {
+  "id": "piece-chaise-idea",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 6 chaises Bono",
+  "source": "piece-chaise-idea.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-idea-600.webp",
+   "900": "piece-chaise-idea-900.webp",
+   "1400": "piece-chaise-idea-1400.webp",
+   "1920": "piece-chaise-idea-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-idea-600.avif",
+   "900": "piece-chaise-idea-900.avif",
+   "1100": "piece-chaise-idea-1100.avif",
+   "1400": "piece-chaise-idea-1400.avif",
+   "1920": "piece-chaise-idea-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-ensemble-goutte": {
+  "id": "piece-ensemble-goutte",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Ensemble table goutte et 2 tables basses",
+  "source": "piece-ensemble-goutte.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-ensemble-goutte-600.webp",
+   "900": "piece-ensemble-goutte-900.webp",
+   "1400": "piece-ensemble-goutte-1400.webp",
+   "1920": "piece-ensemble-goutte-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-ensemble-goutte-600.avif",
+   "900": "piece-ensemble-goutte-900.avif",
+   "1100": "piece-ensemble-goutte-1100.avif",
+   "1400": "piece-ensemble-goutte-1400.avif",
+   "1920": "piece-ensemble-goutte-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
  }
 }

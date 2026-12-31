@@ -1170,6 +1170,10 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
     } catch (e) {}
   }
   suivre();
+  if (location.hash === '#pieces-en-soldes') window.addEventListener('load', function () {
+    var titre = document.getElementById('pieces-en-soldes');
+    if (titre && !titre.hidden) titre.scrollIntoView({ block: 'start', behavior: 'auto' });
+  });
   window.addEventListener('pageshow', suivre);
   window.addEventListener('focus', suivre);
   document.addEventListener('visibilitychange', function () {
