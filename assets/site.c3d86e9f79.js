@@ -1170,10 +1170,15 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
     } catch (e) {}
   }
   suivre();
-  if (location.hash === '#pieces-en-soldes') window.addEventListener('load', function () {
-    var titre = document.getElementById('pieces-en-soldes');
-    if (titre && !titre.hidden) titre.scrollIntoView({ block: 'start', behavior: 'instant' });
-  });
+  if (location.hash === '#pieces-en-soldes') {
+    var racine = document.documentElement, avant = racine.style.scrollBehavior;
+    racine.style.scrollBehavior = 'auto';
+    window.addEventListener('load', function () {
+      var titre = document.getElementById('pieces-en-soldes');
+      if (titre && !titre.hidden) titre.scrollIntoView({ block: 'start', behavior: 'instant' });
+      setTimeout(function () { racine.style.scrollBehavior = avant; }, 600);
+    });
+  }
   window.addEventListener('pageshow', suivre);
   window.addEventListener('focus', suivre);
   document.addEventListener('visibilitychange', function () {

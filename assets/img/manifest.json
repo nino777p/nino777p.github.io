@@ -11567,5 +11567,440 @@
    1920,
    1080
   ]
+ },
+ "piece-table-ceramique-190": {
+  "id": "piece-table-ceramique-190",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table extensible en céramique, 190 à 270 cm",
+  "source": "piece-table-ceramique-190.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-ceramique-190-600.webp",
+   "900": "piece-table-ceramique-190-900.webp",
+   "1400": "piece-table-ceramique-190-1400.webp",
+   "1920": "piece-table-ceramique-190-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-ceramique-190-600.avif",
+   "900": "piece-table-ceramique-190-900.avif",
+   "1100": "piece-table-ceramique-190-1100.avif",
+   "1400": "piece-table-ceramique-190-1400.avif",
+   "1920": "piece-table-ceramique-190-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-vigo-meuble-bar": {
+  "id": "piece-vigo-meuble-bar",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble bar Vigo",
+  "source": "piece-vigo-meuble-bar.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-vigo-meuble-bar-600.webp",
+   "900": "piece-vigo-meuble-bar-900.webp",
+   "1400": "piece-vigo-meuble-bar-1400.webp",
+   "1920": "piece-vigo-meuble-bar-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-vigo-meuble-bar-600.avif",
+   "900": "piece-vigo-meuble-bar-900.avif",
+   "1100": "piece-vigo-meuble-bar-1100.avif",
+   "1400": "piece-vigo-meuble-bar-1400.avif",
+   "1920": "piece-vigo-meuble-bar-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-vigo-dressoir": {
+  "id": "piece-vigo-dressoir",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Dressoir Vigo",
+  "source": "piece-vigo-dressoir.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-vigo-dressoir-600.webp",
+   "900": "piece-vigo-dressoir-900.webp",
+   "1400": "piece-vigo-dressoir-1400.webp",
+   "1920": "piece-vigo-dressoir-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-vigo-dressoir-600.avif",
+   "900": "piece-vigo-dressoir-900.avif",
+   "1100": "piece-vigo-dressoir-1100.avif",
+   "1400": "piece-vigo-dressoir-1400.avif",
+   "1920": "piece-vigo-dressoir-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-lago": {
+  "id": "piece-table-lago",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table Lago",
+  "source": "piece-table-lago.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-lago-600.webp",
+   "900": "piece-table-lago-900.webp",
+   "1400": "piece-table-lago-1400.webp",
+   "1920": "piece-table-lago-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-lago-600.avif",
+   "900": "piece-table-lago-900.avif",
+   "1100": "piece-table-lago-1100.avif",
+   "1400": "piece-table-lago-1400.avif",
+   "1920": "piece-table-lago-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaise-messina": {
+  "id": "piece-chaise-messina",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 6 chaises Messina",
+  "source": "piece-chaise-messina.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-messina-600.webp",
+   "900": "piece-chaise-messina-900.webp",
+   "1400": "piece-chaise-messina-1400.webp",
+   "1920": "piece-chaise-messina-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-messina-600.avif",
+   "900": "piece-chaise-messina-900.avif",
+   "1100": "piece-chaise-messina-1100.avif",
+   "1400": "piece-chaise-messina-1400.avif",
+   "1920": "piece-chaise-messina-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-fauteuil-bascule": {
+  "id": "piece-fauteuil-bascule",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil à bascule",
+  "source": "piece-fauteuil-bascule.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-fauteuil-bascule-600.webp",
+   "900": "piece-fauteuil-bascule-900.webp",
+   "1400": "piece-fauteuil-bascule-1400.webp",
+   "1920": "piece-fauteuil-bascule-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-fauteuil-bascule-600.avif",
+   "900": "piece-fauteuil-bascule-900.avif",
+   "1100": "piece-fauteuil-bascule-1100.avif",
+   "1400": "piece-fauteuil-bascule-1400.avif",
+   "1920": "piece-fauteuil-bascule-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-relax-gris-chine": {
+  "id": "piece-relax-gris-chine",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil relax électrique",
+  "source": "piece-relax-gris-chine.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-relax-gris-chine-600.webp",
+   "900": "piece-relax-gris-chine-900.webp",
+   "1400": "piece-relax-gris-chine-1400.webp",
+   "1920": "piece-relax-gris-chine-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-relax-gris-chine-600.avif",
+   "900": "piece-relax-gris-chine-900.avif",
+   "1100": "piece-relax-gris-chine-1100.avif",
+   "1400": "piece-relax-gris-chine-1400.avif",
+   "1920": "piece-relax-gris-chine-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-relax-cuir-taupe": {
+  "id": "piece-relax-cuir-taupe",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil relax en cuir",
+  "source": "piece-relax-cuir-taupe.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-relax-cuir-taupe-600.webp",
+   "900": "piece-relax-cuir-taupe-900.webp",
+   "1400": "piece-relax-cuir-taupe-1400.webp",
+   "1920": "piece-relax-cuir-taupe-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-relax-cuir-taupe-600.avif",
+   "900": "piece-relax-cuir-taupe-900.avif",
+   "1100": "piece-relax-cuir-taupe-1100.avif",
+   "1400": "piece-relax-cuir-taupe-1400.avif",
+   "1920": "piece-relax-cuir-taupe-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-relax-releveur-beige": {
+  "id": "piece-relax-releveur-beige",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil relax releveur",
+  "source": "piece-relax-releveur-beige.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-relax-releveur-beige-600.webp",
+   "900": "piece-relax-releveur-beige-900.webp",
+   "1400": "piece-relax-releveur-beige-1400.webp",
+   "1920": "piece-relax-releveur-beige-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-relax-releveur-beige-600.avif",
+   "900": "piece-relax-releveur-beige-900.avif",
+   "1100": "piece-relax-releveur-beige-1100.avif",
+   "1400": "piece-relax-releveur-beige-1400.avif",
+   "1920": "piece-relax-releveur-beige-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-relax-lucien": {
+  "id": "piece-relax-lucien",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil relax releveur Lucien",
+  "source": "piece-relax-lucien.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-relax-lucien-600.webp",
+   "900": "piece-relax-lucien-900.webp",
+   "1400": "piece-relax-lucien-1400.webp",
+   "1920": "piece-relax-lucien-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-relax-lucien-600.avif",
+   "900": "piece-relax-lucien-900.avif",
+   "1100": "piece-relax-lucien-1100.avif",
+   "1400": "piece-relax-lucien-1400.avif",
+   "1920": "piece-relax-lucien-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-relax-anthracite": {
+  "id": "piece-relax-anthracite",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Fauteuil relax électrique, microfibre anthracite",
+  "source": "piece-relax-anthracite.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-relax-anthracite-600.webp",
+   "900": "piece-relax-anthracite-900.webp",
+   "1400": "piece-relax-anthracite-1400.webp",
+   "1920": "piece-relax-anthracite-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-relax-anthracite-600.avif",
+   "900": "piece-relax-anthracite-900.avif",
+   "1100": "piece-relax-anthracite-1100.avif",
+   "1400": "piece-relax-anthracite-1400.avif",
+   "1920": "piece-relax-anthracite-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-canape-lit-140": {
+  "id": "piece-canape-lit-140",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Canapé-lit, couchage 140 cm",
+  "source": "piece-canape-lit-140.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-canape-lit-140-600.webp",
+   "900": "piece-canape-lit-140-900.webp",
+   "1400": "piece-canape-lit-140-1400.webp",
+   "1920": "piece-canape-lit-140-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-canape-lit-140-600.avif",
+   "900": "piece-canape-lit-140-900.avif",
+   "1100": "piece-canape-lit-140-1100.avif",
+   "1400": "piece-canape-lit-140-1400.avif",
+   "1920": "piece-canape-lit-140-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-salon-camel-3-2": {
+  "id": "piece-salon-camel-3-2",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon 3 + 2 places, microfibre camel",
+  "source": "piece-salon-camel-3-2.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-salon-camel-3-2-600.webp",
+   "900": "piece-salon-camel-3-2-900.webp",
+   "1400": "piece-salon-camel-3-2-1400.webp",
+   "1920": "piece-salon-camel-3-2-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-salon-camel-3-2-600.avif",
+   "900": "piece-salon-camel-3-2-900.avif",
+   "1100": "piece-salon-camel-3-2-1100.avif",
+   "1400": "piece-salon-camel-3-2-1400.avif",
+   "1920": "piece-salon-camel-3-2-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-salon-cuir-taupe": {
+  "id": "piece-salon-cuir-taupe",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon d’angle en cuir italien, relax électrique",
+  "source": "piece-salon-cuir-taupe.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-salon-cuir-taupe-600.webp",
+   "900": "piece-salon-cuir-taupe-900.webp",
+   "1400": "piece-salon-cuir-taupe-1400.webp",
+   "1920": "piece-salon-cuir-taupe-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-salon-cuir-taupe-600.avif",
+   "900": "piece-salon-cuir-taupe-900.avif",
+   "1100": "piece-salon-cuir-taupe-1100.avif",
+   "1400": "piece-salon-cuir-taupe-1400.avif",
+   "1920": "piece-salon-cuir-taupe-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-dressoir-chene-noir": {
+  "id": "piece-dressoir-chene-noir",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Dressoir plaqué chêne noir",
+  "source": "piece-dressoir-chene-noir.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-dressoir-chene-noir-600.webp",
+   "900": "piece-dressoir-chene-noir-900.webp",
+   "1400": "piece-dressoir-chene-noir-1400.webp",
+   "1920": "piece-dressoir-chene-noir-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-dressoir-chene-noir-600.avif",
+   "900": "piece-dressoir-chene-noir-900.avif",
+   "1100": "piece-dressoir-chene-noir-1100.avif",
+   "1400": "piece-dressoir-chene-noir-1400.avif",
+   "1920": "piece-dressoir-chene-noir-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
  }
 }

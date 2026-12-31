@@ -48,6 +48,19 @@
 #selection-piece-compo-tv-280 .prix-photo img {clip-path:inset(0 9.21% 0 9.16%)}
 #selection-piece-table-doro-140 .prix-photo img {clip-path:inset(0 8.17% 0 8.12%)}
 #selection-piece-bout-canape-bois .prix-photo img {clip-path:inset(0 21.04%)}
+#selection-piece-table-ceramique-190 .prix-photo img {clip-path:inset(0 14.27%)}
+#selection-piece-vigo-meuble-bar .prix-photo img {clip-path:inset(0 32.86%)}
+#selection-piece-vigo-dressoir .prix-photo img {clip-path:inset(0 24.32%)}
+#selection-piece-table-lago .prix-photo img {clip-path:inset(0 13.69% 0 13.64%)}
+#selection-piece-chaise-messina .prix-photo img {clip-path:inset(0 28.02% 0 27.96%)}
+#selection-piece-fauteuil-bascule .prix-photo img {clip-path:inset(0 20.62%)}
+#selection-piece-relax-gris-chine .prix-photo img {clip-path:inset(0 25.98%)}
+#selection-piece-relax-cuir-taupe .prix-photo img {clip-path:inset(0 30.98% 0 30.93%)}
+#selection-piece-relax-releveur-beige .prix-photo img {clip-path:inset(0 28.95%)}
+#selection-piece-relax-lucien .prix-photo img {clip-path:inset(0 26.87%)}
+#selection-piece-relax-anthracite .prix-photo img {clip-path:inset(0 27.96%)}
+#selection-piece-canape-lit-140 .prix-photo img {clip-path:inset(12.5% 0 12.59%)}
+#selection-piece-dressoir-chene-noir .prix-photo img {clip-path:inset(0 7.44% 0 7.39%)}
 /* (31/12/2026) Titre visé par l'onglet « Soldes », avec le retour vers les offres. */
 .prix-rayon .versions-grille:has(> [data-piece-soldee]:not([hidden])) > li.prix-pieces-tete {grid-column:1/-1;grid-row:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-top:14px;padding:12px 0 10px;border-top:1px solid var(--trait)}
 .prix-rayon li.prix-pieces-tete[hidden] {display:none}
