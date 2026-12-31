@@ -68,6 +68,7 @@
 .prix-rayon .versions-grille:has(> [data-piece-soldee]:not([hidden])) > li.prix-pieces-tete {grid-column:1/-1;grid-row:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-top:14px;padding:12px 0 10px;border-top:1px solid var(--trait)}
 .prix-rayon li.prix-pieces-tete[hidden] {display:none}
 .prix-rayon .prix-pieces-tete h2 {color:var(--hab-soldes);font-size:clamp(1.7rem,4.6vw,2.6rem)}
+.prix-rayon .prix-pieces-dates {flex-basis:100%;margin:.1em 0 0;font-weight:700}
 .prix-pieces-tete a,.prix-pieces-retour a {display:inline-flex;align-items:center;gap:.4em;min-height:44px;color:var(--encre);font-weight:600;text-decoration:underline;text-underline-offset:.22em}
 
 .encadre-pieces {

@@ -2,6 +2,8 @@
 
 Livraison comprise. Pour Perfecta, voir les conditions sur chaque fiche.
 
+[Pièces d’exposition en soldes](https://fony.be/soldes-meubles#pieces-en-soldes)
+
 [Table de salle à manger Cattelan Italia Tyron Keramik](https://fony.be/table-cattelan-tyron)
 
 - [Chaise de salle à manger Maxfurn Dario](https://fony.be/catalogue-modele-dario)
