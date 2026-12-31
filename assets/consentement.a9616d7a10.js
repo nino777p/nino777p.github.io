@@ -2,6 +2,10 @@
    - Publicité : pixel Meta « Pixel fony.be » (09/12/2026, nino).
    - Statistiques : Google Analytics 4, seulement si contenu/site.yml a un ga4_id (sinon le bandeau ne parle que de Publicité) ;
      chargé par la balise Google (gtm.js) si site.yml a aussi un google_tag, sinon par gtag.js.
+   - Google Ads (30/12/2026, nino : « relie le site aussi »), seulement si site.yml a google_ads : mesurer nos annonces Google demande
+     les DEUX finalités. Publicité seule : rien de Google ne se charge. Statistiques seules : publicité Google refusée, et le numéro du
+     clic sur l'annonce (gclid…) est retiré de l'adresse et de la provenance réglées pour Google. Statistiques et Publicité : ad_storage
+     et ad_user_data accordés. ad_personalization reste refusé dans tous les cas.
    Rien de Google ni de Meta ne se charge avant l'accord de SA finalité (« Tout accepter », ou la case cochée puis « Enregistrer mes
    choix ») : mode de consentement « basique » de Google, aucune requête vers Google sans accord. Et seulement sur fony.be : sur un
    aperçu (localhost…), les événements sont notés dans la console et dans window.fonyMeta.journal / window.fonyStats.journal,
@@ -12,11 +16,15 @@
    Sans réponse, le bandeau n'est montré qu'UNE fois par visite (marque dans sessionStorage, 11/12/2026, nino : « à chaque ouverture
    de page ? ») : ne pas répondre n'est jamais un accord. Si le navigateur refuse sessionStorage, il revient à chaque page.
    « Gérer les cookies », dans le pied de chaque page, le rouvre toujours. Retirer une finalité efface ses cookies (_fbp et _fbc ;
-   _ga et _ga_*) ; si son outil tournait (ici ou dans un autre onglet), la page se recharge pour qu'il s'arrête.
+   _ga et _ga_* ; avec google_ads, _gcl_* et _gac_* dès que l'une des deux manque) ; si son outil tournait (ici ou dans un autre
+   onglet), la page se recharge pour qu'il s'arrête.
    GoatCounter (sans cookie) n'est pas concerné : il reste actif.
    Événements Meta : PageView à chaque page ; Contact au clic sur un lien « Appeler » (tel:) ou WhatsApp du magasin ; Lead quand une
-   demande arrive sur /merci (70-formulaire.js). Google Analytics : pages vues seulement, sans signaux Google ni personnalisation
-   publicitaire. Aucun prix, aucune donnée personnelle dans les paramètres.
+   demande arrive sur /merci (70-formulaire.js). Google Analytics : pages vues, et (27/12/2026, lot
+   « après les prix ») quatre événements de contact — contact_appel (lien tel:), contact_whatsapp (WhatsApp du magasin),
+   itineraire, generate_lead (demande arrivée sur /merci) — sans aucun paramètre (le nom de l'événement suffit ;
+   GoatCounter compte déjà l'emplacement des boutons) ; sans signaux Google ni personnalisation publicitaire. Aucun prix, aucune
+   donnée personnelle.
    Mémoire (clé fony.cookies.v1) : { choix: 'accepte' | 'refuse' | 'partiel', stats, pub, le, pixel, ga4, balise, version }. */
 (function () {
   var CLE = 'fony.cookies.v1', DUREE = 183 * 24 * 3600 * 1000;
@@ -25,11 +33,14 @@
   var ga4 = (bandeau && bandeau.getAttribute('data-ga4')) || '';
   var balise = (bandeau && bandeau.getAttribute('data-gtm')) || '';   // balise Google (GTM-…), si contenu/site.yml a un google_tag
   var version = bandeau && bandeau.getAttribute('data-version');   // meta_consentement de site.yml
+  var ads = !!(ga4 && pixel && bandeau.getAttribute('data-google-ads') !== null);   // google_ads de site.yml
   var production = ['fony.be', 'www.fony.be'].indexOf(location.hostname) > -1;   // seuls hôtes de production
   var FINALITES = [];   // finalités proposées sur ce site : 'stats' (Google Analytics), 'pub' (pixel Meta)
   if (ga4) FINALITES.push('stats');
   if (pixel) FINALITES.push('pub');
   var COOKIES = { pub: /^_fb[pc]$/, stats: /^_ga(_|$)/ };
+  // cookies de Google Ads : ils demandent les deux finalités, et partent dès que l'une des deux manque
+  if (ads) COOKIES = { pub: /^_fb[pc]$|^_(gcl|gac)_/, stats: /^_ga(_|$)|^_(gcl|gac)_/ };
   // Si l'appareil refuse de mémoriser un choix, un REFUS vaut pour cette page. Un accord non mémorisé ne compte pas : il ne
   // charge rien et ne prolonge pas un accord déjà enregistré (un refus d'un autre onglet ne lui parviendrait pas).
   var choixPage = null;
@@ -136,10 +147,40 @@
   var gtagDemande = false;   // gtag.js demandé sur cette page
   // Réglages : pas de signaux Google ni de personnalisation publicitaire ; les cookies _ga ne durent pas plus que l'accord (6 mois).
   var REGLAGES_GA = { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: 183 * 24 * 3600 };
+  /* Google Ads : sans la publicité, le numéro du clic ne doit pas partir chez Google (page_location et page_referrer, réglables par
+     gtag('set') pour toutes les destinations : developers.google.com/analytics/devguides/collection/ga4/reference/config, lu le
+     30/12/2026). Une adresse sans numéro de clic n'est pas réglée : la visite reste comme avant. */
+  var CLICS = /^(gclid|gclsrc|dclid|gbraid|wbraid|gad_source|gad_campaignid|srsltid|_gl|fbclid|ttclid|msclkid|epik)$/i;
+  function sansClic(adresse) {
+    return adresse.replace(/\?[^#]*/, function (q) {
+      var gardes = q.slice(1).split('&').filter(function (m) { return !CLICS.test(m.split('=')[0]); });
+      return gardes.length ? '?' + gardes.join('&') : '';
+    });
+  }
+  var pubGoogle = false;   // publicité accordée à Google sur cette page
+  var nettoyes = {};       // champs réglés sans numéro de clic, à remettre complets si la publicité est acceptée ensuite
+  function adressesGoogle(completes) {
+    var champs = { page_location: location.href, page_referrer: document.referrer }, regler = {}, utile = false;
+    for (var k in champs) {
+      var net = sansClic(champs[k]);
+      if (!completes && net !== champs[k]) { regler[k] = net; nettoyes[k] = utile = true; }
+      else if (completes && nettoyes[k]) { regler[k] = champs[k]; nettoyes[k] = false; utile = true; }
+    }
+    if (utile) window.gtag('set', regler);
+  }
+  // Publicité acceptée ou retirée pendant que Google tourne : l'adresse d'abord, puis l'accord
+  function reglerPubGoogle(oui) {
+    if (!ads || !gtagDemande || oui === pubGoogle) return;
+    pubGoogle = oui;
+    adressesGoogle(oui);
+    var v = oui ? 'granted' : 'denied';
+    window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v });
+  }
   function chargerStats() {
     if (!production) { fonyStats('page_view'); return; }   // aperçu : rien ne part chez Google, la page vue est notée
     if (gtagDemande) {   // nouvel accord sur la même page, après un retrait sans rechargement
       window['ga-disable-' + ga4] = false;
+      reglerPubGoogle(permis(lire(), 'pub'));
       window.gtag('consent', 'update', { analytics_storage: 'granted' });
       window.gtag('event', 'page_view');
       return;
@@ -149,20 +190,27 @@
     /* amorce officielle de gtag.js, sans script en ligne : la règle CSP du site n'en accepte pas */
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
+    // lu dans le choix enregistré : actif.pub n'est pas encore posé quand les statistiques se chargent en premier
+    pubGoogle = ads && permis(lire(), 'pub');
     if (balise) {
       /* (21/12/2026, nino : « J'aimerai utilisé le tag au cas où un autre système l'utiliserai pour identifier ») balise Google
-         GTM : mode consentement tout refusé par défaut, puis seulement les statistiques accordées ; la publicité Google reste
-         refusée (pas de Google Ads ; la case Publicité ne concerne que Meta). Les réglages de Google Analytics (signaux Google,
+         GTM : mode consentement tout refusé par défaut, puis les statistiques accordées, et la publicité Google seulement avec
+         google_ads et les deux finalités (jamais la personnalisation des annonces). Les réglages de Google Analytics (signaux Google,
          durée des données) sont dans la balise et la propriété, côté Google. Pas d'iframe <noscript> : elle chargerait sans accord. */
       window.gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-      window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      var accord = { analytics_storage: 'granted' };
+      if (pubGoogle) accord.ad_storage = accord.ad_user_data = 'granted';
+      window.gtag('consent', 'update', accord);
+      if (ads) adressesGoogle(pubGoogle);
       window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
       var g = document.createElement('script');
       g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(balise);
       document.head.appendChild(g);
       return;
     }
-    window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    var pubValeur = pubGoogle ? 'granted' : 'denied';
+    window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: pubValeur, ad_user_data: pubValeur, ad_personalization: 'denied' });
+    if (ads) adressesGoogle(pubGoogle);
     window.gtag('js', new Date());
     window.gtag('config', ga4, REGLAGES_GA);
     var s = document.createElement('script');
@@ -170,13 +218,24 @@
     document.head.appendChild(s);
   }
   function arreterStats() {
+    reglerPubGoogle(false);
     window['ga-disable-' + ga4] = true;
     if (window.gtag) try { window.gtag('consent', 'update', { analytics_storage: 'denied' }); } catch (e) {}
   }
-  var fonyStats = window.fonyStats = function (evenement) {
+  // Pour les autres scripts du site : un événement n'est envoyé que si le visiteur a accepté les statistiques (sinon, rien).
+  // details : paramètres de l'événement (jamais de donnée personnelle) ; send_to vise la propriété, même chargée par la balise GTM.
+  var fonyStats = window.fonyStats = function (evenement, details) {
     if (!actif.stats) return;
-    if (production && window.gtag) window.gtag('event', evenement);
-    else { fonyStats.journal.push([evenement]); if (window.console) console.info('[Google Analytics, aperçu] ' + evenement); }
+    if (!permis(lire(), 'stats')) { aligner(); return; }
+    if (production && window.gtag) {
+      if (evenement === 'page_view') { window.gtag('event', evenement); return; }   // les contacts, même sans paramètre, gardent send_to
+      var p = { send_to: ga4 };
+      for (var k in details) if (Object.prototype.hasOwnProperty.call(details, k)) p[k] = details[k];
+      window.gtag('event', evenement, p);
+    } else {
+      fonyStats.journal.push(details ? [evenement, details] : [evenement]);
+      if (window.console) console.info('[Google Analytics, aperçu] ' + evenement, details || '');
+    }
   };
   fonyStats.journal = [];
   fonyStats.accepte = function () { return actif.stats && permis(lire(), 'stats'); };
@@ -223,6 +282,7 @@
   // valable n'existe ailleurs.
   var recharge = false;   // la page va se recharger : c'est la suivante qui montrera (et marquera) le bandeau
   function retirer(f, explicite) {
+    reglerPubGoogle(false);   // l'une des deux finalités part : Google Ads s'arrête avant l'effacement des cookies et le rechargement
     if (explicite || accordBrut(f) !== 'accepte') effacerCookies(f);
     // Un retrait explicite écarte TOUT accord mémorisé pour f ; si l'appareil le garde quand même, le visiteur est prévenu.
     var nonEcarte = false;
@@ -276,6 +336,15 @@
      puis Enregistrer mes choix). Les cases ne sont jamais cochées d'avance au premier choix ; rouvert par « Gérer les cookies »,
      elles montrent le choix en vigueur. */
   var details = bandeau.querySelector('[data-consentement-details]');
+  // (27/12/2026) sur téléphone, le premier niveau est court ; « En savoir plus » montre le texte complet à sa place, « Réduire » y revient
+  var plus = bandeau.querySelector('[data-consentement-plus]');
+  function etendre(oui) {
+    if (!plus) return;
+    bandeau.classList.toggle('consentement--complet', oui);
+    plus.setAttribute('aria-expanded', oui ? 'true' : 'false');
+    plus.textContent = oui ? 'Réduire' : 'En savoir plus';
+  }
+  if (plus) plus.addEventListener('click', function () { etendre(plus.getAttribute('aria-expanded') !== 'true'); });
   var personnaliser = bandeau.querySelector('[data-consentement-personnaliser]');
   var enregistrer = bandeau.querySelector('[data-consentement-enregistrer]');
   function cases() { return Array.prototype.slice.call(bandeau.querySelectorAll('[data-consentement-finalite]')); }
@@ -292,6 +361,7 @@
   }
   function montrer() {
     avantOuverture = document.activeElement;
+    etendre(false);
     vue(false);
     bandeau.hidden = false;
   }
@@ -307,6 +377,7 @@
     var dialogue = bandeau.closest('dialog[open]');
     gerer = false;
     bandeau.hidden = true;
+    etendre(false);
     vue(false);
     if (dialogue) {
       var secours = dialogue.querySelector('[data-fermer]');
@@ -345,6 +416,7 @@
     FINALITES.forEach(function (f) { if (!permis(c, f)) retirer(f, explicite); });
     if (recharge) return;
     FINALITES.forEach(function (f) { if (permis(c, f)) charger(f); });
+    if (actif.stats) reglerPubGoogle(permis(c, 'pub'));   // publicité acceptée plus tard sur la même page
   }
   Array.prototype.forEach.call(bandeau.querySelectorAll('[data-consentement-choix]'), function (b) {
     b.addEventListener('click', function () { choisir(b.getAttribute('data-consentement-choix')); });
@@ -403,14 +475,20 @@
     if (avant.stats && actif.stats) fonyStats('page_view');
   });
   document.addEventListener('visibilitychange', function () { if (!document.hidden) aligner(); });
-  // Contact : appel ou WhatsApp du magasin (pas les liens « Partager sur WhatsApp », qui ne contactent pas le magasin)
+  // Contact : appel ou WhatsApp du magasin (pas les liens « Partager sur WhatsApp », qui ne contactent pas le magasin) ;
+  // Google Analytics reçoit aussi les clics vers l'itinéraire (Meta non) ; seulement si le lien est réellement suivi
   function clic(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;   // clic molette (nouvel onglet) oui, clic droit non
+    // (27/12/2026, relevé d'Accueil) un clic retenu par la page (preventDefault) ne suit pas le lien : ce n'est pas un contact. Cas du
+    // bouton WhatsApp de la barre du bas, qui ouvre d'abord un panneau de choix (31-bandeau.js) ; le choix fait dans le panneau, lui, compte.
+    if (e.defaultPrevented) return;
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href');
-    if (/^tel:/.test(h)) fonyMeta('Contact', { content_name: 'Appeler' });
-    else if (/^https:\/\/wa\.me\/\d/.test(h)) fonyMeta('Contact', { content_name: 'WhatsApp' });
+    var ou = a.getAttribute('data-goatcounter-click') || '';
+    if (/^tel:/.test(h)) { fonyMeta('Contact', { content_name: 'Appeler' }); fonyStats('contact_appel'); }
+    else if (/^https:\/\/wa\.me\/\d/.test(h)) { fonyMeta('Contact', { content_name: 'WhatsApp' }); fonyStats('contact_whatsapp'); }
+    else if (/^itineraire/.test(ou) || /^https:\/\/www\.google\.[a-z.]+\/maps\/(dir|search)\//.test(h)) fonyStats('itineraire');   // pas le lien « avis Google » (maps.google.com/?cid=…)
   }
   document.addEventListener('click', clic);
   document.addEventListener('auxclick', clic);

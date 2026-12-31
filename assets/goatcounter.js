@@ -27,7 +27,7 @@
 			e: !!(vars.event || goatcounter.event),
 			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
+			q: campagne(location.search),
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
@@ -36,6 +36,8 @@
 		if (typeof(data.p) === 'function') pcb = data.p
 
 		if (is_empty(data.r)) data.r = document.referrer
+		// fony (30/12/2026) : venant d'une page de ce site, la provenance est son adresse complète, numéro de clic compris
+		if (typeof data.r === 'string' && data.r.indexOf(location.origin + '/') === 0) data.r = data.r.split(/[?#]/)[0]
 		if (is_empty(data.t)) data.t = document.title
 		if (is_empty(data.p)) data.p = get_path()
 		if (vars.no_session) data.ns = (typeof(vars.no_session) === 'function' ? vars.no_session(false) : vars.no_session)
@@ -63,6 +65,13 @@
 		if (navigator.webdriver)
 			return 153
 		return 0
+	}
+
+	// fony (30/12/2026) : de l'adresse, seuls partent les paramètres de campagne que GoatCounter lit (goatcounter.com/help/campaigns,
+	// lu le 30/12/2026) ; un numéro de clic sur une annonce (gclid, fbclid…) ne part pas.
+	var campagne = function(recherche) {
+		var gardes = (recherche || '').slice(1).split('&').filter(function(m) { return /^(utm_campaign|campaign|utm_source|ref|src|source)=/.test(m) })
+		return gardes.length ? '?' + gardes.join('&') : ''
 	}
 
 	// Object to urlencoded string, starting with a ?.

@@ -174,11 +174,13 @@
   var ga4 = (bandeau && bandeau.getAttribute('data-ga4')) || '';
   var balise = (bandeau && bandeau.getAttribute('data-gtm')) || '';
   var version = bandeau && bandeau.getAttribute('data-version');
+  var ads = !!(ga4 && pixel && bandeau.getAttribute('data-google-ads') !== null);
   var production = ['fony.be', 'www.fony.be'].indexOf(location.hostname) > -1;
   var FINALITES = [];
   if (ga4) FINALITES.push('stats');
   if (pixel) FINALITES.push('pub');
   var COOKIES = { pub: /^_fb[pc]$/, stats: /^_ga(_|$)/ };
+  if (ads) COOKIES = { pub: /^_fb[pc]$|^_(gcl|gac)_/, stats: /^_ga(_|$)|^_(gcl|gac)_/ };
   var choixPage = null;
   function brut() { return JSON.parse(localStorage.getItem(CLE) || 'null'); }
   function valable(c) {
@@ -264,10 +266,36 @@
   fonyMeta.accepte = function () { return actif.pub && permis(lire(), 'pub'); };
   var gtagDemande = false;
   var REGLAGES_GA = { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: 183 * 24 * 3600 };
+  var CLICS = /^(gclid|gclsrc|dclid|gbraid|wbraid|gad_source|gad_campaignid|srsltid|_gl|fbclid|ttclid|msclkid|epik)$/i;
+  function sansClic(adresse) {
+    return adresse.replace(/\?[^#]*/, function (q) {
+      var gardes = q.slice(1).split('&').filter(function (m) { return !CLICS.test(m.split('=')[0]); });
+      return gardes.length ? '?' + gardes.join('&') : '';
+    });
+  }
+  var pubGoogle = false;
+  var nettoyes = {};
+  function adressesGoogle(completes) {
+    var champs = { page_location: location.href, page_referrer: document.referrer }, regler = {}, utile = false;
+    for (var k in champs) {
+      var net = sansClic(champs[k]);
+      if (!completes && net !== champs[k]) { regler[k] = net; nettoyes[k] = utile = true; }
+      else if (completes && nettoyes[k]) { regler[k] = champs[k]; nettoyes[k] = false; utile = true; }
+    }
+    if (utile) window.gtag('set', regler);
+  }
+  function reglerPubGoogle(oui) {
+    if (!ads || !gtagDemande || oui === pubGoogle) return;
+    pubGoogle = oui;
+    adressesGoogle(oui);
+    var v = oui ? 'granted' : 'denied';
+    window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v });
+  }
   function chargerStats() {
     if (!production) { fonyStats('page_view'); return; }
     if (gtagDemande) {
       window['ga-disable-' + ga4] = false;
+      reglerPubGoogle(permis(lire(), 'pub'));
       window.gtag('consent', 'update', { analytics_storage: 'granted' });
       window.gtag('event', 'page_view');
       return;
@@ -276,16 +304,22 @@
     window['ga-disable-' + ga4] = false;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
+    pubGoogle = ads && permis(lire(), 'pub');
     if (balise) {
       window.gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-      window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      var accord = { analytics_storage: 'granted' };
+      if (pubGoogle) accord.ad_storage = accord.ad_user_data = 'granted';
+      window.gtag('consent', 'update', accord);
+      if (ads) adressesGoogle(pubGoogle);
       window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
       var g = document.createElement('script');
       g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(balise);
       document.head.appendChild(g);
       return;
     }
-    window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    var pubValeur = pubGoogle ? 'granted' : 'denied';
+    window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: pubValeur, ad_user_data: pubValeur, ad_personalization: 'denied' });
+    if (ads) adressesGoogle(pubGoogle);
     window.gtag('js', new Date());
     window.gtag('config', ga4, REGLAGES_GA);
     var s = document.createElement('script');
@@ -293,13 +327,22 @@
     document.head.appendChild(s);
   }
   function arreterStats() {
+    reglerPubGoogle(false);
     window['ga-disable-' + ga4] = true;
     if (window.gtag) try { window.gtag('consent', 'update', { analytics_storage: 'denied' }); } catch (e) {}
   }
-  var fonyStats = window.fonyStats = function (evenement) {
+  var fonyStats = window.fonyStats = function (evenement, details) {
     if (!actif.stats) return;
-    if (production && window.gtag) window.gtag('event', evenement);
-    else { fonyStats.journal.push([evenement]); if (window.console) console.info('[Google Analytics, aperçu] ' + evenement); }
+    if (!permis(lire(), 'stats')) { aligner(); return; }
+    if (production && window.gtag) {
+      if (evenement === 'page_view') { window.gtag('event', evenement); return; }
+      var p = { send_to: ga4 };
+      for (var k in details) if (Object.prototype.hasOwnProperty.call(details, k)) p[k] = details[k];
+      window.gtag('event', evenement, p);
+    } else {
+      fonyStats.journal.push(details ? [evenement, details] : [evenement]);
+      if (window.console) console.info('[Google Analytics, aperçu] ' + evenement, details || '');
+    }
   };
   fonyStats.journal = [];
   fonyStats.accepte = function () { return actif.stats && permis(lire(), 'stats'); };
@@ -334,6 +377,7 @@
   });
   var recharge = false;
   function retirer(f, explicite) {
+    reglerPubGoogle(false);
     if (explicite || accordBrut(f) !== 'accepte') effacerCookies(f);
     var nonEcarte = false;
     if (explicite) {
@@ -377,6 +421,14 @@
     return true;
   }
   var details = bandeau.querySelector('[data-consentement-details]');
+  var plus = bandeau.querySelector('[data-consentement-plus]');
+  function etendre(oui) {
+    if (!plus) return;
+    bandeau.classList.toggle('consentement--complet', oui);
+    plus.setAttribute('aria-expanded', oui ? 'true' : 'false');
+    plus.textContent = oui ? 'Réduire' : 'En savoir plus';
+  }
+  if (plus) plus.addEventListener('click', function () { etendre(plus.getAttribute('aria-expanded') !== 'true'); });
   var personnaliser = bandeau.querySelector('[data-consentement-personnaliser]');
   var enregistrer = bandeau.querySelector('[data-consentement-enregistrer]');
   function cases() { return Array.prototype.slice.call(bandeau.querySelectorAll('[data-consentement-finalite]')); }
@@ -393,6 +445,7 @@
   }
   function montrer() {
     avantOuverture = document.activeElement;
+    etendre(false);
     vue(false);
     bandeau.hidden = false;
   }
@@ -407,6 +460,7 @@
     var dialogue = bandeau.closest('dialog[open]');
     gerer = false;
     bandeau.hidden = true;
+    etendre(false);
     vue(false);
     if (dialogue) {
       var secours = dialogue.querySelector('[data-fermer]');
@@ -437,6 +491,7 @@
     FINALITES.forEach(function (f) { if (!permis(c, f)) retirer(f, explicite); });
     if (recharge) return;
     FINALITES.forEach(function (f) { if (permis(c, f)) charger(f); });
+    if (actif.stats) reglerPubGoogle(permis(c, 'pub'));
   }
   Array.prototype.forEach.call(bandeau.querySelectorAll('[data-consentement-choix]'), function (b) {
     b.addEventListener('click', function () { choisir(b.getAttribute('data-consentement-choix')); });
@@ -491,11 +546,14 @@
   document.addEventListener('visibilitychange', function () { if (!document.hidden) aligner(); });
   function clic(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
+    if (e.defaultPrevented) return;
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href');
-    if (/^tel:/.test(h)) fonyMeta('Contact', { content_name: 'Appeler' });
-    else if (/^https:\/\/wa\.me\/\d/.test(h)) fonyMeta('Contact', { content_name: 'WhatsApp' });
+    var ou = a.getAttribute('data-goatcounter-click') || '';
+    if (/^tel:/.test(h)) { fonyMeta('Contact', { content_name: 'Appeler' }); fonyStats('contact_appel'); }
+    else if (/^https:\/\/wa\.me\/\d/.test(h)) { fonyMeta('Contact', { content_name: 'WhatsApp' }); fonyStats('contact_whatsapp'); }
+    else if (/^itineraire/.test(ou) || /^https:\/\/www\.google\.[a-z.]+\/maps\/(dir|search)\//.test(h)) fonyStats('itineraire');
   }
   document.addEventListener('click', clic);
   document.addEventListener('auxclick', clic);
@@ -1434,7 +1492,8 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
       } else {
         var retourBase = f.querySelector('input[name=redirect]');
         if (retourBase) retourBase.value = retourBase.value.split('#')[0];
-        if (!(window.fonyMeta && window.fonyMeta.accepte())) return;
+        var pub = window.fonyMeta && window.fonyMeta.accepte(), stats = window.fonyStats && window.fonyStats.accepte();
+        if (!pub && !stats) return;
         try {
           var numero = Math.random().toString(36).slice(2, 12), retour = f.querySelector('input[name=redirect]');
           if (retour) {
@@ -1454,7 +1513,10 @@ if ('serviceWorker' in navigator) addEventListener('load', function () { navigat
     if (numero && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
     if (!m || !numero || m.numero !== numero) return;
     sessionStorage.removeItem('fony.formulaire.envoi');
-    if (Date.now() - m.le < 3600000 && window.fonyMeta) window.fonyMeta('Lead', { content_name: m.type });
+    if (Date.now() - m.le < 3600000) {
+      if (window.fonyMeta) window.fonyMeta('Lead', { content_name: m.type });
+      if (window.fonyStats) window.fonyStats('generate_lead');
+    }
   } catch (e) {}
 })();
 (function () {
