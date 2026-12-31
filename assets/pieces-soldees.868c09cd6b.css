@@ -71,6 +71,50 @@
 .prix-rayon .prix-pieces-dates {flex-basis:100%;margin:.1em 0 0;font-weight:700}
 .prix-pieces-tete a,.prix-pieces-retour a {display:inline-flex;align-items:center;gap:.4em;min-height:44px;color:var(--encre);font-weight:600;text-decoration:underline;text-underline-offset:.22em}
 
+/* (31/12/2026, nino : cartes épurées, détail au clic) La carte garde photo, nom, prix et mesures. Le détail reste dans la page :
+   il se voit dans la fiche, et sur la carte quand le navigateur n'a pas de script. */
+.prix-rayon [data-piece-soldee] .s2-carte {position:relative}
+.prix-composition i,.fiche-piece i {font-style:normal}
+.prix-ouvrir {color:inherit;text-decoration:none}
+.prix-ouvrir::after {content:"";position:absolute;inset:0;z-index:1}
+.prix-ouvrir:focus-visible {outline:none}
+.prix-ouvrir:focus-visible::after {outline:3px solid var(--encre);outline-offset:3px}
+.prix-rayon [data-piece-soldee] .prix-whatsapp {position:relative;z-index:2}
+.prix-rayon .prix-pieces-aide {flex-basis:100%;margin:.5em 0 0;color:var(--encre-2);font-size:.95rem}
+@media (scripting:enabled) {
+  .prix-rayon [data-piece-soldee]:not(:target) :is(.prix-detail,.prix-whatsapp),
+  .prix-rayon [data-fiches] [data-piece-soldee] :is(.prix-detail,.prix-whatsapp) {display:none}
+}
+.fiche-piece {box-sizing:border-box;width:min(100% - 32px,1040px);max-width:none;max-height:calc(100dvh - 48px);margin:auto;padding:0;border:0;border-radius:4px;background:var(--fiche-fond,#f5f1ea);color:var(--encre);overflow:auto;overscroll-behavior:contain}
+.fiche-piece::backdrop {background:rgba(25,18,14,.62)}
+.fiche-piece-fermer {position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;height:0}
+.fiche-piece-fermer button {display:grid;place-items:center;width:46px;height:46px;margin:8px;border:0;border-radius:50%;background:#fff;color:#2b211b;font:400 1.75rem/1 sans-serif;box-shadow:0 1px 6px rgba(0,0,0,.28);cursor:pointer}
+.fiche-piece-photo {background:#e9e3d9}
+.fiche-piece-photo img {display:block;width:100%;height:auto;max-height:62dvh;object-fit:contain}
+.fiche-piece-texte {padding:18px 20px calc(22px + env(safe-area-inset-bottom))}
+.fiche-piece h2 {margin:.35em 0 .2em;font:var(--serif-graisse) clamp(1.6rem,6vw,2.2rem)/1.15 var(--serif);text-wrap:balance}
+.fiche-piece h2:focus {outline:none}
+.fiche-piece .prix-etiquette {display:inline-block;margin:0;background:var(--hab-soldes)}
+.fiche-piece .prix-montants {font-size:1.15rem}
+.fiche-piece .prix-montants strong {color:var(--hab-soldes);font-size:1.6em}
+.fiche-piece .prix-pieces-dates {margin:.3em 0 0;font-weight:700}
+.fiche-piece .prix-composition {margin:.8em 0 0;font-size:1.02rem;letter-spacing:0;line-height:1.5}
+.fiche-piece .prix-composition > * {margin-top:.45em}
+.fiche-piece .prix-composition b {display:block}
+.fiche-piece .prix-whatsapp {display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:1.1em;padding:0 18px;border-radius:3px;background:#1d5c43;color:#fff;font-weight:700;text-align:center;text-decoration:none}
+@media (max-width:699px) {
+  .fiche-piece {width:100%;max-height:92dvh;margin:auto 0 0;border-radius:14px 14px 0 0}
+}
+@media (min-width:900px) {
+  .fiche-piece-corps {display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:stretch}
+  .fiche-piece-photo {display:grid;align-items:center}
+  .fiche-piece-texte {padding:34px 30px 30px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .fiche-piece[open] {animation:fiche-piece .22s ease-out}
+  @keyframes fiche-piece {from {opacity:0;transform:translateY(18px)}}
+}
+
 .encadre-pieces {
   margin-block:1rem;
   padding:clamp(.75rem,2vw,1.35rem);
