@@ -12002,5 +12002,150 @@
    1920,
    1080
   ]
+ },
+ "piece-salon-meridienne-arrondie": {
+  "id": "piece-salon-meridienne-arrondie",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon d’angle, méridienne arrondie",
+  "source": "piece-salon-meridienne-arrondie.jpg",
+  "w": 2576,
+  "h": 1449,
+  "files": {
+   "600": "piece-salon-meridienne-arrondie-600.webp",
+   "900": "piece-salon-meridienne-arrondie-900.webp",
+   "1400": "piece-salon-meridienne-arrondie-1400.webp",
+   "2000": "piece-salon-meridienne-arrondie-2000.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-salon-meridienne-arrondie-600.avif",
+   "900": "piece-salon-meridienne-arrondie-900.avif",
+   "1100": "piece-salon-meridienne-arrondie-1100.avif",
+   "1400": "piece-salon-meridienne-arrondie-1400.avif",
+   "2000": "piece-salon-meridienne-arrondie-2000.avif"
+  },
+  "ratio": [
+   2576,
+   1449
+  ]
+ },
+ "piece-table-desdemona": {
+  "id": "piece-table-desdemona",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table Desdemona",
+  "source": "piece-table-desdemona.jpg",
+  "w": 1875,
+  "h": 1055,
+  "files": {
+   "600": "piece-table-desdemona-600.webp",
+   "900": "piece-table-desdemona-900.webp",
+   "1400": "piece-table-desdemona-1400.webp",
+   "1875": "piece-table-desdemona-1875.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-desdemona-600.avif",
+   "900": "piece-table-desdemona-900.avif",
+   "1100": "piece-table-desdemona-1100.avif",
+   "1400": "piece-table-desdemona-1400.avif",
+   "1875": "piece-table-desdemona-1875.avif"
+  },
+  "ratio": [
+   1875,
+   1055
+  ]
+ },
+ "piece-chaise-lee": {
+  "id": "piece-chaise-lee",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 6 chaises Lee",
+  "source": "piece-chaise-lee.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-lee-600.webp",
+   "900": "piece-chaise-lee-900.webp",
+   "1400": "piece-chaise-lee-1400.webp",
+   "1920": "piece-chaise-lee-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-lee-600.avif",
+   "900": "piece-chaise-lee-900.avif",
+   "1100": "piece-chaise-lee-1100.avif",
+   "1400": "piece-chaise-lee-1400.avif",
+   "1920": "piece-chaise-lee-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaise-pearl": {
+  "id": "piece-chaise-pearl",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 6 chaises Pearl",
+  "source": "piece-chaise-pearl.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-pearl-600.webp",
+   "900": "piece-chaise-pearl-900.webp",
+   "1400": "piece-chaise-pearl-1400.webp",
+   "1920": "piece-chaise-pearl-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-pearl-600.avif",
+   "900": "piece-chaise-pearl-900.avif",
+   "1100": "piece-chaise-pearl-1100.avif",
+   "1400": "piece-chaise-pearl-1400.avif",
+   "1920": "piece-chaise-pearl-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-verre-martele": {
+  "id": "piece-table-verre-martele",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table en verre martelé",
+  "source": "piece-table-verre-martele.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-verre-martele-600.webp",
+   "900": "piece-table-verre-martele-900.webp",
+   "1400": "piece-table-verre-martele-1400.webp",
+   "1920": "piece-table-verre-martele-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-verre-martele-600.avif",
+   "900": "piece-table-verre-martele-900.avif",
+   "1100": "piece-table-verre-martele-1100.avif",
+   "1400": "piece-table-verre-martele-1400.avif",
+   "1920": "piece-table-verre-martele-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
  }
 }
