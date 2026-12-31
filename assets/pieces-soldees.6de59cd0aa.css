@@ -3,6 +3,9 @@
 .prix-rayon [data-piece-soldee] .prix-etiquette {background:var(--hab-soldes)}
 .prix-rayon [data-piece-soldee] .prix-montants strong {color:var(--hab-soldes)}
 .prix-rayon [data-piece-soldee] .prix-photo img {object-fit:contain}
+.prix-composition .prix-assise {display:flex;align-items:center;gap:.5em;margin-bottom:.3em;font-weight:600}
+.prix-assise img {flex:none;width:3em;height:auto}
+.prix-pose {display:block;margin:.25em 0 .45em;font-size:max(.72rem,.88em)}
 .prix-rayon .prix-whatsapp {display:flex;align-items:center;width:fit-content;min-height:44px;margin-top:.4em;color:inherit;text-decoration:underline;text-underline-offset:.18em}
 @media (min-width:1000px) {
   .prix-rayon .versions-grille:has(> [data-piece-soldee]:not([hidden])) > li {grid-column:span 2}
@@ -33,8 +36,48 @@
 #selection-piece-table-manguier .prix-photo img {clip-path:inset(0 10.62%)}
 #selection-piece-chaise-idea .prix-photo img {clip-path:inset(0 27.81%)}
 #selection-piece-ensemble-goutte .prix-photo img {clip-path:inset(17.59% 0)}
+#selection-piece-table-etabli .prix-photo img {clip-path:inset(0 4.16%)}
+#selection-piece-chaise-perla .prix-photo img {clip-path:inset(0 30% 0 29.94%)}
+#selection-piece-table-verre .prix-photo img {clip-path:inset(0 3.85% 0 3.80%)}
+#selection-piece-dressoir-chene .prix-photo img {clip-path:inset(0 2.86% 0 2.81%)}
+#selection-piece-bout-canape-wenge-50 .prix-photo img {clip-path:inset(0 10.52%)}
+#selection-piece-set-3-tables .prix-photo img {clip-path:inset(0 15% 0 14.94%)}
+#selection-piece-set-3-tables-noires .prix-photo img {clip-path:inset(0 15.10% 0 15.05%)}
+#selection-piece-newcastle .prix-photo img {clip-path:inset(0 10.41%)}
+#selection-piece-table-ceramique-90 .prix-photo img {clip-path:inset(9.16% 0 9.25%)}
+#selection-piece-compo-tv-280 .prix-photo img {clip-path:inset(0 9.21% 0 9.16%)}
+#selection-piece-table-doro-140 .prix-photo img {clip-path:inset(0 8.17% 0 8.12%)}
+#selection-piece-bout-canape-bois .prix-photo img {clip-path:inset(0 21.04%)}
 /* (31/12/2026) Titre visé par l'onglet « Soldes », avec le retour vers les offres. */
 .prix-rayon .versions-grille:has(> [data-piece-soldee]:not([hidden])) > li.prix-pieces-tete {grid-column:1/-1;grid-row:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-top:14px;padding:12px 0 10px;border-top:1px solid var(--trait)}
 .prix-rayon li.prix-pieces-tete[hidden] {display:none}
 .prix-rayon .prix-pieces-tete h2 {color:var(--hab-soldes);font-size:clamp(1.7rem,4.6vw,2.6rem)}
 .prix-pieces-tete a,.prix-pieces-retour a {display:inline-flex;align-items:center;gap:.4em;min-height:44px;color:var(--encre);font-weight:600;text-decoration:underline;text-underline-offset:.22em}
+
+.encadre-pieces {
+  margin-block:1rem;
+  padding:clamp(.75rem,2vw,1.35rem);
+  border:1px solid var(--trait,#d8ccbe);
+  border-left:4px solid var(--hab-soldes,#c21f2b);
+  background:#faf7f2;
+}
+.encadre-pieces h2 {font:var(--serif-graisse) clamp(1.2rem,2.4vw,1.8rem)/1.2 var(--serif)}
+.encadre-pieces h2 a {display:inline-flex;align-items:center;gap:.45em;color:var(--hab-soldes-bas,#951420);text-decoration:none}
+.encadre-pieces h2 a:hover {text-decoration:underline}
+.choix-pieces:not([hidden]) {display:flex;flex-wrap:wrap;gap:.45rem;flex-basis:100%;margin-top:.7rem}
+.choix-pieces :is(button,a) {
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:.5rem .85rem;
+  border:1px solid #aa9784;border-radius:4px;
+  background:transparent;color:var(--encre,#221c17);
+  font:600 clamp(.81rem,1.7vw,.95rem)/1.3 var(--sans, sans-serif);
+  text-align:center;text-decoration:none;cursor:pointer;
+}
+.choix-pieces :is(button,a):hover {border-color:currentColor;background:#ede5d7}
+.choix-pieces button[aria-pressed="true"] {background:var(--hab-soldes-bas,#951420);border-color:transparent;color:white}
+.choix-pieces :is(button,a):focus-visible,.encadre-pieces h2 a:focus-visible {outline:3px solid currentColor;outline-offset:3px;outline-color:var(--encre,#221c17)}
+@media (max-width:560px) {
+  .choix-pieces:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .choix-pieces :is(button,a) {padding-inline:.25rem}
+  .choix-pieces :first-child {grid-column:1/-1}
+}

@@ -100,7 +100,7 @@
   suivre();
   if (location.hash === '#pieces-en-soldes') window.addEventListener('load', function () {
     var titre = document.getElementById('pieces-en-soldes');
-    if (titre && !titre.hidden) titre.scrollIntoView({ block: 'start', behavior: 'auto' });
+    if (titre && !titre.hidden) titre.scrollIntoView({ block: 'start', behavior: 'instant' });
   });
   window.addEventListener('pageshow', suivre);
   window.addEventListener('focus', suivre);

@@ -10987,5 +10987,585 @@
    1920,
    1080
   ]
+ },
+ "piece-table-etabli": {
+  "id": "piece-table-etabli",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon en bois massif, style établi",
+  "source": "piece-table-etabli.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-etabli-600.webp",
+   "900": "piece-table-etabli-900.webp",
+   "1400": "piece-table-etabli-1400.webp",
+   "1920": "piece-table-etabli-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-etabli-600.avif",
+   "900": "piece-table-etabli-900.avif",
+   "1100": "piece-table-etabli-1100.avif",
+   "1400": "piece-table-etabli-1400.avif",
+   "1920": "piece-table-etabli-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-daniel": {
+  "id": "piece-daniel",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon d’angle Daniel",
+  "source": "piece-daniel.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-daniel-600.webp",
+   "900": "piece-daniel-900.webp",
+   "1400": "piece-daniel-1400.webp",
+   "1920": "piece-daniel-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-daniel-600.avif",
+   "900": "piece-daniel-900.avif",
+   "1100": "piece-daniel-1100.avif",
+   "1400": "piece-daniel-1400.avif",
+   "1920": "piece-daniel-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-salon-arrondi": {
+  "id": "piece-salon-arrondi",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Salon arrondi, tissu écru",
+  "source": "piece-salon-arrondi.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-salon-arrondi-600.webp",
+   "900": "piece-salon-arrondi-900.webp",
+   "1400": "piece-salon-arrondi-1400.webp",
+   "1920": "piece-salon-arrondi-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-salon-arrondi-600.avif",
+   "900": "piece-salon-arrondi-900.avif",
+   "1100": "piece-salon-arrondi-1100.avif",
+   "1400": "piece-salon-arrondi-1400.avif",
+   "1920": "piece-salon-arrondi-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-anna": {
+  "id": "piece-table-anna",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon Anna",
+  "source": "piece-table-anna.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-anna-600.webp",
+   "900": "piece-table-anna-900.webp",
+   "1400": "piece-table-anna-1400.webp",
+   "1920": "piece-table-anna-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-anna-600.avif",
+   "900": "piece-table-anna-900.avif",
+   "1100": "piece-table-anna-1100.avif",
+   "1400": "piece-table-anna-1400.avif",
+   "1920": "piece-table-anna-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-chaise-perla": {
+  "id": "piece-chaise-perla",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Les 6 chaises Perla",
+  "source": "piece-chaise-perla.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-chaise-perla-600.webp",
+   "900": "piece-chaise-perla-900.webp",
+   "1400": "piece-chaise-perla-1400.webp",
+   "1920": "piece-chaise-perla-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-chaise-perla-600.avif",
+   "900": "piece-chaise-perla-900.avif",
+   "1100": "piece-chaise-perla-1100.avif",
+   "1400": "piece-chaise-perla-1400.avif",
+   "1920": "piece-chaise-perla-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-verre": {
+  "id": "piece-table-verre",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon en verre",
+  "source": "piece-table-verre.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-verre-600.webp",
+   "900": "piece-table-verre-900.webp",
+   "1400": "piece-table-verre-1400.webp",
+   "1920": "piece-table-verre-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-verre-600.avif",
+   "900": "piece-table-verre-900.avif",
+   "1100": "piece-table-verre-1100.avif",
+   "1400": "piece-table-verre-1400.avif",
+   "1920": "piece-table-verre-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-pouf": {
+  "id": "piece-pouf",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Pouf déco",
+  "source": "piece-pouf.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-pouf-600.webp",
+   "900": "piece-pouf-900.webp",
+   "1400": "piece-pouf-1400.webp",
+   "1920": "piece-pouf-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-pouf-600.avif",
+   "900": "piece-pouf-900.avif",
+   "1100": "piece-pouf-1100.avif",
+   "1400": "piece-pouf-1400.avif",
+   "1920": "piece-pouf-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-dressoir-chene": {
+  "id": "piece-dressoir-chene",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Dressoir 4 portes",
+  "source": "piece-dressoir-chene.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-dressoir-chene-600.webp",
+   "900": "piece-dressoir-chene-900.webp",
+   "1400": "piece-dressoir-chene-1400.webp",
+   "1920": "piece-dressoir-chene-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-dressoir-chene-600.avif",
+   "900": "piece-dressoir-chene-900.avif",
+   "1100": "piece-dressoir-chene-1100.avif",
+   "1400": "piece-dressoir-chene-1400.avif",
+   "1920": "piece-dressoir-chene-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-wenge": {
+  "id": "piece-table-wenge",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ronde, couleur wengé",
+  "source": "piece-table-wenge.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-wenge-600.webp",
+   "900": "piece-table-wenge-900.webp",
+   "1400": "piece-table-wenge-1400.webp",
+   "1920": "piece-table-wenge-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-wenge-600.avif",
+   "900": "piece-table-wenge-900.avif",
+   "1100": "piece-table-wenge-1100.avif",
+   "1400": "piece-table-wenge-1400.avif",
+   "1920": "piece-table-wenge-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-wenge-75": {
+  "id": "piece-table-wenge-75",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ronde 75 cm, couleur wengé",
+  "source": "piece-table-wenge-75.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-wenge-75-600.webp",
+   "900": "piece-table-wenge-75-900.webp",
+   "1400": "piece-table-wenge-75-1400.webp",
+   "1920": "piece-table-wenge-75-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-wenge-75-600.avif",
+   "900": "piece-table-wenge-75-900.avif",
+   "1100": "piece-table-wenge-75-1100.avif",
+   "1400": "piece-table-wenge-75-1400.avif",
+   "1920": "piece-table-wenge-75-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-bout-canape-wenge-50": {
+  "id": "piece-bout-canape-wenge-50",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Bout de canapé rond, couleur wengé",
+  "source": "piece-bout-canape-wenge-50.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-bout-canape-wenge-50-600.webp",
+   "900": "piece-bout-canape-wenge-50-900.webp",
+   "1400": "piece-bout-canape-wenge-50-1400.webp",
+   "1920": "piece-bout-canape-wenge-50-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-bout-canape-wenge-50-600.avif",
+   "900": "piece-bout-canape-wenge-50-900.avif",
+   "1100": "piece-bout-canape-wenge-50-1100.avif",
+   "1400": "piece-bout-canape-wenge-50-1400.avif",
+   "1920": "piece-bout-canape-wenge-50-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-set-3-tables": {
+  "id": "piece-set-3-tables",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Set de 3 tables d’appoint en métal",
+  "source": "piece-set-3-tables.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-set-3-tables-600.webp",
+   "900": "piece-set-3-tables-900.webp",
+   "1400": "piece-set-3-tables-1400.webp",
+   "1920": "piece-set-3-tables-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-set-3-tables-600.avif",
+   "900": "piece-set-3-tables-900.avif",
+   "1100": "piece-set-3-tables-1100.avif",
+   "1400": "piece-set-3-tables-1400.avif",
+   "1920": "piece-set-3-tables-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-set-3-tables-noires": {
+  "id": "piece-set-3-tables-noires",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Set de 3 tables rondes noires",
+  "source": "piece-set-3-tables-noires.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-set-3-tables-noires-600.webp",
+   "900": "piece-set-3-tables-noires-900.webp",
+   "1400": "piece-set-3-tables-noires-1400.webp",
+   "1920": "piece-set-3-tables-noires-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-set-3-tables-noires-600.avif",
+   "900": "piece-set-3-tables-noires-900.avif",
+   "1100": "piece-set-3-tables-noires-1100.avif",
+   "1400": "piece-set-3-tables-noires-1400.avif",
+   "1920": "piece-set-3-tables-noires-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-ovale-beige": {
+  "id": "piece-table-ovale-beige",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ovale beige",
+  "source": "piece-table-ovale-beige.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-ovale-beige-600.webp",
+   "900": "piece-table-ovale-beige-900.webp",
+   "1400": "piece-table-ovale-beige-1400.webp",
+   "1920": "piece-table-ovale-beige-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-ovale-beige-600.avif",
+   "900": "piece-table-ovale-beige-900.avif",
+   "1100": "piece-table-ovale-beige-1100.avif",
+   "1400": "piece-table-ovale-beige-1400.avif",
+   "1920": "piece-table-ovale-beige-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-newcastle": {
+  "id": "piece-newcastle",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Meuble TV Newcastle",
+  "source": "piece-newcastle.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-newcastle-600.webp",
+   "900": "piece-newcastle-900.webp",
+   "1400": "piece-newcastle-1400.webp",
+   "1920": "piece-newcastle-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-newcastle-600.avif",
+   "900": "piece-newcastle-900.avif",
+   "1100": "piece-newcastle-1100.avif",
+   "1400": "piece-newcastle-1400.avif",
+   "1920": "piece-newcastle-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-ceramique-90": {
+  "id": "piece-table-ceramique-90",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ronde en céramique",
+  "source": "piece-table-ceramique-90.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-ceramique-90-600.webp",
+   "900": "piece-table-ceramique-90-900.webp",
+   "1400": "piece-table-ceramique-90-1400.webp",
+   "1920": "piece-table-ceramique-90-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-ceramique-90-600.avif",
+   "900": "piece-table-ceramique-90-900.avif",
+   "1100": "piece-table-ceramique-90-1100.avif",
+   "1400": "piece-table-ceramique-90-1400.avif",
+   "1920": "piece-table-ceramique-90-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-compo-tv-280": {
+  "id": "piece-compo-tv-280",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Composition TV, meuble bas et meuble mural",
+  "source": "piece-compo-tv-280.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-compo-tv-280-600.webp",
+   "900": "piece-compo-tv-280-900.webp",
+   "1400": "piece-compo-tv-280-1400.webp",
+   "1920": "piece-compo-tv-280-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-compo-tv-280-600.avif",
+   "900": "piece-compo-tv-280-900.avif",
+   "1100": "piece-compo-tv-280-1100.avif",
+   "1400": "piece-compo-tv-280-1400.avif",
+   "1920": "piece-compo-tv-280-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-calacatta-90": {
+  "id": "piece-table-calacatta-90",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ronde, décor Calacatta",
+  "source": "piece-table-calacatta-90.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-calacatta-90-600.webp",
+   "900": "piece-table-calacatta-90-900.webp",
+   "1400": "piece-table-calacatta-90-1400.webp",
+   "1920": "piece-table-calacatta-90-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-calacatta-90-600.avif",
+   "900": "piece-table-calacatta-90-900.avif",
+   "1100": "piece-table-calacatta-90-1100.avif",
+   "1400": "piece-table-calacatta-90-1400.avif",
+   "1920": "piece-table-calacatta-90-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-table-doro-140": {
+  "id": "piece-table-doro-140",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Table de salon ovale, décor marbre Doro",
+  "source": "piece-table-doro-140.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-table-doro-140-600.webp",
+   "900": "piece-table-doro-140-900.webp",
+   "1400": "piece-table-doro-140-1400.webp",
+   "1920": "piece-table-doro-140-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-table-doro-140-600.avif",
+   "900": "piece-table-doro-140-900.avif",
+   "1100": "piece-table-doro-140-1100.avif",
+   "1400": "piece-table-doro-140-1400.avif",
+   "1920": "piece-table-doro-140-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
+ },
+ "piece-bout-canape-bois": {
+  "id": "piece-bout-canape-bois",
+  "use": [
+   "soldes-meubles"
+  ],
+  "credit": "FONY Meubles",
+  "alt": "Bout de canapé, décor bois",
+  "source": "piece-bout-canape-bois.jpg",
+  "w": 1920,
+  "h": 1080,
+  "files": {
+   "600": "piece-bout-canape-bois-600.webp",
+   "900": "piece-bout-canape-bois-900.webp",
+   "1400": "piece-bout-canape-bois-1400.webp",
+   "1920": "piece-bout-canape-bois-1920.webp"
+  },
+  "rendu": "naturel",
+  "avif": {
+   "600": "piece-bout-canape-bois-600.avif",
+   "900": "piece-bout-canape-bois-900.avif",
+   "1100": "piece-bout-canape-bois-1100.avif",
+   "1400": "piece-bout-canape-bois-1400.avif",
+   "1920": "piece-bout-canape-bois-1920.avif"
+  },
+  "ratio": [
+   1920,
+   1080
+  ]
  }
 }
