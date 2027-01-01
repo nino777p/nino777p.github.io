@@ -110,7 +110,10 @@
     const dates = entete.querySelector('.prix-pieces-dates');
     if (dates && !dates.hidden) texte.append(dates.cloneNode(true));
     texte.append(carte.querySelector('.prix-composition').cloneNode(true));
+    texte.querySelector('.prix-whatsapp')?.removeAttribute('data-goatcounter-bound');
     corps.replaceChildren(photo, texte);
+    const compteur = window.goatcounter;
+    if (compteur && !compteur.no_events) compteur.bind_events?.();
     origine = carte.querySelector('.prix-ouvrir');
     document.documentElement.style.overflow = 'hidden';
     if (!boite.open) boite.showModal();
